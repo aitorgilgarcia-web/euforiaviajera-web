@@ -7,7 +7,9 @@
   <meta name="description" content="Contacto del blog personal de viajes Euforia Viajera.">
   <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261207">
+  <link rel="preload" href="/assets/fonts/caveat.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261207b">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -34,12 +36,13 @@
         <h1>Contacto</h1>
         <p>Para historias viajeras, dudas sobre la Working Holiday Visa o simplemente saludar.</p>
       </div>
-      <p class="pie-foto"><b>Marina Bay</b>Singapur</p>
+      <p class="pie-foto"><span class="mano">Marina Bay</span><small>Singapur</small></p>
     </div>
   </section>
-  <section class="seccion">
-    <div class="wrap cuerpo">
-      <div class="texto">
+  <div class="hoja">
+    <div class="wrap hoja-contenido">
+      <div class="cuerpo">
+      <div class="texto aparece">
         <h2>Escríbeme</h2>
         <form class="formulario" action="mailto:aitor@agilgrowth.com" method="post" enctype="text/plain">
           <div class="campo"><label for="f-nombre">Nombre</label><input id="f-nombre" type="text" name="nombre" autocomplete="name" required></div>
@@ -64,8 +67,9 @@
           <li><a href="/destinos/">Destinos</a></li>
         </ul>
       </aside>
+      </div>
     </div>
-  </section>
+  </div>
 </main>
 
 <footer class="footer">
@@ -85,6 +89,6 @@
     </div>
   </div>
 </footer>
-<script src="/assets/js/main.js?v=20261207"></script>
+<script src="/assets/js/main.js?v=20261207b"></script>
 </body>
 </html>

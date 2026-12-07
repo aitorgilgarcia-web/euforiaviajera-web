@@ -7,7 +7,9 @@
   <meta name="description" content="Blog personal de viajes, experiencias y aprendizajes desde 2017, con una sección especial sobre Working Holiday Visa en Nueva Zelanda y Australia.">
   <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261207">
+  <link rel="preload" href="/assets/fonts/caveat.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261207b">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -38,19 +40,22 @@
           <a class="btn btn-linea" href="/working-holiday-visa/">Working Holiday Visa</a>
         </div>
       </div>
-      <p class="pie-foto"><b>Roys Peak, Wanaka</b>44°42′ S, 169°03′ E</p>
+      <p class="pie-foto"><span class="mano">Roys Peak, Wanaka</span><small>44°42′ S, 169°03′ E</small></p>
     </div>
   </section>
-  <section class="wrap ideas" aria-label="Qué encontrarás en el blog">
-    <article><h3>Experiencias reales</h3><p>Historias auténticas de viajes, trabajos y momentos inolvidables.</p></article>
-    <article><h3>Rutas y consejos</h3><p>Consejos prácticos para viajar mejor, con calma y con confianza.</p></article>
-    <article><h3>Fotos que cuentan</h3><p>Cada fotografía guarda una historia que merece ser compartida.</p></article>
+  <section class="wrap ideas aparece" aria-label="Qué encontrarás en el blog">
+    <article class="idea"><div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6V5a4 4 0 0 1 8 0v1"/><rect x="4" y="6" width="16" height="15" rx="4"/><path d="M8 13h8v4H8z"/></svg></div><div><h3>Experiencias reales</h3><p>Historias auténticas de viajes, trabajos y momentos inolvidables.</p></div></article>
+    <article class="idea"><div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></div><div><h3>Rutas y consejos</h3><p>Consejos prácticos para viajar mejor, con calma y con confianza.</p></div></article>
+    <article class="idea"><div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div><div><h3>Fotos que cuentan</h3><p>Cada fotografía guarda una historia que merece ser compartida.</p></div></article>
   </section>
 
-  <section class="seccion seccion-niebla">
+  <section class="seccion">
     <div class="wrap whv">
-      <div class="whv-foto"><img src="/assets/img/w/helicoptero-1600.webp" srcset="/assets/img/w/helicoptero-800.webp 800w, /assets/img/w/helicoptero-1600.webp 1600w" sizes="(max-width:980px) 100vw, 45vw" width="1536" height="2048" alt="Vuelo en helicóptero sobre aguas turquesas" loading="lazy" decoding="async" style="object-position:50% 30%"></div>
-      <div class="whv-texto">
+      <figure class="collage aparece">
+        <img class="principal" src="/assets/img/w/helicoptero-1600.webp" srcset="/assets/img/w/helicoptero-800.webp 800w, /assets/img/w/helicoptero-1600.webp 1600w" sizes="(max-width:980px) 90vw, 40vw" width="1536" height="2048" alt="Vuelo en helicóptero sobre aguas turquesas" loading="lazy" decoding="async" style="object-position:50% 35%">
+        <figure class="polaroid"><img src="/assets/img/w/kepler-track-1600.webp" srcset="/assets/img/w/kepler-track-800.webp 800w, /assets/img/w/kepler-track-1600.webp 1600w" sizes="240px" width="2048" height="1365" alt="Kepler Track, Nueva Zelanda" loading="lazy" decoding="async" style="object-position:30% 50%"><figcaption>Nueva Zelanda</figcaption></figure>
+      </figure>
+      <div class="whv-texto aparece">
         <h2>Working Holiday Visa: Nueva Zelanda y Australia</h2>
         <p>Mi experiencia completa viviendo y trabajando entre 2017 y 2019. Preparativos, primeros días, trabajos, rutas, aprendizajes y todo lo que me hubiera gustado saber antes de marcharme.</p>
         <ol class="ruta">
@@ -63,87 +68,61 @@
     </div>
   </section>
 
-  <section class="seccion">
+  <section class="seccion seccion-niebla">
     <div class="wrap">
       <div class="cabecera-seccion">
         <h2>Últimas historias</h2>
         <a class="enlace" href="/blog/">Ver todas las historias</a>
       </div>
-      <div class="historias">
-        <a class="historia historia-principal" href="/blog/">
-          <img src="/assets/img/w/wanaka-roys-peak-1600.webp" srcset="/assets/img/w/wanaka-roys-peak-800.webp 800w, /assets/img/w/wanaka-roys-peak-1600.webp 1600w" sizes="(max-width:980px) 100vw, 58vw" width="2048" height="1365" alt="Vista panorámica desde Roys Peak, Wanaka" loading="lazy" decoding="async">
-          <span class="cat">Nueva Zelanda</span>
-          <h3>Roys Peak: una de las vistas más brutales de Nueva Zelanda</h3>
-          <time class="meta" datetime="2022-05-12">12 de mayo de 2022</time>
-        </a>
-        <div class="lista-historias">
-          <a class="historia historia-fila" href="/blog/">
-            <img src="/assets/img/w/sydney-opera-1600.webp" srcset="/assets/img/w/sydney-opera-800.webp 800w, /assets/img/w/sydney-opera-1600.webp 1600w" sizes="132px" width="2048" height="1365" alt="Ópera de Sídney junto al mar" loading="lazy" decoding="async">
-            <div><span class="cat">Australia</span><h3>Australia más allá de Sídney</h3><time class="meta" datetime="2021-02-03">3 de febrero de 2021</time></div>
-          </a>
-          <a class="historia historia-fila" href="/blog/">
-            <img src="/assets/img/w/bali-puerta-1600.webp" srcset="/assets/img/w/bali-puerta-800.webp 800w, /assets/img/w/bali-puerta-1600.webp 1206w" sizes="132px" width="1206" height="1586" alt="Templo balinés con puerta tradicional" loading="lazy" decoding="async">
-            <div><span class="cat">Indonesia</span><h3>Bali: templos, cultura y caos bonito</h3><time class="meta" datetime="2020-11-18">18 de noviembre de 2020</time></div>
-          </a>
-          <a class="historia historia-fila" href="/blog/">
-            <img src="/assets/img/w/vietnam-lago-1600.webp" srcset="/assets/img/w/vietnam-lago-800.webp 800w, /assets/img/w/vietnam-lago-1600.webp 1206w" sizes="132px" width="1206" height="788" alt="Paisaje de Vietnam con lago y montañas" loading="lazy" decoding="async">
-            <div><span class="cat">Vietnam</span><h3>Vietnam: paisajes que parecen irreales</h3><time class="meta" datetime="2019-08-07">7 de agosto de 2019</time></div>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="seccion seccion-niebla">
-    <div class="wrap">
-      <div class="cabecera-seccion">
-        <div><h2>Destinos</h2><p class="lead">Un archivo sencillo para ordenar viajes, recuerdos y experiencias por países.</p></div>
-      </div>
-      <div class="destinos">
-      <a class="destino" href="/destinos/">
-        <h3 class="destino-nombre">Nueva Zelanda</h3>
-        <p>Rutas, naturaleza, trabajo y vida con la Working Holiday Visa.</p>
-        <img src="/assets/img/w/kepler-track-1600.webp" srcset="/assets/img/w/kepler-track-800.webp 800w, /assets/img/w/kepler-track-1600.webp 1600w" sizes="(max-width:640px) 112px, 240px" width="2048" height="1365" alt="Nueva Zelanda" loading="lazy" decoding="async">
-      </a>
-      <a class="destino" href="/destinos/">
-        <h3 class="destino-nombre">Australia</h3>
-        <p>Ciudades, costa, aventuras y segunda etapa de la WHV.</p>
-        <img src="/assets/img/w/sydney-opera-1600.webp" srcset="/assets/img/w/sydney-opera-800.webp 800w, /assets/img/w/sydney-opera-1600.webp 1600w" sizes="(max-width:640px) 112px, 240px" width="2048" height="1365" alt="Australia" loading="lazy" decoding="async">
-      </a>
-      <a class="destino" href="/destinos/">
-        <h3 class="destino-nombre">Asia</h3>
-        <p>Bali, Singapur, Vietnam, Tailandia y mucho más.</p>
-        <img src="/assets/img/w/bali-templo-agua-1600.webp" srcset="/assets/img/w/bali-templo-agua-800.webp 800w, /assets/img/w/bali-templo-agua-1600.webp 1206w" sizes="(max-width:640px) 112px, 240px" width="1206" height="789" alt="Asia" loading="lazy" decoding="async">
-      </a>
+      <div class="carrusel aparece">
+        <a class="tarjeta" href="/blog/"><img src="/assets/img/w/wanaka-roys-peak-1600.webp" srcset="/assets/img/w/wanaka-roys-peak-800.webp 800w, /assets/img/w/wanaka-roys-peak-1600.webp 1600w" sizes="(max-width:640px) 80vw, 25vw" width="2048" height="1365" alt="Vista panorámica desde Roys Peak, Wanaka" loading="lazy" decoding="async"><span class="chip">Nueva Zelanda</span><div class="tarjeta-texto"><h3>Roys Peak: una de las vistas más brutales de Nueva Zelanda</h3><time datetime="2022-05-12">12 de mayo de 2022</time></div></a>
+        <a class="tarjeta" href="/blog/"><img src="/assets/img/w/kepler-track-1600.webp" srcset="/assets/img/w/kepler-track-800.webp 800w, /assets/img/w/kepler-track-1600.webp 1600w" sizes="(max-width:640px) 80vw, 25vw" width="2048" height="1365" alt="Kepler Track" loading="lazy" decoding="async"><span class="chip">Nueva Zelanda</span><div class="tarjeta-texto"><h3>Kepler Track y la naturaleza que te deja en silencio</h3><time datetime="2022-03-24">24 de marzo de 2022</time></div></a>
+        <a class="tarjeta" href="/blog/"><img src="/assets/img/w/sydney-opera-1600.webp" srcset="/assets/img/w/sydney-opera-800.webp 800w, /assets/img/w/sydney-opera-1600.webp 1600w" sizes="(max-width:640px) 80vw, 25vw" width="2048" height="1365" alt="Ópera de Sídney junto al mar" loading="lazy" decoding="async"><span class="chip">Australia</span><div class="tarjeta-texto"><h3>Australia más allá de Sídney</h3><time datetime="2021-02-03">3 de febrero de 2021</time></div></a>
+        <a class="tarjeta" href="/blog/"><img src="/assets/img/w/bali-puerta-1600.webp" srcset="/assets/img/w/bali-puerta-800.webp 800w, /assets/img/w/bali-puerta-1600.webp 1206w" sizes="(max-width:640px) 80vw, 25vw" width="1206" height="1586" alt="Templo balinés con puerta tradicional" loading="lazy" decoding="async"><span class="chip">Indonesia</span><div class="tarjeta-texto"><h3>Bali: templos, cultura y caos bonito</h3><time datetime="2020-11-18">18 de noviembre de 2020</time></div></a>
+        <a class="tarjeta" href="/blog/"><img src="/assets/img/w/vietnam-lago-1600.webp" srcset="/assets/img/w/vietnam-lago-800.webp 800w, /assets/img/w/vietnam-lago-1600.webp 1206w" sizes="(max-width:640px) 80vw, 25vw" width="1206" height="788" alt="Paisaje de Vietnam con lago y montañas" loading="lazy" decoding="async"><span class="chip">Vietnam</span><div class="tarjeta-texto"><h3>Vietnam: paisajes que parecen irreales</h3><time datetime="2019-08-07">7 de agosto de 2019</time></div></a>
       </div>
     </div>
   </section>
 
   <section class="seccion">
-    <div class="wrap proyecto">
-      <div>
+    <div class="wrap">
+      <div class="cabecera-seccion">
+        <div><h2>Destinos</h2><p class="lead">Un archivo sencillo para ordenar viajes, recuerdos y experiencias por países.</p></div>
+      </div>
+      <div class="mosaico aparece">
+        <a class="tarjeta" href="/destinos/"><img src="/assets/img/w/wanaka-roys-peak-1600.webp" srcset="/assets/img/w/wanaka-roys-peak-800.webp 800w, /assets/img/w/wanaka-roys-peak-1600.webp 1600w" sizes="(max-width:980px) 100vw, 55vw" width="2048" height="1365" alt="Nueva Zelanda" loading="lazy" decoding="async"><div class="tarjeta-texto"><h3 class="destino-nombre">Nueva Zelanda</h3><p>Rutas, naturaleza, trabajo y vida con la Working Holiday Visa.</p></div></a>
+        <a class="tarjeta" href="/destinos/"><img src="/assets/img/w/sydney-opera-1600.webp" srcset="/assets/img/w/sydney-opera-800.webp 800w, /assets/img/w/sydney-opera-1600.webp 1600w" sizes="(max-width:980px) 50vw, 42vw" width="2048" height="1365" alt="Australia" loading="lazy" decoding="async"><div class="tarjeta-texto"><h3 class="destino-nombre">Australia</h3><p>Ciudades, costa, aventuras y segunda etapa de la WHV.</p></div></a>
+        <a class="tarjeta" href="/destinos/"><img src="/assets/img/w/bali-templo-agua-1600.webp" srcset="/assets/img/w/bali-templo-agua-800.webp 800w, /assets/img/w/bali-templo-agua-1600.webp 1206w" sizes="(max-width:980px) 50vw, 42vw" width="1206" height="789" alt="Asia" loading="lazy" decoding="async"><div class="tarjeta-texto"><h3 class="destino-nombre">Asia</h3><p>Bali, Singapur, Vietnam, Tailandia y mucho más.</p></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="proyecto">
+    <div class="proyecto-fondo"><img src="/assets/img/w/tailandia-ayutthaya-1600.webp" srcset="/assets/img/w/tailandia-ayutthaya-800.webp 800w, /assets/img/w/tailandia-ayutthaya-1600.webp 1206w" sizes="100vw" width="1206" height="808" alt="" loading="lazy" decoding="async" style="object-position:60% 50%"></div>
+    <div class="wrap proyecto-grid">
+      <div class="panel aparece">
         <h2>Un blog para guardar lo que no quiero olvidar</h2>
         <p>Euforia Viajera nace como un archivo personal de historias, fotografías y aprendizajes acumulados desde 2017. No pretende ser una guía perfecta ni una web comercial, sino un espacio tranquilo para recordar viajes y compartir experiencias reales.</p>
         <p>La idea es ir publicando poco a poco: primero la Working Holiday Visa en Nueva Zelanda y Australia, y después el resto de viajes que han ido dejando huella.</p>
-        <a class="btn btn-borde" href="/sobre-mi/">Leer más</a>
+        <a class="btn btn-lago" href="/sobre-mi/">Leer más</a>
       </div>
-      <div class="proyecto-foto"><img src="/assets/img/w/kepler-track-1600.webp" srcset="/assets/img/w/kepler-track-800.webp 800w, /assets/img/w/kepler-track-1600.webp 1600w" sizes="(max-width:980px) 100vw, 42vw" width="2048" height="1365" alt="Kepler Track, Nueva Zelanda" loading="lazy" decoding="async" style="object-position:35% 50%"></div>
+      <div class="cita-tarjeta aparece">
+        <img src="/assets/img/w/vietnam-lago-1600.webp" srcset="/assets/img/w/vietnam-lago-800.webp 800w, /assets/img/w/vietnam-lago-1600.webp 1206w" sizes="(max-width:980px) 100vw, 40vw" width="1206" height="788" alt="" loading="lazy" decoding="async">
+        <blockquote><p>“Viajar no es escapar de la vida, es hacer que la vida no se te escape.”</p></blockquote>
+      </div>
     </div>
   </section>
 
-  <section class="cita">
+  <section class="seccion contactar">
     <div class="wrap">
-      <blockquote><p>“Viajar no es escapar de la vida, es hacer que la vida no se te escape.”</p></blockquote>
-    </div>
-  </section>
-
-  <section class="contactar">
-    <div class="wrap">
-      <div>
-        <h2>¿Tienes una historia viajera?</h2>
-        <p>Este proyecto irá creciendo sin prisa. Si quieres escribir, colaborar o simplemente saludar, puedes contactar conmigo.</p>
+      <div class="contactar-banda aparece">
+        <img src="/assets/img/w/singapur-marina-1600.webp" srcset="/assets/img/w/singapur-marina-800.webp 800w, /assets/img/w/singapur-marina-1600.webp 1206w" sizes="100vw" width="1206" height="792" alt="" loading="lazy" decoding="async">
+        <div>
+          <h2>¿Tienes una historia viajera?</h2>
+          <p>Este proyecto irá creciendo sin prisa. Si quieres escribir, colaborar o simplemente saludar, puedes contactar conmigo.</p>
+        </div>
+        <a class="btn btn-claro" href="/contacto/">Contactar</a>
       </div>
-      <a class="btn btn-claro" href="/contacto/">Contactar</a>
     </div>
   </section>
 </main>
@@ -165,6 +144,6 @@
     </div>
   </div>
 </footer>
-<script src="/assets/js/main.js?v=20261207"></script>
+<script src="/assets/js/main.js?v=20261207b"></script>
 </body>
 </html>

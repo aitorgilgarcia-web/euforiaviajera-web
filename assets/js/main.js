@@ -20,3 +20,14 @@ if (menuButton) {
 
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
+
+// Aparición suave de bloques al entrar en pantalla
+const bloques = document.querySelectorAll('.aparece');
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  bloques.forEach(b => io.observe(b));
+} else {
+  bloques.forEach(b => b.classList.add('visible'));
+}

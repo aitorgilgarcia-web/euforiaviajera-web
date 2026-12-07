@@ -7,7 +7,9 @@
   <meta name="description" content="Sobre Euforia Viajera, un blog personal para guardar historias, fotografías y aprendizajes de viaje.">
   <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261207">
+  <link rel="preload" href="/assets/fonts/caveat.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261207b">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -35,22 +37,23 @@
         <h1>Sobre mí</h1>
         <p>Un blog personal para guardar lo que no quiero olvidar.</p>
       </div>
-      <p class="pie-foto"><b>Kepler Track</b>Nueva Zelanda</p>
+      <p class="pie-foto"><span class="mano">Kepler Track</span><small>Nueva Zelanda</small></p>
     </div>
   </section>
-  <section class="seccion">
-    <div class="wrap cuerpo">
+  <div class="hoja">
+    <div class="wrap hoja-contenido">
+      <div class="cuerpo">
       <div class="texto">
-        <section>
+        <section class="aparece">
           <h2>Un proyecto personal, no una agencia de viajes</h2>
           <p class="lead">Euforia Viajera nace como un espacio para ordenar recuerdos, fotografías y aprendizajes de viajes que empezaron a tomar una dimensión especial desde 2017.</p>
           <p>La idea no es crear una web perfecta ni publicar cada semana. Es construir poco a poco un archivo personal, visual y honesto de experiencias que no quiero perder.</p>
         </section>
-        <section>
+        <section class="aparece">
           <h2>Por qué Euforia Viajera</h2>
           <p>Porque viajar muchas veces produce esa mezcla de ilusión, nervios, libertad y descubrimiento que cuesta explicar. Esa euforia previa a moverte, a llegar a un lugar nuevo o a darte cuenta de que estás viviendo algo que recordarás durante años.</p>
         </section>
-        <section>
+        <section class="aparece">
           <h2>Qué quiero contar</h2>
           <p>Principalmente historias reales: la Working Holiday Visa en Nueva Zelanda y Australia, rutas de naturaleza, viajes por Asia, ciudades que me impactaron y pequeñas reflexiones personales sobre lo que significa viajar.</p>
         </section>
@@ -64,8 +67,9 @@
           <li><a href="/blog/">Leer historias</a></li>
         </ul>
       </aside>
+      </div>
     </div>
-  </section>
+  </div>
 </main>
 
 <footer class="footer">
@@ -85,6 +89,6 @@
     </div>
   </div>
 </footer>
-<script src="/assets/js/main.js?v=20261207"></script>
+<script src="/assets/js/main.js?v=20261207b"></script>
 </body>
 </html>
