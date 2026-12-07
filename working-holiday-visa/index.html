@@ -1,27 +1,23 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Working Holiday Visa | Euforia Viajera</title>
-  <meta name="description" content="Experiencia personal de Working Holiday Visa en Nueva Zelanda y Australia entre 2017 y 2019." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/style.css" />
+  <meta name="description" content="Experiencia personal de Working Holiday Visa en Nueva Zelanda y Australia entre 2017 y 2019.">
+  <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
-
-<header class="site-header inner" id="top">
-  <div class="container nav">
-    <a class="brand" href="/" aria-label="Euforia Viajera">
-      Euforia Viajera
-      <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M54 8 8 29l20 7 7 20L54 8Z" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M28 36 54 8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M12 47c7 5 14 5 21 0" stroke="currentColor" stroke-width="2" stroke-dasharray="4 5" stroke-linecap="round"/></svg>
-    </a>
-    <button class="menu-toggle" type="button" aria-label="Abrir menú">Menú</button>
-    <nav class="nav-links" aria-label="Navegación principal">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="/">Euforia Viajera</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav class="nav-links" id="menu" aria-label="Navegación principal">
       <a href="/">Inicio</a>
-      <a href="/working-holiday-visa/" class="active">Working Holiday Visa</a>
+      <a href="/working-holiday-visa/" aria-current="page">Working Holiday Visa</a>
       <a href="/destinos/">Destinos</a>
       <a href="/blog/">Blog</a>
       <a href="/sobre-mi/">Sobre mí</a>
@@ -30,61 +26,81 @@
   </div>
 </header>
 
-<main>
-  <section class="page-hero" style="--hero-img:url('/assets/img/helicoptero.jpg')">
-    <div class="container hero-content">
-      <div class="eyebrow">Sección especial</div>
-      <h1>Working Holiday Visa</h1>
-      <p>Nueva Zelanda y Australia entre 2017 y 2019: trabajos, rutas, aprendizajes y todo lo que me hubiera gustado saber antes de ir.</p>
+<main id="contenido">
+  <section class="hero hero-pagina">
+    <div class="hero-foto"><img src="/assets/img/w/sydney-opera-1600.webp" srcset="/assets/img/w/sydney-opera-800.webp 800w, /assets/img/w/sydney-opera-1600.webp 1600w" sizes="100vw" width="2048" height="1365" alt="Ópera de Sídney junto al mar" fetchpriority="high" style="object-position:60% 45%"></div>
+    <div class="wrap hero-inner">
+      <div>
+        <p class="kicker">Sección especial</p>
+        <h1>Working Holiday Visa</h1>
+        <p>Nueva Zelanda y Australia entre 2017 y 2019: trabajos, rutas, aprendizajes y todo lo que me hubiera gustado saber antes de ir.</p>
+      </div>
+      <p class="pie-foto"><b>Sídney</b>Australia</p>
     </div>
   </section>
-  
-<section>
-  <div class="container content-grid">
-    <div>
-      <article class="article-block">
-        <div class="label">2017–2019</div>
-        <h2>La experiencia que cambió mi forma de viajar</h2>
-        <p>La Working Holiday Visa fue mucho más que un permiso para vivir y trabajar en Nueva Zelanda y Australia. Fue una etapa de aprendizaje, adaptación y descubrimiento personal.</p>
-        <p>En esta sección iré publicando los preparativos, la llegada, los primeros trabajos, los viajes por carretera, las rutas de naturaleza y las decisiones que marcaron esta experiencia.</p>
-      </article>
-      <article class="article-block">
-        <h2>Qué encontrarás aquí</h2>
+  <section class="seccion">
+    <div class="wrap cuerpo">
+      <div class="texto">
+        <section>
+          <h2>La experiencia que cambió mi forma de viajar</h2>
+          <p class="lead">La Working Holiday Visa fue mucho más que un permiso para vivir y trabajar en Nueva Zelanda y Australia. Fue una etapa de aprendizaje, adaptación y descubrimiento personal.</p>
+          <p>En esta sección iré publicando los preparativos, la llegada, los primeros trabajos, los viajes por carretera, las rutas de naturaleza y las decisiones que marcaron esta experiencia.</p>
+        </section>
+        <section>
+          <h2>Qué encontrarás aquí</h2>
+          <ul>
+            <li>Preparativos antes de viajar: visado, dinero, documentación y expectativas.</li>
+            <li>Primeros días en Nueva Zelanda: llegada, búsqueda de trabajo y adaptación.</li>
+            <li>Rutas y naturaleza: Wanaka, Queenstown, Fiordland, Kepler Track y otros lugares.</li>
+            <li>Australia: Sídney, vida urbana, costa y nuevas experiencias.</li>
+            <li>Consejos reales para quien quiera vivir una experiencia similar.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Timeline</h2>
+          <ol class="cronologia">
+          <li><span class="ruta-anio">2017</span><span class="ruta-titulo">Inicio de la aventura</span><p>Preparativos, llegada y primeros pasos en Nueva Zelanda.</p></li>
+          <li><span class="ruta-anio">2018</span><span class="ruta-titulo">Vida, trabajo y viajes</span><p>Rutas, aprendizajes y consolidación de la experiencia.</p></li>
+          <li><span class="ruta-anio">2019</span><span class="ruta-titulo">Australia y cierre de etapa</span><p>Una segunda fase para mirar la experiencia con perspectiva.</p></li>
+        </ol>
+        </section>
+      </div>
+      <aside class="lateral">
+        <h2>Índice futuro</h2>
         <ul>
-          <li>Preparativos antes de viajar: visado, dinero, documentación y expectativas.</li>
-          <li>Primeros días en Nueva Zelanda: llegada, búsqueda de trabajo y adaptación.</li>
-          <li>Rutas y naturaleza: Wanaka, Queenstown, Fiordland, Kepler Track y otros lugares.</li>
-          <li>Australia: Sídney, vida urbana, costa y nuevas experiencias.</li>
-          <li>Consejos reales para quien quiera vivir una experiencia similar.</li>
+          <li><a href="/blog/">Preparativos WHV</a></li>
+          <li><a href="/blog/">Nueva Zelanda</a></li>
+          <li><a href="/blog/">Australia</a></li>
+          <li><a href="/destinos/">Destinos relacionados</a></li>
         </ul>
-      </article>
-      <article class="article-block">
-        <h2>Timeline</h2>
-        <div class="timeline">
-          <div class="timeline-item"><div class="timeline-year">2017</div><div><strong>Inicio de la aventura</strong><br>Preparativos, llegada y primeros pasos en Nueva Zelanda.</div></div>
-          <div class="timeline-item"><div class="timeline-year">2018</div><div><strong>Vida, trabajo y viajes</strong><br>Rutas, aprendizajes y consolidación de la experiencia.</div></div>
-          <div class="timeline-item"><div class="timeline-year">2019</div><div><strong>Australia y cierre de etapa</strong><br>Una segunda fase para mirar la experiencia con perspectiva.</div></div>
-        </div>
-      </article>
+      </aside>
     </div>
-    <aside class="sidebar">
-      <h3>Índice futuro</h3>
-      <a href="/blog/">Preparativos WHV</a>
-      <a href="/blog/">Nueva Zelanda</a>
-      <a href="/blog/">Australia</a>
-      <a href="/destinos/">Destinos relacionados</a>
-    </aside>
-  </div>
-</section>
-<section class="quote-band"><div class="container"><p>Una etapa para aprender a vivir con menos cosas y más historias.</p></div></section>
+  </section>
 
+  <section class="cita">
+    <div class="wrap">
+      <blockquote><p>Una etapa para aprender a vivir con menos cosas y más historias.</p></blockquote>
+    </div>
+  </section>
 </main>
 
 <footer class="footer">
-  <div class="container footer-inner">
-    <div>© <span id="year"></span> Euforia Viajera. Blog personal de viajes.</div>
-    <a class="to-top" href="#top">Volver arriba ↑</a>
+  <div class="wrap footer-inner">
+    <a class="brand" href="/">Euforia Viajera</a>
+    <nav aria-label="Pie de página">
+      <a href="/">Inicio</a>
+      <a href="/working-holiday-visa/">Working Holiday Visa</a>
+      <a href="/destinos/">Destinos</a>
+      <a href="/blog/">Blog</a>
+      <a href="/sobre-mi/">Sobre mí</a>
+      <a href="/contacto/">Contacto</a>
+    </nav>
+    <div class="legal">
+      <span>© <span id="year">2026</span> Euforia Viajera. Blog personal de viajes.</span>
+      <a href="#top">Volver arriba</a>
+    </div>
   </div>
 </footer>
 <script src="/assets/js/main.js"></script>
-</body></html>
+</body>
+</html>

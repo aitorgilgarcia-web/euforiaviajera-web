@@ -1,67 +1,113 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Blog | Euforia Viajera</title>
-  <meta name="description" content="Historias viajeras, experiencias y aprendizajes del blog Euforia Viajera." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/style.css" />
+  <meta name="description" content="Historias viajeras, experiencias y aprendizajes del blog Euforia Viajera.">
+  <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
-
-<header class="site-header inner" id="top">
-  <div class="container nav">
-    <a class="brand" href="/" aria-label="Euforia Viajera">
-      Euforia Viajera
-      <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M54 8 8 29l20 7 7 20L54 8Z" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M28 36 54 8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M12 47c7 5 14 5 21 0" stroke="currentColor" stroke-width="2" stroke-dasharray="4 5" stroke-linecap="round"/></svg>
-    </a>
-    <button class="menu-toggle" type="button" aria-label="Abrir menú">Menú</button>
-    <nav class="nav-links" aria-label="Navegación principal">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="/">Euforia Viajera</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav class="nav-links" id="menu" aria-label="Navegación principal">
       <a href="/">Inicio</a>
       <a href="/working-holiday-visa/">Working Holiday Visa</a>
       <a href="/destinos/">Destinos</a>
-      <a href="/blog/" class="active">Blog</a>
+      <a href="/blog/" aria-current="page">Blog</a>
       <a href="/sobre-mi/">Sobre mí</a>
       <a href="/contacto/">Contacto</a>
     </nav>
   </div>
 </header>
 
-<main>
-  <section class="page-hero" style="--hero-img:url('/assets/img/vietnam-lago.jpg')">
-    <div class="container hero-content">
-      <div class="eyebrow">Historias viajeras</div>
-      <h1>Blog</h1>
-      <p>Relatos, rutas y aprendizajes de viajes desde 2017, escritos sin prisa y con memoria.</p>
+<main id="contenido">
+  <section class="hero hero-pagina">
+    <div class="hero-foto"><img src="/assets/img/w/vietnam-lago-1600.webp" srcset="/assets/img/w/vietnam-lago-800.webp 800w, /assets/img/w/vietnam-lago-1600.webp 1206w" sizes="100vw" width="1206" height="788" alt="Paisaje de Vietnam con lago y montañas" fetchpriority="high" style="object-position:50% 60%"></div>
+    <div class="wrap hero-inner">
+      <div>
+        <p class="kicker">Historias viajeras</p>
+        <h1>Blog</h1>
+        <p>Relatos, rutas y aprendizajes de viajes desde 2017, escritos sin prisa y con memoria.</p>
+      </div>
+      <p class="pie-foto"><b>Vietnam</b></p>
     </div>
   </section>
-  
-<section class="stories">
-  <div class="container">
-    <div class="section-head">
-      <div><div class="label">Historias viajeras</div><h2>Blog</h2><p class="lead">Aquí irán apareciendo poco a poco los artículos, relatos y aprendizajes de cada viaje.</p></div>
+  <section class="seccion">
+    <div class="wrap">
+      <div class="cabecera-seccion">
+        <div><h2>Todas las historias</h2><p class="lead">Aquí irán apareciendo poco a poco los artículos, relatos y aprendizajes de cada viaje.</p></div>
+      </div>
+      <div class="rejilla-blog">
+        <article class="entrada">
+          <img src="/assets/img/w/wanaka-roys-peak-1600.webp" srcset="/assets/img/w/wanaka-roys-peak-800.webp 800w, /assets/img/w/wanaka-roys-peak-1600.webp 1600w" sizes="(max-width:640px) 100vw, 50vw" width="2048" height="1365" alt="Vista panorámica desde Roys Peak, Wanaka" loading="lazy" decoding="async">
+          <span class="cat">Nueva Zelanda</span>
+          <h3>Roys Peak: una de las vistas más brutales de Nueva Zelanda</h3>
+          <p>Una ruta exigente, una panorámica difícil de olvidar y uno de esos momentos que justifican cualquier viaje.</p>
+          <time class="meta" datetime="2022-05-12">12 de mayo de 2022</time>
+        </article>
+        <article class="entrada">
+          <img src="/assets/img/w/kepler-track-1600.webp" srcset="/assets/img/w/kepler-track-800.webp 800w, /assets/img/w/kepler-track-1600.webp 1600w" sizes="(max-width:640px) 100vw, 50vw" width="2048" height="1365" alt="Kepler Track" loading="lazy" decoding="async">
+          <span class="cat">Nueva Zelanda</span>
+          <h3>Kepler Track y la naturaleza que te deja en silencio</h3>
+          <p>Montañas, lagos y esa sensación de estar lejos de todo, pero justo donde querías estar.</p>
+          <time class="meta" datetime="2022-03-24">24 de marzo de 2022</time>
+        </article>
+        <article class="entrada">
+          <img src="/assets/img/w/sydney-opera-1600.webp" srcset="/assets/img/w/sydney-opera-800.webp 800w, /assets/img/w/sydney-opera-1600.webp 1600w" sizes="(max-width:640px) 100vw, 50vw" width="2048" height="1365" alt="Ópera de Sídney junto al mar" loading="lazy" decoding="async">
+          <span class="cat">Australia</span>
+          <h3>Australia más allá de Sídney</h3>
+          <p>La entrada a una nueva etapa de viaje, entre ciudad, costa y aprendizajes personales.</p>
+          <time class="meta" datetime="2021-02-03">3 de febrero de 2021</time>
+        </article>
+        <article class="entrada">
+          <img src="/assets/img/w/bali-puerta-1600.webp" srcset="/assets/img/w/bali-puerta-800.webp 800w, /assets/img/w/bali-puerta-1600.webp 1206w" sizes="(max-width:640px) 100vw, 50vw" width="1206" height="1586" alt="Templo balinés con puerta tradicional" loading="lazy" decoding="async">
+          <span class="cat">Indonesia</span>
+          <h3>Bali: templos, cultura y caos bonito</h3>
+          <p>Un viaje lleno de contrastes, rituales, paisajes y momentos inesperados.</p>
+          <time class="meta" datetime="2020-11-18">18 de noviembre de 2020</time>
+        </article>
+        <article class="entrada">
+          <img src="/assets/img/w/vietnam-lago-1600.webp" srcset="/assets/img/w/vietnam-lago-800.webp 800w, /assets/img/w/vietnam-lago-1600.webp 1206w" sizes="(max-width:640px) 100vw, 50vw" width="1206" height="788" alt="Paisaje de Vietnam con lago y montañas" loading="lazy" decoding="async">
+          <span class="cat">Vietnam</span>
+          <h3>Vietnam: paisajes que parecen irreales</h3>
+          <p>Agua, montañas, niebla y una calma que cuesta explicar con palabras.</p>
+          <time class="meta" datetime="2019-08-07">7 de agosto de 2019</time>
+        </article>
+        <article class="entrada">
+          <img src="/assets/img/w/helicoptero-1600.webp" srcset="/assets/img/w/helicoptero-800.webp 800w, /assets/img/w/helicoptero-1600.webp 1600w" sizes="(max-width:640px) 100vw, 50vw" width="1536" height="2048" alt="Vuelo en helicóptero sobre aguas turquesas" loading="lazy" decoding="async">
+          <span class="cat">Aventura</span>
+          <h3>Vivir experiencias que te cambian</h3>
+          <p>Hay viajes que no solo se recuerdan por el destino, sino por cómo te hacen sentir.</p>
+          <time class="meta" datetime="2019-06-10">10 de junio de 2019</time>
+        </article>
+      </div>
     </div>
-    <div class="card-grid">
-      <article class="card"><div class="card-img"><img src="/assets/img/wanaka-roys-peak.jpg" alt="Roys Peak Wanaka"></div><div class="cat">Nueva Zelanda</div><h3>Roys Peak: una de las vistas más brutales de Nueva Zelanda</h3><p>Una ruta exigente, una panorámica difícil de olvidar y uno de esos momentos que justifican cualquier viaje.</p><time>12 May 2022</time></article>
-      <article class="card"><div class="card-img"><img src="/assets/img/kepler-track.jpg" alt="Kepler Track"></div><div class="cat">Nueva Zelanda</div><h3>Kepler Track y la naturaleza que te deja en silencio</h3><p>Montañas, lagos y esa sensación de estar lejos de todo, pero justo donde querías estar.</p><time>24 Mar 2022</time></article>
-      <article class="card"><div class="card-img"><img src="/assets/img/sydney-opera.jpg" alt="Sídney Opera House"></div><div class="cat">Australia</div><h3>Australia más allá de Sídney</h3><p>La entrada a una nueva etapa de viaje, entre ciudad, costa y aprendizajes personales.</p><time>3 Feb 2021</time></article>
-      <article class="card"><div class="card-img"><img src="/assets/img/bali-puerta.jpg" alt="Bali"></div><div class="cat">Indonesia</div><h3>Bali: templos, cultura y caos bonito</h3><p>Un viaje lleno de contrastes, rituales, paisajes y momentos inesperados.</p><time>18 Nov 2020</time></article>
-      <article class="card"><div class="card-img"><img src="/assets/img/vietnam-lago.jpg" alt="Vietnam"></div><div class="cat">Vietnam</div><h3>Vietnam: paisajes que parecen irreales</h3><p>Agua, montañas, niebla y una calma que cuesta explicar con palabras.</p><time>7 Ago 2019</time></article>
-      <article class="card"><div class="card-img"><img src="/assets/img/helicoptero.jpg" alt="Helicóptero"></div><div class="cat">Aventura</div><h3>Vivir experiencias que te cambian</h3><p>Hay viajes que no solo se recuerdan por el destino, sino por cómo te hacen sentir.</p><time>10 Jun 2019</time></article>
-    </div>
-  </div>
-</section>
-
+  </section>
 </main>
 
 <footer class="footer">
-  <div class="container footer-inner">
-    <div>© <span id="year"></span> Euforia Viajera. Blog personal de viajes.</div>
-    <a class="to-top" href="#top">Volver arriba ↑</a>
+  <div class="wrap footer-inner">
+    <a class="brand" href="/">Euforia Viajera</a>
+    <nav aria-label="Pie de página">
+      <a href="/">Inicio</a>
+      <a href="/working-holiday-visa/">Working Holiday Visa</a>
+      <a href="/destinos/">Destinos</a>
+      <a href="/blog/">Blog</a>
+      <a href="/sobre-mi/">Sobre mí</a>
+      <a href="/contacto/">Contacto</a>
+    </nav>
+    <div class="legal">
+      <span>© <span id="year">2026</span> Euforia Viajera. Blog personal de viajes.</span>
+      <a href="#top">Volver arriba</a>
+    </div>
   </div>
 </footer>
 <script src="/assets/js/main.js"></script>
-</body></html>
+</body>
+</html>

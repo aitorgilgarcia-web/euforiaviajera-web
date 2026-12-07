@@ -1,81 +1,90 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contacto | Euforia Viajera</title>
-  <meta name="description" content="Contacto del blog personal de viajes Euforia Viajera." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/style.css" />
+  <meta name="description" content="Contacto del blog personal de viajes Euforia Viajera.">
+  <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
-
-<header class="site-header inner" id="top">
-  <div class="container nav">
-    <a class="brand" href="/" aria-label="Euforia Viajera">
-      Euforia Viajera
-      <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M54 8 8 29l20 7 7 20L54 8Z" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M28 36 54 8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M12 47c7 5 14 5 21 0" stroke="currentColor" stroke-width="2" stroke-dasharray="4 5" stroke-linecap="round"/></svg>
-    </a>
-    <button class="menu-toggle" type="button" aria-label="Abrir menú">Menú</button>
-    <nav class="nav-links" aria-label="Navegación principal">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="/">Euforia Viajera</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav class="nav-links" id="menu" aria-label="Navegación principal">
       <a href="/">Inicio</a>
       <a href="/working-holiday-visa/">Working Holiday Visa</a>
       <a href="/destinos/">Destinos</a>
       <a href="/blog/">Blog</a>
       <a href="/sobre-mi/">Sobre mí</a>
-      <a href="/contacto/" class="active">Contacto</a>
+      <a href="/contacto/" aria-current="page">Contacto</a>
     </nav>
   </div>
 </header>
 
-<main>
-  <section class="page-hero" style="--hero-img:url('/assets/img/singapur-marina.jpg')">
-    <div class="container hero-content">
-      <div class="eyebrow">Contacto</div>
-      <h1>Contacto</h1>
-      <p>Para historias viajeras, dudas sobre la Working Holiday Visa o simplemente saludar.</p>
+<main id="contenido">
+  <section class="hero hero-pagina">
+    <div class="hero-foto"><img src="/assets/img/w/singapur-marina-1600.webp" srcset="/assets/img/w/singapur-marina-800.webp 800w, /assets/img/w/singapur-marina-1600.webp 1206w" sizes="100vw" width="1206" height="792" alt="Marina Bay, Singapur" fetchpriority="high"></div>
+    <div class="wrap hero-inner">
+      <div>
+        <h1>Contacto</h1>
+        <p>Para historias viajeras, dudas sobre la Working Holiday Visa o simplemente saludar.</p>
+      </div>
+      <p class="pie-foto"><b>Marina Bay</b>Singapur</p>
     </div>
   </section>
-  
-<section>
-  <div class="container content-grid">
-    <div class="article-block">
-      <div class="label">Contacto</div>
-      <h2>Escríbeme</h2>
-      <p>Este formulario es estático. Para que funcione en Hostinger, puedes conectarlo más adelante a Formspree, Basin, PHP Mailer o al sistema que prefieras. De momento también tienes el botón de email directo.</p>
-      <form class="contact-form" action="mailto:aitor@agilgrowth.com" method="post" enctype="text/plain">
-        <input type="text" name="nombre" placeholder="Nombre" required>
-        <input type="email" name="email" placeholder="Email" required>
-        <select name="motivo">
-          <option value="">Motivo del mensaje</option>
-          <option>Consulta sobre viajes</option>
-          <option>Working Holiday Visa</option>
-          <option>Colaboración</option>
-          <option>Otro</option>
-        </select>
-        <textarea name="mensaje" placeholder="Mensaje"></textarea>
-        <button class="btn btn-primary" type="submit">Enviar mensaje</button>
-      </form>
-      <p class="form-note">También puedes escribirme directamente a <a href="mailto:aitor@agilgrowth.com" style="color:var(--terracotta);font-weight:800">aitor@agilgrowth.com</a>.</p>
+  <section class="seccion">
+    <div class="wrap cuerpo">
+      <div class="texto">
+        <h2>Escríbeme</h2>
+        <form class="formulario" action="mailto:aitor@agilgrowth.com" method="post" enctype="text/plain">
+          <div class="campo"><label for="f-nombre">Nombre</label><input id="f-nombre" type="text" name="nombre" autocomplete="name" required></div>
+          <div class="campo"><label for="f-email">Email</label><input id="f-email" type="email" name="email" autocomplete="email" required></div>
+          <div class="campo"><label for="f-motivo">Motivo del mensaje</label>
+            <select id="f-motivo" name="motivo">
+              <option>Consulta sobre viajes</option>
+              <option>Working Holiday Visa</option>
+              <option>Colaboración</option>
+              <option>Otro</option>
+            </select></div>
+          <div class="campo"><label for="f-mensaje">Mensaje</label><textarea id="f-mensaje" name="mensaje" required></textarea></div>
+          <button class="btn btn-lago" type="submit">Enviar mensaje</button>
+        </form>
+        <p class="nota">También puedes escribirme directamente a <a href="mailto:aitor@agilgrowth.com">aitor@agilgrowth.com</a>.</p>
+      </div>
+      <aside class="lateral">
+        <h2>También puedes ir a</h2>
+        <ul>
+          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/working-holiday-visa/">Working Holiday Visa</a></li>
+          <li><a href="/destinos/">Destinos</a></li>
+        </ul>
+      </aside>
     </div>
-    <aside class="sidebar">
-      <h3>También puedes ir a</h3>
-      <a href="/blog/">Blog</a>
-      <a href="/working-holiday-visa/">Working Holiday Visa</a>
-      <a href="/destinos/">Destinos</a>
-    </aside>
-  </div>
-</section>
-
+  </section>
 </main>
 
 <footer class="footer">
-  <div class="container footer-inner">
-    <div>© <span id="year"></span> Euforia Viajera. Blog personal de viajes.</div>
-    <a class="to-top" href="#top">Volver arriba ↑</a>
+  <div class="wrap footer-inner">
+    <a class="brand" href="/">Euforia Viajera</a>
+    <nav aria-label="Pie de página">
+      <a href="/">Inicio</a>
+      <a href="/working-holiday-visa/">Working Holiday Visa</a>
+      <a href="/destinos/">Destinos</a>
+      <a href="/blog/">Blog</a>
+      <a href="/sobre-mi/">Sobre mí</a>
+      <a href="/contacto/">Contacto</a>
+    </nav>
+    <div class="legal">
+      <span>© <span id="year">2026</span> Euforia Viajera. Blog personal de viajes.</span>
+      <a href="#top">Volver arriba</a>
+    </div>
   </div>
 </footer>
 <script src="/assets/js/main.js"></script>
-</body></html>
+</body>
+</html>
