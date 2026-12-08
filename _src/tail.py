@@ -46,6 +46,20 @@ ARTICULOS = [
         "card": ("2017-11-12-auckland-museum-cesped", "Sentado en el césped frente al Auckland Museum"),
         "teaser": ("Buscando casa y escuela", "Pisos compartidos, visitas a escuelas con Iñigo y la búsqueda de trabajo."),
     },
+    {
+        "slug": "una-casa-cuatro-banderas",
+        "cap": 3,
+        "fecha": "2017-11-14", "fecha_txt": "14 de noviembre de 2017",
+        "titulo": "Una casa, cuatro banderas",
+        "lead": "Hace dos días escribía desde un hostel. Hoy escribo desde mi habitación en un piso del centro de Auckland, después de nuestra primera cena juntos: una mexicana, un neozelandés, un canadiense y yo.",
+        "desc": "14 de noviembre de 2017: piso nuevo en el centro de Auckland, compañeros de cuatro países, escuela de inglés y los primeros amigos. Capítulo 3 del diario.",
+        "resumen": "Piso en el centro, compañeros de cuatro países, escuela elegida y los primeros amigos.",
+        "desde": "Escrito en el piso nuevo, Auckland",
+        "hero": ("2017-11-14-cena-piso", "Selfie en la cena de bienvenida con mis compañeros de piso", "50% 55%"),
+        "pie_hero": ("Cena de bienvenida", "Mi primera noche en el piso"),
+        "card": ("2017-11-14-cena-piso", "Cena de bienvenida en el piso nuevo"),
+        "teaser": ("A la caza del primer trabajo", "Ya tengo casa y escuela. Ahora toca lo más difícil: encontrar trabajo para ahorrar y poder viajar."),
+    },
 ]
 
 
@@ -469,7 +483,51 @@ def cuerpo_capitulo_2():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2}
+
+def posdata(fecha_txt, contenido):
+    return f'<section class="posdata aparece"><span class="mano">P. D. {fecha_txt}</span>{contenido}</section>'
+
+
+def cuerpo_capitulo_3():
+    return f"""
+<p>Si el domingo me hubieran dicho que el martes por la noche estaría cenando en mi propia casa, no me lo habría creído. Pues aquí estoy: tengo piso, tengo escuela y esta noche hemos brindado por ello con vino tinto.</p>
+
+<h2>Adiós, YMCA</h2>
+<p>Después de una semana viendo pisos compartidos, por fin tengo casa: un piso en el centro de Auckland. Se acabó dormir con la maleta a medio abrir y vivir pendiente de la hora de salida del hostel.</p>
+<p>Lo mejor del piso no son las paredes, sino la gente que hay dentro.</p>
+
+<h2>Una casa, cuatro banderas</h2>
+<p>Vivo con Anais, una chica mexicana, con un chico de Nueva Zelanda y con otro de Canadá. Cuatro países debajo del mismo techo.</p>
+<p>Con un neozelandés y un canadiense en casa, el inglés va a ser obligatorio hasta para pedir la sal. Y con Anais, al menos, tendré con quién desahogarme en español cuando no me salga una palabra.</p>
+{foto("2017-11-14-cena-piso", "Selfie en la mesa de la cena de bienvenida con mis compañeros de piso y las luces de la ciudad al fondo", "La cena de bienvenida en el piso nuevo", ancha=True)}
+<p>Para estrenar la convivencia hemos hecho una cena de bienvenida: ensalada, una botella de tinto y las luces de la ciudad al otro lado de la ventana. Nada del otro mundo. Y, a la vez, todo un mundo para alguien que hace ocho días aterrizaba sin saber muy bien dónde se metía.</p>
+
+<h2>De vuelta a clase</h2>
+<p>La otra gran decisión de estos días: ya tengo escuela. Me he decidido por Worldwide, en el centro de Auckland. Inglés todos los días con gente de medio mundo, que es justo lo que venía buscando.</p>
+<p>Y con Growpro la cosa no se queda en los papeles: organizan quedadas y barbacoas para que los recién llegados no se sientan solos. Funciona. Empiezo a tener amigos.</p>
+
+{lista("La lista del domingo, actualizada", [
+    (True, "Llegar a Auckland"),
+    (True, "Una cama en el YMCA, de momento"),
+    (True, "Encontrar piso compartido"),
+    (True, "Elegir escuela: Worldwide"),
+    (False, "Conseguir trabajo para ahorrar y viajar"),
+])}
+
+<p>Cuatro de cinco en ocho días. Nada mal para alguien que llegó desorientado.</p>
+
+{posdata("22 de noviembre de 2017", f"""
+<p>Han pasado ocho días desde que escribí todo esto y tenía que volver para añadir algo: la vida aquí empieza a coger ritmo.</p>
+{foto("2017-11-clase-worldwide", "Foto de grupo de mi clase en la escuela Worldwide, con compañeros de muchos países", "Mi clase en Worldwide: medio mundo en una sola aula", ancha=True)}
+<p>En clase ya tengo compañeros de medio mundo. Entre semana, inglés. Al terminar, planes. Esta noche, por ejemplo, cena y cervezas con amigos. Hace dos semanas no tenía ni casa ni escuela. Hoy tengo gente con la que brindar.</p>
+{pareja(("2017-11-22-cena-cervezas", "Brindando con cerveza con dos amigos en una terraza", "Cervezas un miércoles cualquiera"), ("2017-11-barbacoa-growpro", "Foto de grupo en una barbacoa de Growpro en un parque", "Las barbacoas de Growpro"))}
+""")}
+
+<p class="remate">Ahora toca lo más difícil: encontrar trabajo.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3}
 
 
 def pagina_articulo(a, prev=None):

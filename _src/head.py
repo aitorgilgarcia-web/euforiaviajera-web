@@ -42,7 +42,7 @@ def page(path, title, desc, hero, body):
   <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/caveat.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261208b">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261208c">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -74,7 +74,7 @@ def page(path, title, desc, hero, body):
     </div>
   </div>
 </footer>
-<script src="/assets/js/main.js?v=20261208b"></script>
+<script src="/assets/js/main.js?v=20261208c"></script>
 </body>
 </html>
 """

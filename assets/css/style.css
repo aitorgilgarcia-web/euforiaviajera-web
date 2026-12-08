@@ -388,3 +388,14 @@ a.siguiente:hover{transform:rotate(0) translateY(-4px)}
 .diario-capitulos .tarjeta:nth-child(even){transform:rotate(-1.2deg) translateY(24px)}
 .diario-capitulos .tarjeta{height:380px}
 @media (max-width:640px){.lista-diario{transform:none}.diario-capitulos .tarjeta:nth-child(even){transform:none}}
+
+/* Posdata del diario */
+.posdata{margin:56px 0 32px;padding:28px 0 4px;border-top:2px dashed rgba(19,48,74,.22)}
+.posdata > .mano{display:block;font-size:2rem;color:var(--laguna-texto);margin-bottom:12px}
+
+/* Blog: los capítulos del diario en una tira deslizable */
+.diario-destacado{grid-template-columns:1fr;gap:28px}
+.diario-texto{max-width:44rem}
+.diario-capitulos{display:grid;grid-auto-flow:column;grid-auto-columns:240px;grid-template-columns:none;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 6px 40px;scrollbar-width:thin;scrollbar-color:var(--laguna) transparent}
+.diario-capitulos .tarjeta{scroll-snap-align:start;height:340px}
+@media (max-width:640px){.diario-capitulos{grid-auto-columns:72%}}
