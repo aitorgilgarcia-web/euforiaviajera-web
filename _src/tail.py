@@ -69,7 +69,7 @@ def tarjeta_diario(a, sizes="(max-width:640px) 80vw, 25vw"):
     src = f"/assets/img/diario/{foto}"
     im = (f'<img src="{src}-800.webp" srcset="{src}-800.webp 800w, {src}-1600.webp {w}w" sizes="{sizes}" '
           f'width="{w}" height="{h}" alt="{alt}" loading="lazy" decoding="async">')
-    return (f'<a class="tarjeta" href="/blog/{a["slug"]}/">{im}<span class="chip">Capítulo {a["cap"]}</span>'
+    return (f'<a class="tarjeta" href="/experiencias/{a["slug"]}/">{im}<span class="chip">Capítulo {a["cap"]}</span>'
             f'<div class="tarjeta-texto"><h3>{a["titulo"]}</h3><time datetime="{a["fecha"]}">{a["fecha_txt"]}</time></div></a>')
 
 
@@ -81,7 +81,7 @@ home_hero = f"""  <section class="hero">
         <h1>Euforia<br>Viajera</h1>
         <p>Viajes, experiencias y aprendizajes desde 2017. De la Working Holiday Visa en Nueva Zelanda y Australia a otros rincones del mundo.</p>
         <div class="acciones">
-          <a class="btn btn-claro" href="/blog/">Leer historias</a>
+          <a class="btn btn-claro" href="/experiencias/">Ver experiencias</a>
           <a class="btn btn-linea" href="/working-holiday-visa/">Working Holiday Visa</a>
         </div>
       </div>
@@ -89,9 +89,7 @@ home_hero = f"""  <section class="hero">
     </div>
   </section>"""
 
-carrusel = "\n".join("        " + tarjeta_diario(a) for a in reversed(ARTICULOS)) + "\n" + "\n".join(
-    "        " + tarjeta(s[0], s[1], "/blog/", s[3], f'<time datetime="{s[5]}">{s[6]}</time>', chip=s[2])
-    for s in STORIES[:max(0, 5 - len(ARTICULOS))])
+carrusel = "\n".join("        " + tarjeta_diario(a) for a in reversed(ARTICULOS))
 
 home_body = f"""  <section class="wrap ideas aparece" aria-label="Qué encontrarás en el blog">
     <article class="idea"><div class="icono">{ICONOS["mochila"]}</div><div><h3>Experiencias reales</h3><p>Historias auténticas de viajes, trabajos y momentos inolvidables.</p></div></article>
@@ -117,8 +115,8 @@ home_body = f"""  <section class="wrap ideas aparece" aria-label="Qué encontrar
   <section class="seccion seccion-niebla">
     <div class="wrap">
       <div class="cabecera-seccion">
-        <h2>Últimas historias</h2>
-        <a class="enlace" href="/blog/">Ver todas las historias</a>
+        <h2>Últimas experiencias</h2>
+        <a class="enlace" href="/experiencias/">Ver todas las experiencias</a>
       </div>
       <div class="carrusel aparece">
 {carrusel}
@@ -173,7 +171,7 @@ write("index.html", page("/", "Euforia Viajera | Blog de viajes desde 2017",
       home_hero, home_body))
 
 # ---------------- Working Holiday Visa ----------------
-CAP_LINKS = "\n".join(f'          <li><a href="/blog/{a["slug"]}/">Capítulo {a["cap"]}: {a["titulo"]}</a></li>' for a in ARTICULOS)
+CAP_LINKS = "\n".join(f'          <li><a href="/experiencias/{a["slug"]}/">Capítulo {a["cap"]}: {a["titulo"]}</a></li>' for a in ARTICULOS)
 whv_body = hoja(f"""      <div class="cuerpo">
       <div class="texto">
         <section class="aparece">
@@ -200,9 +198,7 @@ whv_body = hoja(f"""      <div class="cuerpo">
         <h2>Índice futuro</h2>
         <ul>
 {CAP_LINKS}
-          <li><a href="/blog/">Preparativos WHV</a></li>
-          <li><a href="/blog/">Nueva Zelanda</a></li>
-          <li><a href="/blog/">Australia</a></li>
+          <li><a href="/experiencias/">Todas las experiencias</a></li>
           <li><a href="/destinos/">Destinos relacionados</a></li>
         </ul>
       </aside>
@@ -229,7 +225,7 @@ DEST = [("wanaka-roys-peak", "Nueva Zelanda", "Working Holiday Visa, montaña, l
         ("vietnam-lago", "Vietnam", "Paisajes verdes, agua, montañas y calma."),
         ("tailandia-ayutthaya", "Tailandia", "Templos, historia y rutas por el sudeste asiático.")]
 dest_cards = "\n".join(
-    "        " + tarjeta(f, n, "/blog/", n, f"<p>{t}</p>", sizes="(max-width:640px) 100vw, 50vw", destino=True)
+    "        " + tarjeta(f, n, "/experiencias/", n, f"<p>{t}</p>", sizes="(max-width:640px) 100vw, 50vw", destino=True)
     for f, n, t in DEST)
 dest_body = hoja(f"""      <div class="cabecera-seccion">
         <div><h2>Países y experiencias</h2><p class="lead">Una forma sencilla de ordenar las historias por lugares, sin perder el tono personal del blog.</p></div>
@@ -244,39 +240,34 @@ write("destinos/index.html", page("/destinos/", "Destinos | Euforia Viajera",
                   kicker="Mapa emocional", pie=("Bali", "Indonesia")),
       dest_body))
 
-# ---------------- Blog ----------------
-def entrada(s):
-    return ('        <article class="entrada aparece">\n'
-            f'          <div class="entrada-foto">{img(s[0], s[1], sizes="(max-width:640px) 100vw, (max-width:980px) 50vw, 33vw")}<span class="chip">{s[2]}</span></div>\n'
-            f'          <h3>{s[3]}</h3>\n'
-            f'          <p>{s[4]}</p>\n'
-            f'          <time class="meta" datetime="{s[5]}">{s[6]}</time>\n'
-            '        </article>')
+# ---------------- Experiencias ----------------
+def entrada_cap(a):
+    foto, alt = a["card"]
+    w, h = Image.open(os.path.join(ROOT, "assets/img/diario", foto + "-1600.webp")).size
+    src = f"/assets/img/diario/{foto}"
+    im = (f'<img src="{src}-800.webp" srcset="{src}-800.webp 800w, {src}-1600.webp {w}w" '
+          f'sizes="(max-width:640px) 100vw, (max-width:980px) 50vw, 33vw" width="{w}" height="{h}" alt="{alt}" loading="lazy" decoding="async">')
+    return ('        <a class="entrada aparece" href="/experiencias/' + a["slug"] + '/">\n'
+            f'          <div class="entrada-foto">{im}<span class="chip">Capítulo {a["cap"]}</span></div>\n'
+            f'          <h3>{a["titulo"]}</h3>\n'
+            f'          <p>{a["resumen"]}</p>\n'
+            f'          <time class="meta" datetime="{a["fecha"]}">{a["fecha_txt"]}</time>\n'
+            '        </a>')
 
 
-entradas = "\n".join(entrada(s) for s in STORIES)
-blog_body = hoja(f"""      <section class="diario-destacado aparece">
-        <div class="diario-texto">
-          <span class="mano">Diario de la Working Holiday Visa</span>
-          <h2>Empieza por el principio</h2>
-          <p>Toda la historia contada en orden, como un diario: desde el día que me fui de Madrid hasta el final de la etapa en Nueva Zelanda y Australia.</p>
-        </div>
-        <div class="diario-capitulos">
-{chr(10).join("          " + tarjeta_diario(a, sizes="(max-width:980px) 50vw, 25vw") for a in ARTICULOS)}
-        </div>
-      </section>
-      <div class="cabecera-seccion">
-        <div><h2>Todas las historias</h2><p class="lead">Aquí irán apareciendo poco a poco los artículos, relatos y aprendizajes de cada viaje.</p></div>
+entradas = "\n".join(entrada_cap(a) for a in ARTICULOS)
+exp_body = hoja(f"""      <div class="cabecera-seccion">
+        <div><span class="mano etiqueta-mano">Diario de la Working Holiday Visa</span><h2>Toda la historia, en orden</h2><p class="lead">Desde el día que me fui de Madrid hasta el final de la etapa en Nueva Zelanda y Australia, contado como un diario. Empieza por el capítulo 1.</p></div>
       </div>
       <div class="rejilla-blog">
 {entradas}
       </div>""")
-write("blog/index.html", page("/blog/", "Blog | Euforia Viajera",
-      "Historias viajeras, experiencias y aprendizajes del blog Euforia Viajera.",
-      hero_pagina("vietnam-lago", "Paisaje de Vietnam con lago y montañas", "Blog",
+write("experiencias/index.html", page("/experiencias/", "Experiencias | Euforia Viajera",
+      "Experiencias de viaje contadas como un diario: la Working Holiday Visa en Nueva Zelanda y Australia desde noviembre de 2017.",
+      hero_pagina("vietnam-lago", "Paisaje de Vietnam con lago y montañas", "Experiencias",
                   "Relatos, rutas y aprendizajes de viajes desde 2017, escritos sin prisa y con memoria.",
                   kicker="Historias viajeras", pie=("Vietnam", ""), pos="50% 60%"),
-      blog_body))
+      exp_body))
 
 # ---------------- Sobre mí ----------------
 sobre_body = hoja("""      <div class="cuerpo">
@@ -301,7 +292,7 @@ sobre_body = hoja("""      <div class="cuerpo">
         <ul>
           <li><a href="/working-holiday-visa/">Ver Working Holiday Visa</a></li>
           <li><a href="/destinos/">Ver destinos</a></li>
-          <li><a href="/blog/">Leer historias</a></li>
+          <li><a href="/experiencias/">Ver experiencias</a></li>
         </ul>
       </aside>
       </div>""")
@@ -334,7 +325,7 @@ contacto_body = hoja("""      <div class="cuerpo">
       <aside class="lateral">
         <h2>También puedes ir a</h2>
         <ul>
-          <li><a href="/blog/">Blog</a></li>
+          <li><a href="/experiencias/">Experiencias</a></li>
           <li><a href="/working-holiday-visa/">Working Holiday Visa</a></li>
           <li><a href="/destinos/">Destinos</a></li>
         </ul>
@@ -531,7 +522,7 @@ CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3}
 
 
 def pagina_articulo(a, prev=None):
-    url = f"/blog/{a['slug']}/"
+    url = f"/experiencias/{a['slug']}/"
     hf, halt, hpos = a["hero"]
     hero = f"""  <section class="hero hero-pagina hero-articulo">
     <div class="hero-foto">{dimg(hf, halt, sizes="100vw", eager=True, pos=hpos)}</div>
@@ -550,7 +541,7 @@ def pagina_articulo(a, prev=None):
     sig_html = ""
     if nxt:
         sig_html = f"""
-      <a class="siguiente aparece" href="/blog/{nxt['slug']}/">
+      <a class="siguiente aparece" href="/experiencias/{nxt['slug']}/">
         <span class="mano">Siguiente capítulo</span>
         <h2>{nxt['titulo']}</h2>
         <p>{nxt['resumen']}</p>
@@ -565,7 +556,7 @@ def pagina_articulo(a, prev=None):
         <p>{t[1]}</p>
         <span class="meta">Próximamente</span>
       </aside>"""
-    prev_html = f'\n          <a class="enlace" href="/blog/{prev["slug"]}/">Capítulo anterior: {prev["titulo"]}</a>' if prev else ""
+    prev_html = f'\n          <a class="enlace" href="/experiencias/{prev["slug"]}/">Capítulo anterior: {prev["titulo"]}</a>' if prev else ""
     body = f"""  <div class="hoja">
     <div class="wrap hoja-contenido">
       <article class="articulo">
@@ -577,7 +568,7 @@ def pagina_articulo(a, prev=None):
 {CUERPOS[a['cap']]()}
         </div>
         <footer class="articulo-pie">{prev_html}
-          <a class="enlace" href="/blog/">Volver al blog</a>
+          <a class="enlace" href="/experiencias/">Volver a experiencias</a>
           <a class="enlace" href="/working-holiday-visa/">Working Holiday Visa</a>
         </footer>
       </article>{sig_html}
@@ -596,8 +587,8 @@ def pagina_articulo(a, prev=None):
 """
     html = html.replace('  <link rel="preload" href="/assets/fonts/archivo.woff2"', extra + '  <link rel="preload" href="/assets/fonts/archivo.woff2"', 1)
     # el enlace «Blog» del menú se marca como página actual
-    html = html.replace('<a href="/blog/">Blog</a>', '<a href="/blog/" aria-current="page">Blog</a>', 1)
-    write(f"blog/{a['slug']}/index.html", html)
+    html = html.replace('<a href="/experiencias/">Experiencias</a>', '<a href="/experiencias/" aria-current="page">Experiencias</a>', 1)
+    write(f"experiencias/{a['slug']}/index.html", html)
 
 
 for a in ARTICULOS:

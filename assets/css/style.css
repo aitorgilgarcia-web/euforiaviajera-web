@@ -399,3 +399,6 @@ a.siguiente:hover{transform:rotate(0) translateY(-4px)}
 .diario-capitulos{display:grid;grid-auto-flow:column;grid-auto-columns:240px;grid-template-columns:none;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 6px 40px;scrollbar-width:thin;scrollbar-color:var(--laguna) transparent}
 .diario-capitulos .tarjeta{scroll-snap-align:start;height:340px}
 @media (max-width:640px){.diario-capitulos{grid-auto-columns:72%}}
+.etiqueta-mano{display:block;font-size:1.8rem;color:var(--laguna-texto);margin-bottom:8px}
+a.entrada{text-decoration:none;color:inherit}
+a.entrada:hover h3{text-decoration:underline;text-decoration-color:var(--laguna);text-decoration-thickness:2px;text-underline-offset:4px}

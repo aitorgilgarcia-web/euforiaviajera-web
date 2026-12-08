@@ -8,7 +8,7 @@ ROOT = sys.argv[1]
 IMG = os.path.join(ROOT, "assets/img")
 
 NAV = [("/", "Inicio"), ("/working-holiday-visa/", "Working Holiday Visa"),
-       ("/destinos/", "Destinos"), ("/blog/", "Blog"),
+       ("/destinos/", "Destinos"), ("/experiencias/", "Experiencias"),
        ("/sobre-mi/", "Sobre mí"), ("/contacto/", "Contacto")]
 
 
@@ -42,7 +42,7 @@ def page(path, title, desc, hero, body):
   <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/caveat.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261208c">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261208d">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -74,7 +74,7 @@ def page(path, title, desc, hero, body):
     </div>
   </div>
 </footer>
-<script src="/assets/js/main.js?v=20261208c"></script>
+<script src="/assets/js/main.js?v=20261208d"></script>
 </body>
 </html>
 """

@@ -1,0 +1,2 @@
+# La sección «Blog» pasó a llamarse «Experiencias» (dic. 2026)
+RedirectMatch 301 ^/blog/?(.*)$ /experiencias/$1
