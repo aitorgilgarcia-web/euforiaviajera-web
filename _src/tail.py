@@ -49,16 +49,30 @@ ARTICULOS = [
     {
         "slug": "una-casa-cuatro-banderas",
         "cap": 3,
-        "fecha": "2017-11-14", "fecha_txt": "14 de noviembre de 2017",
+        "fecha": "2017-11-13", "fecha_txt": "13 de noviembre de 2017",
         "titulo": "Una casa, cuatro banderas",
-        "lead": "Hace dos días escribía desde un hostel. Hoy escribo desde mi habitación en un piso del centro de Auckland, después de nuestra primera cena juntos: una mexicana, un neozelandés, un canadiense y yo.",
-        "desc": "14 de noviembre de 2017: piso nuevo en el centro de Auckland, compañeros de cuatro países, escuela de inglés y los primeros amigos. Capítulo 3 del diario.",
+        "lead": "Ayer escribía desde un hostel. Hoy escribo desde mi habitación en un piso del centro de Auckland, después de nuestra primera cena juntos: una mexicana, un neozelandés, un canadiense y yo.",
+        "desc": "13 de noviembre de 2017: piso nuevo en el centro de Auckland, compañeros de cuatro países, escuela de inglés y los primeros amigos. Capítulo 3 del diario.",
         "resumen": "Piso en el centro, compañeros de cuatro países, escuela elegida y los primeros amigos.",
         "desde": "Escrito en el piso nuevo, Auckland",
         "hero": ("2017-11-14-cena-piso", "Selfie en la cena de bienvenida con mis compañeros de piso", "50% 55%"),
         "pie_hero": ("Cena de bienvenida", "Mi primera noche en el piso"),
         "card": ("2017-11-14-cena-piso", "Cena de bienvenida en el piso nuevo"),
         "teaser": ("A la caza del primer trabajo", "Ya tengo casa y escuela. Ahora toca lo más difícil: encontrar trabajo para ahorrar y poder viajar."),
+    },
+    {
+        "slug": "perdimos-el-tour-ganamos-paihia",
+        "cap": 4,
+        "fecha": "2017-11-14", "fecha_txt": "14 de noviembre de 2017",
+        "titulo": "Perdimos el tour, ganamos Paihia",
+        "lead": "Hoy teníamos que empezar un tour por el norte de Nueva Zelanda. No llegamos a tiempo. Lo que pasó después no estaba en ningún plan.",
+        "desc": "14 de noviembre de 2017: viaje en autobús de Auckland a Paihia, un tour perdido, una tarde en la Bahía de las Islas y una noche improvisada. Capítulo 4 del diario.",
+        "resumen": "Un bus al norte, un tour perdido, una tarde en Paihia y una noche improvisada en casa de desconocidos.",
+        "desde": "Escrito en casa de unos amigos de Anais, Paihia",
+        "hero": ("2017-11-14-paihia-banco", "Sentado en un banco frente a la bahía de Paihia", "65% 55%"),
+        "pie_hero": ("Paihia", "Bahía de las Islas"),
+        "card": ("2017-11-14-paihia-banco", "Sentado en un banco frente a la bahía de Paihia"),
+        "teaser": ("Segundo intento", "Mañana, por fin, el tour por el norte que hoy se nos escapó."),
     },
 ]
 
@@ -362,17 +376,17 @@ def foto(name, alt, pie, ancha=False, pos=None, vertical=False):
 
 def pareja(a, b):
     return ('<div class="pareja aparece">'
-            + "".join(f'<figure class="polaroid-suelta">{dimg(n, alt, sizes="(max-width:640px) 48vw, 300px")}<figcaption>{p}</figcaption></figure>' for n, alt, p in (a, b))
+            + "".join(f'<figure class="polaroid-suelta">{dimg(x[0], x[1], sizes="(max-width:640px) 48vw, 300px", pos=(x[3] if len(x) > 3 else None))}<figcaption>{x[2]}</figcaption></figure>' for x in (a, b))
             + '</div>')
 
 
-def trayecto(paradas, aqui):
+def trayecto(paradas, aqui, estoy=False):
     """paradas: lista de ciudades; aqui: índice del tramo en curso (entre parada i e i+1)."""
     items = []
-    llegado = aqui >= len(paradas) - 1
+    llegado = estoy or aqui >= len(paradas) - 1
     for i, p in enumerate(paradas):
         estado = "hecho" if i <= aqui else "pendiente"
-        if llegado and i == len(paradas) - 1:
+        if llegado and i == aqui:
             items.append(f'<li class="hecho llegada"><span>{p}</span><span class="mano">aquí estoy</span></li>')
             continue
         items.append(f'<li class="{estado}"><span>{p}</span></li>')
@@ -481,7 +495,7 @@ def posdata(fecha_txt, contenido):
 
 def cuerpo_capitulo_3():
     return f"""
-<p>Si el domingo me hubieran dicho que el martes por la noche estaría cenando en mi propia casa, no me lo habría creído. Pues aquí estoy: tengo piso, tengo escuela y esta noche hemos brindado por ello con vino tinto.</p>
+<p>Si ayer, paseando por el museo, me hubieran dicho que hoy cenaría en mi propia casa, no me lo habría creído. Pues aquí estoy: tengo piso y esta noche hemos brindado por ello con vino tinto.</p>
 
 <h2>Adiós, YMCA</h2>
 <p>Después de una semana viendo pisos compartidos, por fin tengo casa: un piso en el centro de Auckland. Se acabó dormir con la maleta a medio abrir y vivir pendiente de la hora de salida del hostel.</p>
@@ -491,24 +505,24 @@ def cuerpo_capitulo_3():
 <p>Vivo con Anais, una chica mexicana, con un chico de Nueva Zelanda y con otro de Canadá. Cuatro países debajo del mismo techo.</p>
 <p>Con un neozelandés y un canadiense en casa, el inglés va a ser obligatorio hasta para pedir la sal. Y con Anais, al menos, tendré con quién desahogarme en español cuando no me salga una palabra.</p>
 {foto("2017-11-14-cena-piso", "Selfie en la mesa de la cena de bienvenida con mis compañeros de piso y las luces de la ciudad al fondo", "La cena de bienvenida en el piso nuevo", ancha=True)}
-<p>Para estrenar la convivencia hemos hecho una cena de bienvenida: ensalada, una botella de tinto y las luces de la ciudad al otro lado de la ventana. Nada del otro mundo. Y, a la vez, todo un mundo para alguien que hace ocho días aterrizaba sin saber muy bien dónde se metía.</p>
+<p>Para estrenar la convivencia hemos hecho una cena de bienvenida: ensalada, una botella de tinto y las luces de la ciudad al otro lado de la ventana. Nada del otro mundo. Y, a la vez, todo un mundo para alguien que hace una semana aterrizaba sin saber muy bien dónde se metía.</p>
 
-<h2>De vuelta a clase</h2>
-<p>La otra gran decisión de estos días: ya tengo escuela. Me he decidido por Worldwide, en el centro de Auckland. Inglés todos los días con gente de medio mundo, que es justo lo que venía buscando.</p>
-<p>Y con Growpro la cosa no se queda en los papeles: organizan quedadas y barbacoas para que los recién llegados no se sientan solos. Funciona. Empiezo a tener amigos.</p>
+<h2>Lo que queda en la lista</h2>
+<p>Esta semana toca ver escuelas con Iñigo. Y después, lo más importante: trabajo. Pero hoy no. Hoy toca disfrutar de tener, por fin, una llave propia en el bolsillo.</p>
 
 {lista("La lista del domingo, actualizada", [
     (True, "Llegar a Auckland"),
     (True, "Una cama en el YMCA, de momento"),
     (True, "Encontrar piso compartido"),
-    (True, "Elegir escuela: Worldwide"),
+    (False, "Ver escuelas con Iñigo"),
     (False, "Conseguir trabajo para ahorrar y viajar"),
 ])}
 
-<p>Cuatro de cinco en ocho días. Nada mal para alguien que llegó desorientado.</p>
+<p>Tres de cinco en una semana. Nada mal para alguien que llegó desorientado.</p>
 
 {posdata("22 de noviembre de 2017", f"""
-<p>Han pasado ocho días desde que escribí todo esto y tenía que volver para añadir algo: la vida aquí empieza a coger ritmo.</p>
+<p>Han pasado nueve días desde que escribí todo esto y tenía que volver para añadir algo: la vida aquí empieza a coger ritmo.</p>
+<p>Ya tengo escuela. Me he decidido por Worldwide, en el centro de Auckland: inglés todos los días con gente de medio mundo, que es justo lo que venía buscando. Y con Growpro la cosa no se queda en los papeles: organizan quedadas y barbacoas para que los recién llegados no se sientan solos. Funciona. Empiezo a tener amigos.</p>
 {foto("2017-11-clase-worldwide", "Foto de grupo de mi clase en la escuela Worldwide, con compañeros de muchos países", "Mi clase en Worldwide: medio mundo en una sola aula", ancha=True)}
 <p>En clase ya tengo compañeros de medio mundo. Entre semana, inglés. Al terminar, planes. Esta noche, por ejemplo, cena y cervezas con amigos. Hace dos semanas no tenía ni casa ni escuela. Hoy tengo gente con la que brindar.</p>
 {pareja(("2017-11-22-cena-cervezas", "Brindando con cerveza con dos amigos en una terraza", "Cervezas un miércoles cualquiera"), ("2017-11-barbacoa-growpro", "Foto de grupo en una barbacoa de Growpro en un parque", "Las barbacoas de Growpro"))}
@@ -518,7 +532,46 @@ def cuerpo_capitulo_3():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3}
+
+def cuerpo_capitulo_4():
+    return f"""
+<p>Escribo esto en una casa que esta mañana no sabía que existía, de unas personas a las que no conocía, en un pueblo en el que no tenía pensado dormir. Y todo empezó con un autobús.</p>
+
+{trayecto(["Auckland", "Paihia", "El tour por el norte"], 1, estoy=True)}
+
+<h2>Rumbo al norte</h2>
+<p>Anais, mi compañera de piso mexicana, y yo teníamos un plan: subir en autobús de Auckland a Paihia y desde allí hacer un tour por el norte de la Isla Norte. Mochila, ganas y el paisaje de Nueva Zelanda pasando por la ventana.</p>
+{foto("2017-11-14-camino-del-norte", "Colinas verdes con casas y una araucaria vistas camino del norte", "Camino del norte", ancha=True)}
+
+<h2>No llegamos</h2>
+<p>El plan tenía un fallo: no llegamos a tiempo. El tour se fue sin nosotros y nos quedamos en Paihia con las mochilas a la espalda, mirándonos con cara de «¿y ahora qué?».</p>
+<p>No teníamos alojamiento ni plan B. Teníamos una tarde entera por delante en uno de los rincones más bonitos del país. Así que hicimos lo único sensato: caminar.</p>
+
+<h2>Plan B: la Bahía de las Islas</h2>
+<p>Paihia está en la Bahía de las Islas, y el nombre no engaña: agua tranquila de un color entre verde y azul, islotes cubiertos de bosque y barcos fondeados por todas partes.</p>
+{foto("2017-11-14-paihia-sonrisa", "Sonriendo frente a la bahía con una isla cubierta de bosque al fondo", "Cara de tour perdido, versión feliz")}
+{pareja(("2017-11-14-paihia-rocas-espalda", "De espaldas sobre las rocas mirando la bahía", "Explorando las rocas"), ("2017-11-14-paihia-perfil", "De perfil frente al agua con islas al fondo", "Al fondo, un parapente"))}
+<p>Bajamos a las rocas, llenas de conchas pegadas, y anduvimos por la orilla sin rumbo. En la arena, un ostrero negro con el pico naranja iba y venía con las olas como si el sitio fuera suyo. Seguramente lo es.</p>
+{foto("2017-11-14-paihia-rocas", "Caminando por una plataforma de rocas junto al mar con islas al fondo", "Rocas, mar y ninguna prisa", ancha=True)}
+{foto("2017-11-14-paihia-ostrero", "Ostrero negro de pico naranja en la orilla de la playa", "El dueño de la playa")}
+
+<h2>Una tarde sin plan</h2>
+<p>Después, césped, sombra y la bahía delante. Anais se tumbó bajo los árboles y yo me senté a mirar el agua. Sin horarios, sin tour y, por primera vez en días, sin ninguna lista que tachar.</p>
+{foto("2017-11-14-paihia-anais-cesped", "Anais sentada a la sombra de los árboles junto a la playa de Paihia", "Anais, a la sombra", ancha=True)}
+{pareja(("2017-11-14-paihia-cesped", "Sentado en el césped frente al agua con gafas de sol", "Sin prisa", "22% 50%"), ("2017-11-14-paihia-anais", "Anais con gafas de sol bajo un árbol", "Anais"))}
+<p>Paihia es pequeño: una calle con palmeras, heladerías, tiendas de recuerdos y gente en chanclas. Se recorre en un rato. Y se disfruta despacio.</p>
+{foto("2017-11-14-paihia-calle", "Calle principal de Paihia con palmeras, terrazas y una heladería", "La calle principal de Paihia")}
+
+<h2>Llamar a la puerta</h2>
+<p>Cuando empezó a caer la tarde, el problema seguía ahí: no teníamos dónde dormir. Anais tenía unos amigos canadienses viviendo por la zona. No les habíamos avisado. Nos presentamos igual.</p>
+<p>Y nos abrieron la puerta. Así, sin más. Esta noche hemos cenado con ellos, todos alrededor de su mesa, como si nos conociéramos de siempre.</p>
+{foto("2017-11-14-cena-amigos-canadienses", "Cenando con Anais y sus amigos canadienses alrededor de una mesa de madera", "Cena improvisada con los amigos de Anais", ancha=True)}
+<p>Hace ocho días aterricé en este país desorientado. Hoy unos desconocidos me han hecho sitio en su mesa. Creo que esto también va de eso.</p>
+<p class="remate">Mañana, segundo intento: el tour que hoy se nos escapó.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4}
 
 
 def pagina_articulo(a, prev=None):
