@@ -130,6 +130,20 @@ ARTICULOS = [
         "card": ("2017-11-26-torito-pradera", "Un torito blanco en una pradera verde con dos amigos mirándolo detrás"),
         "teaser": ("Próxima parada", "La búsqueda de trabajo sigue, y Nueva Zelanda todavía tiene mucho que enseñarme."),
     },
+    {
+        "slug": "por-la-izquierda-hasta-el-tongariro",
+        "cap": 9,
+        "fecha": "2017-12-09", "fecha_txt": "9 de diciembre de 2017",
+        "titulo": "Por la izquierda hasta el Tongariro",
+        "lead": "Coche de alquiler, Isa de copiloto y yo conduciendo por primera vez por la izquierda. Esta noche dormimos cerca del Tongariro. Mañana toca cruzarlo a pie: cráteres, niebla y unos lagos de un color que no parece de este planeta.",
+        "desc": "9 y 10 de diciembre de 2017: escapada con Isa al Tongariro en coche de alquiler, primera vez conduciendo por la izquierda, noche en un hostel y trekking entre cráteres y lagos esmeralda. Capítulo 9 del diario.",
+        "resumen": "Primera vez conduciendo por la izquierda y un trekking entre cráteres y lagos esmeralda.",
+        "desde": "Empezado en un hostel, terminado en Auckland",
+        "hero": ("2017-12-09-lagos-espalda", "De espaldas con gorra mirando un lago verde esmeralda entre la niebla", "55% 60%"),
+        "pie_hero": ("Tongariro", "Los lagos esmeralda"),
+        "card": ("2017-12-09-crater-rojo", "Con los brazos abiertos y la gorra en la mano delante del cráter rojo del Tongariro"),
+        "teaser": ("Próxima parada", "Diciembre avanza y se acerca mi primera Navidad lejos de casa."),
+    },
 ]
 
 
@@ -776,7 +790,41 @@ def cuerpo_capitulo_8():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8}
+
+def cuerpo_capitulo_9():
+    return f"""
+<p>Hoy he hecho algo nuevo: conducir en Nueva Zelanda. Coche de alquiler, Isa de copiloto y rumbo al sur, al Tongariro.</p>
+
+{trayecto(["Auckland", "Carretera", "Hostel", "Tongariro", "Auckland"], 4)}
+
+<h2>Todo al revés</h2>
+<p>Aquí se conduce por la izquierda. El volante está a la derecha y las rotondas se toman al revés. Los primeros kilómetros he ido agarrado al volante, repitiendo en voz baja «izquierda, izquierda, izquierda» en cada cruce. Isa, al lado, hacía de copiloto, de GPS y de conciencia.</p>
+<p>Poco a poco el cuerpo se acostumbra. Y cuando dejas atrás Auckland, la carretera se vacía, el paisaje se abre y te das cuenta de que estás conduciendo por Nueva Zelanda. Tú. Por la izquierda.</p>
+<p>Esta noche dormimos en un hostel cerca del parque. Mañana, temprano, el trekking. Dicen que es uno de los mejores del país. Ya contaré.</p>
+
+<h2>Diez de diciembre: cruzando el Tongariro</h2>
+<p>Escribo esto ya de vuelta en Auckland, con las piernas destrozadas y la cabeza llena de colores.</p>
+<p>El Parque Nacional de Tongariro es el más antiguo de Nueva Zelanda, y se nota que es tierra de volcanes. Hoy nos ha recibido con niebla. Mucha niebla. Caminábamos entre roca volcánica oscura sin ver más allá de unos metros, y de repente la nube se abría y aparecía todo.</p>
+{pareja(("2017-12-09-niebla-isa", "Con Isa con los brazos abiertos sobre la roca volcánica, rodeados de niebla", "Isa y yo, dentro de la nube", "45% 50%"), ("2017-12-09-niebla-mirando-arriba", "Riendo con la cabeza hacia arriba en una ladera de roca volcánica entre la niebla", "Buscando el cielo", "50% 40%"))}
+
+<h2>Un cráter rojo</h2>
+<p>Lo primero que nos ha dejado sin palabras ha sido el cráter rojo. Literalmente rojo: tierra de color óxido y rocas negras. Parecía otro planeta. Y yo, en lo alto, con los brazos abiertos y la gorra en la mano, como si lo hubiera conquistado.</p>
+{foto("2017-12-09-crater-rojo", "Con los brazos abiertos y la gorra en la mano delante de un cráter de tierra roja y roca negra", "En lo alto del cráter rojo", ancha=True)}
+
+<h2>Los lagos esmeralda</h2>
+<p>Y luego, al bajar, los lagos. Tres charcas de agua verde esmeralda y turquesa metidas en el cráter, con vapor saliendo de las laderas y un hilo de gente caminando a su alrededor. El color les viene de los minerales del terreno volcánico. Con la niebla, todavía parecían menos reales.</p>
+{foto("2017-12-09-lagos-esmeralda", "Tres lagos de color verde esmeralda y turquesa en un paisaje volcánico con vapor y niebla", "Los lagos esmeralda", ancha=True)}
+{pareja(("2017-12-09-lagos-espalda", "De espaldas con gorra mirando el lago verde desde una roca", "Sin palabras", "55% 50%"), ("2017-12-09-lagos-isa", "Isa sentada en una roca sonriendo con el lago verde detrás", "Isa, feliz", "45% 50%"))}
+
+<h2>Bajando por el bosque</h2>
+<p>La última parte ha sido otro mundo: un bosque húmedo y verde, escaleras de madera, helechos y musgo por todas partes. Después de horas de roca y niebla, era como volver a la vida. Isa bajaba los escalones saltando. Yo, ya, contando los pasos.</p>
+{pareja(("2017-12-09-bosque-escaleras", "Isa saltando con los brazos abiertos en unas escaleras de madera en el bosque", "Isa, con energía de sobra"), ("2017-12-09-bosque-sendero", "Caminando de espaldas con mochila por un sendero en el bosque", "Los últimos metros"))}
+<p>Después, coche, carretera y de vuelta a Auckland. Por la izquierda, claro. Esta vez sin repetirlo en voz baja.</p>
+<p class="remate">Hace poco más de un mes aterricé aquí desorientado. Hoy he cruzado un volcán y he vuelto conduciendo.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9}
 
 
 def pagina_articulo(a, prev=None):
