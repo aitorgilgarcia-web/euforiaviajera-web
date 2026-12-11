@@ -746,7 +746,7 @@ def cuerpo_capitulo_7():
 def cuerpo_capitulo_8():
     return f"""
 <p>Ayer hubo barbacoa de Growpro, y entre salchichas y cervezas alguien soltó la idea: ¿y si mañana nos vamos todos a Bethells? Dicho y hecho. Esta mañana éramos un grupo enorme rumbo a la costa oeste.</p>
-<p>En mi coche íbamos Aitor, Iñigo y un chico español que conocimos ayer en la barbacoa. Vive en una granja. Eso, en ese momento, era solo un dato. Luego ha resultado ser el final del día.</p>
+<p>En el coche de Iñigo íbamos él, Aitor, yo y un chico español que conocimos ayer en la barbacoa. Vive en una granja. Eso, en ese momento, era solo un dato. Luego ha resultado ser el final del día.</p>
 
 {trayecto(["Auckland", "Bethells", "Pizzas", "La granja", "Auckland"], 4)}
 
