@@ -186,6 +186,20 @@ ARTICULOS = [
         "card": ("2017-12-31-fuegos-sky-tower", "Fuegos artificiales alrededor de la Sky Tower en Nochevieja"),
         "teaser": ("Hora de viajar", "Los tres meses se acaban. Toca coger la mochila."),
     },
+    {
+        "slug": "cuatro-dias-una-tienda-y-la-carretera",
+        "cap": 13,
+        "fecha": "2018-03-17", "fecha_txt": "marzo de 2018",
+        "titulo": "Cuatro días, una tienda y la carretera",
+        "lead": "Isa, Iñigo y yo, un coche y cuatro días por delante. Ni reservas ni plan cerrado: compramos la tienda de campaña por el camino. Destino, el lago Taupo y la costa este de la Isla Norte.",
+        "desc": "Marzo de 2018: road trip de cuatro días con Isa e Iñigo por el lago Taupo y la costa este de la Isla Norte, durmiendo en una tienda comprada por el camino. Capítulo 13 del diario.",
+        "resumen": "Road trip de cuatro días con Isa e Iñigo: tienda de campaña, lago Taupo y costa este.",
+        "desde": "Empezado en la tienda, terminado en Auckland",
+        "hero": ("2018-03-roadtrip-caballos-costa", "Dos caballos en un prado verde junto a una cala de agua turquesa", "50% 55%"),
+        "pie_hero": ("Costa este", "Isla Norte"),
+        "card": ("2018-03-roadtrip-salto-carretera", "Saltando con brazos y piernas abiertos en medio de una carretera entre pinos"),
+        "teaser": ("Próxima parada", "La mochila ya no se deshace del todo."),
+    },
 ]
 
 
@@ -969,7 +983,40 @@ def cuerpo_capitulo_12():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12}
+
+def cuerpo_capitulo_13():
+    return f"""
+<p>Por fin, carretera. Isa, Iñigo y yo, un coche y cuatro días por delante. El plan era no tener demasiado plan: tirar hacia el lago Taupo, bajar luego por la costa este de la Isla Norte y dormir donde nos pillara la noche.</p>
+
+{trayecto(["Auckland", "Taupo", "Carretera", "Costa este", "Auckland"], 4)}
+
+<h2>Casa nueva: de tela</h2>
+<p>Primer problema: no teníamos dónde dormir. Así que hemos parado en uno de esos grandes almacenes que hay en cualquier pueblo de Nueva Zelanda, donde venden de todo, y hemos salido con una tienda de campaña, sacos de dormir y una almohada. Todo nuevo, todo con la etiqueta todavía puesta.</p>
+{pareja(("2018-03-roadtrip-tienda", "Tienda de campaña roja y gris montada junto al coche entre árboles", "Nuestra casa estos días"), ("2018-03-roadtrip-tienda-dentro", "Interior de la tienda con tres sacos de dormir extendidos y una almohada", "Tres sacos, cero espacio", "50% 60%"))}
+<p>Montarla por primera vez ha tenido su gracia. Pero ahí está, en pie. Esta noche, a dormir en el suelo. Y sinceramente, después de tres meses de cocina, me parece un hotel de cinco estrellas.</p>
+
+<h2>El lago Taupo</h2>
+<p>El lago Taupo es enorme. Tanto que parece el mar: agua azul oscura hasta donde alcanza la vista y montañas en la otra orilla. Me he sentado en el borde de un muelle con los pies colgando y no me he movido en un buen rato.</p>
+{foto("2018-03-roadtrip-lago-muelle", "Sentado en el borde de un muelle con gorra, mirando el lago azul con montañas al fondo", "Taupo, que parece el mar", ancha=True, pos="70% 50%")}
+<p>Al atardecer hemos encontrado un sitio junto al agua con pufs gigantes tirados en la hierba, banderas de medio mundo y el sol bajando sobre el lago. No se puede pedir más.</p>
+{pareja(("2018-03-roadtrip-lago-atardecer", "Silueta tumbado en un puf a la orilla del lago con el sol de frente y banderas", "Atardecer en el lago", "40% 50%"), ("2018-03-roadtrip-pufs-lago", "Dos amigos riendo y peleándose encima de unos pufs gigantes junto al lago", "Guerra de pufs"))}
+
+<h2>Kilómetros y más kilómetros</h2>
+<p>Los días siguientes han sido carretera pura. Carreteras rectas entre pinos donde no pasa un coche en minutos, y en una de ellas no he podido resistirme: salto en mitad del asfalto, con los brazos abiertos.</p>
+{foto("2018-03-roadtrip-salto-carretera", "Saltando con brazos y piernas abiertos en medio de una carretera vacía entre pinos", "Libre", vertical=True)}
+<p>Por el camino, un paso a nivel perdido entre helechos. Ni un tren a la vista, así que sesión de fotos. Isa y yo haciendo el tonto con la señal de <em>Railway crossing</em>, y yo paseando por las vías como en una película.</p>
+{pareja(("2018-03-roadtrip-cruce-tren", "Isa y yo posando junto a una señal de paso a nivel y un stop entre helechos", "Stop, que hay foto"), ("2018-03-roadtrip-cruce-tren-poses", "Isa y yo haciendo poses a cada lado de la señal de paso a nivel", "Versión gimnasia"))}
+{foto("2018-03-roadtrip-vias", "Caminando por unas vías de tren en curva con hierba alrededor", "Por las vías", ancha=True, pos="50% 40%")}
+
+<h2>La costa este</h2>
+<p>Y luego, la costa este. Calas de agua turquesa, islotes cubiertos de verde, troncos que el mar ha dejado en la orilla y caballos pastando sueltos al borde del acantilado. Uno se ha acercado a curiosear, como si quisiera salir en la foto.</p>
+{foto("2018-03-roadtrip-caballos-costa", "Dos caballos en un prado junto a una cala turquesa con islotes y árboles", "Vecinos curiosos", ancha=True)}
+<p>Cuatro días intensos. Muchas horas de coche, noches en el suelo, cansancio del bueno y la sensación, por primera vez desde que llegué, de estar viajando de verdad. No visitando: viajando.</p>
+<p class="remate">Tres meses ahorrando para esto. Y esto acaba de empezar.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13}
 
 
 def pagina_articulo(a, prev=None):
