@@ -158,6 +158,20 @@ ARTICULOS = [
         "card": ("2017-12-14-ostro-sala", "Sala de Ostro de noche con las mesas preparadas y las luces del puerto"),
         "teaser": ("Hora de viajar", "Tres meses de cocina, una cuenta con ahorros y un mapa por delante."),
     },
+    {
+        "slug": "navidad-en-banador",
+        "cap": 11,
+        "fecha": "2017-12-25", "fecha_txt": "25 de diciembre de 2017",
+        "titulo": "Navidad en bañador",
+        "lead": "Anoche, Nochebuena en la cocina. Hoy, día de Navidad, ferry a Waiheke con María, la comida en la mochila y el primer baño del verano. Mi primera Navidad lejos de casa ha sido en la playa.",
+        "desc": "25 de diciembre de 2017: primera Navidad lejos de casa, después de trabajar en Nochebuena. Día en la isla de Waiheke con María: ferry, bahías llenas de veleros, viñedos y baño en el mar. Capítulo 11 del diario.",
+        "resumen": "Nochebuena trabajando y el día de Navidad en Waiheke: ferry, veleros, viñedos y baño.",
+        "desde": "Escrito en el piso, Auckland, la noche de Navidad",
+        "hero": ("2017-12-25-agua-brazos", "Con los brazos en alto dentro del mar en calma, con un islote verde a la derecha", "30% 65%"),
+        "pie_hero": ("Waiheke", "El 25 de diciembre"),
+        "card": ("2017-12-25-agua-sentado", "Sentado en la orilla dentro del agua, con un islote cubierto de árboles al fondo"),
+        "teaser": ("Próxima parada", "Más cocina, más ahorro y la cuenta atrás para viajar."),
+    },
 ]
 
 
@@ -862,7 +876,7 @@ def cuerpo_capitulo_10():
 <p class="remate">Hace mes y medio aterricé sin trabajo ni piso. Hoy tengo dos cocinas esperándome.</p>
 
 {posdata("marzo de 2018", f"""
-<p>Han pasado tres meses. Tres meses sin un solo día de descanso. De una cocina a la otra, del fregadero a la freidora, del turno de mediodía al de la noche. Volvía al piso, dormía y vuelta a empezar.</p>
+<p>Han pasado tres meses. Tres meses casi sin un día de descanso. De una cocina a la otra, del fregadero a la freidora, del turno de mediodía al de la noche. Volvía al piso, dormía y vuelta a empezar.</p>
 <p>Ha sido duro. Mucho más de lo que imaginaba. De vez en cuando conseguía escaparme a comer con los amigos, y esas comidas me sabían a gloria. Pero el trabajo me tenía atado.</p>
 {foto("2017-12-14-comida-amigos", "Comiendo con amigos en una terraza con lucecitas, carne a la brasa y cervezas en la mesa", "Una de esas comidas que me salvaban la semana")}
 <p>Eso sí: la cuenta del banco ya no es la misma. Y eso, en un Working Holiday, significa una cosa. Que se acerca el momento de viajar.</p>
@@ -870,7 +884,43 @@ def cuerpo_capitulo_10():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10}
+
+def cuerpo_capitulo_11():
+    return f"""
+<p>Anoche fue Nochebuena y la pasé trabajando, entre platos y fogones. Y, sinceramente, no me importó demasiado. Aquí en diciembre es verano, la ciudad huele a vacaciones y la Navidad se vive de otra manera.</p>
+<p>Hoy, en cambio, tenía el día para mí. Así que me he ido con María, una amiga de las quedadas de Growpro, a pasar el día de Navidad en Waiheke, una isla en el golfo de Hauraki, a un ferry de distancia de Auckland.</p>
+
+{trayecto(["Nochebuena", "Ferry", "Waiheke", "Vuelta"], 3)}
+
+<h2>Una isla a un ferry de distancia</h2>
+<p>Ferry desde el centro, comida preparada de casa en la mochila y a navegar. Al llegar, bahías de agua turquesa llenas de veleros fondeados, colinas doradas y casitas entre los árboles. Parecía una postal.</p>
+{foto("2017-12-25-bahia-veleros", "De pie en la orilla con gafas de sol y una bahía llena de veleros detrás", "Bienvenido a Waiheke", ancha=True, pos="40% 50%")}
+{foto("2017-12-25-bahia-desde-arriba", "Una bahía de agua turquesa vista desde lo alto, llena de veleros, con colinas verdes alrededor", "La bahía, desde el camino", ancha=True)}
+
+<h2>Caminando por la costa</h2>
+<p>Hemos ido por los senderos que bordean la costa, de mirador en mirador. Cada curva tenía una vista mejor que la anterior: islas en el horizonte, acantilados cubiertos de harakeke, el lino neozelandés, y unos árboles que parecían palmeras despeinadas.</p>
+{pareja(("2017-12-25-mirador", "Con gafas de sol en un mirador con el mar y varias islas al fondo", "Con vistas al golfo", "25% 50%"), ("2017-12-25-harakeke-mar", "Ladera con lino neozelandés y árboles de copa despeinada sobre el mar turquesa", "Verde y azul", "50% 50%"))}
+<p>Y luego está el pohutukawa. Lo llaman el árbol de Navidad de Nueva Zelanda, porque florece justo en diciembre, de un rojo intenso. Aquí no hay abetos ni nieve: hay árboles retorcidos con flores rojas colgando sobre el mar.</p>
+{foto("2017-12-25-pohutukawa", "Ramas retorcidas de un pohutukawa con flores rojas sobre el agua turquesa", "El árbol de Navidad de aquí", ancha=True)}
+
+<h2>Primer baño del verano</h2>
+<p>Y, claro, había que bañarse. El 25 de diciembre, en bañador, metido en el mar con un islote cubierto de árboles delante. Si me lo llegan a decir hace un año, no me lo creo.</p>
+{foto("2017-12-25-agua-sentado", "Sentado en la orilla dentro del agua clara con un islote verde al fondo", "Navidad, versión antípodas", ancha=True)}
+{pareja(("2017-12-25-agua-caminando", "Caminando dentro del mar en calma bajo un cielo azul", "Al agua", "50% 60%"), ("2017-12-25-agua-brazos", "Con los brazos en alto dentro del agua, con un islote al lado", "¡Feliz Navidad!", "30% 60%"))}
+
+<h2>Viñedos y arena blanca</h2>
+<p>Waiheke es famosa por sus viñedos, y se entiende: filas de viñas bajando hacia el mar, con agapantos azules en los bordes del camino. Y en otra parte de la isla, una playa larga de arena blanca, gente bañándose y nada de prisa.</p>
+{pareja(("2017-12-25-agapantos-vinedo", "Agapantos azules en primer plano con un viñedo y el mar al fondo", "Viñas con vistas"), ("2017-12-25-playa-arena", "Playa de arena blanca con gente paseando junto a la orilla", "Arena blanca"))}
+
+<h2>De vuelta</h2>
+<p>Al caer la tarde, de vuelta al ferry, con la luz del sol reflejada en el agua y los veleros quietos en la bahía. Cansado, con sal en la piel y la sensación de haber tenido un buen día.</p>
+{foto("2017-12-25-ferry", "En la cubierta del ferry con gorra, con veleros y la luz de la tarde sobre el agua", "Despidiéndome de Waiheke", ancha=True, pos="65% 50%")}
+<p>Esta mañana, mientras cogíamos el ferry, en España todavía era Nochebuena: aquí vamos doce horas por delante. Ahora allí empieza el día de Navidad. Yo ya lo he vivido entero, en una isla, en verano.</p>
+<p class="remate">Mi primera Navidad lejos de casa no ha tenido turrón. Ha tenido mar.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11}
 
 
 def pagina_articulo(a, prev=None):
