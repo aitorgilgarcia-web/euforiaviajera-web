@@ -455,11 +455,11 @@ h3{font-weight:500;font-size:1.45rem}
 .lista-diario{border-color:rgba(32,61,53,.22)}
 .prosa .remate{color:var(--laguna-texto)}
 
-/* Firma: isotipo + cabecera en cursiva */
+/* Firma: rosa de los vientos + cabecera en cursiva (manual V2) */
 .brand{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-style:italic;font-weight:500;font-size:1.65rem;letter-spacing:-.01em}
-.brand svg{width:72px;height:auto;flex:none;overflow:visible;margin-top:-6px}
+.brand svg{width:38px;height:auto;flex:none;overflow:visible}
 .footer .brand{font-size:1.75rem}
-.footer .brand svg{width:78px}
+.footer .brand svg{width:46px}
 .lema{display:block;font-family:var(--sans);font-weight:700;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;opacity:.8;margin-top:6px}
 .footer-firma{display:flex;flex-direction:column}
-@media (max-width:560px){.brand{font-size:1.4rem;gap:8px}.brand svg{width:56px}}
+@media (max-width:560px){.brand{font-size:1.4rem;gap:8px}.brand svg{width:32px}}
