@@ -1,8 +1,10 @@
 /* Euforia Viajera · hoja de estilos (versión dinámica, dic. 2026) */
 
-@font-face{font-family:"Archivo";src:url("../fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-@font-face{font-family:"Source Serif 4";src:url("../fonts/source-serif-4.woff2") format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
-@font-face{font-family:"Source Serif 4";src:url("../fonts/source-serif-4-italic.woff2") format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Noto Serif Display";src:url("../fonts/noto-serif-display.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Noto Serif Display";src:url("../fonts/noto-serif-display-italic.woff2") format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Lato";src:url("../fonts/lato-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Lato";src:url("../fonts/lato-400-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Lato";src:url("../fonts/lato-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
 @font-face{font-family:"Caveat";src:url("../fonts/caveat.woff2") format("woff2");font-weight:400 700;font-display:swap}
 
 :root{
@@ -402,3 +404,62 @@ a.siguiente:hover{transform:rotate(0) translateY(-4px)}
 .etiqueta-mano{display:block;font-size:1.8rem;color:var(--laguna-texto);margin-bottom:8px}
 a.entrada{text-decoration:none;color:inherit}
 a.entrada:hover h3{text-decoration:underline;text-decoration-color:var(--laguna);text-decoration-thickness:2px;text-underline-offset:4px}
+
+
+/* =====================================================================
+   Identidad de marca v1 (Manual de identidad, dic. 2026)
+   Bosque, terracota, arena y marfil · Noto Serif Display + Lato.
+   Se mantiene la estructura; Caveat queda solo para pies de foto y remates.
+   ===================================================================== */
+:root{
+  --lago:#203D35;          /* bosque: marca y titulares */
+  --lago-2:#2C5047;
+  --noche:#172C26;
+  --carbon:#252B29;        /* texto corrido */
+  --papel:#F8F5EE;         /* marfil: fondo principal */
+  --arena:#E5DAC4;
+  --niebla:#EFE8DA;
+  --piedra:#5E625C;
+  --laguna:#C36C49;        /* terracota: acentos grandes y trazos */
+  --laguna-texto:#A9552F;  /* terracota oscura: texto pequeño (AA) */
+  --linea:rgba(32,61,53,.14);
+  --sans:"Lato",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Lato",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --display:"Noto Serif Display",Georgia,"Times New Roman",serif;
+  --sombra:0 22px 60px -18px rgba(23,44,38,.35);
+  --sombra-suave:0 12px 32px -14px rgba(23,44,38,.28);
+}
+body{color:var(--carbon);background:var(--papel);font-size:1.1rem;line-height:1.7}
+.hoja{background:var(--papel)}
+h1,h2,h3,.destino-nombre,.ruta-anio{font-family:var(--display);font-stretch:normal;font-weight:400;letter-spacing:-.01em;line-height:1.04}
+h1,h2,.destino-nombre{color:inherit}
+h2{font-size:clamp(2.1rem,4.2vw,3.4rem)}
+h3{font-weight:500;font-size:1.45rem}
+.hero h1,.hero-pagina h1,.hero-articulo h1{font-weight:500;text-shadow:0 2px 24px rgba(0,0,0,.25)}
+.hero h1{font-size:clamp(3.6rem,10.5vw,9rem);line-height:.98}
+.hero-pagina h1{font-size:clamp(2.8rem,7.5vw,6rem)}
+.hero-articulo h1{font-size:clamp(2.4rem,5.6vw,5rem);max-width:16ch}
+.destino-nombre{font-size:clamp(1.8rem,3vw,2.7rem)}
+.ruta-anio{font-size:1.8rem}
+.prosa h2{color:var(--lago)}
+.lead{color:var(--piedra)}
+.chip,.btn,.enlace,.nav-links,.meta,.trayecto li{font-family:var(--sans);font-weight:700}
+.nav-links{font-weight:700;font-size:.875rem;letter-spacing:.02em}
+.cita p,.cita-tarjeta p{font-family:var(--display);font-style:italic;font-weight:400}
+.lateral h2{font-family:var(--display);font-style:italic;font-weight:500;font-size:1.7rem}
+.site-header.scrolled{background:rgba(32,61,53,.94)}
+.site-header::before{background:linear-gradient(rgba(16,30,26,.5),rgba(16,30,26,0))}
+.tarjeta::after{background:linear-gradient(0deg,rgba(18,34,30,.85) 0%,rgba(18,34,30,.35) 45%,rgba(18,34,30,0) 70%)}
+.cita-tarjeta::after{background:linear-gradient(0deg,rgba(18,34,30,.8),rgba(18,34,30,.15))}
+.campo input:focus,.campo select:focus,.campo textarea:focus{box-shadow:0 0 0 4px rgba(195,108,73,.2)}
+.lista-diario{border-color:rgba(32,61,53,.22)}
+.prosa .remate{color:var(--laguna-texto)}
+
+/* Firma: isotipo + cabecera en cursiva */
+.brand{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-style:italic;font-weight:500;font-size:1.65rem;letter-spacing:-.01em}
+.brand svg{width:72px;height:auto;flex:none;overflow:visible;margin-top:-6px}
+.footer .brand{font-size:1.75rem}
+.footer .brand svg{width:78px}
+.lema{display:block;font-family:var(--sans);font-weight:700;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;opacity:.8;margin-top:6px}
+.footer-firma{display:flex;flex-direction:column}
+@media (max-width:560px){.brand{font-size:1.4rem;gap:8px}.brand svg{width:56px}}
