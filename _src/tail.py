@@ -116,6 +116,20 @@ ARTICULOS = [
         "card": ("2017-11-19-sentado-roca", "Sentado en una roca de la ladera del Taranaki mirando las nubes desde arriba"),
         "teaser": ("Vuelta a la rutina", "Auckland, clases y la búsqueda de trabajo, que sigue esperando."),
     },
+    {
+        "slug": "arena-negra-y-un-torito-blanco",
+        "cap": 8,
+        "fecha": "2017-11-26", "fecha_txt": "26 de noviembre de 2017",
+        "titulo": "Arena negra y un torito blanco",
+        "lead": "Ayer, barbacoa. Hoy, domingo en Bethells con toda la gente de Growpro: acantilados verdes, arena negra y pizzas. Y de vuelta, un desvío que no estaba en ningún plan: una granja de verdad y un torito blanco con muchas ganas de hacer amigos.",
+        "desc": "26 de noviembre de 2017: excursión de domingo a la playa de Bethells con el grupo de Growpro, pizzas y visita a una granja con un torito blanco. Capítulo 8 del diario.",
+        "resumen": "Domingo en Bethells con Growpro, pizzas y una granja con un torito blanco.",
+        "desde": "Escrito en el piso, de vuelta en Auckland",
+        "hero": ("2017-11-26-costa-panoramica", "La costa de Bethells desde lo alto: playa de arena oscura, olas y rocas cubiertas de verde", "50% 60%"),
+        "pie_hero": ("Bethells", "La costa oeste de Auckland"),
+        "card": ("2017-11-26-torito-pradera", "Un torito blanco en una pradera verde con dos amigos mirándolo detrás"),
+        "teaser": ("Próxima parada", "La búsqueda de trabajo sigue, y Nueva Zelanda todavía tiene mucho que enseñarme."),
+    },
 ]
 
 
@@ -728,7 +742,41 @@ def cuerpo_capitulo_7():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7}
+
+def cuerpo_capitulo_8():
+    return f"""
+<p>Ayer hubo barbacoa de Growpro, y entre salchichas y cervezas alguien soltó la idea: ¿y si mañana nos vamos todos a Bethells? Dicho y hecho. Esta mañana éramos un grupo enorme rumbo a la costa oeste.</p>
+<p>En mi coche íbamos Aitor, Iñigo y un chico español que conocimos ayer en la barbacoa. Vive en una granja. Eso, en ese momento, era solo un dato. Luego ha resultado ser el final del día.</p>
+
+{trayecto(["Auckland", "Bethells", "Pizzas", "La granja", "Auckland"], 4)}
+
+<h2>La costa oeste</h2>
+<p>Bethells está a nada de Auckland, pero parece otro planeta. Colinas verdes que caen de golpe al mar, rocas enormes en el agua y una arena casi negra, de origen volcánico. Desde arriba, las olas entran en filas, una detrás de otra, sin prisa.</p>
+{foto("2017-11-26-cala", "Una cala de arena negra entre colinas verdes con rocas en el agua y olas", "Primera vista de la playa", ancha=True)}
+{foto("2017-11-26-mirador-costa", "Sonriendo con gafas de sol en lo alto, con la playa y las colinas detrás", "Con vistas", ancha=True, pos="30% 50%")}
+
+<h2>Somos un montón</h2>
+<p>Hemos subido por un sendero hasta lo alto del acantilado. Españoles, latinos, gente que hace tres semanas no conocía a nadie aquí. Ahora tengo un grupo. Eso, cuando estás a 20.000 kilómetros de casa, vale mucho.</p>
+{foto("2017-11-26-costa-panoramica", "La costa vista desde lo alto con una playa larga, rocas y olas blancas", "Desde arriba", ancha=True)}
+{pareja(("2017-11-26-grupo-poses", "Seis amigos posando con caras divertidas en lo alto del acantilado", "Seriedad, ante todo", "50% 50%"), ("2017-11-26-playa-arena-negra", "Dos amigos con los brazos abiertos en la playa de arena negra", "Abajo, en la arena", "40% 50%"))}
+{foto("2017-11-26-grupo-growpro", "Foto de grupo de unas quince personas sentadas en la hierba con el mar detrás", "La familia Growpro, casi al completo", ancha=True)}
+<p>Para comer, pizzas en un restaurante de allí mismo. Después de la caminata, sabían a gloria.</p>
+
+<h2>Un desvío a la granja</h2>
+<p>A la vuelta tocaba dejar en su casa al chico de la barbacoa. Y su casa era una granja de verdad: colinas verdes, vallas de madera y un corral lleno de terneros blancos y negros que se acercaban a curiosear en cuanto nos apoyábamos en la valla.</p>
+{pareja(("2017-11-26-terneros-valla", "Un amigo apoyado en una valla de madera frente a muchos terneros blancos y negros", "Público atento", "25% 50%"), ("2017-11-26-terneros-cerca", "Apoyado en la valla observando a los terneros en el corral", "Hola, vecinos", "25% 50%"))}
+<p>Nos ha enseñado la granja con calma, como quien enseña su casa. Y entonces ha aparecido él.</p>
+
+<h2>El torito blanco</h2>
+<p>Un torito pequeño, completamente blanco, que se paseaba suelto por la pradera como si fuera el dueño del lugar. Nada de miedo: se dejaba acariciar, se acercaba, se iba, volvía. Ha sido la estrella de la tarde.</p>
+{foto("2017-11-26-torito-pradera", "Un torito blanco en la pradera con dos amigos detrás y terneros pastando al fondo", "La estrella de la tarde", ancha=True)}
+{pareja(("2017-11-26-torito-caricia", "Un amigo con gorra acariciando la cabeza del torito blanco", "Hacer amigos"), ("2017-11-26-torito-paseo", "Con gafas de sol junto al torito blanco en la pradera", "Posando con el jefe", "45% 50%"))}
+<p>Hace tres semanas aterricé aquí sin conocer a nadie. Hoy he pasado el domingo con quince personas, he comido pizza frente al mar y he acariciado un toro en una granja neozelandesa. No sé muy bien cómo ha pasado. Pero ha pasado.</p>
+<p class="remate">Vine buscando un cambio. Creo que hoy me ha encontrado él a mí.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8}
 
 
 def pagina_articulo(a, prev=None):
