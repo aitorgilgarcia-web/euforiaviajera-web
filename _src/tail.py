@@ -74,6 +74,20 @@ ARTICULOS = [
         "card": ("2017-11-14-paihia-banco", "Sentado en un banco frente a la bahía de Paihia"),
         "teaser": ("Segundo intento", "Mañana, por fin, el tour por el norte que hoy se nos escapó."),
     },
+    {
+        "slug": "hasta-el-final-de-nueva-zelanda",
+        "cap": 5,
+        "fecha": "2017-11-15", "fecha_txt": "15 de noviembre de 2017",
+        "titulo": "Hasta el final de Nueva Zelanda",
+        "lead": "Segundo intento, y esta vez sí. Hoy he caminado entre kauris gigantes, he llegado al faro del cabo Reinga, he bajado una duna tumbado en una tabla y he pisado una playa que parecía no acabarse nunca.",
+        "desc": "15 de noviembre de 2017: tour en autobús desde Paihia al cabo Reinga, con bosque de kauris, el letrero amarillo, sandboard en las dunas y una playa enorme. Capítulo 5 del diario.",
+        "resumen": "Kauris gigantes, el faro del cabo Reinga, sandboard en las dunas y una playa sin final.",
+        "desde": "Escrito en casa de los amigos de Anais, Paihia",
+        "hero": ("2017-11-15-cabo-reinga-acantilado", "Sentado de espaldas en lo alto de un acantilado mirando una bahía con dunas e islas", "55% 60%"),
+        "pie_hero": ("Cabo Reinga", "La punta norte"),
+        "card": ("2017-11-15-cabo-reinga-acantilado", "De espaldas en lo alto del cabo Reinga mirando el mar"),
+        "teaser": ("De vuelta en Auckland", "Clases, piso y la búsqueda de trabajo, que sigue pendiente."),
+    },
 ]
 
 
@@ -571,7 +585,51 @@ def cuerpo_capitulo_4():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4}
+
+def cuerpo_capitulo_5():
+    return f"""
+<p>Ayer se nos escapó el tour. Hoy no. Autobús desde Paihia y un día entero rumbo al norte, hasta donde se acaba la carretera y empieza el océano.</p>
+
+{trayecto(["Paihia", "Kauris", "Cabo Reinga", "Dunas", "Playa", "Paihia"], 5)}
+
+<h2>Gigantes de madera</h2>
+<p>La primera parada ha sido Manginangina, un paseo cortito, de 390 metros, por una pasarela entre kauris, los árboles gigantes de esta parte de Nueva Zelanda. Troncos rectos que suben y suben hasta perderse arriba, entre helechos y un verde que no se acaba.</p>
+{pareja(("2017-11-15-manginangina-cartel", "Junto al cartel de Manginangina Kauri Walk en el bosque", "Primera parada"), ("2017-11-15-kauris-pasarela", "En la pasarela de madera del bosque de kauris", "La pasarela"))}
+<p>Cinco minutos de paseo, según el cartel. Pero cuesta irse cuando miras hacia arriba.</p>
+{foto("2017-11-15-kauris-brazos", "Con los brazos abiertos mirando hacia arriba entre troncos de kauri altísimos", "Mirando hacia arriba, muy arriba", vertical=True)}
+
+<h2>El final de la carretera</h2>
+<p>Y después, el cabo Reinga: la punta norte de la Isla Norte. Un faro blanco, acantilados verdes y, abajo, dunas, playas e islotes en un mar de un azul que no parece de verdad.</p>
+{foto("2017-11-15-cabo-reinga-vista", "Vista desde lo alto del cabo Reinga de una playa larga con dunas e islotes", "La vista desde el cabo", ancha=True)}
+<p>Aquí se juntan el mar de Tasmania y el océano Pacífico. Y para los maoríes es un lugar sagrado: el sitio desde el que las almas emprenden su último viaje. Algo de eso se nota. Es de esos sitios donde uno se queda callado mirando el horizonte.</p>
+{pareja(("2017-11-15-cabo-reinga-faro", "Delante del faro blanco del cabo Reinga", "El faro"), ("2017-11-15-cabo-reinga-sonrisa", "Sonriendo con la costa del cabo Reinga detrás", "Ni tan mal", "40% 50%"))}
+{foto("2017-11-15-cabo-reinga-anais", "Con Anais sentados en un muro de piedra sobre el acantilado del cabo Reinga", "Anais y yo, en la punta norte", ancha=True)}
+
+<h2>El letrero amarillo</h2>
+<p>Junto al faro hay un poste lleno de flechas amarillas con distancias: el ecuador, a 3.827 kilómetros. El polo sur, a 6.211. Tokio, Seúl, Vancouver...</p>
+{foto("2017-11-15-cabo-reinga-letrero", "Poste con flechas amarillas que indican distancias al ecuador, al polo sur y a varias ciudades", "Todo queda lejos desde aquí")}
+<p>Madrid no aparece. No hace falta: ya sé que está lejísimos.</p>
+
+<h2>Bajar una duna en tabla</h2>
+<p>La siguiente parada ha sido de las que no se olvidan: unas dunas de arena enormes, tan altas que la gente de arriba parecía de juguete. Nos han dado una tabla a cada uno, unas instrucciones rápidas y a subir.</p>
+{foto("2017-11-15-dunas-grupo", "Grupo de gente con tablas de colores escuchando instrucciones al pie de una duna gigante", "Instrucciones antes de subir", ancha=True)}
+<p>Subir cuesta mucho más que bajar. Bajar dura unos segundos, tumbado boca abajo sobre la tabla, con arena en la cara y gritando sin querer.</p>
+{pareja(("2017-11-15-dunas-tabla", "Posando descalzo con una tabla azul en la duna", "Listo para bajar"), ("2017-11-15-dunas-selfie", "Selfie con cara de esfuerzo y la tabla en la duna", "Subiendo otra vez", "45% 50%"))}
+{foto("2017-11-15-dunas-bajada", "Tumbado sobre la tabla a punto de bajar la duna", "Allá voy")}
+
+<h2>Una playa sin final</h2>
+<p>Para terminar, una playa enorme, de esas que se pierden en el horizonte. Arena dura, conchas por todas partes, nubes pesadas y el agua reflejando el cielo. Descalzo, con los vaqueros remangados, he caminado sin rumbo un buen rato.</p>
+{foto("2017-11-15-playa-amplia", "De pie descalzo en una playa enorme con el cielo nublado reflejado en la arena mojada", "Una playa que no se acaba", ancha=True)}
+{pareja(("2017-11-15-playa-pies", "Pies descalzos sobre la arena mojada entre conchas", "Conchas por todas partes"), ("2017-11-15-playa-perfil", "Caminando de perfil por la orilla", "Sin prisa"))}
+
+<h2>Fajitas en casa ajena</h2>
+<p>Al caer la tarde, vuelta a Paihia. Y otra noche en casa de los amigos canadienses de Anais, que ayer nos abrieron la puerta sin avisar y hoy nos la han vuelto a abrir. Esta vez, Anais ha cocinado fajitas para todos. Una mexicana haciendo fajitas para unos canadienses y un español en Nueva Zelanda. Esto ya es otra cosa.</p>
+<p>Mañana por la mañana volvemos a Auckland.</p>
+<p class="remate">Ayer perdimos un tour. Hoy he llegado al final de Nueva Zelanda.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5}
 
 
 def pagina_articulo(a, prev=None):
