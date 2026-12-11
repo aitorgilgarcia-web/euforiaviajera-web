@@ -172,6 +172,20 @@ ARTICULOS = [
         "card": ("2017-12-25-agua-sentado", "Sentado en la orilla dentro del agua, con un islote cubierto de árboles al fondo"),
         "teaser": ("Próxima parada", "Más cocina, más ahorro y la cuenta atrás para viajar."),
     },
+    {
+        "slug": "feliz-ano-doce-horas-antes",
+        "cap": 12,
+        "fecha": "2017-12-31", "fecha_txt": "31 de diciembre de 2017",
+        "titulo": "Feliz año, doce horas antes",
+        "lead": "Cena japonesa con María, cuenta atrás en la Sky Tower y fuegos artificiales sobre el puerto. He entrado en 2018 doce horas antes que mi familia. Y mañana, a trabajar.",
+        "desc": "31 de diciembre de 2017: Nochevieja en Auckland con María, cena y fuegos artificiales en la Sky Tower, entrando en el año doce horas antes que en España. Después, el cumpleaños y una regata. Capítulo 12 del diario.",
+        "resumen": "Nochevieja en Auckland con María, fuegos en la Sky Tower y un año que empieza antes que en España.",
+        "desde": "Escrito en el piso, Auckland, ya en 2018",
+        "hero": ("2017-12-31-fuegos-sky-tower", "Fuegos artificiales rojos alrededor de la Sky Tower iluminada, con gente mirando desde el puerto", "50% 35%"),
+        "pie_hero": ("Auckland", "Medianoche en el puerto"),
+        "card": ("2017-12-31-fuegos-sky-tower", "Fuegos artificiales alrededor de la Sky Tower en Nochevieja"),
+        "teaser": ("Hora de viajar", "Los tres meses se acaban. Toca coger la mochila."),
+    },
 ]
 
 
@@ -920,7 +934,42 @@ def cuerpo_capitulo_11():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11}
+
+def cuerpo_capitulo_12():
+    return f"""
+<p>Última noche del año. Hace doce meses no podía imaginarme que la pasaría aquí, en Auckland, en pleno verano y al otro lado del mundo.</p>
+<p>El plan ha sido sencillo: cena con María y, después, a ver los fuegos. Nada de fiesta hasta el amanecer. Mañana trabajo.</p>
+
+{trayecto(["Cena", "Sky Tower", "Fuegos", "A casa"], 3)}
+
+<h2>Cena japonesa</h2>
+<p>Hemos empezado en un japonés pequeño, con caligrafía colgada en la pared y una lámina del monte Fuji. Tempura, arroz, un par de cervezas y una conversación de esas que solo salen cuando estás lejos de casa: qué hemos hecho este año, qué queremos hacer el siguiente.</p>
+{foto("2017-12-31-cena-maria", "María y yo sentados a la mesa en un restaurante japonés con platos y cervezas", "Última cena de 2017", ancha=True)}
+
+<h2>La cuenta atrás</h2>
+<p>Al salir, la ciudad ya estaba en la calle. La Sky Tower, iluminada de colores, llevaba la cuenta atrás proyectada en la torre: minutos y segundos para el año nuevo. Hemos ido bajando hacia el puerto entre la gente.</p>
+{pareja(("2017-12-31-sky-tower-cuenta-atras", "La Sky Tower iluminada de verde y azul con la cuenta atrás en la torre y la calle llena de gente", "Cuenta atrás en la torre", "50% 30%"), ("2017-12-31-muelle-crucero", "De pie en el muelle de noche con un ferry y un crucero iluminado detrás", "Esperando en el puerto", "60% 50%"))}
+
+<h2>Medianoche</h2>
+<p>Y a las doce, la torre ha estallado. Fuegos rojos, blancos y dorados saliendo de la Sky Tower, todo el puerto mirando hacia arriba y un ruido de gente celebrando que me ha puesto la piel de gallina.</p>
+{foto("2017-12-31-fuegos-sky-tower", "Fuegos artificiales rojos y blancos alrededor de la Sky Tower, con la multitud mirando desde el puerto", "Feliz 2018", vertical=True)}
+<p>Lo más curioso es pensar en España. Aquí vamos doce horas por delante, así que mientras yo brindaba por el año nuevo, allí eran las doce del mediodía del día 31. Mi familia todavía estaba preparando la cena. Yo ya vivía en 2018.</p>
+{foto("2017-12-31-selfie-maria", "Selfie con María de noche con la Sky Tower iluminada al fondo", "María y yo, ya en 2018", ancha=True)}
+<p>Y luego, a casa. Sin fiesta, sin resaca. Mañana hay turno.</p>
+<p class="remate">He empezado el año antes que nadie en casa. Y lo he empezado aquí.</p>
+
+{posdata("semanas después", f"""
+<p>Sigue pasando el tiempo y sigo igual: cocina, piso, cocina. Los días se parecen mucho entre ellos.</p>
+<p>Entre medias, he cumplido 31 años. Lejos de casa, pero no solo: con amigos, unas cervezas y gorritos de fiesta. Un cumpleaños que no olvidaré.</p>
+{foto("2017-12-31-cumpleanos", "Amigos sonriendo alrededor de una mesa de noche con gorros de fiesta y cervezas", "Mi cumpleaños número 31")}
+<p>Algún día libre me he escapado a ver una regata en el puerto. Me he subido a uno de los barcos expuestos y me he puesto al timón, aunque sea de mentira.</p>
+{foto("2017-12-31-regata-timon", "Al timón de un velero de regata con la vela azul y morada detrás", "Capitán por un rato", vertical=True)}
+<p>Y poco más. Seguir trabajando, seguir ahorrando. Pero la cuenta atrás para viajar ya ha empezado.</p>
+""")}
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12}
 
 
 def pagina_articulo(a, prev=None):
