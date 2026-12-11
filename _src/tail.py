@@ -200,6 +200,20 @@ ARTICULOS = [
         "card": ("2018-02-05-roadtrip-salto-carretera", "Saltando con brazos y piernas abiertos en medio de una carretera entre pinos"),
         "teaser": ("Próxima parada", "De vuelta a la cocina, con la cabeza ya en el próximo viaje."),
     },
+    {
+        "slug": "hoy-me-toca-animar",
+        "cap": 14,
+        "fecha": "2018-02-18", "fecha_txt": "18 de febrero de 2018",
+        "titulo": "Hoy me toca animar",
+        "lead": "Domingo de madrugón, pero esta vez no para trabajar. Iñigo e Isa corrían un duatlón junto al mar y yo me he apuntado al papel más cómodo: cámara en mano, gafas de sol y a gritar sus nombres.",
+        "desc": "18 de febrero de 2018: domingo de duatlón en Auckland, acompañando a Iñigo e Isa en su carrera junto al mar, con boxes, bicis y triatletas. Capítulo 14 del diario.",
+        "resumen": "Un domingo de duatlón junto al mar: Iñigo e Isa compiten y yo animo desde la valla.",
+        "desde": "Escrito en el piso, Auckland",
+        "hero": ("2018-02-18-transicion", "Zona de boxes llena de bicis junto al mar, con banderas y gente preparándose", "50% 60%"),
+        "pie_hero": ("Auckland", "Domingo de carrera"),
+        "card": ("2018-02-18-inigo-meta", "Iñigo corriendo hacia la meta por un pasillo de césped con vallas"),
+        "teaser": ("Próxima parada", "De vuelta a la cocina, con la cabeza ya en el próximo viaje."),
+    },
 ]
 
 
@@ -1016,7 +1030,35 @@ def cuerpo_capitulo_13():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13}
+
+def cuerpo_capitulo_14():
+    return f"""
+<p>Hoy es domingo y he madrugado, pero por una vez no ha sido para ir a la cocina. Iñigo e Isa se habían apuntado a un duatlón: correr, bici y volver a correr. Yo no. Yo iba de acompañante oficial, con la cámara colgada y ganas de verlos sufrir un poco.</p>
+
+{trayecto(["Madrugón", "Boxes", "Carrera", "Meta"], 3)}
+
+<h2>Antes de la salida</h2>
+<p>Hemos llegado temprano, con el sol todavía bajo sobre el agua. La zona de boxes era un mar de bicis colgadas en barras, cascos, zapatillas y cajas con números. Isa e Iñigo buscando su sitio, colocando la bici, repasando todo dos veces. Yo, mirando.</p>
+{foto("2018-02-18-amanecer", "El sol de la mañana reflejado sobre el agua en calma, con boyas y una colina a la derecha", "Buenos días, Auckland", ancha=True)}
+{pareja(("2018-02-18-boxes", "Isa e Iñigo colocando sus bicis en la zona de boxes", "Dejando las bicis listas", "40% 50%"), ("2018-02-18-yo-boxes", "De pie con gafas de sol junto a la zona de boxes y el mar detrás", "El acompañante oficial", "45% 40%"))}
+{foto("2018-02-18-transicion", "Cientos de bicis en la zona de transición, con banderas y el mar al fondo", "Bicis hasta donde alcanza la vista", ancha=True)}
+<p>Alrededor, ambiente de domingo: carpas de marcas, mesas de picnic, gente con café en la mano y familias enteras animando. Aquí el deporte se vive así, al aire libre y sin prisa.</p>
+{foto("2018-02-18-carpas", "Carpas de colores y mesas de picnic sobre el césped con gente desayunando", "Ambiente de domingo", ancha=True)}
+
+<h2>Gorros amarillos</h2>
+<p>El mismo día había también triatlón, así que entre una cosa y otra nos ha tocado ver a los nadadores: una fila de gorros amarillos metidos en el agua junto al muelle, esperando la señal. Y al rato, saliendo a toda prisa, salpicando, quitándose las gafas mientras corrían hacia las bicis.</p>
+{pareja(("2018-02-18-salida-agua", "Nadadores con gorros amarillos esperando la salida dentro del agua junto a un muelle", "Esperando la salida"), ("2018-02-18-salida-nadadores", "Nadadores saliendo del agua corriendo junto a una boya hinchable", "¡A por las bicis!"))}
+
+<h2>Mis corredores</h2>
+<p>Y luego, ellos. Iñigo, con su mono negro, corriendo por la orilla con cara de estar pasándolo regular. Y yo en la valla, gritando su nombre como si fuera la final de unos Juegos.</p>
+{foto("2018-02-18-inigo-orilla", "Iñigo corriendo con mono de triatlón negro por la orilla, con el mar y las colinas detrás", "Iñigo, en plena carrera", ancha=True, pos="55% 45%")}
+{pareja(("2018-02-18-inigo-meta", "Iñigo corriendo hacia la meta por un pasillo de césped con público a los lados", "La recta final", "45% 40%"), ("2018-02-18-isa-meta", "Isa con el dorsal sacando músculo y sonriendo", "Isa, terminada y orgullosa"))}
+<p>Los dos han terminado. Cansados, sudados y con una sonrisa de oreja a oreja. Isa ha posado sacando bíceps, como tiene que ser.</p>
+<p class="remate">Hoy no he corrido ni un metro. Pero he vuelto a casa igual de contento que si lo hubiera hecho.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14}
 
 
 def pagina_articulo(a, prev=None):
