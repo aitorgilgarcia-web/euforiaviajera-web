@@ -144,6 +144,20 @@ ARTICULOS = [
         "card": ("2017-12-09-crater-rojo", "Con los brazos abiertos y la gorra en la mano delante del cráter rojo del Tongariro"),
         "teaser": ("Próxima parada", "Diciembre avanza y se acerca mi primera Navidad lejos de casa."),
     },
+    {
+        "slug": "dos-trabajos-y-ni-un-dia-libre",
+        "cap": 10,
+        "fecha": "2017-12-14", "fecha_txt": "14 de diciembre de 2017",
+        "titulo": "Dos trabajos y ni un día libre",
+        "lead": "El martes me puse a buscar trabajo. Hoy, jueves, he hecho dos pruebas de tres horas en dos restaurantes. Y salgo con dos trabajos. Empieza la parte de la aventura que nadie sube a Instagram.",
+        "desc": "14 de diciembre de 2017: fin del mes intensivo de inglés, dos trials en dos días y dos trabajos a la vez en Britomart, Auckland: kitchenhand en Ostro y en el Country Club. Capítulo 10 del diario.",
+        "resumen": "Dos trials, dos trabajos en Britomart y tres meses sin días libres para ahorrar y viajar.",
+        "desde": "Escrito en el piso, Auckland",
+        "hero": ("2017-12-14-ostro-sala", "Sala de un restaurante de noche con mesas de mármol preparadas y las luces del puerto al fondo", "50% 50%"),
+        "pie_hero": ("Ostro, Britomart", "Mi primer trabajo en Nueva Zelanda"),
+        "card": ("2017-12-14-ostro-sala", "Sala de Ostro de noche con las mesas preparadas y las luces del puerto"),
+        "teaser": ("Hora de viajar", "Tres meses de cocina, una cuenta con ahorros y un mapa por delante."),
+    },
 ]
 
 
@@ -824,7 +838,39 @@ def cuerpo_capitulo_9():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9}
+
+def cuerpo_capitulo_10():
+    return f"""
+<p>Se acabó el mes intensivo de inglés en la World Wide. Cuatro semanas de clases cada día, compañeros de medio mundo y una profesora que nos ha aguantado a todos. Ya no hay excusa: toca lo que vine a hacer. Trabajar, ahorrar y luego viajar.</p>
+{foto("2017-12-14-clase-despedida", "Foto de grupo de la clase de inglés con compañeros de muchos países y la profesora", "La clase de la World Wide, al completo", ancha=True)}
+
+{trayecto(["Clases", "Buscar", "Trials", "Contratado"], 3)}
+
+<h2>Martes: a buscar</h2>
+<p>El martes me puse en serio a buscar trabajo. Pensaba que me iba a costar semanas. El jueves, es decir, hoy, ya tenía dos pruebas.</p>
+<p>Aquí funciona así: antes de contratarte, te hacen un <em>trial</em>. Vas unas horas, trabajas como uno más y ven cómo te mueves. Tres horas en cada sitio y que hable tu trabajo.</p>
+
+<h2>Jueves: dos trials, dos trabajos</h2>
+<p>El primero, en Ostro, un restaurante en Britomart con una sala enorme acristalada mirando al puerto. Por la noche, con las mesas montadas y las luces del agua al fondo, impresiona. Yo no voy a estar en la sala, claro: voy a estar dentro, de <em>kitchenhand</em>, ayudante de cocina. Lo que haga falta.</p>
+{pareja(("2017-12-14-ostro-sala", "Sala del restaurante de noche con mesas de mármol y luces del puerto", "La sala de Ostro", "45% 50%"), ("2017-12-14-ostro-pase", "La barra de pase de la cocina de noche con copas alineadas y platos", "El pase, donde salen los platos", "70% 50%"))}
+<p>El segundo, a unos pasos, también en Britomart: el Country Club, una pizzería hamburguesería con terraza cubierta, banderines de colores y cocina de freidoras y plancha.</p>
+{pareja(("2017-12-14-terraza-country", "Terraza cubierta del Country Club antes de abrir, con taburetes sobre las mesas y banderines de colores", "El Country Club, antes de abrir"), ("2017-12-14-cocina-country", "Cocina de acero inoxidable con freidoras, plancha y estanterías", "Mi otra cocina"))}
+<p>Los dos me han dicho que sí. Y yo, a los dos también.</p>
+
+<h2>Las reglas del juego</h2>
+<p>El visado Working Holiday tiene su letra pequeña: puedo trabajar como máximo tres meses con cada empleador, eso sí, sin límite de horas. Así que el plan está claro. Tres meses, dos trabajos, todas las horas que pueda. Y con lo ahorrado, a recorrer el país.</p>
+<p class="remate">Hace mes y medio aterricé sin trabajo ni piso. Hoy tengo dos cocinas esperándome.</p>
+
+{posdata("marzo de 2018", f"""
+<p>Han pasado tres meses. Tres meses sin un solo día de descanso. De una cocina a la otra, del fregadero a la freidora, del turno de mediodía al de la noche. Volvía al piso, dormía y vuelta a empezar.</p>
+<p>Ha sido duro. Mucho más de lo que imaginaba. De vez en cuando conseguía escaparme a comer con los amigos, y esas comidas me sabían a gloria. Pero el trabajo me tenía atado.</p>
+{foto("2017-12-14-comida-amigos", "Comiendo con amigos en una terraza con lucecitas, carne a la brasa y cervezas en la mesa", "Una de esas comidas que me salvaban la semana")}
+<p>Eso sí: la cuenta del banco ya no es la misma. Y eso, en un Working Holiday, significa una cosa. Que se acerca el momento de viajar.</p>
+""")}
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10}
 
 
 def pagina_articulo(a, prev=None):
