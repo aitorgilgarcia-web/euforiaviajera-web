@@ -88,6 +88,20 @@ ARTICULOS = [
         "card": ("2017-11-15-cabo-reinga-acantilado", "De espaldas en lo alto del cabo Reinga mirando el mar"),
         "teaser": ("De vuelta en Auckland", "Clases, piso y la búsqueda de trabajo, que sigue pendiente."),
     },
+    {
+        "slug": "bienvenidos-a-rotovegas",
+        "cap": 6,
+        "fecha": "2017-11-18", "fecha_txt": "18 de noviembre de 2017",
+        "titulo": "Bienvenidos a Rotovegas",
+        "lead": "Primera escapada de fin de semana con amigos: góndola y carritos cuesta abajo en Rotorua, un montón de kilómetros de carretera y un atardecer en Waitara con un volcán al fondo. Ese volcán lo subimos mañana.",
+        "desc": "18 de noviembre de 2017: escapada a Rotorua con Iñigo, Iñaki y Aitor, carreras cuesta abajo en Skyline y atardecer en Waitara antes de subir el monte Taranaki. Capítulo 6 del diario.",
+        "resumen": "Góndola y carritos en Rotorua, carretera hacia la costa oeste y un atardecer en Waitara.",
+        "desde": "Escrito en un hostal, en Taranaki",
+        "hero": ("2017-11-18-waitara-atardecer", "Dos siluetas junto a un acantilado mirando una puesta de sol naranja sobre el mar", "60% 55%"),
+        "pie_hero": ("Waitara", "El atardecer del sábado"),
+        "card": ("2017-11-18-waitara-brindis", "Cuatro amigos a contraluz brindando con cervezas en las rocas, con el monte Taranaki al fondo"),
+        "teaser": ("Monte Taranaki", "Mañana, a primera hora, subimos al volcán que hoy hemos visto desde la playa."),
+    },
 ]
 
 
@@ -629,7 +643,44 @@ def cuerpo_capitulo_5():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5}
+
+def cuerpo_capitulo_6():
+    return f"""
+<p>Es sábado, y esta semana tocaba algo más que clase y piso. Primer fin de semana fuera con amigos: Iñigo, el de Growpro, Iñaki y Aitor. Sí, otro Aitor. Dos en el mismo grupo: cada vez que alguien dice mi nombre, nos giramos los dos.</p>
+
+{trayecto(["Auckland", "Rotorua", "Carretera", "Waitara", "Taranaki"], 3, estoy=True)}
+
+<h2>Subiendo a Rotovegas</h2>
+<p>Primera parada: Rotorua. Aquí la llaman Rotovegas, y lo dicen en serio: arriba del monte, al salir de la góndola, te recibe un cartel copiado del de Las Vegas. Abajo, el lago y la ciudad.</p>
+{foto("2017-11-18-gondola-selfie", "Selfie de cuatro amigos sonriendo dentro de una cabina de la góndola", "Los cuatro, en la góndola", ancha=True)}
+{foto("2017-11-18-rotovegas-brazos", "Cuatro amigos con casco y los brazos en alto delante del cartel Welcome to Fabulous Rotovegas", "Welcome to fabulous Rotovegas", ancha=True)}
+
+<h2>Cuesta abajo y sin frenos (casi)</h2>
+<p>Lo mejor estaba arriba: unos carritos sin motor que bajan por una pista de cemento llena de curvas. Casco, un freno de mano y a correr. Ninguno de los cuatro iba a dejar ganar a los demás.</p>
+{pareja(("2017-11-18-luge-cascos", "Con casco verde en la cola, haciendo el gesto de surf junto a un amigo con casco azul", "En la cola, con casco", "50% 40%"), ("2017-11-18-rotovegas", "Los cuatro abrazados con casco delante del cartel de Rotovegas", "Antes de bajar"))}
+<p>En el casco pone que una vez nunca es suficiente. No pienso discutírselo.</p>
+
+<h2>Carretera hacia la costa</h2>
+<p>Después, a la carretera, rumbo a la costa oeste. Kilómetros de colinas verdes, lagos que aparecen de repente y paredes de roca con el asfalto serpenteando abajo. Paramos donde nos apetecía, porque aquí cualquier curva es un mirador.</p>
+{foto("2017-11-18-lago", "Lago rodeado de colinas verdes, árboles y cañas en primer plano", "Una de esas paradas", ancha=True)}
+{pareja(("2017-11-18-mirador-roca", "Sentado en una roca sobre un mirador, con un acantilado y una carretera que serpentea junto a un río", "Desde arriba"), ("2017-11-18-mirador-espalda", "De espaldas mirando la carretera y el río entre acantilados y pinos", "Por ahí veníamos", "30% 50%"))}
+
+<h2>Atardecer en Waitara</h2>
+<p>Llegamos a Waitara con la luz dorada de la tarde. Una playa de arena negra, gaviotas por todas partes, rocas cubiertas de algas y casitas en lo alto del acantilado.</p>
+{foto("2017-11-18-waitara-playa", "Playa de arena negra con olas, gaviotas y colinas iluminadas por la luz dorada del atardecer", "Waitara, con la última luz", ancha=True)}
+<p>Nos hemos sentado en las rocas con unas cervezas a ver caer el sol. Sin prisa, sin plan, sin nada más que hacer.</p>
+{foto("2017-11-18-waitara-sol", "El sol bajando sobre el mar, reflejado en la arena mojada, con un acantilado oscuro a la izquierda", "El sol, bajando", ancha=True)}
+{pareja(("2017-11-18-waitara-siluetas", "Tres siluetas a contraluz con los brazos en alto sobre las rocas", "A contraluz"), ("2017-11-18-waitara-brindis", "Cuatro amigos a contraluz brindando con cervezas, con el monte Taranaki al fondo", "Brindis con vistas", "40% 50%"))}
+<p>En la foto del brindis, al fondo a la derecha, hay una montaña con forma de cono perfecto. Es el monte Taranaki, un volcán. Y mañana vamos a subirlo.</p>
+
+<h2>A dormir pronto</h2>
+<p>Hemos encontrado un hostal para descansar unas horas. Mañana madrugamos mucho: hay que estar temprano al pie de la montaña. Escribo esto con las piernas cansadas de todo el día y la cabeza todavía en ese cielo naranja.</p>
+{foto("2017-11-18-waitara-atardecer", "Dos siluetas junto al acantilado frente a un cielo naranja y azul sobre el mar", "Así acabó el sábado", ancha=True)}
+<p class="remate">Hoy lo he visto desde la playa. Mañana lo veré desde arriba.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6}
 
 
 def pagina_articulo(a, prev=None):
