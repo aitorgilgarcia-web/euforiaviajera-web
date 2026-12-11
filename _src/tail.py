@@ -102,6 +102,20 @@ ARTICULOS = [
         "card": ("2017-11-18-waitara-brindis", "Cuatro amigos a contraluz brindando con cervezas en las rocas, con el monte Taranaki al fondo"),
         "teaser": ("Monte Taranaki", "Mañana, a primera hora, subimos al volcán que hoy hemos visto desde la playa."),
     },
+    {
+        "slug": "hasta-donde-nos-dejo-el-hielo",
+        "cap": 7,
+        "fecha": "2017-11-19", "fecha_txt": "19 de noviembre de 2017",
+        "titulo": "Hasta donde nos dejó el hielo",
+        "lead": "Ayer vi el Taranaki desde la playa. Hoy he madrugado, he metido un bocadillo en la mochila y he subido hasta que el hielo nos ha dicho que ya estaba bien. No he llegado a la cima. Y no me importa nada.",
+        "desc": "19 de noviembre de 2017: subida al monte Taranaki con amigos, desde el bosque hasta la nieve, por encima de un mar de nubes. Capítulo 7 del diario.",
+        "resumen": "Madrugón, bocadillos y una subida al Taranaki hasta donde el hielo nos dejó.",
+        "desde": "Escrito al bajar del Taranaki",
+        "hero": ("2017-11-19-espalda-nubes", "De espaldas con la mochila mirando un mar de nubes desde la ladera del volcán", "30% 50%"),
+        "pie_hero": ("Monte Taranaki", "Por encima de las nubes"),
+        "card": ("2017-11-19-sentado-roca", "Sentado en una roca de la ladera del Taranaki mirando las nubes desde arriba"),
+        "teaser": ("Vuelta a la rutina", "Auckland, clases y la búsqueda de trabajo, que sigue esperando."),
+    },
 ]
 
 
@@ -680,7 +694,41 @@ def cuerpo_capitulo_6():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6}
+
+def cuerpo_capitulo_7():
+    return f"""
+<p>El despertador ha sonado cuando todavía era de noche. En la cocina del hostal, medio dormidos, hemos preparado unos bocadillos, los hemos metido en las mochilas y nos hemos ido. El volcán que ayer veíamos desde la playa nos estaba esperando.</p>
+
+{trayecto(["Hostal", "Parque nacional", "Sendero", "Nieve", "Hielo"], 4)}
+
+<h2>Un volcán con sombrero</h2>
+<p>Al llegar, la montaña tenía la cima escondida entre nubes, como si no quisiera que la viéramos todavía. Abajo, matorral verde. Arriba, nieve. Y en medio, un cono casi perfecto.</p>
+{foto("2017-11-19-volcan-nubes", "El monte Taranaki nevado con la cima cubierta de nubes y matorral verde delante", "Buenos días, Taranaki", ancha=True)}
+<p>Estamos en el Parque Nacional de Egmont, que es el otro nombre del Taranaki. Un vistazo al mapa del cartel, cuatro caras de sueño y para arriba.</p>
+{pareja(("2017-11-19-cartel-egmont", "Dos amigos mirando el cartel del Egmont National Park al inicio del sendero", "Mirando el mapa", "40% 50%"), ("2017-11-19-cruce-senderos", "Dos amigos subiendo unos escalones de madera junto a un cruce de senderos con flechas amarillas", "Por aquí"))}
+
+<h2>Por encima de las nubes</h2>
+<p>El camino empieza tranquilo, entre matojos dorados y escalones de madera. Pero sube, y sube, y en algún momento te giras y ya no ves el valle: ves nubes. Las tienes debajo. Hemos dejado el mundo un piso más abajo.</p>
+{foto("2017-11-19-mar-de-nubes", "Un mar de nubes sobre el valle visto desde la ladera, con matas de hierba dorada", "El valle, debajo de las nubes", ancha=True)}
+<p>Y de repente las nubes de arriba también se han ido, y el cielo se ha quedado de un azul casi irreal. Ahí estaba la cima, blanca, muy cerca y muy lejos a la vez.</p>
+{foto("2017-11-19-escalones-cima", "De pie en unos escalones de madera con la cima nevada del Taranaki detrás y el cielo azul intenso", "Ahí arriba está la cima", ancha=True)}
+
+<h2>Roca, nieve y piernas</h2>
+<p>A partir de ahí, se acabó el paseo. Roca volcánica suelta, lenguas de nieve, escalones metálicos, un poste rojo cada pocos metros para no perder el camino. Cada paso cuesta el doble. Abajo, una antena y una cabaña que ya parecen de juguete.</p>
+{foto("2017-11-19-canal-nieve", "Dos amigos subiendo entre rocas y nieve por un canal, con una antena y una cabaña pequeñas allá abajo", "Cada vez más pequeño todo lo de abajo", ancha=True)}
+{pareja(("2017-11-19-amigos-arriba", "Dos amigos abrazados en la roca volcánica con el bosque y la costa muy abajo", "Ya queda menos", "45% 50%"), ("2017-11-19-amigo-rocas", "Un amigo sentado entre rocas oscuras y nieve con el cielo azul y nubes abajo", "Descanso merecido", "75% 50%"))}
+{foto("2017-11-19-amigo-nieve", "Un amigo con capucha apoyado en un bastón sobre las rocas, con un nevero y la llanura verde hasta el mar", "Desde aquí se ve hasta el mar", ancha=True)}
+
+<h2>El hielo dijo basta</h2>
+<p>Hemos subido hasta donde el hielo nos ha dejado. Más arriba la nieve se volvía hielo de verdad, y sin crampones ni piolet aquello ya no era una buena idea. Nos hemos mirado y no ha hecho falta decir nada: hasta aquí.</p>
+<p>Me he sentado en una roca a recuperar el aliento. Debajo, el bosque, las granjas, la costa, nubes sueltas como algodones. Arriba, el cielo. Ni rastro del ruido de los últimos dos años.</p>
+{foto("2017-11-19-sentado-roca", "Sentado en una roca de la ladera mirando la llanura y las nubes desde muy arriba", "El mejor asiento de Nueva Zelanda", ancha=True)}
+<p>Ahí arriba, ese bocadillo de hostal me ha sabido a gloria.</p>
+<p class="remate">No he llegado a la cima. He llegado a otro sitio, que hoy me importa más.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7}
 
 
 def pagina_articulo(a, prev=None):
