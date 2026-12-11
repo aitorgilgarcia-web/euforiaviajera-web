@@ -214,6 +214,20 @@ ARTICULOS = [
         "card": ("2018-02-18-inigo-meta", "Iñigo corriendo hacia la meta por un pasillo de césped con vallas"),
         "teaser": ("Próxima parada", "De vuelta a la cocina, con la cabeza ya en el próximo viaje."),
     },
+    {
+        "slug": "tres-noches-en-new-plymouth",
+        "cap": 15,
+        "fecha": "2018-02-24", "fecha_txt": "febrero de 2018",
+        "titulo": "Tres noches en New Plymouth",
+        "lead": "Cinco amigos, tres noches y la costa de Taranaki por delante. Barbacoa, olas que rompen sobre piedras negras, tortitas para desayunar y un curry para despedirnos.",
+        "desc": "Febrero de 2018: tres noches en New Plymouth con Iñigo, Chignas, Aroa y María, entre barbacoas, olas de surf, desayunos largos y cenas con amigos. Capítulo 15 del diario.",
+        "resumen": "Tres noches en New Plymouth con amigos: barbacoa, olas, tortitas y curry.",
+        "desde": "Empezado en New Plymouth, terminado en Auckland",
+        "hero": ("2018-02-newplymouth-mirando-olas", "De espaldas en la hierba mirando las olas que rompen sobre una playa de piedras negras", "30% 55%"),
+        "pie_hero": ("New Plymouth", "Costa de Taranaki"),
+        "card": ("2018-02-newplymouth-grupo-troncos", "Tres amigos haciendo equilibrios sobre troncos junto al mar"),
+        "teaser": ("Próxima parada", "De vuelta a la cocina, con la cabeza ya en el próximo viaje."),
+    },
 ]
 
 
@@ -1058,7 +1072,38 @@ def cuerpo_capitulo_14():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14}
+
+def cuerpo_capitulo_15():
+    return f"""
+<p>Otra escapada. Esta vez éramos cinco: Iñigo, Chignas, Aroa, María y yo. Destino, New Plymouth, en la costa de Taranaki. Tres noches para recorrer la zona sin prisa y sin despertador.</p>
+
+{trayecto(["Auckland", "New Plymouth", "La costa", "Auckland"], 3)}
+
+<h2>Primera noche: barbacoa</h2>
+<p>Nada más llegar, lo primero: encender la parrilla. Hamburguesas, salchichas, verduras a la brasa y pan tostado colocado en fila sobre la encimera. La foto ha salido movida, pero es que ahí nadie se estaba quieto.</p>
+{foto("2018-02-newplymouth-barbacoa", "Dos amigos cocinando de noche en una parrilla con hamburguesas, salchichas y verduras", "Cena de bienvenida", ancha=True)}
+
+<h2>Olas sobre piedras negras</h2>
+<p>La costa de aquí no se parece a ninguna otra que haya visto. Prados verdes que terminan de golpe en una playa de cantos negros, olas largas rompiendo una detrás de otra y surfistas esperando la suya en el agua, con el cielo gris encima.</p>
+{foto("2018-02-newplymouth-mirando-olas", "De espaldas mirando las olas desde la hierba, con una playa de piedras negras", "Mirando el mar", ancha=True, pos="30% 50%")}
+{pareja(("2018-02-newplymouth-orilla", "De pie en la hierba junto a la orilla de piedras negras y el mar", "Al borde de la costa", "25% 55%"), ("2018-02-newplymouth-brazos-roca", "Con los brazos abiertos encima de una roca en la playa de cantos negros", "Rey de la roca", "75% 55%"))}
+<p>Como no teníamos tablas, nos hemos conformado con surfear en seco: unos troncos al borde del prado, postura de surfista y a aguantar el equilibrio. Los de verdad, al fondo, con sus tablas.</p>
+{pareja(("2018-02-newplymouth-grupo-troncos", "Tres amigos haciendo equilibrios sobre troncos de madera con el mar detrás", "Campeonato de surf en seco"), ("2018-02-newplymouth-surf-tronco", "En postura de surfista sobre un tronco con las olas al fondo", "Mi mejor ola", "30% 55%"))}
+
+<h2>Desayunos sin reloj</h2>
+<p>Las mañanas han sido lentas, de esas que tanto echaba de menos entre turno y turno. Desayunos largos en terrazas de madera: tortitas, beicon, plátano a la plancha y café. Nadie mirando la hora.</p>
+{foto("2018-02-newplymouth-brunch", "Cuatro amigos desayunando tortitas y beicon en una mesa de madera al aire libre", "Tortitas para empezar el día", ancha=True)}
+{foto("2018-02-newplymouth-cafe-selfie", "Selfie con cuatro amigos sonriendo en la mesa de un café luminoso", "Los cinco, en la mesa", ancha=True, pos="40% 50%")}
+
+<h2>Curry para despedirnos</h2>
+<p>Y para cerrar, cena en un restaurante indio lleno de farolillos de colores, cojines bordados y una figura de madera con turbante y bigote a la que no he podido resistirme a abrazar.</p>
+{foto("2018-02-newplymouth-restaurante-indio", "Sentado en un restaurante indio abrazando una figura de madera pintada con turbante", "Mi nuevo amigo", vertical=True)}
+<p>Tres noches que se han pasado volando. Volvemos a Auckland con la piel salada, la tripa llena y la sensación de que este grupo ya es algo más que gente con la que quedar.</p>
+<p class="remate">Llegué sin conocer a nadie. Ahora, cuando viajo, viajo con amigos.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15}
 
 
 def pagina_articulo(a, prev=None):
