@@ -430,14 +430,27 @@ ARTICULOS = [
         "cap": 31,
         "fecha": "2018-04-07", "fecha_txt": "7 de abril de 2018",
         "titulo": "Nelson, un día sin hacer nada",
-        "lead": "Después de semanas encadenando carreteras, montañas y glaciares, el cuerpo me ha pedido parar. Una noche en Nelson y un día entero en la playa, sin alarma, sin ruta y sin ninguna prisa.",
-        "desc": "7 y 8 de abril de 2018: noche en Nelson y un día de descanso en la playa, con arena clara, montañas al otro lado de la bahía y nada que hacer. Capítulo 31 del diario.",
-        "resumen": "Una noche en Nelson y un día entero de playa para descansar después de semanas de ruta.",
+        "lead": "Después de semanas encadenando carreteras, montañas y glaciares, el cuerpo me ha pedido parar. Una noche en Nelson y una mañana entera en la playa, sin alarma, sin ruta y sin ninguna prisa.",
+        "desc": "7 y 8 de abril de 2018: noche en Nelson y una mañana de descanso en la playa, con arena clara, montañas al otro lado de la bahía y nada que hacer. Capítulo 31 del diario.",
+        "resumen": "Una noche en Nelson y una mañana de playa para descansar después de semanas de ruta.",
         "desde": "Escrito en Nelson",
         "hero": ("2018-04-07-nelson-playa-nubes", "Playa de arena clara con gente a lo lejos en la orilla, mar verde y montañas bajo grandes nubes blancas", "50% 60%"),
         "pie_hero": ("Nelson", "Día de descanso"),
         "card": ("2018-04-07-nelson-playa-casas", "Playa larga de arena clara con casas blancas en la colina y el mar a la izquierda"),
         "teaser": ("Próxima parada", "Con las pilas cargadas, la ruta continúa."),
+    },    {
+        "slug": "blenheim-entre-vinedos",
+        "cap": 32,
+        "fecha": "2018-04-08", "fecha_txt": "8 de abril de 2018",
+        "titulo": "Blenheim, entre viñedos",
+        "lead": "Marlborough, la tierra del vino de Nueva Zelanda. Filas de viñas hasta donde alcanza la vista, una bodega cubierta de hojas rojas de otoño y una copa en la mano. Un plan muy distinto a escalar montañas.",
+        "desc": "8 de abril de 2018: tarde en Blenheim, en la región vinícola de Marlborough, entre bodegas, catas y viñedos en pleno otoño. Capítulo 32 del diario.",
+        "resumen": "Marlborough en otoño: bodegas, catas y viñedos alrededor de Blenheim.",
+        "desde": "Escrito en Blenheim",
+        "hero": ("2018-04-08-blenheim-wither-hills", "Junto a una barrica con una copa de vino delante del cartel de Wither Hills cubierto de hojas de otoño", "55% 50%"),
+        "pie_hero": ("Blenheim", "Marlborough"),
+        "card": ("2018-04-08-blenheim-vinedo-yo", "Caminando junto a una fila de viñas en un césped verde"),
+        "teaser": ("Próxima parada", "Se acerca el final de la isla Sur."),
     },
 ]
 
@@ -1852,17 +1865,40 @@ def cuerpo_capitulo_31():
 <h2>Una noche en Nelson</h2>
 <p>Nelson es una ciudad pequeña, soleada y tranquila, de esas en las que se nota que la gente vive sin prisa. Esta noche, cama de verdad. Y mañana, ningún plan.</p>
 
-<h2>Ocho de abril: día de playa</h2>
+<h2>Ocho de abril: mañana de playa</h2>
 <p>Me he despertado sin alarma por primera vez en mucho tiempo. Desayuno tranquilo y a la playa. Una playa enorme, de arena clara y fina, con la marea baja dejando metros y metros de orilla, gente paseando a lo lejos y, al otro lado de la bahía, una cordillera azul bajo unas nubes gigantes.</p>
 {foto("2018-04-07-nelson-playa-nubes", "Playa de arena clara con figuras pequeñas en la orilla, mar verde y montañas azules bajo grandes nubes blancas", "Nubes enormes sobre la bahía", ancha=True)}
 <p>He caminado, me he tumbado en la arena y he vuelto a caminar. Nada más. Casas blancas asomando entre los árboles de la colina, el ruido del agua y el sol de otoño, que aquí todavía calienta.</p>
 {foto("2018-04-07-nelson-playa-casas", "Playa larga de arena fina con gente paseando por la orilla y casas blancas en una colina verde", "Sin prisa", ancha=True)}
 <p>A veces viajar también es esto: no ver nada nuevo, no subir a ningún sitio, no hacer ninguna foto increíble. Solo descansar para poder seguir disfrutando de lo que queda.</p>
-<p class="remate">Hoy no he hecho nada. Y lo necesitaba muchísimo.</p>
+<p class="remate">Una mañana sin hacer nada. Y lo necesitaba muchísimo.</p>
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31}
+
+def cuerpo_capitulo_32():
+    return f"""
+<p>Después de la mañana de playa en Nelson, por la tarde he cogido el coche hacia el este, hasta Blenheim. Aquí empieza Marlborough, la región del vino de Nueva Zelanda. Hoy no había montañas que subir: había copas que probar.</p>
+
+{trayecto(["Nelson", "Blenheim", "Bodegas", "Viñedos"], 3, estoy=True)}
+
+<h2>Tierra de viñas</h2>
+<p>Alrededor de Blenheim todo son viñedos. Filas y filas de viñas perfectamente alineadas, con sus postes de madera y sus alambres, entre carreteras tranquilas con setos altísimos, árboles que empiezan a ponerse rojos y montañas suaves al fondo. Aquí el otoño se nota en los colores.</p>
+{foto("2018-04-08-blenheim-camino", "Carretera tranquila entre setos verdes y árboles de hojas rojas, con viñedos y montañas al fondo", "Carreteras entre viñedos", ancha=True)}
+
+<h2>Una bodega cubierta de otoño</h2>
+<p>He parado en varias bodegas. Una de ellas, Wither Hills, tiene la entrada cubierta por una enredadera que en esta época se vuelve roja, naranja y verde a la vez, con barricas de madera en la puerta y una escalera que sube hacia la sala de catas.</p>
+{foto("2018-04-08-blenheim-wither-hills", "Junto a una barrica con una copa de vino rosado delante del cartel de Wither Hills rodeado de hojas rojas y verdes", "Una copa en Wither Hills", ancha=True, pos="55% 50%")}
+<p>Catas pequeñas, una copa detrás de otra, intentando entender las diferencias entre unos vinos y otros. No soy ningún experto, pero he disfrutado como si lo fuera. Al otro lado del mundo, rodeado de viñas, casi me he sentido en casa.</p>
+
+<h2>Paseo entre las viñas</h2>
+<p>Después, un paseo entre las filas de viñas, con el césped recién cortado, carteles en cada poste con el nombre de la variedad y racimos que se han quedado atrás en la vendimia, ya arrugados, sobre la madera de los postes.</p>
+{pareja(("2018-04-08-blenheim-vinedo-yo", "Caminando con jersey de rayas junto a una fila de viñas con carteles en los postes", "Paseo entre viñas", "30% 50%"), ("2018-04-08-blenheim-uvas", "Racimo de uvas tintas algo arrugadas sobre un poste de madera del viñedo", "Lo que dejó la vendimia"))}
+<p class="remate">Semanas subiendo montañas y hoy he descubierto que el vino también es una buena forma de conocer un país.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32}
 
 
 def pagina_articulo(a, prev=None):
