@@ -399,6 +399,19 @@ ARTICULOS = [
         "pie_hero": ("Franz Josef", "Costa oeste"),
         "card": ("2018-04-04-fj-glaciar-yo", "Sonriendo delante del glaciar Franz Josef en el valle de piedras"),
         "teaser": ("Próxima parada", "La costa oeste sigue hacia el norte."),
+    },    {
+        "slug": "greymouth-y-la-mina-de-brunner",
+        "cap": 29,
+        "fecha": "2018-04-05", "fecha_txt": "5 de abril de 2018",
+        "titulo": "Greymouth y la mina de Brunner",
+        "lead": "Un día tranquilo en la costa oeste. Hornos de ladrillo comidos por el bosque, raíles oxidados y un vagón de carbón en mitad del verde. Y por la noche, un salón de hostal lleno de banderas y mapas.",
+        "desc": "5 de abril de 2018: Greymouth y las ruinas de la antigua mina de carbón de Brunner, con hornos de coque, vías oxidadas y maquinaria entre el bosque, y noche en un hostal lleno de banderas. Capítulo 29 del diario.",
+        "resumen": "Las ruinas de la mina de Brunner, raíles oxidados y un hostal con el mundo en las paredes.",
+        "desde": "Escrito en un hostal de Greymouth",
+        "hero": ("2018-04-05-greymouth-hornos", "Hornos de ladrillo en ruinas bajo una gran cubierta de madera y metal, con bosque al fondo", "50% 60%"),
+        "pie_hero": ("Brunner", "Cerca de Greymouth"),
+        "card": ("2018-04-05-greymouth-vagon", "Sentado en un vagón antiguo de carbón sobre raíles oxidados, con el bosque detrás"),
+        "teaser": ("Próxima parada", "La costa oeste sigue hacia el norte."),
     },
 ]
 
@@ -1753,7 +1766,34 @@ def cuerpo_capitulo_28():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28}
+
+def cuerpo_capitulo_29():
+    return f"""
+<p>Después de glaciares, montañas y caminatas, hoy el cuerpo pedía un día más tranquilo. Carretera hacia el norte por la costa oeste, sin prisa, hasta Greymouth. Y a las afueras, un sitio que no esperaba: las ruinas de una antigua mina de carbón.</p>
+
+{trayecto(["Franz Josef", "Brunner", "Greymouth"], 2, estoy=True)}
+
+<h2>Lo que queda de la mina</h2>
+<p>Brunner fue una de las primeras minas de carbón importantes de Nueva Zelanda. Hoy es un paseo entre ruinas: filas de hornos de ladrillo donde se convertía el carbón en coque, protegidos bajo una cubierta enorme, y muros de piedra con arcos que el bosque va reclamando poco a poco.</p>
+{foto("2018-04-05-greymouth-hornos", "Filas de hornos de ladrillo en ruinas bajo una cubierta de madera y metal, con el bosque detrás", "Los hornos de coque", ancha=True)}
+{foto("2018-04-05-greymouth-muro-piedra", "Apoyado en una barandilla de madera delante de un muro de piedra con arcos bajo un tejadillo", "Piedra con historia", ancha=True, pos="40% 50%")}
+<p>Aquí, a finales del siglo XIX, ocurrió una explosión en la mina que costó la vida a decenas de mineros. Paseando entre estos muros, con el silencio del bosque alrededor, cuesta imaginar el ruido, el humo y el trabajo que hubo aquí.</p>
+
+<h2>Raíles oxidados</h2>
+<p>Las vías por donde salía el carbón siguen ahí, oxidadas, llegando hasta una pequeña caseta de madera con el nombre de Brunner. A los lados, ruedas dentadas, ejes y piezas de maquinaria abandonadas en la hierba, como esculturas de óxido.</p>
+{pareja(("2018-04-05-greymouth-vias-espalda", "De espaldas caminando por las vías oxidadas hacia la caseta de madera de Brunner", "Por las vías", "50% 55%"), ("2018-04-05-greymouth-vias-yo", "Caminando por las vías oxidadas con la caseta de Brunner y la ladera de bosque detrás", "Paseo con historia", "60% 45%"))}
+{foto("2018-04-05-greymouth-maquinaria", "Maquinaria oxidada, ruedas dentadas y ejes sobre la hierba, con cables de acero y muros de ladrillo al fondo", "Óxido sobre la hierba", ancha=True)}
+<p>Y un vagón de carbón antiguo, restaurado, de madera y hierro negro, parado sobre los raíles. Imposible no sentarse en él. Con la camiseta del puenting, por cierto: todavía me dura la emoción.</p>
+{foto("2018-04-05-greymouth-vagon", "Sentado en el borde de un vagón antiguo de carbón sobre raíles, con el bosque verde detrás", "Mi vagón", ancha=True, pos="40% 50%")}
+
+<h2>Un hostal con el mundo dentro</h2>
+<p>Por la noche, en Greymouth, un hostal con uno de los salones más curiosos que he visto: banderas de países africanos colgadas del techo, máscaras, cuadros, una estantería llena de libros, una estufa de leña y un mapamundi enorme cubriendo una pared entera. Me he quedado un rato mirándolo, buscando España, buscando Nueva Zelanda. Qué lejos están una de otra en ese mapa. Y qué cerca me parecen ya.</p>
+{foto("2018-04-05-greymouth-hostal-salon", "Salón de un hostal con banderas en el techo, sofás, una estantería de libros, cuadros y un gran mapamundi en la pared", "El salón del hostal", ancha=True)}
+<p class="remate">Un día sin grandes vistas. Pero con historias en cada piedra.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29}
 
 
 def pagina_articulo(a, prev=None):
