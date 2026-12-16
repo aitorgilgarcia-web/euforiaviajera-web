@@ -490,6 +490,19 @@ ARTICULOS = [
         "pie_hero": ("Wellington", "La capital"),
         "card": ("2018-04-14-wellington-beehive", "Apoyado en el pedestal de una estatua delante del Beehive, el edificio circular del Parlamento"),
         "teaser": ("Próxima parada", "Auckland, segunda parte."),
+    },    {
+        "slug": "mi-primera-ola-en-piha",
+        "cap": 36,
+        "fecha": "2018-05-06", "fecha_txt": "6 de mayo de 2018",
+        "titulo": "Mi primera ola en Piha",
+        "lead": "Tres semanas de vuelta en Auckland: una casa impecable con un casero muy raro, un trabajo en un concesionario y una hora de atasco cada mañana. Pero los domingos son míos. Y hoy, por primera vez en mi vida, me he subido a una tabla de surf.",
+        "desc": "6 de mayo de 2018: de vuelta en Auckland, una habitación en una casa compartida, trabajo de yard hand en un concesionario Mazda y un domingo de surf en Piha, la primera vez sobre una tabla. Capítulo 36 del diario.",
+        "resumen": "Casa nueva, trabajo nuevo y un domingo en Piha: mi primera vez sobre una tabla de surf.",
+        "desde": "Escrito en Auckland, con sal todavía en el pelo",
+        "hero": ("2018-05-06-piha-mirando-el-mar", "Dos surfistas de espaldas con traje de neopreno mirando las olas en Piha", "50% 35%"),
+        "pie_hero": ("Piha", "Antes de entrar"),
+        "card": ("2018-05-06-piha-sonrisa", "Sonriendo con traje de neopreno negro y una tabla blanca bajo el brazo en la orilla de Piha"),
+        "teaser": ("Próximo capítulo", "Seguimos en Auckland."),
     },
 ]
 
@@ -2044,7 +2057,47 @@ def cuerpo_capitulo_35():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35}
+
+def cuerpo_capitulo_36():
+    return f"""
+<p>Hace tres semanas que volví a Auckland y ya no duermo en el YMCA. Tengo habitación, tengo trabajo y tengo coche. Dicho así parece que todo va sobre ruedas. No es exactamente así, pero hoy es domingo, vengo de la playa y me apetece contarlo todo.</p>
+
+<h2>Una casa perfecta, un casero raro</h2>
+<p>Encontré una habitación en una casa compartida. Vive el dueño y dos chicas más. La casa está genial: limpia, ordenada, con buen ambiente. Los primeros días estaba feliz, de verdad. Después de un mes durmiendo en hostels y en un maletero, tener mi cuarto era un lujo.</p>
+<p>Pero el dueño es muy raro. No me deja cocinar mucho porque dice que dejo olores. Así que vivo en una casa preciosa en la que tengo que pensarme dos veces si hacerme la cena. Poco a poco el ambiente ha dejado de gustarme, y empiezo a sentir que no es mi sitio.</p>
+
+<h2>Yard hand en un concesionario</h2>
+<p>El trabajo también ha llegado: ayudante en un concesionario Mazda, de <em>yard hand</em>, en el departamento de coches de kilómetro cero. Mover coches, prepararlos, tenerlos listos, estar pendiente de mil cosas a la vez. No está mal, pero tampoco es mi mejor momento.</p>
+<p>He metido la pata unas cuantas veces, casi siempre por el inglés. Cuando te dan tanta información de golpe, con matrículas, modelos, nombres y prisas, hay cosas que se pierden por el camino. Algunas meteduras de pata ya me hacen gracia. Otras todavía no.</p>
+<p>Vivo en un barrio lejos del concesionario, así que he alquilado un coche para tenerlo aquí: echando cuentas, me sale rentable. Cada día, una hora de trayecto y atasco. Madrugo muchísimo. Pero hay una cosa buena: los fines de semana no trabajo. Y los fines de semana son para hacer planes.</p>
+
+<h2>Domingo en Piha</h2>
+{trayecto(["Auckland", "Piha"], 1, estoy=True)}
+<p>El plan de hoy: Piha, en la costa oeste, al otro lado de los montes Waitakere. Arena negra, como en Bethells, acantilados, olas que rompen con ganas y fama de playa seria, de las que hay que respetar.</p>
+<p>Me he comprado un traje de neopreno en Auckland. Negro, con detalles verde fosforito. Algo me dice que me va a durar años. La tabla la he alquilado allí mismo. Porque esta es la noticia del día: nunca me había subido a una tabla de surf.</p>
+
+<h2>Primero, en la arena</h2>
+<p>Antes de tocar el agua, clase en seco. Tumbarse en la tabla, remar en el aire, y de un salto, ponerse de pie. Una vez. Y otra. Y otra. Visto desde fuera debe de ser bastante ridículo, pero ahí estábamos, muy concentrados, en mitad de la arena negra.</p>
+{pareja(("2018-05-06-piha-arena-tumbado", "Uno tumbado sobre una tabla en la arena practicando y otro de pie mirando, con las olas detrás", "Clase en seco"), ("2018-05-06-piha-arena-explicacion", "Uno de pie explicando con las manos y otro de rodillas sobre la tabla sonriendo, con dunas detrás", "Atento a la explicación", "70% 50%"))}
+
+<h2>Y luego, al agua</h2>
+<p>El agua estaba fría y las olas, desde dentro, son mucho más grandes que desde la orilla. Remar contra la espuma cansa como nada que haya hecho antes. Te tumbas, esperas, ves venir la ola, remas como si te fuera la vida… y la ola te pasa por encima.</p>
+{foto("2018-05-06-piha-remando", "Remando tumbado sobre la tabla entre la espuma, con una ola rompiendo detrás", "Remar, remar y remar", ancha=True)}
+<p>Hasta que una te coge. Y entonces sientes que la tabla se mueve sola, que te empuja, que vas. Y ahí intentas levantarte.</p>
+{pareja(("2018-05-06-piha-primer-intento", "Intentando incorporarse sobre la tabla en la espuma mientras otro surfista mira desde el agua", "Primer intento"), ("2018-05-06-piha-en-cuclillas", "En cuclillas sobre la tabla en la espuma, con otro surfista tapándose la cara al fondo", "Casi…"))}
+<p>De pie, lo que se dice de pie, poco. De rodillas y en cuclillas, varias veces. Y cada una de esas veces se me ha escapado un grito.</p>
+{foto("2018-05-06-piha-espuma", "En cuclillas sobre la tabla deslizándose por la espuma, solo en el agua", "Mi primera ola. Bueno, mi primera espuma.", ancha=True)}
+{pareja(("2018-05-06-piha-en-el-agua", "Dos surfistas con el agua por la cintura charlando junto a una tabla", "Entre ola y ola"), ("2018-05-06-piha-de-rodillas", "De rodillas sobre la tabla en mitad de la espuma", "Otra vez de rodillas"))}
+
+<h2>Salir con la sonrisa puesta</h2>
+<p>He salido del agua agotado, con sal hasta en las orejas y una sonrisa que no me quitaba nadie. Después de tres semanas de madrugones, atascos y meteduras de pata, me hacía falta un día así. Un día en el que lo único importante era la siguiente ola.</p>
+{foto("2018-05-06-piha-saliendo", "Saliendo del agua sonriendo con una tabla blanca bajo el brazo y las olas rompiendo detrás", "Volviendo a la orilla", ancha=True)}
+{foto("2018-05-06-piha-con-la-tabla", "Sonriendo con la tabla bajo el brazo delante de un acantilado y el mar", "Primer día de surf", ancha=True, pos="60% 40%")}
+<p class="remate">Mañana vuelvo al atasco. Pero hoy he cogido mi primera ola.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36}
 
 
 def pagina_articulo(a, prev=None):
