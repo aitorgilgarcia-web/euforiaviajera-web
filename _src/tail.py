@@ -451,6 +451,19 @@ ARTICULOS = [
         "pie_hero": ("Blenheim", "Marlborough"),
         "card": ("2018-04-08-blenheim-vinedo-yo", "Caminando junto a una fila de viñas en un césped verde"),
         "teaser": ("Próxima parada", "Se acerca el final de la isla Sur."),
+    },    {
+        "slug": "atrapado-en-picton",
+        "cap": 33,
+        "fecha": "2018-04-09", "fecha_txt": "9 de abril de 2018",
+        "titulo": "Atrapado en Picton",
+        "lead": "Devolví el coche, conseguí otro gratis para llevarlo hasta Picton y tenía billete de ferry para el día siguiente. Pero llegó el temporal y el mar dijo que no. Cuatro días esperando, y un cruce que acabó en mareo.",
+        "desc": "Del 9 al 13 de abril de 2018: devolución del coche en Christchurch, un coche de traslado gratis hasta Picton, varios días atrapado por el temporal y el ferry por los Marlborough Sounds hasta Wellington. Capítulo 33 del diario.",
+        "resumen": "Un coche de traslado gratis, cuatro días atrapado por el temporal y el ferry a Wellington.",
+        "desde": "Empezado en Picton, terminado en Wellington",
+        "hero": ("2018-04-13-ferry-cubierta-yo", "En la cubierta del ferry con gorra, apoyado en la barandilla junto a un salvavidas naranja, con colinas verdes y el mar azul detrás", "45% 50%"),
+        "pie_hero": ("Estrecho de Cook", "Rumbo a la isla Norte"),
+        "card": ("2018-04-13-ferry-sounds-barca", "Una barca cruzando un brazo de mar azul entre colinas de bosque"),
+        "teaser": ("Wellington", "De vuelta en la isla Norte."),
     },
 ]
 
@@ -1898,7 +1911,39 @@ def cuerpo_capitulo_32():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32}
+
+def cuerpo_capitulo_33():
+    return f"""
+<p>Hoy se acaba mi recorrido por la isla Sur. He vuelto a Christchurch a devolver el coche de alquiler que me ha acompañado desde el primer día. Despedirme de él me ha dado hasta pena: ha sido casa, dormitorio y compañero de viaje.</p>
+<p>Pero tenía un truco preparado. Aquí existe algo que se llama <em>transfer car</em>: empresas que necesitan mover sus vehículos de una ciudad a otra y te los dejan gratis si los llevas tú. Así que he salido de Christchurch al volante de una monovolumen enorme, sin pagar nada, rumbo a Picton, el puerto desde donde salen los ferris hacia la isla Norte.</p>
+
+{trayecto(["Christchurch", "Picton", "La espera", "El ferry", "Wellington"], 4)}
+
+<h2>El plan</h2>
+<p>El plan era sencillo: dejar la monovolumen en Picton, dormir allí y coger el ferry a Wellington al día siguiente. Cruzar el estrecho de Cook y volver a la isla Norte, donde empezó todo.</p>
+<p>El plan no ha salido.</p>
+
+<h2>El temporal</h2>
+<p>Esa noche llegó un temporal. Viento, lluvia y un mar tan revuelto que suspendieron los ferris. Al día siguiente, igual. Y al otro, también. Picton se llenó de viajeros como yo, con la mochila hecha y la mirada fija en el móvil, esperando un aviso que no llegaba.</p>
+<p>Fueron días raros. Un pueblo pequeño, sin mucho que hacer, y la incertidumbre de no saber cuándo podría salir de allí. Pero también tuvieron su encanto: conversaciones con gente que estaba en la misma situación, cafés largos y la sensación de que, a veces, viajar también es aprender a esperar.</p>
+
+{posdata("13 de abril", f"""
+<p>Por fin. Hoy han retomado los ferris y he podido cruzar.</p>
+<p>La salida de Picton ha sido preciosa. El ferry va despacio por los Marlborough Sounds, brazos de mar en calma entre colinas cubiertas de bosque, con el agua de un azul turquesa y el sol de la mañana brillando en la superficie. Pequeñas barcas cruzando, otro ferry a lo lejos y yo en cubierta, con la gorra puesta, sin querer perderme nada.</p>
+{foto("2018-04-13-ferry-cubierta-yo", "En la cubierta del ferry apoyado en la barandilla junto a un salvavidas naranja, con colinas verdes y el mar azul detrás", "Por fin, en el ferry", ancha=True, pos="40% 50%")}
+{pareja(("2018-04-13-ferry-sounds-barca", "Una barca blanca cruzando un brazo de mar azul en calma entre colinas de bosque", "Los Marlborough Sounds"), ("2018-04-13-ferry-sol-cubierta", "El sol brillando sobre el mar desde la cubierta del ferry, con colinas en sombra", "Sol de mañana"))}
+{pareja(("2018-04-13-ferry-ladera-ferry", "Ladera de bosque sobre el agua azul con otro ferry asomando a la izquierda", "Otro ferry, a lo lejos"), ("2018-04-13-ferry-ladera-turquesa", "Colinas cubiertas de bosque sobre un agua turquesa en calma", "Agua turquesa"))}
+<p>Y luego salimos a mar abierto. El estrecho de Cook todavía no se había calmado del todo y el barco empezó a moverse. Mucho. Arriba, abajo, de lado. Lo que empezó como un paseo precioso acabó conmigo sentado, sin mirar a ningún sitio y deseando ver tierra.</p>
+<p>Al final apareció: Wellington, la capital, con sus edificios pegados al agua y las casas subiendo por las colinas. Nunca me había alegrado tanto de ver una ciudad.</p>
+{foto("2018-04-13-ferry-wellington-lejos", "Wellington vista desde el mar, con edificios junto al puerto y casas en las colinas", "Tierra a la vista", ancha=True)}
+{foto("2018-04-13-ferry-wellington-cerca", "El frente marítimo de Wellington con edificios y colinas bajo un cielo con nubes altas", "Wellington, de cerca", ancha=True)}
+<p>De vuelta en la isla Norte. Mareado, pero de vuelta.</p>
+""")}
+<p class="remate">Cuatro días esperando al mar. Y cuando por fin me dejó cruzar, me lo hizo pagar.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33}
 
 
 def pagina_articulo(a, prev=None):
