@@ -516,6 +516,20 @@ ARTICULOS = [
         "hero": ("2018-05-26-taupo-bajo-la-vela", "Sonriendo bajo el paracaídas en tándem, con el lago Taupo y el cielo azul detrás", "50% 40%"),
         "pie_hero": ("Taupo", "Bajo la vela"),
         "card": ("2018-05-26-taupo-pulgar-arriba", "Selfie en la avioneta con el instructor, casco y traje rojo, levantando el pulgar antes de saltar"),
+        "teaser": ("Próximo capítulo", "Una noche de rugby en Eden Park."),
+    },
+    {
+        "slug": "una-noche-con-los-all-blacks",
+        "cap": 38,
+        "fecha": "2018-06-09", "fecha_txt": "9 de junio de 2018",
+        "titulo": "Una noche con los All Blacks",
+        "lead": "Si vives en Nueva Zelanda, hay una misa a la que tienes que ir al menos una vez: un partido de los All Blacks en Eden Park. Hoy tocaba Francia. Helechos pintados en la cara, frío de junio y 45.000 personas en silencio delante de la haka.",
+        "desc": "9 de junio de 2018: All Blacks contra Francia en Eden Park, Auckland. La haka, una primera parte con Francia por delante y una segunda en la que los All Blacks ganaron 52-11. Capítulo 38 del diario.",
+        "resumen": "All Blacks contra Francia en Eden Park: la haka, el frío y un 52-11.",
+        "desde": "Escrito en Auckland, todavía con el helecho pintado en la cara",
+        "hero": ("2018-06-09-allblacks-estadio", "Con gorra negra y la cara pintada en la grada de Eden Park iluminado de noche, con los jugadores calentando en el césped", "50% 55%"),
+        "pie_hero": ("Eden Park", "All Blacks contra Francia"),
+        "card": ("2018-06-09-allblacks-estatua", "Imitando el salto de la estatua de bronce de Michael Jones junto al cartel de Eden Park"),
         "teaser": ("Próximo capítulo", "Seguimos en Auckland."),
     },
 ]
@@ -2153,7 +2167,43 @@ def cuerpo_capitulo_37():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37}
+
+def cuerpo_capitulo_38():
+    return f"""
+<p>En este país el rugby no es un deporte. Es otra cosa. Lo ves en los niños jugando en cualquier parque, en las camisetas negras por la calle, en cómo se habla de los All Blacks en el trabajo, como si fueran de la familia. Y yo, después de siete meses aquí, no podía irme sin vivirlo desde dentro.</p>
+<p>Hoy, sábado, primer partido del año de los All Blacks. Rival: Francia. Escenario: Eden Park, el estadio nacional, en Auckland. Puertas a las cinco, saque a las siete y treinta y cinco. Nuestras entradas, arriba del todo, en la grada este.</p>
+
+{trayecto(["Puertas", "La haka", "Primera parte", "Segunda parte", "La estatua"], 4, estoy=True)}
+
+<h2>Helechos en la cara</h2>
+<p>Lo primero, prepararse. Gorra negra con el helecho plateado, chaqueta negra y el helecho pintado en las mejillas. Aquí todo es negro. Hasta el frío: junio en Auckland es pleno invierno, y en lo alto de la grada se nota.</p>
+{foto("2018-06-09-allblacks-grada", "Con una amiga en la grada, los dos con el helecho pintado en la cara y el estadio detrás", "Pintados para la ocasión", ancha=True, pos="50% 35%")}
+<p>Hemos llegado pronto, con el estadio todavía medio vacío y los jugadores calentando. Desde arriba, el césped parece una alfombra, los focos iluminan todo como si fuera de día y en la grada del fondo se lee EDEN PARK escrito con los asientos.</p>
+{foto("2018-06-09-allblacks-estadio", "En la grada de Eden Park de noche, con el césped iluminado y los jugadores calentando", "Antes de que se llene", ancha=True, pos="50% 60%")}
+
+<h2>La haka</h2>
+<p>Y entonces llega el momento por el que medio mundo ve los partidos de los All Blacks. Los quince de negro se colocan frente a los franceses, se agachan, golpean los muslos y empiezan a gritar. Y el estadio, con más de 45.000 personas, se queda en silencio.</p>
+<p>Lo había visto cien veces en la tele. En directo es otra cosa: se te eriza la piel aunque no entiendas ni una palabra. Es un desafío, una ceremonia y un aviso a la vez. Los franceses, enfrente, aguantando la mirada.</p>
+
+<h2>Francia se adelanta</h2>
+<p>Y a los seis minutos, sorpresa: ensayo de Francia. Eden Park, callado. Francia fue el último equipo que ganó a los All Blacks en este estadio, en 1994. Desde entonces aquí no ha perdido nadie de negro, y durante un rato pareció que la racha se podía romper. Al descanso, Francia por delante: 8 a 11.</p>
+<p>Yo, que había venido a ver a los mejores del mundo, empezaba a pensar que iba a presenciar algo histórico. Y no precisamente a su favor.</p>
+
+<h2>Una segunda parte en negro</h2>
+<p>Pero la segunda parte ha sido otra película. Los All Blacks han empezado a correr, a pasarse el balón como si fuera fácil, y los ensayos han empezado a caer uno detrás de otro. Siete ensayos en la segunda parte. Cada uno, la grada entera de pie.</p>
+<p>Resultado final: 52 a 11. Una paliza. Y yo, que llegué a Nueva Zelanda sin saber casi nada de rugby, gritando cada ensayo como uno más.</p>
+
+<h2>Un salto para la foto</h2>
+<p>A la salida, de noche, parada obligatoria: la estatua de Michael Jones a la entrada del estadio. Un jugador de bronce volando en horizontal para posar el balón. Es el primer ensayo de la historia de la Copa del Mundo, en 1987, aquí mismo, contra Italia.</p>
+<p>Por supuesto, había que imitarlo.</p>
+{foto("2018-06-09-allblacks-estatua", "Con el puño en alto imitando la estatua de bronce de Michael Jones lanzándose a por el balón, sobre el cartel de Eden Park", "Placaje a una leyenda", ancha=True, pos="50% 45%")}
+{foto("2018-06-09-allblacks-grupo", "Cuatro amigos sentados en el muro de Eden Park de noche, bajo la estatua de bronce", "La cuadrilla, bajo la estatua", vertical=True)}
+<p>Siete meses aquí y cada vez me siento menos turista. Hoy he gritado los ensayos de los All Blacks como si fueran de mi equipo. Puede que ya lo sean un poco.</p>
+<p class="remate">Esta noche, el negro me queda bien.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38}
 
 
 def pagina_articulo(a, prev=None):
