@@ -425,6 +425,19 @@ ARTICULOS = [
         "pie_hero": ("Marahau", "El norte de la isla Sur"),
         "card": ("2018-04-06-marahau-rio-yo", "Agachado en la hierba junto a un río ancho entre montañas cubiertas de bosque"),
         "teaser": ("Próxima parada", "El norte de la isla Sur, con el mar al lado."),
+    },    {
+        "slug": "nelson-un-dia-sin-hacer-nada",
+        "cap": 31,
+        "fecha": "2018-04-07", "fecha_txt": "7 de abril de 2018",
+        "titulo": "Nelson, un día sin hacer nada",
+        "lead": "Después de semanas encadenando carreteras, montañas y glaciares, el cuerpo me ha pedido parar. Una noche en Nelson y un día entero en la playa, sin alarma, sin ruta y sin ninguna prisa.",
+        "desc": "7 y 8 de abril de 2018: noche en Nelson y un día de descanso en la playa, con arena clara, montañas al otro lado de la bahía y nada que hacer. Capítulo 31 del diario.",
+        "resumen": "Una noche en Nelson y un día entero de playa para descansar después de semanas de ruta.",
+        "desde": "Escrito en Nelson",
+        "hero": ("2018-04-07-nelson-playa-nubes", "Playa de arena clara con gente a lo lejos en la orilla, mar verde y montañas bajo grandes nubes blancas", "50% 60%"),
+        "pie_hero": ("Nelson", "Día de descanso"),
+        "card": ("2018-04-07-nelson-playa-casas", "Playa larga de arena clara con casas blancas en la colina y el mar a la izquierda"),
+        "teaser": ("Próxima parada", "Con las pilas cargadas, la ruta continúa."),
     },
 ]
 
@@ -1829,7 +1842,27 @@ def cuerpo_capitulo_30():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30}
+
+def cuerpo_capitulo_31():
+    return f"""
+<p>Hoy he llegado a Nelson con una idea clara: parar. Llevo semanas encadenando kilómetros, caminatas, glaciares, cumbres y noches en el coche. Y el cuerpo, que es sabio, me ha pedido un respiro. Así que aquí me quedo.</p>
+
+{trayecto(["Marahau", "Nelson", "La playa"], 2, estoy=True)}
+
+<h2>Una noche en Nelson</h2>
+<p>Nelson es una ciudad pequeña, soleada y tranquila, de esas en las que se nota que la gente vive sin prisa. Esta noche, cama de verdad. Y mañana, ningún plan.</p>
+
+<h2>Ocho de abril: día de playa</h2>
+<p>Me he despertado sin alarma por primera vez en mucho tiempo. Desayuno tranquilo y a la playa. Una playa enorme, de arena clara y fina, con la marea baja dejando metros y metros de orilla, gente paseando a lo lejos y, al otro lado de la bahía, una cordillera azul bajo unas nubes gigantes.</p>
+{foto("2018-04-07-nelson-playa-nubes", "Playa de arena clara con figuras pequeñas en la orilla, mar verde y montañas azules bajo grandes nubes blancas", "Nubes enormes sobre la bahía", ancha=True)}
+<p>He caminado, me he tumbado en la arena y he vuelto a caminar. Nada más. Casas blancas asomando entre los árboles de la colina, el ruido del agua y el sol de otoño, que aquí todavía calienta.</p>
+{foto("2018-04-07-nelson-playa-casas", "Playa larga de arena fina con gente paseando por la orilla y casas blancas en una colina verde", "Sin prisa", ancha=True)}
+<p>A veces viajar también es esto: no ver nada nuevo, no subir a ningún sitio, no hacer ninguna foto increíble. Solo descansar para poder seguir disfrutando de lo que queda.</p>
+<p class="remate">Hoy no he hecho nada. Y lo necesitaba muchísimo.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31}
 
 
 def pagina_articulo(a, prev=None):
