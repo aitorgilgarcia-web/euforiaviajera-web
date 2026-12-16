@@ -334,6 +334,19 @@ ARTICULOS = [
         "pie_hero": ("Nugget Point", "Los Catlins"),
         "card": ("2018-03-30-kaka-leon", "Un león marino caminando por una playa de arena con algas y el mar detrás"),
         "teaser": ("Dunedin", "La ciudad escocesa del sur."),
+    },    {
+        "slug": "dunedin-la-edimburgo-del-sur",
+        "cap": 24,
+        "fecha": "2018-03-31", "fecha_txt": "31 de marzo de 2018",
+        "titulo": "Dunedin, la Edimburgo del sur",
+        "lead": "Desayuno de verdad, una estación de tren que parece un palacio, la calle más empinada que he pisado nunca y, por la tarde, acantilados de arenisca, un arco sobre el mar y focas tomando el sol. Un día completo en Dunedin.",
+        "desc": "31 de marzo de 2018: día completo en Dunedin, con la estación de tren, la catedral, Baldwin Street, los acantilados de Tunnel Beach y focas en la península de Otago. Capítulo 24 del diario.",
+        "resumen": "La estación de tren, Baldwin Street, los acantilados de Tunnel Beach y focas en la península.",
+        "desde": "Escrito en Dunedin",
+        "hero": ("2018-03-31-tunnel-arco", "Un cabo de arenisca con un arco sobre el mar turquesa revuelto, visto desde lo alto", "35% 55%"),
+        "pie_hero": ("Dunedin", "Acantilados del sur"),
+        "card": ("2018-03-31-estacion-yo", "Delante de la estación de tren de Dunedin, un edificio de piedra oscura y blanca con torres"),
+        "teaser": ("Próxima parada", "La carretera sigue hacia el norte."),
     },
 ]
 
@@ -1516,7 +1529,44 @@ def cuerpo_capitulo_23():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23}
+
+def cuerpo_capitulo_24():
+    return f"""
+<p>Hoy, por fin, un día sin carretera larga. Dunedin entera para mí, y por la tarde, la costa. Pero antes de nada, un desayuno de los de verdad.</p>
+
+{trayecto(["Desayuno", "Estación", "Baldwin Street", "Tunnel Beach", "Península"], 4, estoy=True)}
+
+<h2>Empezar bien el día</h2>
+<p>Una cafetería con mesas de madera, botellas de agua de cristal y libros viejos apilados como decoración. Huevos fritos, beicon, pan tostado y un café con leche con su dibujito en la espuma. Después de varias noches en el coche, esto ha sido un lujo.</p>
+{foto("2018-03-31-desayuno", "Plato con dos huevos fritos, beicon y pan tostado junto a un café con leche en una mesa de madera", "Desayuno de campeones")}
+
+<h2>Una estación que parece un palacio</h2>
+<p>Dunedin la fundaron colonos escoceses, y su nombre viene de Edimburgo en gaélico. Se nota en todo: piedra oscura, torres, tejados de pizarra. Y la estación de tren es el mejor ejemplo. Por fuera parece un palacio, con piedra negra y blanca, cúpulas verdes y torres. Por dentro, andenes de hierro y cristal con un reloj enorme colgando.</p>
+{foto("2018-03-31-estacion-yo", "De pie en el césped delante de la estación de tren de Dunedin, de piedra oscura y blanca con torres y tejados rojos", "La estación de Dunedin", ancha=True, pos="30% 60%")}
+{pareja(("2018-03-31-anden", "Andén con estructura de hierro y cristal, un reloj grande y el cartel de Dunedin", "Andén 1"), ("2018-03-31-catedral-yo", "Sentado con los brazos cruzados con la fachada gótica de la catedral detrás y flores naranjas", "Junto a la catedral", "35% 50%"))}
+
+<h2>La calle más empinada</h2>
+<p>En Dunedin está Baldwin Street, que presume de ser la calle más empinada del mundo. Subirla andando es un ejercicio de humildad. Y sentarse en mitad de ella, como he hecho yo, da la sensación de que te vas a ir rodando cuesta abajo en cualquier momento.</p>
+{foto("2018-03-31-baldwin", "Sentado en mitad de una calle muy empinada con casas y palmeras a los lados y el cielo azul intenso", "Baldwin Street, sin trampas", ancha=True, pos="40% 50%")}
+{foto("2018-03-31-banco-mural", "Sentado en un banco de madera pintado delante de un mural en blanco y negro de casas en una ladera", "Un descanso después de la cuesta", ancha=True, pos="65% 50%")}
+
+<h2>Tunnel Beach</h2>
+<p>Por la tarde he cogido el coche hacia la costa, a las afueras. Tunnel Beach es un sitio de esos que no parecen reales: acantilados de arenisca de color crema, cortados en vertical sobre un mar turquesa que hoy estaba revuelto por el viento, y un cabo que se mete en el agua con un arco enorme por debajo.</p>
+{foto("2018-03-31-tunnel-cabo", "El cabo de arenisca de Tunnel Beach visto desde arriba, con gente paseando y un hueco en la roca sobre el mar revuelto", "El cabo de Tunnel Beach", ancha=True)}
+{pareja(("2018-03-31-tunnel-costa", "Acantilados de arenisca con olas blancas en un mar turquesa y colinas verdes", "Arenisca y turquesa"), ("2018-03-31-tunnel-acantilado", "Pared de acantilado de arenisca sobre el mar turquesa con un islote", "Paredes cortadas a cuchillo"))}
+<p>El viento soplaba tan fuerte que me he puesto al borde, con los brazos abiertos, a dejarme empujar. Esa sensación de estar en el fin del mundo, con el mar rugiendo abajo, no se me va a olvidar.</p>
+{foto("2018-03-31-tunnel-brazos", "Con los brazos abiertos y la cabeza hacia atrás al borde del acantilado, con el mar turquesa detrás", "Contra el viento", ancha=True, pos="45% 40%")}
+{pareja(("2018-03-31-tunnel-roca-gente", "Un grupo de personas en lo alto de una roca de arenisca sobre el mar azul oscuro", "Gente en lo alto"), ("2018-03-31-tunnel-arenisca", "Acantilado de arenisca con capas de colores sobre el mar revuelto", "Capas de roca"))}
+{foto("2018-03-31-tunnel-arco", "El cabo de arenisca con un gran arco sobre el mar turquesa, visto desde la ladera", "El arco", ancha=True)}
+
+<h2>Focas al sol</h2>
+<p>Para terminar, la península de Otago, al otro lado del puerto. Calas de agua turquesa, colinas doradas y, junto a la orilla, un grupo de focas tumbadas en la hierba al sol, completamente indiferentes a los que pasábamos por allí.</p>
+{pareja(("2018-03-31-peninsula-focas", "Varias focas tumbadas al sol sobre la hierba junto a una orilla de piedras y el mar turquesa", "Siesta de focas"), ("2018-03-31-peninsula-cala", "Cala de arena con agua turquesa y colinas doradas y verdes", "La península"))}
+<p class="remate">Una ciudad escocesa en las antípodas, una calle imposible y el viento más fuerte que he sentido. Dunedin no se parece a nada.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24}
 
 
 def pagina_articulo(a, prev=None):
