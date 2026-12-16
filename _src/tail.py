@@ -502,6 +502,20 @@ ARTICULOS = [
         "hero": ("2018-05-06-piha-mirando-el-mar", "Dos surfistas de espaldas con traje de neopreno mirando las olas en Piha", "50% 35%"),
         "pie_hero": ("Piha", "Antes de entrar"),
         "card": ("2018-05-06-piha-sonrisa", "Sonriendo con traje de neopreno negro y una tabla blanca bajo el brazo en la orilla de Piha"),
+        "teaser": ("Próximo capítulo", "Taupo, desde el cielo."),
+    },
+    {
+        "slug": "saltar-sobre-el-lago-taupo",
+        "cap": 37,
+        "fecha": "2018-05-26", "fecha_txt": "26 de mayo de 2018",
+        "titulo": "Saltar sobre el lago Taupo",
+        "lead": "Después del puenting en Queenstown me quedaba una cuenta pendiente: tirarme de un avión. Hoy, sábado, en Taupo, con el lago más grande de Nueva Zelanda debajo, se ha abierto la puerta. Y he saltado.",
+        "desc": "26 de mayo de 2018: salto en paracaídas en tándem en Taupo, con el lago Taupo a los pies. La avioneta, la puerta, la caída libre, el paracaídas y el aterrizaje, con el vídeo completo. Capítulo 37 del diario.",
+        "resumen": "Salto en paracaídas en tándem sobre el lago Taupo, con el vídeo completo.",
+        "desde": "Escrito en Taupo, con los pies otra vez en el suelo",
+        "hero": ("2018-05-26-taupo-bajo-la-vela", "Sonriendo bajo el paracaídas en tándem, con el lago Taupo y el cielo azul detrás", "50% 40%"),
+        "pie_hero": ("Taupo", "Bajo la vela"),
+        "card": ("2018-05-26-taupo-pulgar-arriba", "Selfie en la avioneta con el instructor, casco y traje rojo, levantando el pulgar antes de saltar"),
         "teaser": ("Próximo capítulo", "Seguimos en Auckland."),
     },
 ]
@@ -2097,7 +2111,49 @@ def cuerpo_capitulo_36():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36}
+
+def cuerpo_capitulo_37():
+    return f"""
+<p>En abril me tiré de un puente en Queenstown. Desde entonces tenía una idea rondándome la cabeza: si he sido capaz de eso, ¿por qué no de un avión? Hoy, sábado, toca comprobarlo.</p>
+<p>El sitio: Taupo, en el centro de la isla Norte. Ya estuve aquí en febrero, con la tienda de campaña recién comprada, mirando el lago desde la orilla. Hoy lo voy a ver desde arriba. Desde muy arriba.</p>
+
+{trayecto(["Hangar", "Avioneta", "La puerta", "Caída libre", "Tierra"], 3, estoy=True)}
+
+<h2>Traje rojo y sonrisa nerviosa</h2>
+<p>Todo empieza en el hangar de Taupo Tandem Skydiving. Te dan un mono rojo, un arnés lleno de correas y hebillas, un gorro y unas gafas. Te explican cuatro cosas: cómo colocarte en la puerta, cómo arquear el cuerpo, dónde poner las manos. Saltas en tándem, enganchado a un instructor que lo ha hecho miles de veces. Eso tranquiliza. Un poco.</p>
+{pareja(("2018-05-26-taupo-traje", "En el hangar con el mono rojo y el arnés puesto, levantando el pulgar", "Listo. O eso creo."), ("2018-05-26-taupo-pista", "Caminando por la pista hacia la avioneta junto al instructor de traje amarillo", "Camino de la avioneta", "40% 50%"))}
+{foto("2018-05-26-taupo-avioneta", "Avioneta amarilla y blanca en la pista con la puerta lateral abierta y montañas al fondo", "Nuestro taxi hasta las nubes", ancha=True)}
+
+<h2>Subiendo</h2>
+<p>La avioneta sube despacio, dando vueltas. Por la ventanilla, el lago Taupo se va haciendo enorme: un lago del tamaño de un mar, nacido dentro de un volcán, con el pueblo pegado a la orilla y las montañas al fondo. El instructor me enseña el altímetro en la muñeca. La aguja no para de girar.</p>
+{foto("2018-05-26-taupo-lago-desde-el-aire", "El lago Taupo y la costa vistos desde la ventanilla de la avioneta, con el ala en primer plano", "El lago, desde la ventanilla", ancha=True)}
+<p>Dentro, risas y caras de circunstancias. Selfie con el instructor, pulgar arriba, todo bajo control. Hasta que alguien abre la puerta.</p>
+{pareja(("2018-05-26-taupo-selfie-avioneta", "Selfie dentro de la avioneta con el instructor, ambos con casco y sonriendo", "Todo bajo control"), ("2018-05-26-taupo-puerta", "Sentado en el borde de la puerta abierta de la avioneta con el cielo azul fuera", "La puerta. Y el vacío."))}
+
+<h2>La caída</h2>
+<p>El aire entra de golpe, frío, con un ruido ensordecedor. Te sientas en el borde, con las piernas fuera, el cuerpo hacia atrás. Y antes de que te dé tiempo a pensar, ya no hay avión.</p>
+<p>La caída libre no se parece a nada. No sientes el estómago en la garganta como en el puenting: sientes viento, muchísimo viento, y un paisaje que da vueltas bajo tus pies. Nubes, lago, campos verdes. Abres los brazos y gritas, aunque no te oigas.</p>
+{foto("2018-05-26-taupo-caida-libre", "En caída libre en tándem, con los brazos abiertos y las nubes y el lago debajo", "Caída libre", ancha=True)}
+{pareja(("2018-05-26-taupo-brazos", "En caída libre con el campo verde inclinado al fondo y el instructor detrás", "Sin suelo"), ("2018-05-26-taupo-saludo", "Saludando a la cámara en caída libre con el cielo azul y montañas detrás", "Hola desde arriba"))}
+
+<p>Aquí está el salto entero, desde el hangar hasta el aterrizaje:</p>
+{video_diario("/assets/video/2018-05-26-taupo-skydive.mp4", "/assets/video/2018-05-26-skydive-poster.jpg", "El salto, de principio a fin")}
+
+<h2>Silencio bajo la vela</h2>
+<p>Un tirón fuerte, y de repente, silencio. El paracaídas se abre y todo se para. Ya no caes: flotas. Y es ahí cuando de verdad ves dónde estás. El lago entero a un lado, el pueblo de Taupo como una maqueta, los campos dibujados con regla.</p>
+{foto("2018-05-26-taupo-paracaidas-lago", "Colgando del paracaídas sobre el lago Taupo, con la costa y el pueblo debajo y el sol detrás", "Flotando sobre el lago", ancha=True)}
+<p>El instructor me deja hacer algún giro. Bajamos dando vueltas, poco a poco, acercándonos a una pradera verde junto a la pista.</p>
+{foto("2018-05-26-taupo-aproximacion", "Bajando en paracaídas hacia los campos y las casas de Taupo", "Llegando a tierra", ancha=True)}
+
+<h2>Otra vez en el suelo</h2>
+<p>Piernas arriba, culo en la hierba, y ya está. Me levanto con las piernas temblando y una sonrisa que no me cabe en la cara. Pulgar arriba para la cámara. No me lo creo.</p>
+{foto("2018-05-26-taupo-aterrizaje", "En la pradera tras aterrizar, con el instructor y el pulgar arriba", "En tierra. Y entero.", ancha=True)}
+<p>Hace un mes estaba en el YMCA empezando de cero. Entre semana sigo con mis madrugones, mis atascos y mis meteduras de pata en inglés. Pero los fines de semana me recuerdan por qué vine hasta aquí.</p>
+<p class="remate">Primero un puente, ahora un avión. A ver qué se me ocurre después.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37}
 
 
 def pagina_articulo(a, prev=None):
