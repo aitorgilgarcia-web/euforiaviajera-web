@@ -477,6 +477,19 @@ ARTICULOS = [
         "pie_hero": ("Wellington", "El zoo"),
         "card": ("2018-04-13-zoo-nutrias", "Un grupo de nutrias jugando junto a un tronco y un estanque"),
         "teaser": ("Próxima parada", "Wellington, la capital, a pie."),
+    },    {
+        "slug": "wellington-y-vuelta-a-empezar",
+        "cap": 35,
+        "fecha": "2018-04-14", "fecha_txt": "14 de abril de 2018",
+        "titulo": "Wellington, y vuelta a empezar",
+        "lead": "Un día entero en la capital: el Parlamento por dentro, un museo que me dejó tocado y una alarma de incendios a medianoche. Después, carretera hasta Rotorua y, por fin, Auckland. Donde empezó todo.",
+        "desc": "14 a 16 de abril de 2018: Wellington, el Parlamento y la exposición de Gallipoli en el museo Te Papa, una alarma de incendios en el hostel, noche en Rotorua y regreso a Auckland, al YMCA. Capítulo 35 del diario.",
+        "resumen": "Wellington y Te Papa, una alarma a medianoche y la vuelta a Auckland para empezar de nuevo.",
+        "desde": "Empezado en Wellington, terminado en el YMCA de Auckland",
+        "hero": ("2018-04-14-wellington-puerto", "El puerto de Wellington visto desde lo alto, con muelles, una grúa antigua y edificios junto a una colina verde", "50% 60%"),
+        "pie_hero": ("Wellington", "La capital"),
+        "card": ("2018-04-14-wellington-beehive", "Apoyado en el pedestal de una estatua delante del Beehive, el edificio circular del Parlamento"),
+        "teaser": ("Próxima parada", "Auckland, segunda parte."),
     },
 ]
 
@@ -1990,7 +2003,48 @@ def cuerpo_capitulo_34():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34}
+
+def cuerpo_capitulo_35():
+    return f"""
+<p>Hoy, ya con los pies en tierra firme y el estómago en su sitio, Wellington entera para mí. La capital de Nueva Zelanda es pequeña, ventosa y se recorre andando: una bahía enorme, el centro pegado al agua y casas de colores trepando por las colinas.</p>
+{foto("2018-04-14-wellington-bahia", "La bahía de Wellington con casas y edificios en la orilla y colinas verdes, bajo nubes altas", "Wellington desde el agua", ancha=True)}
+
+{trayecto(["Wellington", "Rotorua", "Auckland"], 0, estoy=True)}
+
+<h2>Paseo por el puerto</h2>
+<p>He empezado por el frente marítimo: muelles de madera, una grúa antigua sobre un barco viejo, gente corriendo, carritos de bebé y un mercado de productores con puestos de verduras, mermeladas y calabazas bajo carpas negras. Desde lo alto de un mirador, todo el puerto a mis pies.</p>
+{foto("2018-04-14-wellington-puerto", "El puerto de Wellington desde lo alto, con muelles, una grúa antigua sobre un barco y edificios junto a una colina", "El puerto, desde arriba", ancha=True)}
+{pareja(("2018-04-14-wellington-mirador-yo", "Apoyado en un muro con chaqueta negra y los edificios del puerto detrás", "Con la ciudad a la espalda", "70% 40%"), ("2018-04-14-wellington-mercado", "Puesto de un mercado de productores con verduras, cestas y carteles de precios bajo una carpa negra", "Mercado de sábado"))}
+{foto("2018-04-14-wellington-frente-maritimo", "El paseo marítimo con agua en calma, puentes de madera y edificios de oficinas", "El frente marítimo", ancha=True)}
+
+<h2>El Parlamento por dentro</h2>
+<p>Luego, el Parlamento. El edificio más famoso es el Beehive, la colmena: redondo, escalonado, con lamas en el tejado, rodeado de banderas. Junto a él, el edificio clásico de piedra gris y la estatua de Richard John Seddon, uno de sus primeros ministros. Se puede entrar con visita guiada y ver por dentro las salas donde se decide el país. Me ha sorprendido lo cerca que te dejan llegar.</p>
+{foto("2018-04-14-wellington-beehive", "Apoyado en el pedestal de la estatua de Seddon con el Beehive circular y banderas detrás", "Frente al Beehive", ancha=True, pos="50% 55%")}
+
+<h2>Te Papa y Gallipoli</h2>
+<p>Y después, Te Papa, el museo nacional. Gratis, enorme, y con una exposición que se me ha quedado dentro: <em>Gallipoli: The Scale of Our War</em>. Cuenta la campaña de Gallipoli, en la Primera Guerra Mundial, a través de ocho personas reales. Y lo hace con esculturas gigantes, dos veces y media más grandes que una persona, tan detalladas que se ven los poros, el sudor, las moscas, las lágrimas.</p>
+{foto("2018-04-14-wellington-gallipoli-cola", "Gente haciendo cola ante la entrada de la exposición Gallipoli: The Scale of Our War", "Cola para entrar", ancha=True)}
+<p>Un médico arrodillado junto a un soldado caído, con la chapa de identificación en la mano. Un soldado comiendo de una lata, sucio y agotado. Dos soldados disparando una ametralladora mientras un compañero yace a su lado. Y una enfermera llorando con una carta abierta en la mano.</p>
+{pareja(("2018-04-14-wellington-gallipoli-medico", "Escultura gigante de un médico militar arrodillado junto a un soldado caído", "El médico"), ("2018-04-14-wellington-gallipoli-soldado", "Escultura gigante de un soldado sentado comiendo de una lata", "Comer en la trinchera"))}
+{foto("2018-04-14-wellington-gallipoli-ametralladora", "Escultura gigante de soldados con una ametralladora y un compañero caído en primer plano", "El horror, a escala gigante", ancha=True)}
+{pareja(("2018-04-14-wellington-gallipoli-raciones", "Recreación de una trinchera con cajas de comida, sacos terreros y carteles sobre las raciones", "Dos litros de agua al día"), ("2018-04-14-wellington-gallipoli-enfermera", "Escultura gigante de una enfermera llorando con una carta en la mano", "La carta"))}
+<p>Al salir, una amapola de papel para cada visitante, con un cartel que dice <em>Please take one</em>. Me la he llevado. Ha sido de esas visitas de las que sales callado.</p>
+{foto("2018-04-14-wellington-gallipoli-amapolas", "Un cuenco con forma de amapola lleno de amapolas de papel y un cartel que dice Please take one", "Una amapola para recordar", vertical=True)}
+
+<h2>La alarma de medianoche</h2>
+<p>Y para cerrar el día, un final que no esperaba. Segunda noche en el hostel, todo el mundo dormido, y de repente: la alarma de incendios. Un pitido que no se puede ignorar. Todos fuera, en pijama, en chanclas, medio dormidos, en mitad de la calle a medianoche, esperando a que alguien nos dijera que podíamos volver. No pasó nada. Pero la imagen de decenas de mochileros de medio mundo en la acera, envueltos en mantas, se me va a quedar.</p>
+
+{posdata("15 y 16 de abril", f"""
+<p>Al día siguiente me tocaba volver al norte. En Wellington cogí otro coche de <em>transfer car</em>, esa web que tanto me está ayudando: empresas de alquiler que necesitan mover sus coches de una ciudad a otra y te los dejan gratis. Destino, Auckland.</p>
+<p>Paré a dormir en Rotorua, la ciudad de los carritos y la góndola de aquel primer fin de semana con los amigos, cuando todo esto acababa de empezar. Y al día siguiente, la última etapa: devolver el coche y llegar a Auckland.</p>
+<p>He vuelto al YMCA. Al mismo hostel donde dormí mis primeras noches en este país, hace cinco meses, cuando no conocía a nadie, no tenía casa ni trabajo y todo me daba un poco de miedo.</p>
+<p>Ahora es distinto. Toca volver a buscar casa, buscar trabajo y recuperar a los amigos que dejé aquí. Pero ya no llego perdido. Llego con una isla entera recorrida, un puenting, varios glaciares, noches en el coche, un kiwi y una mochila llena de historias.</p>
+""")}
+<p class="remate">Vuelvo al punto de partida. Pero ya no soy el mismo que salió de aquí.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35}
 
 
 def pagina_articulo(a, prev=None):
