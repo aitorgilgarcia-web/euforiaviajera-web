@@ -386,6 +386,19 @@ ARTICULOS = [
         "pie_hero": ("Roys Peak", "Lago Wanaka"),
         "card": ("2018-04-03-roys-cumbre-yo", "Agachado en la cumbre con camiseta de New Zealand y el lago Wanaka detrás"),
         "teaser": ("Próxima parada", "Más carretera, más lagos, más montañas."),
+    },    {
+        "slug": "franz-josef-un-glaciar-entre-la-selva",
+        "cap": 28,
+        "fecha": "2018-04-04", "fecha_txt": "4 de abril de 2018",
+        "titulo": "Franz Josef, un glaciar entre la selva",
+        "lead": "Cruzar los Alpes del Sur hasta la costa oeste, caminar por un valle de piedra hasta un río de hielo azul que baja de las montañas y terminar el día metido en agua caliente, rodeado de helechos.",
+        "desc": "4 de abril de 2018: de Wanaka a la costa oeste, por el lago Hawea, hasta el glaciar Franz Josef. Valle de piedra, ríos glaciares, cascadas y piscinas termales entre helechos. Capítulo 28 del diario.",
+        "resumen": "Lago Hawea, el valle del glaciar Franz Josef, ríos de agua gris y termas entre helechos.",
+        "desde": "Escrito en Franz Josef",
+        "hero": ("2018-04-04-fj-glaciar-amplio", "El glaciar Franz Josef bajando entre paredes de roca oscura con cascadas, hasta un valle de piedras y un río", "50% 40%"),
+        "pie_hero": ("Franz Josef", "Costa oeste"),
+        "card": ("2018-04-04-fj-glaciar-yo", "Sonriendo delante del glaciar Franz Josef en el valle de piedras"),
+        "teaser": ("Próxima parada", "La costa oeste sigue hacia el norte."),
     },
 ]
 
@@ -1705,7 +1718,42 @@ def cuerpo_capitulo_27():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27}
+
+def cuerpo_capitulo_28():
+    return f"""
+<p>Hoy tocaba cruzar las montañas. Dejar atrás Wanaka y sus lagos y pasar al otro lado de los Alpes del Sur, a la costa oeste, donde todo es más verde, más húmedo y más salvaje. Y, en mitad de esa selva, un glaciar.</p>
+
+{trayecto(["Wanaka", "Lago Hawea", "Franz Josef", "El valle", "Termas"], 4, estoy=True)}
+
+<h2>Lago Hawea</h2>
+<p>La primera parada ha sido junto al lago Hawea, con el sol de frente sobre las montañas y el agua brillando como si fuera de plata. Un último lago antes de meterme entre montañas.</p>
+{foto("2018-04-04-fj-lago-hawea", "El lago Hawea brillando con el sol de frente sobre una montaña oscura y nubes", "Lago Hawea, de camino", ancha=True)}
+
+<h2>El valle del glaciar</h2>
+<p>Al otro lado de las montañas, el paisaje cambia de golpe. Bosque denso, helechos y lluvia en el aire. Y desde el pueblo de Franz Josef sale un camino por el fondo de un valle enorme, un pedregal gris entre paredes de roca negra por las que caen decenas de cascadas finas, como hilos de agua.</p>
+{foto("2018-04-04-fj-glaciar-valle", "El valle de piedras entre paredes de roca con el glaciar al fondo bajo un cielo nublado", "Camino del glaciar", ancha=True)}
+<p>Y al fondo, él. El glaciar Franz Josef, una lengua de hielo azul y blanco que baja de las montañas, llena de grietas, metida entre las rocas. De su base sale un río de agua gris, cargada de roca molida, que baja con fuerza por el valle.</p>
+{foto("2018-04-04-fj-glaciar-amplio", "El glaciar azul y blanco con grietas al fondo del valle y el río saliendo de su base", "El glaciar Franz Josef", ancha=True)}
+<p>No se puede llegar hasta el hielo: unas cuerdas marcan hasta dónde es seguro acercarse. Pero incluso desde ahí impresiona. Lo más curioso es que el valle entero por el que acababa de caminar estaba antes cubierto por este glaciar. Ha ido retrocediendo con los años, y las piedras que pisas son lo que ha dejado atrás.</p>
+{pareja(("2018-04-04-fj-glaciar-yo", "Sonriendo con chaqueta negra delante del glaciar en el valle de piedras", "Hasta aquí se puede", "45% 40%"), ("2018-04-04-fj-glaciar-cuerda", "Agarrando la cuerda que marca el límite con el glaciar detrás", "El límite, con cuerda", "45% 40%"))}
+{foto("2018-04-04-fj-glaciar-mirando", "De perfil mirando el glaciar y el río gris que baja por el valle", "Mirando el hielo", ancha=True)}
+
+<h2>Ríos grises y piedras con musgo</h2>
+<p>De vuelta, el camino sigue el río por el lecho del valle: agua lechosa, gris, corriendo entre piedras redondas, montañas cubiertas de bosque y nubes enganchadas a las cumbres. Y piedras cubiertas de musgo verde y líquenes naranjas, como si alguien las hubiera pintado.</p>
+{foto("2018-04-04-fj-rio", "Río glaciar de agua gris corriendo por un lecho de piedras junto a una ladera de roca y bosque", "El río del glaciar", ancha=True)}
+{foto("2018-04-04-fj-piedras-musgo", "Piedras cubiertas de musgo verde y líquenes naranjas en el lecho seco del valle", "Piedras pintadas", ancha=True)}
+{pareja(("2018-04-04-fj-roca-sentado", "Sentado en una roca con musgo junto al río con montañas y niebla detrás", "Un descanso junto al río", "55% 50%"), ("2018-04-04-fj-rio-espalda", "De espaldas sentado a la orilla del río mirando el valle entre montañas", "Mirando el valle", "35% 50%"))}
+<p>Por el camino, cascadas cayendo directamente de la roca, con el agua golpeando las piedras y una bruma fina que te moja la cara.</p>
+{foto("2018-04-04-fj-cascada", "Una cascada cayendo por una pared de roca gris con vegetación a los lados", "Una de tantas cascadas", ancha=True)}
+
+<h2>Agua caliente</h2>
+<p>Y para terminar el día, el mejor plan posible después de tantos días de caminatas: unas piscinas de agua caliente en mitad del bosque, rodeadas de helechos gigantes, con toldos blancos por encima. Me he metido hasta el cuello y no he querido salir.</p>
+{foto("2018-04-04-fj-termas", "Selfie dentro de una piscina de agua caliente con helechos gigantes y árboles detrás", "Recompensa merecida", pos="50% 40%")}
+<p class="remate">Por la mañana, hielo. Por la tarde, agua caliente. Este país no deja de sorprenderme.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28}
 
 
 def pagina_articulo(a, prev=None):
