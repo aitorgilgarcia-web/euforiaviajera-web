@@ -347,6 +347,19 @@ ARTICULOS = [
         "pie_hero": ("Dunedin", "Acantilados del sur"),
         "card": ("2018-03-31-estacion-yo", "Delante de la estación de tren de Dunedin, un edificio de piedra oscura y blanca con torres"),
         "teaser": ("Próxima parada", "La carretera sigue hacia el norte."),
+    },    {
+        "slug": "queenstown-sin-sitio-para-dormir",
+        "cap": 25,
+        "fecha": "2018-04-01", "fecha_txt": "1 de abril de 2018",
+        "titulo": "Queenstown, sin sitio para dormir",
+        "lead": "Llegué a Queenstown un día antes de lo previsto y la ciudad estaba llena. Ni una cama libre. Acabé pagando una parcela de caravana para dormir en el coche. Hoy, a cambio, el lago, las montañas y un vapor centenario.",
+        "desc": "31 de marzo y 1 de abril de 2018: llegada a Queenstown con la ciudad completa, noche en el coche en una parcela de camping y un día recorriendo el lago Wakatipu y sus miradores. Capítulo 25 del diario.",
+        "resumen": "Ciudad llena, una noche cara en el coche y un día entre el lago Wakatipu y las montañas.",
+        "desde": "Escrito en Queenstown",
+        "hero": ("2018-04-01-queenstown-mirador", "Vista desde lo alto del lago Wakatipu con una península verde y la cordillera de los Remarkables", "50% 60%"),
+        "pie_hero": ("Queenstown", "Lago Wakatipu"),
+        "card": ("2018-04-01-queenstown-arbol-lago", "Apoyado en un árbol a la orilla del lago Wakatipu con el pueblo detrás"),
+        "teaser": ("Próxima parada", "Más carretera, más lagos, más montañas."),
     },
 ]
 
@@ -1566,7 +1579,38 @@ def cuerpo_capitulo_24():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24}
+
+def cuerpo_capitulo_25():
+    return f"""
+<p>Ayer, después de un día entero en Dunedin, conduje hasta Queenstown. Tenía reservadas dos noches en un hostel, pero a partir de hoy. Llegaba un día antes, y pensé que no sería problema encontrar algo para esa primera noche.</p>
+<p>Me equivoqué.</p>
+
+{trayecto(["Dunedin", "Queenstown", "El camping", "El lago", "El mirador"], 4, estoy=True)}
+
+<h2>Completo</h2>
+<p>Queenstown estaba llena. Hostales, hoteles, moteles: completo, completo, completo. Fui de uno a otro con el móvil en la mano y la noche cayendo encima. Al final encontré el único hueco libre de toda la ciudad: una parcela para caravanas, con toma de electricidad, en un camping del centro.</p>
+<p>Era cara, mucho más de lo que vale dormir en un coche. Pero era eso o nada. La pagué, aparqué en mi parcela de caravana sin caravana, eché el asiento hacia atrás y dormí allí, rodeado de autocaravanas enormes. Una parcela con enchufe para un coche que no tenía nada que enchufar.</p>
+<p>A estas alturas del viaje ya me lo tomo con humor. Forma parte de esto.</p>
+
+<h2>El lago Wakatipu</h2>
+<p>Y esta mañana, como compensación, Queenstown me ha enseñado su mejor cara. El pueblo se asoma a un lago enorme de agua turquesa, con una playa de piedrecitas, sauces junto a la orilla y montañas que suben casi en vertical detrás de las casas. Barcos, muelles de madera y mucha gente paseando.</p>
+{foto("2018-04-01-queenstown-bahia", "La orilla del lago con agua turquesa, el pueblo de Queenstown con muelles y barcos y montañas cubiertas de bosque", "Queenstown desde la orilla", ancha=True)}
+<p>Me he apoyado en un árbol junto al agua y me he quedado ahí un rato largo. Las noches en el coche se olvidan rápido con vistas así.</p>
+{foto("2018-04-01-queenstown-arbol-lago", "Apoyado en el tronco de un árbol a la orilla del lago, con el agua turquesa y el pueblo detrás", "Un rato de calma", ancha=True, pos="65% 50%")}
+
+<h2>Un vapor de otra época</h2>
+<p>De repente, por el lago apareció un barco de vapor antiguo, blanco, con la chimenea roja echando humo. Avanzaba despacio, con las montañas al fondo, como si el tiempo se hubiera parado cien años atrás.</p>
+{foto("2018-04-01-queenstown-vapor", "Un barco de vapor antiguo con chimenea roja navegando por el lago con montañas al fondo", "El vapor del lago", ancha=True)}
+
+<h2>Desde arriba</h2>
+<p>Y para terminar, la vista desde lo alto. Desde allí se entiende todo: el lago con forma de rayo, una península verde metida en el agua, el pueblo pegado a la orilla y, enfrente, la cordillera de los Remarkables, una pared de picos dentados que parece dibujada.</p>
+{foto("2018-04-01-queenstown-mirador", "Vista desde lo alto del lago con una península verde, el pueblo en la orilla y una cordillera de picos dentados detrás", "Queenstown, a vista de pájaro", ancha=True)}
+<p>Esta noche, por fin, cama de verdad en el hostel. Nunca una litera me había hecho tanta ilusión.</p>
+<p class="remate">Anoche pagué por un enchufe que no necesitaba. Hoy me han regalado todo esto.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25}
 
 
 def pagina_articulo(a, prev=None):
