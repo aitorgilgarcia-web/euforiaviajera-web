@@ -321,6 +321,19 @@ ARTICULOS = [
         "pie_hero": ("Bluff", "El final de la carretera"),
         "card": ("2018-03-29-waipapa-faro-yo", "Delante del faro blanco de Waipapa Point con la puerta roja"),
         "teaser": ("Próxima parada", "La costa de los Catlins, con el coche como casa."),
+    },    {
+        "slug": "los-catlins-camino-de-dunedin",
+        "cap": 23,
+        "fecha": "2018-03-30", "fecha_txt": "30 de marzo de 2018",
+        "titulo": "Los Catlins, camino de Dunedin",
+        "lead": "Una bahía en forma de media luna, una caravana llena de inventos imposibles, un león marino paseando por la playa y un faro sobre rocas que parecen pepitas de oro. Así se cruzan los Catlins.",
+        "desc": "30 de marzo de 2018: ruta por los Catlins hacia Dunedin, con el mirador de Florence Hill, The Lost Gypsy Gallery, leones marinos en Kaka Point, el faro de Nugget Point y el lago Waihola. Capítulo 23 del diario.",
+        "resumen": "Florence Hill, la caravana de los inventos, leones marinos, el faro de Nugget Point y el lago Waihola.",
+        "desde": "Escrito camino de Dunedin",
+        "hero": ("2018-03-30-nugget-faro", "El faro blanco de Nugget Point en lo alto de un cabo con islotes de roca en el mar azul", "40% 50%"),
+        "pie_hero": ("Nugget Point", "Los Catlins"),
+        "card": ("2018-03-30-kaka-leon", "Un león marino caminando por una playa de arena con algas y el mar detrás"),
+        "teaser": ("Dunedin", "La ciudad escocesa del sur."),
     },
 ]
 
@@ -1464,7 +1477,46 @@ def cuerpo_capitulo_22():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22}
+
+def cuerpo_capitulo_23():
+    return f"""
+<p>Me he despertado en el coche, con la espalda pidiendo explicaciones y el sol entrando por el parabrisas. Un café, estirar las piernas y en marcha. Hoy toca cruzar los Catlins, la costa salvaje entre Curio Bay y Dunedin, sin prisa y parando donde me dé la gana.</p>
+
+{trayecto(["Curio Bay", "Florence Hill", "Papatowai", "Kaka Point", "Nugget Point", "Waihola"], 5, estoy=True)}
+
+<h2>Una media luna perfecta</h2>
+<p>La primera parada ha sido un mirador en Florence Hill. Abajo, una bahía enorme en forma de media luna, arena dorada, olas entrando en filas perfectas y un bosque oscuro pegado a la playa. Ni un edificio. Solo dos puntitos caminando por la orilla.</p>
+{foto("2018-03-30-florence-bahia", "Bahía en forma de media luna con arena dorada, olas blancas y bosque oscuro, vista desde lo alto", "Desde Florence Hill", ancha=True)}
+{foto("2018-03-30-florence-yo", "De perfil con jersey de rayas mirando la bahía en forma de media luna desde el mirador", "Mirando la media luna", ancha=True, pos="30% 50%")}
+
+<h2>La caravana de los inventos</h2>
+<p>Un poco más adelante, junto a la carretera, un maniquí con gorra y espumillón sostiene un cartel que pone <em>Curios</em>. Imposible no parar. Detrás hay una caravana verde que se llama The Lost Gypsy, con un letrero de entrada gratuita, y alrededor un jardín lleno de cosas que no deberían existir: bicicletas convertidas en molinos, ruedas con cristales de colores, un futbolín cuyos jugadores son cabezas de peluches.</p>
+{pareja(("2018-03-30-gypsy-curios", "Maniquí con gorra y espumillón sosteniendo un cartel que pone Curios", "Imposible no parar"), ("2018-03-30-gypsy-futbolin", "Futbolín de madera con cabezas de peluches como jugadores", "El futbolín más raro del mundo"))}
+{pareja(("2018-03-30-gypsy-caravana", "Caravana verde con el letrero The Lost Gypsy, entrada gratuita, entre plantas", "The Lost Gypsy"), ("2018-03-30-gypsy-entrada", "Entrada de madera de la caravana con cráneos de vaca en la barandilla y escaparates llenos de objetos", "Pasen y vean"))}
+{pareja(("2018-03-30-gypsy-rueda", "Rueda llena de cristales de colores y una bicicleta con madera seca junto a un muro verde", "Arte con lo que sobra"), ("2018-03-30-gypsy-esculturas", "Escultura de bicicletas, ruedas y chatarra con un cartel de 30 oxidado", "Bicicletas que ya no ruedan"))}
+<p>Alguien ha dedicado años a convertir chatarra en algo que te hace sonreír. Me ha parecido una de las cosas más bonitas de la ruta.</p>
+
+<h2>Un vecino en la playa</h2>
+<p>En Kaka Point he bajado a una playa de arena con algas, y ahí estaba: un león marino enorme, tumbado al sol, levantando la cabeza de vez en cuando como si posara. Al rato se ha levantado y ha empezado a andar por la arena, tranquilo, como el dueño de la playa. Me he quedado a una distancia prudente. Él no tenía ninguna prisa. Yo tampoco.</p>
+{foto("2018-03-30-kaka-leon-faro", "León marino tumbado en la playa con la cabeza levantada y el cabo de Nugget Point con su faro al fondo", "Con el faro al fondo", ancha=True)}
+{foto("2018-03-30-kaka-leon", "León marino caminando por la arena junto a la orilla", "Paseo de la tarde", ancha=True)}
+
+<h2>Nugget Point</h2>
+<p>Y luego, Nugget Point. Un sendero estrecho sube por la cresta de un cabo hasta un faro blanco, y desde arriba se ven los famosos <em>nuggets</em>: islotes de roca que salen del mar como pepitas, rodeados de un agua entre azul y turquesa. Debajo, el bosque de algas se mueve con las olas.</p>
+{foto("2018-03-30-nugget-faro", "El sendero que sube al faro blanco de Nugget Point con islotes de roca en el mar", "El camino al faro", ancha=True)}
+{pareja(("2018-03-30-nugget-faro-yo", "Caminando por el sendero con jersey de rayas y gafas de sol, con el faro detrás", "Subiendo", "30% 50%"), ("2018-03-30-nugget-rocas-arriba", "Dos grandes rocas en el mar turquesa vistas desde lo alto del acantilado", "Desde arriba"))}
+{foto("2018-03-30-nugget-islotes", "Islotes de roca en el mar azul vistos desde el faro, con la punta verde del cabo", "Las pepitas de Nugget Point", ancha=True)}
+{pareja(("2018-03-30-nugget-costa", "Acantilado verde cayendo al mar plateado con la costa y colinas al fondo", "La costa hacia el norte"), ("2018-03-30-nugget-horizonte", "Mar inmenso brillando al sol con una franja de tierra en el horizonte", "Solo mar"))}
+
+<h2>Un lago para terminar</h2>
+<p>Ya de camino a Dunedin, una última parada en el lago Waihola. Césped verde, gaviotas paseando por la orilla, unos niños remando en una barca hinchable y colinas suaves al otro lado. Me he sentado junto al agua a ver caer la tarde.</p>
+{foto("2018-03-30-waihola-yo", "De espaldas con camiseta de rayas sentado a la orilla del lago con colinas y árboles", "Última parada del día", ancha=True, pos="60% 50%")}
+{pareja(("2018-03-30-waihola-gaviotas", "Gaviotas sobre el césped a la orilla del lago con patos en el agua", "Las gaviotas del lago"), ("2018-03-30-waihola-barca", "Barca hinchable con dos personas remando en el lago y colinas verdes detrás", "Tarde de remo"))}
+<p class="remate">Un día entero sin un plan claro, y todo lo que me ha pasado ha sido bueno.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23}
 
 
 def pagina_articulo(a, prev=None):
