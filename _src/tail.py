@@ -228,6 +228,20 @@ ARTICULOS = [
         "card": ("2018-02-newplymouth-grupo-troncos", "Tres amigos haciendo equilibrios sobre troncos junto al mar"),
         "teaser": ("Próxima parada", "De vuelta a la cocina, con la cabeza ya en el próximo viaje."),
     },
+    {
+        "slug": "adios-auckland-hola-isla-sur",
+        "cap": 16,
+        "fecha": "2018-03-21", "fecha_txt": "21 de marzo de 2018",
+        "titulo": "Adiós, Auckland. Hola, isla Sur",
+        "lead": "Se acabaron las cocinas. Iñigo me ha llevado al aeropuerto después de desayunar, he volado a Christchurch y me espera un coche de alquiler. Empieza el viaje para el que llevo meses ahorrando.",
+        "desc": "21 y 22 de marzo de 2018: despedida de Auckland, vuelo a Christchurch, reencuentro con Anais y dos días recorriendo la ciudad, entre jardines, una catedral herida y un museo lleno de sorpresas. Capítulo 16 del diario.",
+        "resumen": "Último adiós a Auckland, vuelo a Christchurch y dos días recorriendo la ciudad.",
+        "desde": "Escrito en Christchurch, la segunda noche",
+        "hero": ("2018-03-21-rio-avon", "El río Avon entre césped verde, un sauce llorón y un puente de piedra al fondo", "50% 60%"),
+        "pie_hero": ("Christchurch", "El río Avon"),
+        "card": ("2018-03-21-catedral", "La catedral de Christchurch con una parte derrumbada y estructuras metálicas que la sostienen"),
+        "teaser": ("Oamaru", "Primera parada de la ruta por la isla Sur."),
+    },
 ]
 
 
@@ -1103,7 +1117,51 @@ def cuerpo_capitulo_15():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15}
+
+def cuerpo_capitulo_16():
+    return f"""
+<p>Ha sido mi última semana en las cocinas. Tres meses entre fregaderos, freidoras y turnos dobles, y de repente se acabó. Hoy he cerrado la puerta del piso con la mochila hecha y la sensación rara de que algo grande termina y algo todavía más grande empieza.</p>
+<p>Iñigo me ha llevado al aeropuerto después de desayunar. Una foto en la acera, un abrazo y para dentro.</p>
+{foto("2018-03-21-aeropuerto-inigo", "Con Iñigo en la acera del aeropuerto de Auckland, con la maleta", "Iñigo, el último en despedirme", ancha=True, pos="40% 50%")}
+
+{trayecto(["Auckland", "Christchurch", "La ciudad", "Oamaru"], 2)}
+
+<h2>Aterrizar en la isla Sur</h2>
+<p>Un vuelo corto y ya estaba en Christchurch, la ciudad más grande de la isla Sur. Nada más salir, una pared enorme con montañas nevadas impresas y el nombre del aeropuerto. Como para dejar claro qué viene ahora.</p>
+{foto("2018-03-21-aeropuerto-christchurch", "Letras de Christchurch Airport sobre un mural de montañas nevadas y un jardín vertical", "La isla Sur me da la bienvenida", ancha=True)}
+<p>En el mismo aeropuerto he recogido el coche de alquiler. A partir de aquí, conduzco yo. Por la izquierda, claro, que eso ya lo tengo aprendido.</p>
+
+<h2>Primera tarde: museo y Arts Centre</h2>
+<p>Con la tarde por delante, me he ido directo al centro. Edificios de piedra gris, torres y tejados de pizarra que parecen sacados de una ciudad universitaria inglesa. En el patio del Arts Centre, unas esferas amarillas gigantes sobre el césped. Y en cada esquina, postes con flechas para no perderse.</p>
+{pareja(("2018-03-21-arts-centre", "Sentado en un murete delante de un edificio de piedra con esferas amarillas en el césped", "En el Arts Centre", "50% 55%"), ("2018-03-21-indicadores", "Poste con flechas hacia el museo, los jardines botánicos, la catedral y el Avon", "Por dónde empiezo", "40% 50%"))}
+{foto("2018-03-21-edificio-piedra", "Edificio de piedra gris de estilo gótico con coches aparcados delante", "Piedra gris por todas partes", ancha=True)}
+<p>El museo de Canterbury ha sido de esas sorpresas que no esperas. Una calle antigua recreada por dentro, con su zapatero y un biciclo de rueda gigante. Una oruga naranja de la Expedición Transantártica, porque desde Christchurch se sale hacia la Antártida. Y la habitación más rara que he visto nunca: la casa de Fred y Myrtle, con las paredes forradas de conchas de paua, ese molusco neozelandés que brilla en verde y azul.</p>
+{pareja(("2018-03-21-museo-biciclo", "Un biciclo antiguo de rueda gigante en una calle recreada dentro del museo", "Una calle de otra época"), ("2018-03-21-museo-antartida", "Vehículo oruga naranja con el rótulo Trans-Antarctic Expedition", "Rumbo a la Antártida"))}
+{foto("2018-03-21-casa-paua", "Una habitación con las paredes cubiertas de cientos de conchas de paua brillantes y adornos", "Cientos de conchas de paua, una por una", ancha=True)}
+
+<h2>Cena con Anais</h2>
+<p>Y por la noche, una cara conocida. Anais, mi compañera de piso en Auckland, la de las fajitas en Paihia, se vino a Christchurch hace un tiempo y ya trabaja aquí, siguiendo su propia aventura. Hemos cenado juntos y nos hemos puesto al día de todo. Encontrarte con alguien de tu historia en otra isla tiene algo de mágico.</p>
+
+<h2>Veintidós de marzo: la ciudad, a mi aire</h2>
+<p>Hoy he recorrido Christchurch por mi cuenta, sin prisa y sin plan. Empecé por los jardines botánicos: rosales enormes en flor, un templete blanco con el techo de madera y el sol de marzo, que aquí ya es otoño.</p>
+{pareja(("2018-03-21-rosaleda", "Sentado en el césped con gafas de sol delante de rosales en flor", "Entre rosas", "50% 50%"), ("2018-03-21-templete", "De pie en un templete blanco con columnas y techo de madera, rodeado de árboles", "Bandsmens Memorial", "50% 60%"))}
+<p>Y luego, el río Avon cruzando la ciudad entre sauces llorones y césped recién cortado. Es de esos sitios donde te sientas un rato y se te olvida mirar el reloj.</p>
+{foto("2018-03-21-rio-avon", "El río Avon entre césped, hierba alta y un sauce llorón, con un puente al fondo", "El Avon, tranquilo", ancha=True)}
+
+<h2>Una ciudad que se está levantando</h2>
+<p>Lo que más me ha impactado ha sido la catedral. En 2011 un terremoto destrozó buena parte del centro, y la catedral sigue ahí, rota, sujeta por estructuras de acero, con la fachada derrumbada y la hierba creciendo entre las piedras. Alrededor, vallas pintadas de colores, grúas y edificios nuevos que van ocupando los huecos.</p>
+{foto("2018-03-21-catedral", "La catedral de Christchurch con una parte derrumbada, estructuras metálicas y una cruz con esculturas", "La catedral, todavía herida", ancha=True)}
+{pareja(("2018-03-21-catedral-andamio", "La catedral sostenida por estructuras de acero detrás de una valla pintada con dibujos de colores", "Sostenida a la espera"), ("2018-03-21-heritage", "Edificio histórico de ladrillo y piedra con columnas y un coche antiguo aparcado delante", "Lo que sí resistió"))}
+<p>Christchurch no se ha quedado quieta. Ha llenado las vallas de murales, ha puesto pianos en la calle para quien quiera tocarlos y ha vuelto a hacer circular su tranvía antiguo. Yo no he podido resistirme al piano.</p>
+{pareja(("2018-03-21-piano", "Tocando un piano antiguo de madera instalado en la calle", "Un piano para cualquiera", "40% 50%"), ("2018-03-21-mural-banco", "Sentado en un banco a rayas delante de un mural de labios rojos gigantes", "Murales en cada esquina", "45% 55%"))}
+{foto("2018-03-21-tranvia", "Un tranvía antiguo verde y crema de Christchurch Tramways circulando bajo los árboles", "El tranvía de siempre", ancha=True)}
+{pareja(("2018-03-21-torre-reloj", "Torre del reloj victoriana de piedra y hierro con la inscripción Diamond Jubilee 1837-1897", "Diamond Jubilee, 1837-1897"), ("2018-03-21-reina-victoria", "Estatua de la reina Victoria sobre un pedestal rodeado de flores rojas", "La reina, vigilando"))}
+<p>Segunda noche en Christchurch. Mañana arranco el coche y pongo rumbo al sur. Primera parada: Oamaru.</p>
+<p class="remate">He venido a recorrer el país. Y la primera ciudad que me encuentro me enseña cómo se vuelve a empezar.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16}
 
 
 def pagina_articulo(a, prev=None):
