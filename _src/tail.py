@@ -412,6 +412,19 @@ ARTICULOS = [
         "pie_hero": ("Brunner", "Cerca de Greymouth"),
         "card": ("2018-04-05-greymouth-vagon", "Sentado en un vagón antiguo de carbón sobre raíles oxidados, con el bosque detrás"),
         "teaser": ("Próxima parada", "La costa oeste sigue hacia el norte."),
+    },    {
+        "slug": "camino-de-marahau",
+        "cap": 30,
+        "fecha": "2018-04-06", "fecha_txt": "6 de abril de 2018",
+        "titulo": "Camino de Marahau",
+        "lead": "Un día entero de carretera hacia el norte: un río ancho entre montañas de bosque, praderas con ovejas bajo un cielo sin una nube y, al final, una playa de arena dorada con barcos fondeados.",
+        "desc": "6 de abril de 2018: de la costa oeste hacia el norte de la isla Sur, siguiendo un río entre montañas de bosque y praderas, hasta Marahau y sus playas de arena dorada. Capítulo 30 del diario.",
+        "resumen": "Carretera hacia el norte: un río entre montañas, praderas y una playa dorada al final del día.",
+        "desde": "Escrito en Marahau",
+        "hero": ("2018-04-06-marahau-playa", "Playa de arena dorada con agua azul en calma, barcos fondeados e islotes cubiertos de árboles", "50% 55%"),
+        "pie_hero": ("Marahau", "El norte de la isla Sur"),
+        "card": ("2018-04-06-marahau-rio-yo", "Agachado en la hierba junto a un río ancho entre montañas cubiertas de bosque"),
+        "teaser": ("Próxima parada", "El norte de la isla Sur, con el mar al lado."),
     },
 ]
 
@@ -1793,7 +1806,30 @@ def cuerpo_capitulo_29():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29}
+
+def cuerpo_capitulo_30():
+    return f"""
+<p>Hoy ha sido día de carretera. Dejar atrás la costa oeste y subir hacia el norte de la isla Sur, hasta Marahau. Muchas horas al volante, pocas paradas y la música puesta. Pero de las paradas que he hecho, ninguna ha sobrado.</p>
+
+{trayecto(["Greymouth", "El río", "Praderas", "Marahau"], 3, estoy=True)}
+
+<h2>Un río entre montañas</h2>
+<p>Durante un buen rato la carretera va pegada a un río ancho y tranquilo, metido en un valle con las laderas cubiertas de bosque denso hasta arriba. El sol de la mañana hacía brillar el agua como si estuviera llena de espejos. He parado en un trozo de hierba junto a la orilla y me he quedado ahí, agachado, mirando el río pasar.</p>
+{foto("2018-04-06-marahau-rio", "Río ancho brillando al sol en un valle entre montañas cubiertas de bosque, con la carretera a la derecha", "El río, acompañándome", ancha=True)}
+{foto("2018-04-06-marahau-rio-yo", "Agachado con gafas de sol en la hierba junto al río, con montañas de bosque detrás", "Una parada sin prisa", ancha=True, pos="55% 50%")}
+
+<h2>Praderas y cielo azul</h2>
+<p>Luego el valle se abre y aparecen las praderas: vallas de madera, ovejas pastando, filas de árboles junto a la carretera y montañas azules al fondo. Ni una nube. Una carretera recta, vacía, de esas que parecen hechas para viajar sin pensar en nada.</p>
+{foto("2018-04-06-marahau-carretera", "Carretera recta entre praderas con ovejas, vallas y árboles, con montañas al fondo y cielo azul", "Carretera hacia el norte", ancha=True)}
+
+<h2>Arena dorada</h2>
+<p>Y al final del día, el mar otra vez. Pero un mar distinto al de la costa oeste: tranquilo, azul, sin olas. Una playa de arena dorada, islotes cubiertos de árboles, veleros fondeados y alguna lancha cruzando despacio la bahía. Después de tantos días de lagos, glaciares y montañas, ha sido como llegar a otro país.</p>
+{foto("2018-04-06-marahau-playa", "Playa de arena dorada con agua azul en calma, una lancha, veleros fondeados e islotes con árboles", "El mar, otra vez", ancha=True)}
+<p class="remate">Hoy apenas he hecho nada. Solo conducir hacia el norte. Y aun así, ha sido un buen día.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30}
 
 
 def pagina_articulo(a, prev=None):
