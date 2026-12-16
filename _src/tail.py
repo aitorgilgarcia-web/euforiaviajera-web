@@ -256,6 +256,20 @@ ARTICULOS = [
         "card": ("2018-03-22-bahia-espalda", "De espaldas mirando la bahía de Oamaru con barcos fondeados y una colina"),
         "teaser": ("Próxima parada", "La carretera sigue hacia el sur."),
     },
+    {
+        "slug": "kepler-track-primer-dia",
+        "cap": 18,
+        "fecha": "2018-03-24", "fecha_txt": "24 de marzo de 2018",
+        "titulo": "Kepler Track: cambio de planes",
+        "lead": "Quedaba una plaza en la Kepler Track y no me lo he pensado. Mochila nueva, comida para cuatro días y por delante tres noches en refugios de montaña, en pleno Fiordland. Hoy, la primera subida.",
+        "desc": "24 de marzo de 2018: primer día de la Kepler Track en Fiordland. Salida junto al lago Te Anau, playa entre bosque, subida por encima del bosque y primera noche en un refugio con vistas a los fiordos. Capítulo 18 del diario.",
+        "resumen": "Una plaza libre, una mochila nueva y el primer día de la Kepler Track en Fiordland.",
+        "desde": "Escrito en el primer refugio de la Kepler Track",
+        "hero": ("2018-03-24-kepler-mirador-te-anau", "De espaldas con mochila mirando desde lo alto el lago Te Anau, el pueblo y las montañas nevadas", "40% 55%"),
+        "pie_hero": ("Kepler Track", "Fiordland"),
+        "card": ("2018-03-24-kepler-refugio", "Refugio de montaña sobre una ladera dorada con montañas nevadas y un lago abajo"),
+        "teaser": ("Kepler Track, segundo día", "Por las crestas, entre nubes, hacia el siguiente refugio."),
+    },
 ]
 
 
@@ -1214,7 +1228,43 @@ def cuerpo_capitulo_17():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17}
+
+def cuerpo_capitulo_18():
+    return f"""
+<p>El plan era otro. Después de Oamaru tenía pensado seguir la costa sin prisa. Pero ha salido una plaza en la Kepler Track, uno de los grandes treks de Nueva Zelanda, y esas plazas no se dejan escapar. Así que he cambiado el rumbo y he conducido directo hacia Fiordland.</p>
+
+{trayecto(["Oamaru", "Te Anau", "Lago", "Bosque", "Refugio"], 4, estoy=True)}
+
+<h2>La víspera en Te Anau</h2>
+<p>Ayer dormí en Te Anau, el pueblo junto al lago desde donde sale la ruta. Tarde de compras a contrarreloj: comida para cuatro días y una mochila de trekking de verdad. Me ha costado bastante cara, lo admito. Pero algo me dice que me va a acompañar mucho tiempo.</p>
+
+<h2>Primeros pasos</h2>
+<p>Esta mañana, con la mochila cargada y la gorra puesta, me he hecho la foto de rigor junto al cartel de salida. Cuatro días y tres noches por delante, durmiendo en refugios de montaña. Nunca había hecho nada parecido.</p>
+{foto("2018-03-24-kepler-cartel-inicio", "Con mochila y gorra junto al cartel de la Kepler Track, con el lago detrás", "Kilómetro cero", ancha=True, pos="50% 55%")}
+<p>El camino empieza tranquilo, bordeando el lago Te Anau entre bosque, hasta una playa de arena dorada con el agua quieta y montañas con las cumbres entre nubes. Me he sentado un rato. No había nadie más.</p>
+{foto("2018-03-24-kepler-playa-lago", "Playa de arena dorada a orillas de un lago en calma con montañas cubiertas de bosque y nubes", "La primera playa del camino", ancha=True)}
+{pareja(("2018-03-24-kepler-playa-sentado", "Sentado en la arena de la playa mirando el lago y las montañas", "Un rato de calma", "35% 50%"), ("2018-03-24-kepler-descanso-mochila", "Sentado en el sendero apoyado en la mochila con el saco rojo, con montañas detrás", "Descanso con vistas", "45% 50%"))}
+
+<h2>Por encima del bosque</h2>
+<p>Después llega la subida. Larga, constante, en zigzag entre árboles cubiertos de musgo. Las piernas se quejan, la mochila pesa más con cada paso. Y de repente el bosque se acaba y aparece todo: hierba dorada, el cielo enorme y, allá abajo, el lago Te Anau con el pueblo pequeñito en la orilla y una cordillera nevada en el horizonte.</p>
+{foto("2018-03-24-kepler-mirador-te-anau", "De espaldas con mochila sobre la hierba dorada mirando el lago Te Anau, el pueblo y las montañas nevadas", "Todo lo que he subido", ancha=True)}
+<p>Hasta los postes naranjas que marcan el camino parecen pensar lo mismo que yo.</p>
+{foto("2018-03-24-kepler-poste-nz", "Poste naranja de señalización con un corazón blanco y las letras NZ, con montañas y lago desenfocados", "Yo también", ancha=True, pos="70% 50%")}
+
+<h2>Los fiordos</h2>
+<p>Desde arriba se entiende el nombre de esta región. El lago se mete entre montañas como un brazo de mar, con laderas de bosque cayendo directas al agua y nubes que pasan rozando las cumbres. Es inmenso. Es silencioso. Es de esos sitios que te hacen sentir muy pequeño y muy afortunado a la vez.</p>
+{foto("2018-03-24-kepler-fiordo-sur", "Brazo del lago entre montañas cubiertas de bosque, con cordilleras nevadas al fondo", "Fiordland", ancha=True)}
+{foto("2018-03-24-kepler-montanas-lago", "Montañas con laderas de bosque cayendo a un lago oscuro y una cumbre nevada a la izquierda", "Montañas que caen al agua", ancha=True)}
+
+<h2>Primera noche en la montaña</h2>
+<p>Al final de la tarde ha aparecido el refugio, solo en mitad de la ladera, con una terraza de madera mirando a las montañas. Dentro, literas, una cocina compartida y gente de medio mundo contando su día. Fuera, la luz atravesando las nubes sobre las cumbres nevadas.</p>
+{foto("2018-03-24-kepler-refugio", "Refugio de montaña en una ladera de hierba dorada frente a montañas nevadas y un lago", "Mi casa esta noche", ancha=True)}
+<p>Hace una semana estaba fregando platos en Auckland. Hoy duermo en un refugio en mitad de Fiordland, con las piernas rotas y una sonrisa que no se me quita.</p>
+<p class="remate">Los mejores planes son los que no estaban en el plan.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18}
 
 
 def pagina_articulo(a, prev=None):
