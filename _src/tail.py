@@ -464,6 +464,19 @@ ARTICULOS = [
         "pie_hero": ("Estrecho de Cook", "Rumbo a la isla Norte"),
         "card": ("2018-04-13-ferry-sounds-barca", "Una barca cruzando un brazo de mar azul entre colinas de bosque"),
         "teaser": ("Wellington", "De vuelta en la isla Norte."),
+    },    {
+        "slug": "por-fin-un-kiwi",
+        "cap": 34,
+        "fecha": "2018-04-13", "fecha_txt": "13 de abril de 2018",
+        "titulo": "Por fin, un kiwi",
+        "lead": "Cinco meses en Nueva Zelanda y todavía no había visto su animal más famoso. Esta tarde, recién bajado del ferry y aún mareado, he ido al zoo de Wellington. Y allí estaba, en la penumbra: un kiwi.",
+        "desc": "13 de abril de 2018: tarde en el zoo de Wellington, con el primer kiwi del viaje, un kea, nutrias, un panda rojo, jirafas, un león y animales de medio mundo. Capítulo 34 del diario.",
+        "resumen": "Tarde en el zoo de Wellington: el primer kiwi del viaje, un kea y animales de medio mundo.",
+        "desde": "Escrito en Wellington",
+        "hero": ("2018-04-13-zoo-panda-rojo", "Un panda rojo caminando sobre la hierba entre piedras", "50% 55%"),
+        "pie_hero": ("Wellington", "El zoo"),
+        "card": ("2018-04-13-zoo-nutrias", "Un grupo de nutrias jugando junto a un tronco y un estanque"),
+        "teaser": ("Próxima parada", "Wellington, la capital, a pie."),
     },
 ]
 
@@ -1943,7 +1956,41 @@ def cuerpo_capitulo_33():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33}
+
+def cuerpo_capitulo_34():
+    return f"""
+<p>Esta mañana bajé del ferry con el estómago todavía dando vueltas. Pero tenía la tarde libre en Wellington y una cuenta pendiente con este país: en casi cinco meses aquí, nunca había visto un kiwi. El pájaro que da nombre a los neozelandeses, el símbolo de todo. Y ni rastro.</p>
+<p>Así que, en cuanto el suelo dejó de moverse, me fui al zoo.</p>
+
+{trayecto(["El ferry", "El zoo", "El kiwi"], 2, estoy=True)}
+
+<h2>El kiwi, al fin</h2>
+<p>Los kiwis son nocturnos, tímidos y muy difíciles de ver en libertad. En el zoo viven en una sala en penumbra que imita la noche, para que estén activos mientras los visitantes los buscan con los ojos entrecerrados. Me he quedado quieto un buen rato, esperando a que la vista se acostumbrara a la oscuridad.</p>
+<p>Y de repente se ha movido algo junto a la pared: una bola de plumas marrones, del tamaño de una gallina, con un pico larguísimo y fino rebuscando entre la tierra. Sin alas a la vista, sin cola, caminando con prisa y torpeza a la vez. Un kiwi.</p>
+{foto("2018-04-13-zoo-kiwi", "Un kiwi marrón con su pico largo rebuscando en la tierra en una sala en penumbra", "Mi primer kiwi, en la penumbra", ancha=True, pos="45% 40%")}
+<p>La foto ha salido oscura y algo movida, porque no se puede usar flash. Me da igual. Es el kiwi, y lo he visto con mis propios ojos.</p>
+
+<h2>Más pájaros de aquí</h2>
+<p>También he visto un kea, el loro de montaña de Nueva Zelanda, verde oliva y con el pico curvo, bebiendo entre las rocas. Dicen que es listísimo y muy curioso, capaz de desmontar el limpiaparabrisas de un coche por puro entretenimiento.</p>
+{foto("2018-04-13-zoo-kea", "Un kea de plumas verdes bebiendo agua entre rocas grises y troncos", "Un kea, el loro de las montañas", ancha=True, pos="45% 60%")}
+
+<h2>Medio mundo en una tarde</h2>
+<p>El resto de la tarde ha sido un paseo por medio planeta. Nutrias pequeñas jugando y revolcándose junto al agua, un panda rojo paseando como si fuera el dueño del lugar y un mono ardilla con la cara pintada de negro y blanco.</p>
+{foto("2018-04-13-zoo-nutrias", "Cinco nutrias pequeñas jugando y descansando junto a un tronco y un estanque", "Nutrias en plena fiesta", ancha=True)}
+{pareja(("2018-04-13-zoo-panda-rojo", "Un panda rojo caminando sobre la hierba", "El panda rojo"), ("2018-04-13-zoo-mono-ardilla", "Un mono ardilla amarillo y negro agarrado a un tronco con musgo", "Mono ardilla"))}
+<p>Un oso malayo, negro con una mancha naranja en el pecho, encaramado a las ramas. Jirafas que se acercaban a curiosear. Y un león tumbado sobre una roca, mirándome a través del cristal con toda la calma del mundo.</p>
+{pareja(("2018-04-13-zoo-oso-malayo", "Un oso malayo negro con la mancha naranja del pecho subido a unas ramas", "Oso malayo, de escalada"), ("2018-04-13-zoo-jirafas", "Dos jirafas, una al fondo mirando a cámara y otra en primer plano", "Jirafas curiosas"))}
+{foto("2018-04-13-zoo-leon", "Un león macho tumbado sobre una roca, visto a través de un cristal", "Me miró. Lo prometo.", ancha=True)}
+{pareja(("2018-04-13-zoo-caracal", "Un caracal de orejas negras puntiagudas caminando por la hierba", "Caracal"), ("2018-04-13-zoo-suricata", "Una suricata de pie vigilando desde lo alto de una roca", "La suricata de guardia"))}
+{pareja(("2018-04-13-zoo-nyalas", "Varios antílopes nyala de rayas blancas junto a una valla de ramas", "Nyalas"), ("2018-04-13-zoo-kunekune", "Cerdos de manchas negras hozando en el barro delante de un granero rojo", "Los cerdos de la granja"))}
+<p>Y un rincón de Australia, aquí al lado: un dingo, un emú picoteando entre las plantas y un ualabí suelto en mitad del camino, como si se hubiera escapado.</p>
+{pareja(("2018-04-13-zoo-dingo", "Un dingo de pelo anaranjado de perfil detrás de un cristal", "Dingo"), ("2018-04-13-zoo-emu", "Un emú de plumas grises picoteando junto a unas rocas", "Emú"))}
+{pareja(("2018-04-13-zoo-ualabi", "Un ualabí sentado en mitad de un camino asfaltado junto a una valla blanca", "Un ualabí, a su aire"), ("2018-04-13-zoo-aguti", "Un agutí de pelo dorado entre la hierba", "Agutí"))}
+<p class="remate">Cinco meses buscándolo por bosques y montañas. Y al final lo he encontrado en la ciudad.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34}
 
 
 def pagina_articulo(a, prev=None):
