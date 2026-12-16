@@ -269,6 +269,19 @@ ARTICULOS = [
         "pie_hero": ("Kepler Track", "Fiordland"),
         "card": ("2018-03-24-kepler-refugio", "Refugio de montaña sobre una ladera dorada con montañas nevadas y un lago abajo"),
         "teaser": ("Kepler Track, segundo día", "Por las crestas, entre nubes, hacia el siguiente refugio."),
+    },    {
+        "slug": "kepler-track-de-la-cresta-al-bosque",
+        "cap": 19,
+        "fecha": "2018-03-25", "fecha_txt": "25 de marzo de 2018",
+        "titulo": "De la cresta al bosque encantado",
+        "lead": "Segundo día en la Kepler Track. Por la mañana, caminando por encima de las nubes. Por la tarde, bajando a un bosque de musgo, ríos transparentes y una cascada al final del camino. Esta noche, otro refugio.",
+        "desc": "25 de marzo de 2018: segundo día de la Kepler Track. Cresta entre nubes, descenso a un valle de bosque de musgo, ríos cristalinos y una cascada antes del segundo refugio. Capítulo 19 del diario.",
+        "resumen": "Cresta entre nubes, bajada al bosque de musgo y una cascada antes del segundo refugio.",
+        "desde": "Escrito en el segundo refugio de la Kepler Track",
+        "hero": ("2018-03-25-kepler-valle-nubes", "Valle en forma de V entre montañas con nubes bajas flotando sobre el bosque", "50% 60%"),
+        "pie_hero": ("Kepler Track", "Segundo día"),
+        "card": ("2018-03-25-kepler-cascada", "Con los puños en alto sobre rocas con musgo delante de una cascada"),
+        "teaser": ("Kepler Track, tercer día", "Más bosque, más río y un paso más cerca del final."),
     },
 ]
 
@@ -1264,7 +1277,44 @@ def cuerpo_capitulo_18():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18}
+
+def cuerpo_capitulo_19():
+    return f"""
+<p>Me he despertado en el refugio con el cuerpo dolorido y una ventana llena de montañas. El café ha sabido a gloria. Mochila a la espalda otra vez: hoy toca la etapa más alta de la ruta y, después, una bajada larga hasta el siguiente refugio.</p>
+
+{trayecto(["Refugio 1", "Cresta", "Valle", "Bosque", "Refugio 2"], 4, estoy=True)}
+
+<h2>Por encima de las nubes</h2>
+<p>La mañana ha sido de las que no se olvidan. El camino va por la cresta, entre hierba dorada que se mueve con el viento, y a los dos lados las montañas caen hacia valles llenos de nubes. A veces las tienes por debajo. A veces te pasan por encima. Y a ratos te envuelven y no ves nada más que blanco.</p>
+{foto("2018-03-25-kepler-cresta-punos", "Con los puños en alto y una gran sonrisa en lo alto de la cresta, con montañas y nubes detrás", "En lo más alto", ancha=True, pos="50% 55%")}
+<p>No he podido evitarlo: puños arriba, sonrisa de oreja a oreja. Un año antes no me habría imaginado aquí ni en sueños.</p>
+{pareja(("2018-03-25-kepler-valle-dorado", "Valle de laderas doradas que baja hacia una montaña de bosque con la cima entre nubes", "El camino sigue por ahí"), ("2018-03-25-kepler-valle-nubes", "Valle en V entre montañas con nubes bajas sobre el bosque", "Nubes por debajo"))}
+
+<h2>Bajando al bosque</h2>
+<p>Y entonces empieza la bajada. Muchos zigzags, rodillas que protestan y, poco a poco, el paisaje cambia por completo. La hierba dorada se queda arriba y entras en un bosque que parece sacado de un cuento: troncos cubiertos de musgo, helechos por todas partes, ramas que cuelgan como barbas verdes.</p>
+{foto("2018-03-25-kepler-bosque-musgo", "Con mochila y saco rojo en un sendero entre árboles cubiertos de musgo y helechos", "Entrando en otro mundo", ancha=True, pos="55% 50%")}
+<p>Hay arroyos que bajan saltando entre piedras y árboles caídos, tan cubiertos de musgo que parecen de terciopelo. Me he agachado a tocarlos. Están blandos, húmedos, vivos.</p>
+{pareja(("2018-03-25-kepler-troncos-agachado", "Agachado junto a troncos caídos cubiertos de musgo junto a un arroyo", "Terciopelo verde", "35% 50%"), ("2018-03-25-kepler-troncos-arroyo", "Troncos caídos con musgo cruzando un arroyo de agua clara entre piedras", "Puentes de musgo"))}
+
+<h2>Agua transparente</h2>
+<p>El camino acompaña al río durante un buen rato. El agua es tan clara que se ven todas las piedras del fondo, de colores. He parado más veces de las necesarias, solo para mirar.</p>
+{foto("2018-03-25-kepler-rio-espalda", "De espaldas con mochila mirando un río de piedras entre árboles con musgo", "Siguiendo al río", ancha=True, pos="40% 50%")}
+{foto("2018-03-25-kepler-rio-rama", "Río de agua transparente con el fondo de piedras visible bajo una rama cubierta de musgo", "Se ven todas las piedras", ancha=True)}
+{pareja(("2018-03-25-kepler-rio-agachado", "Agachado sobre un tronco con musgo mirando el río entre helechos", "Mirando el agua", "35% 50%"), ("2018-03-25-kepler-rio-tronco", "Sentado en un tronco caído a la orilla del río", "Un descanso más", "55% 50%"))}
+
+<h2>Árboles de siglos</h2>
+<p>Por el camino hay árboles caídos que los guardas han cortado para dejar paso. En uno de ellos me he sentado a descansar. Y en otro me he quedado mirando los anillos: cientos, uno pegado al otro. Este árbol ya estaba aquí mucho antes de que existiera el pueblo de Te Anau.</p>
+{pareja(("2018-03-25-kepler-tronco-sentado", "Sentado sobre un tronco cortado con musgo en un sendero del bosque", "Un asiento con historia", "60% 50%"), ("2018-03-25-kepler-anillos", "Sección de un tronco cortado con los anillos rojizos a la vista", "Cientos de años en un corte"))}
+
+<h2>La cascada</h2>
+<p>Y casi al final, el premio: una cascada blanca cayendo con fuerza entre rocas a una poza verde. El ruido del agua, la bruma, el frío. Me he subido a una roca con musgo y he vuelto a levantar los puños, como esta mañana en la cresta. Mismo gesto, mismo día, dos mundos distintos.</p>
+{foto("2018-03-25-kepler-cascada", "Con los puños en alto sobre rocas con musgo delante de una cascada que cae a un río", "El premio del día", ancha=True, pos="55% 50%")}
+<p>El segundo refugio estaba muy cerca. Esta noche, otra vez cocina compartida, literas y las piernas pidiendo descanso. Mañana, más.</p>
+<p class="remate">Por la mañana caminé entre nubes. Por la tarde, entre musgo. No sé qué me ha gustado más.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19}
 
 
 def pagina_articulo(a, prev=None):
