@@ -373,6 +373,19 @@ ARTICULOS = [
         "pie_hero": ("Kawarau Bridge", "43 metros"),
         "card": ("2018-04-02-bungy-caida", "Cayendo cabeza abajo atado a la cuerda sobre el río turquesa"),
         "teaser": ("Próxima parada", "Más carretera, más lagos, más montañas."),
+    },    {
+        "slug": "roys-peak-la-montana-del-lago",
+        "cap": 27,
+        "fecha": "2018-04-03", "fecha_txt": "3 de abril de 2018",
+        "titulo": "Roys Peak, la montaña del lago",
+        "lead": "Horas de subida en zigzag entre ovejas, el sol de frente y el lago Wanaka haciéndose cada vez más grande. Arriba, la vista más famosa de Nueva Zelanda. Y me la he ganado paso a paso.",
+        "desc": "3 de abril de 2018: subida al Roys Peak, en Wanaka, entre praderas y ovejas, hasta el mirador de la cresta y la cumbre con vistas al lago Wanaka y a los Alpes del Sur. Capítulo 27 del diario.",
+        "resumen": "Subida al Roys Peak: zigzag entre ovejas, el mirador de la cresta y el lago Wanaka a los pies.",
+        "desde": "Escrito en Wanaka, con las piernas destrozadas",
+        "hero": ("2018-04-03-roys-cumbre-cresta", "La cresta del Roys Peak bajando hacia el lago Wanaka, con islas y montañas al fondo", "50% 65%"),
+        "pie_hero": ("Roys Peak", "Lago Wanaka"),
+        "card": ("2018-04-03-roys-cumbre-yo", "Agachado en la cumbre con camiseta de New Zealand y el lago Wanaka detrás"),
+        "teaser": ("Próxima parada", "Más carretera, más lagos, más montañas."),
     },
 ]
 
@@ -1661,7 +1674,38 @@ def cuerpo_capitulo_26():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26}
+
+def cuerpo_capitulo_27():
+    return f"""
+<p>Hoy tocaba Wanaka, un pueblo tranquilo a la orilla de otro lago enorme. Y junto a él, una montaña que todo el mundo sube por la misma razón: la vista que hay arriba. El Roys Peak.</p>
+
+{trayecto(["Aparcamiento", "Praderas", "Mirador", "Cumbre"], 3, estoy=True)}
+
+<h2>Zigzag entre ovejas</h2>
+<p>El camino empieza junto a la carretera y sube sin descanso por la ladera, en zigzag, cruzando praderas donde pastan las ovejas, completamente indiferentes a los que pasamos resoplando. No hay árboles, no hay sombra. Solo cuesta arriba, sol y, cada vez que te giras, un poco más de lago.</p>
+{foto("2018-04-03-roys-subida-yo", "De espaldas con gorra mirando el lago y las praderas desde la ladera, con la carretera y el aparcamiento abajo", "Mirando lo que ya he subido", ancha=True, pos="55% 50%")}
+<p>Al principio se ve el pueblo de Wanaka, pequeño, al otro lado del agua. Luego las colinas verdes se quedan abajo, el lago se abre entero y empiezan a aparecer brazos de agua, islas y montañas por todas partes.</p>
+{pareja(("2018-04-03-roys-subida-pueblo", "El lago Wanaka con el pueblo en la otra orilla y praderas verdes en primer plano", "Wanaka, al otro lado"), ("2018-04-03-roys-subida-lago", "El lago azul entre montañas con colinas verdes y ovejas en primer plano", "Cada vez más lago"))}
+{foto("2018-04-03-roys-subida-brillo", "El lago brillando al sol entre montañas, con colinas verdes y arbustos abajo", "El sol sobre el agua", ancha=True)}
+{pareja(("2018-04-03-roys-subida-colina", "Una colina verde que se mete en el lago con una montaña oscura detrás", "Colinas y lago"), ("2018-04-03-roys-subida-arbustos", "El lago con islas y montañas, visto entre arbustos secos", "Ya muy arriba"))}
+
+<h2>El mirador</h2>
+<p>Después de horas de subida, el camino llega a un collado desde donde se ve la foto que todo el mundo viene a buscar: una cresta afilada que baja hacia el lago, el agua turquesa llena de penínsulas e islas y, al fondo, montañas y más montañas hasta perderse. Ahora entiendo por qué todo el mundo sube.</p>
+{foto("2018-04-03-roys-cumbre-cresta", "La cresta afilada del Roys Peak bajando hacia el lago Wanaka con islas y penínsulas", "La vista que todos vienen a buscar", ancha=True)}
+{pareja(("2018-04-03-roys-cumbre-sentado", "Sentado de perfil en el borde del camino con el lago, las penínsulas y montañas nevadas detrás", "Sin palabras", "70% 50%"), ("2018-04-03-roys-cumbre-yo", "Agachado con gafas de sol y camiseta de New Zealand con el lago y la cresta detrás", "Camiseta adecuada", "65% 50%"))}
+
+<h2>La cumbre</h2>
+<p>Desde el mirador queda todavía un último tramo por un sendero estrecho hasta la cumbre, donde hay una antena plantada contra un cielo de un azul que no había visto nunca. Desde arriba, por un lado, la bahía y los valles con ríos trenzados bajando de los Alpes del Sur, con picos nevados al fondo. Por el otro, el pueblo de Wanaka y llanuras hasta el horizonte.</p>
+{pareja(("2018-04-03-roys-sendero-antena", "Sendero estrecho por la cresta hasta la cumbre con una antena en lo alto bajo un cielo azul intenso", "El último tramo"), ("2018-04-03-roys-antena-sol", "La antena de la cumbre vista desde abajo con el sol brillando y la estela de un avión", "Aquí arriba"))}
+{foto("2018-04-03-roys-cumbre-bahia", "Una bahía del lago con una península, ríos trenzados y montañas nevadas al fondo", "Hacia los Alpes del Sur", ancha=True)}
+{foto("2018-04-03-roys-cumbre-panoramica", "Panorámica del lago con penínsulas, ríos y montañas, con el agua brillando al sol", "Todo esto", ancha=True)}
+{foto("2018-04-03-roys-cumbre-pueblo", "El pueblo de Wanaka a la orilla del lago visto desde la cumbre, con llanuras y montañas al fondo", "Wanaka, desde arriba", ancha=True)}
+<p>La bajada ha sido larga y las rodillas no me lo van a perdonar en unos días. Pero da igual. Hay vistas que se ganan con las piernas, y por eso se quedan para siempre.</p>
+<p class="remate">Subí despacio, bajé cansado y me llevo la mejor vista de todo el viaje.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27}
 
 
 def pagina_articulo(a, prev=None):
