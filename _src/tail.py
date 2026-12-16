@@ -282,6 +282,19 @@ ARTICULOS = [
         "pie_hero": ("Kepler Track", "Segundo día"),
         "card": ("2018-03-25-kepler-cascada", "Con los puños en alto sobre rocas con musgo delante de una cascada"),
         "teaser": ("Kepler Track, tercer día", "Más bosque, más río y un paso más cerca del final."),
+    },    {
+        "slug": "kepler-track-la-orilla-del-lago",
+        "cap": 20,
+        "fecha": "2018-03-26", "fecha_txt": "26 de marzo de 2018",
+        "titulo": "La orilla del lago",
+        "lead": "Tercer día en la Kepler Track. Un bosque con el suelo forrado de musgo, setas de colores imposibles y, al final, una playa de lago para mí solo. Última noche en un refugio antes del tramo final.",
+        "desc": "26 de marzo de 2018: tercer día de la Kepler Track. Bosque de musgo, setas de colores y la orilla del lago Manapouri bajo un cielo de tormenta, antes de la última noche en refugio. Capítulo 20 del diario.",
+        "resumen": "Bosque de musgo, setas de colores y una tarde entera a la orilla del lago antes de la última noche.",
+        "desde": "Escrito en el último refugio de la Kepler Track",
+        "hero": ("2018-03-26-kepler-rayos-espalda", "De espaldas sentado en un tronco a la orilla del lago, con rayos de sol entre nubes sobre las montañas", "35% 55%"),
+        "pie_hero": ("Kepler Track", "Tercer día"),
+        "card": ("2018-03-26-kepler-tronco-perfil", "Sentado en un tronco a la orilla del lago con montañas y nubes detrás"),
+        "teaser": ("Kepler Track, último día", "El tramo final, de vuelta a donde empezó todo."),
     },
 ]
 
@@ -1314,7 +1327,42 @@ def cuerpo_capitulo_19():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19}
+
+def cuerpo_capitulo_20():
+    return f"""
+<p>Tercer día. Las piernas ya no protestan tanto, o yo he dejado de escucharlas. Hoy el camino no sube: va casi llano, dentro del bosque, rumbo al último refugio de la ruta, a la orilla de un lago.</p>
+
+{trayecto(["Refugio 2", "Bosque", "Setas", "Lago", "Refugio 3"], 4, estoy=True)}
+
+<h2>Un suelo de musgo</h2>
+<p>Si ayer el bosque me pareció de cuento, hoy ha sido directamente otro planeta. El suelo entero está cubierto de musgo, montículos verdes y blandos que tapan raíces, piedras y troncos caídos. No se oye nada. Solo pájaros y mis pasos.</p>
+{foto("2018-03-26-kepler-bosque-alfombra", "Suelo del bosque cubierto de musgo verde intenso con troncos caídos y árboles altos", "Una alfombra verde", ancha=True)}
+{pareja(("2018-03-26-kepler-bosque-espalda", "De espaldas con mochila apoyado en un tronco con musgo en mitad del bosque", "Abriéndome paso", "70% 50%"), ("2018-03-26-kepler-copas", "Las copas de los árboles vistas desde abajo, con ramas entrelazadas y el cielo blanco", "Mirando hacia arriba"))}
+{foto("2018-03-26-kepler-bosque-frente", "Caminando con gorra y mochila entre troncos cubiertos de musgo", "Dentro del bosque", ancha=True, pos="50% 45%")}
+
+<h2>Setas de cuento</h2>
+<p>Y entonces han empezado a aparecer. Setas por todas partes, de colores que no parecen reales: naranjas brillantes, doradas, rojas por dentro y amarillas por fuera, como las de los dibujos animados. Me he pasado más tiempo agachado haciéndoles fotos que caminando.</p>
+{pareja(("2018-03-26-kepler-seta-naranja", "Seta naranja brillante saliendo de la tierra con granos de arena encima", "Naranja"), ("2018-03-26-kepler-seta-roja", "Seta abierta con el centro rojo y el borde amarillo entre hojas", "Roja y amarilla"))}
+{pareja(("2018-03-26-kepler-seta-dorada", "Seta grande de sombrero dorado con pie blanco sobre hojarasca", "Dorada"), ("2018-03-26-kepler-seta-palida", "Seta de sombrero pálido sobre la arena con otra volcada al fondo", "Pálida"))}
+<p>Por bonitas que sean, de las que se miran y no se tocan. Las fotos son el único recuerdo que me llevo de ellas.</p>
+
+<h2>La orilla del lago</h2>
+<p>A media tarde el bosque se abre y aparece el lago Manapouri: una playa de arena clara, troncos blanqueados por el agua y montañas oscuras al otro lado, con el cielo cargado de tormenta. He dejado la mochila en el refugio, me he cambiado de ropa y he vuelto a la playa sin ninguna intención de moverme.</p>
+{foto("2018-03-26-kepler-playa-nubes", "Playa de arena con troncos a la orilla del lago y montañas cubiertas de nubes de tormenta", "El lago, al llegar", ancha=True)}
+{pareja(("2018-03-26-kepler-tronco-lago", "Sentado en un tronco de la playa mirando el lago y las montañas", "Sin prisa", "40% 50%"), ("2018-03-26-kepler-roca-perfil", "Sentado de perfil en una roca junto al lago", "Mirando el agua", "45% 50%"))}
+{pareja(("2018-03-26-kepler-raiz-playa", "Raíz blanqueada sobre la arena de la playa con el lago y el bosque detrás", "Troncos que trae el agua"), ("2018-03-26-kepler-playa-setas", "Playa con troncos y setas de colores creciendo en la arena", "Setas hasta en la arena"))}
+
+<h2>Luz entre las nubes</h2>
+<p>Y entonces, como si alguien lo hubiera preparado, las nubes se han abierto y han caído unos rayos de sol sobre las montañas. El agua se ha puesto a brillar. Me he sentado en un tronco, de espaldas al mundo, y me he quedado mirando hasta que se ha ido la luz.</p>
+{foto("2018-03-26-kepler-rayos-espalda", "De espaldas en un tronco a la orilla del lago con rayos de sol atravesando las nubes sobre las montañas", "El momento del día", ancha=True)}
+{foto("2018-03-26-kepler-playa-ramas", "La playa y el lago vistos entre ramas de árboles, con montañas al fondo", "Entre las ramas", ancha=True)}
+{pareja(("2018-03-26-kepler-montanas-sol", "Montañas iluminadas por el sol al otro lado del lago, con nubes y cielo azul", "La última luz"), ("2018-03-26-kepler-tronco-perfil", "Sentado en un tronco con el lago y las montañas con nubes detrás", "Hasta que se fue el sol", "60% 50%"))}
+<p>Última noche en un refugio. Mañana, el tramo final. Me da pena que se acabe.</p>
+<p class="remate">Tres días caminando para llegar a una playa en la que no había nada que hacer. Y no he querido estar en ningún otro sitio.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20}
 
 
 def pagina_articulo(a, prev=None):
