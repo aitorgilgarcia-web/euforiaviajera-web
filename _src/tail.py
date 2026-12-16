@@ -544,6 +544,20 @@ ARTICULOS = [
         "hero": ("2018-07-07-waitomo-luciernagas", "Mirando hacia arriba en una cueva con el techo lleno de puntos de luz azul de las luciérnagas", "50% 35%"),
         "pie_hero": ("Waitomo", "Un cielo bajo tierra"),
         "card": ("2018-07-07-waitomo-pasarela", "En una pasarela iluminada dentro de una cueva de piedra caliza dorada"),
+        "teaser": ("Próxima parada", "Rotorua y la tierra que hierve."),
+    },
+    {
+        "slug": "la-tierra-que-hierve-en-wai-o-tapu",
+        "cap": 40,
+        "fecha": "2018-07-08", "fecha_txt": "8 de julio de 2018",
+        "titulo": "La tierra que hierve en Wai-O-Tapu",
+        "lead": "Un géiser que sale a la hora en punto, una piscina de champán con el borde naranja y un lago de un verde que parece de mentira. Hoy he caminado por el suelo más vivo de Nueva Zelanda. Y por la noche, a remojo en aguas termales en Rotorua.",
+        "desc": "8 de julio de 2018: Wai-O-Tapu, al sur de Rotorua. El géiser Lady Knox, los cráteres humeantes, la Champagne Pool, la paleta del artista y el Devil's Bath. Por la noche, aguas termales en Rotorua. Capítulo 40 del diario.",
+        "resumen": "Géiser, cráteres, la Champagne Pool y el verde imposible del Devil's Bath, y por la noche, aguas termales.",
+        "desde": "Escrito en Rotorua, oliendo todavía a azufre",
+        "hero": ("2018-07-08-waiotapu-champagne-yo", "Agachado en la pasarela de madera junto a la Champagne Pool humeante, con colinas verdes al fondo", "40% 50%"),
+        "pie_hero": ("Wai-O-Tapu", "Champagne Pool"),
+        "card": ("2018-07-08-waiotapu-geiser", "Selfie con gorra hacia atrás delante del géiser Lady Knox en erupción"),
         "teaser": ("Próxima parada", "Sigue el último viaje."),
     },
 ]
@@ -2247,7 +2261,51 @@ def cuerpo_capitulo_39():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39}
+
+def cuerpo_capitulo_40():
+    return f"""
+<p>Vuelvo a Rotorua. Es la tercera vez: la primera, en noviembre, con los amigos, la góndola y los carritos, cuando acababa de llegar al país. La segunda, de paso, en abril, volviendo hacia Auckland. Y ahora, en el último viaje. Esta ciudad huele a huevo podrido, y ya casi me da hasta cariño.</p>
+<p>Pero hoy el plan estaba un poco más al sur. A unos treinta kilómetros, en Wai-O-Tapu, que en maorí significa «aguas sagradas». Dicen que es la zona geotermal más colorida del país. Después de hoy, no lo dudo.</p>
+
+{trayecto(["Waitomo", "Rotorua", "Wai-O-Tapu"], 2, estoy=True)}
+
+<h2>Un géiser puntual</h2>
+<p>El día empieza con el géiser Lady Knox, que tiene una particularidad: entra en erupción todos los días a las diez y cuarto. Ni un minuto antes ni uno después. El truco es que alguien del parque echa un poco de jabón en la boca del géiser, el agua cambia y, de repente, empieza a escupir un chorro de vapor y agua hirviendo hacia el cielo.</p>
+<p>Un poco de teatro, sí. Pero cuando lo tienes delante, con todo el público en las gradas y el vapor subiendo entre los árboles, impresiona igual.</p>
+{foto("2018-07-08-waiotapu-geiser", "Selfie con gorra hacia atrás delante del géiser Lady Knox echando un chorro de vapor, con gente mirando desde la pasarela", "A las diez y cuarto en punto", ancha=True, pos="50% 40%")}
+
+<h2>Cráteres que respiran</h2>
+<p>Después, el parque. Un camino de pasarelas de madera entre cráteres que echan vapor sin parar. Agujeros enormes en el suelo con agua gris hirviendo en el fondo, paredes blancas y amarillas manchadas de azufre, cuevas con el techo de un amarillo chillón. Todo burbujea, todo humea, todo huele.</p>
+{pareja(("2018-07-08-waiotapu-crater-vapor", "Un cráter con agua gris en el fondo y vapor saliendo entre las paredes de roca", "El suelo respira"), ("2018-07-08-waiotapu-crater-pasarela", "Cráter humeante con la pasarela de madera al fondo", "Pasarelas entre vapor"))}
+{foto("2018-07-08-waiotapu-crater", "Gran cráter de roca blanca y naranja rodeado de arbustos, con una columna de vapor al fondo", "Cráteres por todas partes", ancha=True)}
+{pareja(("2018-07-08-waiotapu-cueva", "Una cavidad en la roca blanca con agua en el fondo", "Agujeros en la tierra"), ("2018-07-08-waiotapu-cueva-azufre", "La Sulphur Cave, una cueva con el techo amarillo de azufre y un cartel de madera", "La cueva de azufre"))}
+<p>Lo increíble es pensar que esto no es un decorado. La tierra aquí está tan cerca del calor de dentro que se escapa por cualquier grieta. Caminas por encima de algo que está vivo.</p>
+
+<h2>Una piscina de champán</h2>
+<p>Y entonces llega la estrella del parque: la Champagne Pool. Una poza enorme, redonda, de un azul verdoso, envuelta en vapor, con un borde naranja intenso que parece pintado a mano. La llaman así por las burbujitas de gas que suben a la superficie, como en una copa.</p>
+{foto("2018-07-08-waiotapu-champagne", "La Champagne Pool humeante con su borde naranja y un bosque de pinos detrás", "La Champagne Pool", ancha=True)}
+{foto("2018-07-08-waiotapu-champagne-orilla", "Orilla de la Champagne Pool con el agua verdosa, el borde naranja y el vapor", "Ese naranja no es de este mundo", ancha=True)}
+<p>Me he quedado un buen rato mirándola, agachado en la pasarela, con el vapor pasándome por la cara. Es uno de esos sitios que en foto parecen retocados, pero en persona son así.</p>
+
+<h2>La paleta del artista</h2>
+<p>Más adelante, una explanada blanca salpicada de pozas de todos los colores: turquesa, amarillo azufre, verde, naranja. Desde un mirador se ve todo de golpe, como si alguien hubiera dejado una paleta de pintor tirada en mitad del bosque.</p>
+{pareja(("2018-07-08-waiotapu-poza-turquesa", "Una poza turquesa sobre suelo blanco, con vapor saliendo de los arbustos detrás", "Turquesa"), ("2018-07-08-waiotapu-paleta", "Suelo blanco con manchas de amarillo azufre y pozas verdes", "Amarillo azufre"))}
+{foto("2018-07-08-waiotapu-mirador", "Apoyado en la barandilla de un mirador mirando hacia una explanada de pozas de colores entre el bosque", "Desde el mirador", ancha=True, pos="30% 50%")}
+{foto("2018-07-08-waiotapu-lago-verde", "Un lago de agua verde pálido rodeado de árboles y arbustos", "Un lago verde entre el bosque", ancha=True)}
+
+<h2>El baño del diablo</h2>
+<p>Y para el final, lo más loco: el Devil's Bath, el baño del diablo. Una poza en el fondo de un cráter con el agua de un verde fosforito, casi neón, que no parece real. Parece que alguien ha vaciado un bote de pintura fluorescente. Los minerales y el azufre son los culpables del color.</p>
+{foto("2018-07-08-waiotapu-devils-bath", "El Devil's Bath, una poza de agua verde fluorescente en el fondo de un cráter de roca", "El Devil's Bath. Sin filtros.", ancha=True)}
+{pareja(("2018-07-08-waiotapu-devils-bath-yo", "Selfie junto a la barandilla con el Devil's Bath verde detrás", "Prueba de que estuve", "70% 50%"), ("2018-07-08-waiotapu-barro", "Una gran poza de barro marrón rodeada de suelo blanco y arbustos", "Barro caliente"))}
+
+<h2>A remojo en Rotorua</h2>
+<p>Por la noche, de vuelta en Rotorua, he ido a un balneario de aguas termales en el centro. Después de todo el día viendo cómo hierve la tierra, tocaba meterse dentro. Agua caliente, aire frío de invierno, vapor saliendo de las piscinas y el cielo negro encima.</p>
+<p>Ahí metido, con el cuerpo flotando, he pensado en todo lo que me queda por ver antes de irme. Y en lo poco que queda para irme.</p>
+<p class="remate">Hoy la tierra hervía. Y yo, por fin, he descansado.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40}
 
 
 def pagina_articulo(a, prev=None):
