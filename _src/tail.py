@@ -295,6 +295,19 @@ ARTICULOS = [
         "pie_hero": ("Kepler Track", "Tercer día"),
         "card": ("2018-03-26-kepler-tronco-perfil", "Sentado en un tronco a la orilla del lago con montañas y nubes detrás"),
         "teaser": ("Kepler Track, último día", "El tramo final, de vuelta a donde empezó todo."),
+    },    {
+        "slug": "rumbo-al-sur-hasta-riverton",
+        "cap": 21,
+        "fecha": "2018-03-28", "fecha_txt": "28 de marzo de 2018",
+        "titulo": "Rumbo al sur, hasta Riverton",
+        "lead": "Kepler Track terminada. Hoy, de nuevo al volante: carreteras vacías, un poste amarillo frente a un mar revuelto, una isla a la que se llega andando y un pueblo de pescadores en el que he cenado de maravilla.",
+        "desc": "28 de marzo de 2018: carretera de Te Anau a Riverton por la costa sur, con parada en Te Waewae Bay y Monkey Island, muelles de madera y una buena cena en Riverton. Capítulo 21 del diario.",
+        "resumen": "De Te Anau a Riverton por la costa sur: Te Waewae Bay, Monkey Island y un pueblo de pescadores.",
+        "desde": "Escrito en Riverton",
+        "hero": ("2018-03-28-riverton-pantalan-yo", "Sentado al final de un pantalán de madera mirando la bahía de Riverton con barcos y casas", "60% 55%"),
+        "pie_hero": ("Riverton", "La costa sur"),
+        "card": ("2018-03-28-monkey-island-yo", "En la playa de arena con Monkey Island detrás bajo un cielo gris"),
+        "teaser": ("Próxima parada", "La costa sur sigue y la carretera no se acaba."),
     },
 ]
 
@@ -1362,7 +1375,47 @@ def cuerpo_capitulo_20():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20}
+
+def cuerpo_capitulo_21():
+    return f"""
+<p>Ayer terminé la Kepler Track. Último tramo, últimos pasos, y otra vez en Te Anau, donde empezó todo hace cuatro días. Dormí allí con las piernas destrozadas y la cabeza todavía en el lago.</p>
+<p>Hoy tocaba volver a la carretera. Rumbo al sur, hacia la costa, sin más plan que llegar a Riverton antes de que anocheciera.</p>
+
+{trayecto(["Te Anau", "Te Waewae Bay", "Monkey Island", "Riverton"], 3, estoy=True)}
+
+<h2>Carretera y viento</h2>
+<p>Pantalón corto, camisa de cuadros y gafas de sol. Las montañas de Fiordland se iban quedando atrás y el paisaje se abría en praderas doradas, vallas de alambre y un viento que doblaba la hierba. He parado en mitad de la nada solo por el gusto de estar ahí.</p>
+{foto("2018-03-28-carretera", "De pie en una carretera vacía con praderas doradas, un bosque de pinos y montañas detrás", "En mitad de la nada", ancha=True, pos="45% 55%")}
+
+<h2>Te Waewae Bay</h2>
+<p>Y de repente, el mar. Un mirador sobre Te Waewae Bay, con un poste amarillo lleno de pegatinas de viajeros y flechas hacia Invercargill, Tuatapere y Stewart Island, a 52 kilómetros. El mar del sur, verde y blanco de espuma, rompiendo sin parar en una playa de piedras oscuras.</p>
+{pareja(("2018-03-28-mccrackens-letrero", "Poste amarillo con flechas a Invercargill, Stewart Island y Tuatapere frente al mar revuelto", "McCrackens Rest"), ("2018-03-28-waewae-costa", "Playa larga de piedras oscuras con olas blancas y un cerro verde al fondo", "La bahía, entera"))}
+<p>Más al sur que esto ya casi no queda nada. La siguiente parada, la Antártida.</p>
+
+<h2>Monkey Island</h2>
+<p>Un poco más adelante, una playa enorme de arena gris y, a pocos metros de la orilla, Monkey Island: un islote pequeño cubierto de vegetación, rodeado de rocas, al que se puede llegar andando cuando baja la marea. El cielo estaba gris y la arena mojada lo reflejaba todo.</p>
+{foto("2018-03-28-monkey-island-yo", "En la playa de arena mojada con Monkey Island y sus rocas detrás bajo un cielo gris", "Monkey Island, a un paso", ancha=True, pos="35% 50%")}
+{pareja(("2018-03-28-monkey-island", "El islote cubierto de vegetación reflejado en la arena mojada", "Reflejos"), ("2018-03-28-gaviotas", "Decenas de gaviotas descansando sobre la arena con acantilados al fondo", "Las dueñas de la playa"))}
+
+<h2>Otra bahía</h2>
+<p>Antes de llegar a Riverton, otra bahía de agua turquesa, con una escollera de rocas anaranjadas y colinas verdes con casas desperdigadas. Me he sentado en las rocas a no hacer nada. Se me da cada vez mejor.</p>
+{pareja(("2018-03-28-bahia-rocas", "Bahía de agua turquesa con una escollera de rocas anaranjadas y colinas verdes", "Agua turquesa"), ("2018-03-28-bahia-sentado", "Sentado en las rocas de la escollera con jersey blanco y gafas de sol, con la bahía detrás", "Practicando no hacer nada", "30% 50%"))}
+
+<h2>Riverton</h2>
+<p>Riverton es un pueblo de pescadores tranquilo, con la desembocadura de un río, barcas amarradas a muelles de madera viejos y un puente largo cruzando el agua. Un barco rojo con la bandera de Nueva Zelanda, cuerdas, boyas, gaviotas. Poco más. Y no hace falta más.</p>
+{foto("2018-03-28-riverton-barco", "Barco de pesca rojo y blanco con la bandera de Nueva Zelanda amarrado a un muelle de madera, con un puente detrás", "Pueblo de pescadores", ancha=True)}
+{pareja(("2018-03-28-riverton-muelle-yo", "De pie en el muelle de madera apoyado en un poste junto al barco rojo", "En el muelle", "50% 50%"), ("2018-03-28-riverton-pantalan", "Pantalán de madera con musgo hacia la bahía, con barcos y casas al fondo", "El pantalán"))}
+<p>Al final de un pantalán cubierto de musgo me he sentado con los pies colgando. Barcos al fondo, casas de colores en la colina y patos nadando entre los postes.</p>
+{foto("2018-03-28-riverton-pantalan-yo", "Sentado al final del pantalán mirando la bahía de Riverton con barcos y casas en la colina", "Al final del pantalán", ancha=True)}
+
+<h2>Una cena de las buenas</h2>
+<p>Y para cerrar el día, una cena de verdad en un restaurante del pueblo: pollo con verduras salteadas, judías verdes, zanahoria, un hilo de reducción de balsámico. Después de cuatro días de comida de refugio, me ha parecido un banquete.</p>
+{foto("2018-03-28-cena", "Plato de pollo con judías verdes, zanahoria, patata asada y brotes morados con un hilo de balsámico", "El premio después de la Kepler")}
+<p class="remate">Cuatro días de montaña y uno de costa. Esta isla no deja de cambiar de cara.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21}
 
 
 def pagina_articulo(a, prev=None):
