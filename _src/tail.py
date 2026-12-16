@@ -360,6 +360,19 @@ ARTICULOS = [
         "pie_hero": ("Queenstown", "Lago Wakatipu"),
         "card": ("2018-04-01-queenstown-arbol-lago", "Apoyado en un árbol a la orilla del lago Wakatipu con el pueblo detrás"),
         "teaser": ("Próxima parada", "Más carretera, más lagos, más montañas."),
+    },    {
+        "slug": "43-metros-sobre-el-kawarau",
+        "cap": 26,
+        "fecha": "2018-04-02", "fecha_txt": "2 de abril de 2018",
+        "titulo": "43 metros sobre el Kawarau",
+        "lead": "Un puente de hierro sobre un río turquesa, una cuerda atada a los tobillos y tres segundos en los que no piensas en nada. Hoy he saltado desde el Kawarau Bridge, el primer puenting comercial del mundo.",
+        "desc": "2 de abril de 2018: salto de puenting desde el Kawarau Bridge, cerca de Queenstown, 43 metros sobre el río Kawarau. Con el vídeo del salto. Capítulo 26 del diario.",
+        "resumen": "Salto de puenting desde el Kawarau Bridge: 43 metros sobre un río turquesa. Con vídeo.",
+        "desde": "Escrito en Queenstown, todavía con las piernas temblando",
+        "hero": ("2018-04-02-bungy-plataforma", "En la plataforma del puente con los brazos abiertos y el río turquesa abajo", "55% 55%"),
+        "pie_hero": ("Kawarau Bridge", "43 metros"),
+        "card": ("2018-04-02-bungy-caida", "Cayendo cabeza abajo atado a la cuerda sobre el río turquesa"),
+        "teaser": ("Próxima parada", "Más carretera, más lagos, más montañas."),
     },
 ]
 
@@ -1610,7 +1623,45 @@ def cuerpo_capitulo_25():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25}
+
+def video_diario(src, poster, pie):
+    return (f'<figure class="video-diario aparece"><video controls preload="none" playsinline poster="{poster}">'
+            f'<source src="{src}" type="video/mp4">Tu navegador no puede reproducir este vídeo.</video>'
+            f'<figcaption>{pie}</figcaption></figure>')
+
+
+def cuerpo_capitulo_26():
+    return f"""
+<p>Hay cosas que, si las piensas mucho, no las haces. Así que no lo he pensado demasiado. Queenstown es la capital mundial de la aventura, y aquí cerca, a unos minutos en coche, está el puente donde empezó todo esto del puenting.</p>
+
+{trayecto(["Queenstown", "Kawarau Bridge", "El salto", "El río"], 3, estoy=True)}
+
+<h2>El puente</h2>
+<p>El Kawarau Bridge es un puente colgante antiguo, de hierro y piedra, sobre un cañón con el río de un turquesa imposible. Aquí se hizo el primer salto de puenting comercial del mundo, a finales de los ochenta. Desde entonces, miles de personas se han tirado por la misma barandilla.</p>
+{foto("2018-04-02-bungy-puente", "El puente colgante de hierro sobre el cañón, con la plataforma de salto y gente asomada", "El Kawarau Bridge", ancha=True)}
+<p>En el borde de la plataforma, un cartel pequeño lo deja claro: 43 metros. Y ahí, encima, mis zapatillas. Con los tobillos atados.</p>
+{foto("2018-04-02-bungy-cartel-43m", "Pies con zapatillas y los tobillos atados al borde de la plataforma, junto al cartel Kawarau Bridge Bungy 43M", "43 metros. Mis pies, en el borde", ancha=True, pos="50% 50%")}
+
+<h2>Tres, dos, uno</h2>
+<p>Te sientan, te atan, te revisan dos veces. Luego te levantan y te acercan al borde dando pasitos cortos, porque con los pies atados no se puede andar de otra forma. Abajo, el río. Delante, el vacío. Detrás, el chico del equipo contando.</p>
+{foto("2018-04-02-bungy-plataforma", "En el borde de la plataforma con los brazos abiertos, atado, con el río turquesa abajo", "El momento antes", ancha=True, pos="55% 50%")}
+<p>Brazos abiertos. Tres, dos, uno. Y te dejas caer.</p>
+
+<h2>Tres segundos</h2>
+<p>No hay forma de explicarlo bien. El estómago se queda arriba, el río viene hacia ti a toda velocidad y, durante unos segundos, no existe nada más. Ni el pasado, ni lo que viene después. Solo el aire y el agua acercándose.</p>
+{pareja(("2018-04-02-bungy-caida", "Cayendo cabeza abajo atado a la cuerda sobre el río turquesa", "Cayendo", "50% 45%"), ("2018-04-02-bungy-rio", "Colgando de la cuerda justo sobre la superficie del río", "Rozando el río", "45% 55%"))}
+<p>Y luego, el tirón de la cuerda, el rebote, otra vez arriba, otra vez abajo. Hasta que te quedas colgando, cabeza abajo, balanceándote sobre el río y riéndote sin saber muy bien de qué.</p>
+{foto("2018-04-02-bungy-balsa", "Tumbado en una balsa amarilla en el río tras el salto, con dos personas del equipo", "Rescatado por la balsa", ancha=True)}
+<p>Una balsa amarilla te recoge abajo. Te tumban, te desatan y te devuelven a tierra firme con una sonrisa que no se va en todo el día.</p>
+
+<h2>El vídeo</h2>
+<p>Aquí está, entero. Por si alguien no se lo cree.</p>
+{video_diario("/assets/video/2018-04-02-kawarau-bungy.mp4", "/assets/video/2018-04-02-bungy-poster.jpg", "El salto, de principio a fin")}
+<p class="remate">Hace un año no me habría imaginado aquí. Hoy me he tirado de un puente.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26}
 
 
 def pagina_articulo(a, prev=None):
