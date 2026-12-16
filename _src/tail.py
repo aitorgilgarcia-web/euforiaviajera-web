@@ -530,7 +530,21 @@ ARTICULOS = [
         "hero": ("2018-06-09-allblacks-estadio", "Con gorra negra y la cara pintada en la grada de Eden Park iluminado de noche, con los jugadores calentando en el césped", "50% 55%"),
         "pie_hero": ("Eden Park", "All Blacks contra Francia"),
         "card": ("2018-06-09-allblacks-estatua", "Imitando el salto de la estatua de bronce de Michael Jones junto al cartel de Eden Park"),
-        "teaser": ("Próximo capítulo", "Seguimos en Auckland."),
+        "teaser": ("Próximo capítulo", "El último viaje empieza bajo tierra."),
+    },
+    {
+        "slug": "el-ultimo-viaje-empieza-en-waitomo",
+        "cap": 39,
+        "fecha": "2018-07-07", "fecha_txt": "7 de julio de 2018",
+        "titulo": "El último viaje empieza en Waitomo",
+        "lead": "He dejado el concesionario, he dejado la casa y he dejado una carta encima de la mesa. Antes de irme a Australia me queda un último viaje por Nueva Zelanda. Y la primera parada es bajo tierra, en una cueva donde el techo brilla como un cielo de estrellas.",
+        "desc": "7 de julio de 2018: salida de madrugada de Auckland con una carta de despedida, último viaje por Nueva Zelanda antes de Australia y primera parada en las Waitomo Glowworm Caves. Capítulo 39 del diario.",
+        "resumen": "Una carta de despedida, el último viaje por Nueva Zelanda y un cielo de luciérnagas bajo tierra.",
+        "desde": "Escrito en Waitomo, primera noche del último viaje",
+        "hero": ("2018-07-07-waitomo-luciernagas", "Mirando hacia arriba en una cueva con el techo lleno de puntos de luz azul de las luciérnagas", "50% 35%"),
+        "pie_hero": ("Waitomo", "Un cielo bajo tierra"),
+        "card": ("2018-07-07-waitomo-pasarela", "En una pasarela iluminada dentro de una cueva de piedra caliza dorada"),
+        "teaser": ("Próxima parada", "Sigue el último viaje."),
     },
 ]
 
@@ -2203,7 +2217,37 @@ def cuerpo_capitulo_38():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38}
+
+def cuerpo_capitulo_39():
+    return f"""
+<p>Hoy me he levantado antes que nadie. Todavía era de noche cuando he cerrado la mochila, he bajado las escaleras sin hacer ruido y he dejado una carta encima de la mesa.</p>
+<p>No había avisado de que me iba. Después de estas semanas en esa casa, con el casero raro y los olores que no podía dejar, no he encontrado el momento, o no he querido encontrarlo. Así que lo he dicho por escrito: gracias, adiós, me voy. Y he salido con el cielo todavía oscuro.</p>
+
+{trayecto(["Auckland", "Waitomo", "Australia"], 1, estoy=True)}
+
+<h2>Cerrando etapas</h2>
+<p>También he dejado el concesionario. Se acabaron los madrugones para mover coches de kilómetro cero, los atascos de una hora y las meteduras de pata en inglés. Ha sido una etapa rara, de las que no echas de menos pero que te dejan anécdotas para años.</p>
+<p>Lo que viene ahora es otra cosa: Australia. Pero antes de cruzar el mar quiero despedirme de este país como se merece. Un último viaje por Nueva Zelanda, sin horarios y sin jefe. Y he elegido empezarlo bajo tierra.</p>
+
+<h2>Waitomo</h2>
+<p>Waitomo está a unas tres horas en coche al sur de Auckland, entre colinas verdes llenas de ovejas. Por fuera no parece gran cosa. Por dentro esconden una red de cuevas de piedra caliza, y en una de ellas vive algo que solo existe aquí: las luciérnagas de Nueva Zelanda, que en realidad son larvas que brillan para cazar.</p>
+{foto("2018-07-07-waitomo-centro-visitantes", "Delante del centro de visitantes de Waitomo, con el techo de arcos de madera y un poste tallado maorí", "La entrada a las cuevas", ancha=True)}
+<p>La visita empieza a pie, bajando por pasarelas entre formaciones que han tardado miles de años en crecer. Estalactitas que cuelgan como cortinas, columnas que parecen derretidas, paredes que brillan con la luz. La guía va contando cómo se formó todo y te pide que no toques nada.</p>
+{pareja(("2018-07-07-waitomo-pasarela", "En una pasarela con barandilla dentro de una cueva de piedra caliza iluminada en tonos dorados", "Bajando a la cueva", "65% 50%"), ("2018-07-07-waitomo-estalactitas", "Delante de una gran formación de estalactitas en la cueva", "Miles de años goteando", "55% 50%"))}
+<p>Una de las salas la llaman la Catedral: alta, enorme y con una acústica famosa en el mundo entero. Cualquier susurro rebota en las paredes.</p>
+
+<h2>Un cielo bajo tierra</h2>
+<p>Y después, la barca. Te subes en silencio, apagan las luces y la barca empieza a deslizarse por un río subterráneo, completamente a oscuras. Nadie habla. Nadie se mueve.</p>
+<p>Y entonces miras hacia arriba.</p>
+<p>Miles de puntitos de luz azul en el techo. Como un cielo estrellado, pero más cerca, casi al alcance de la mano. Y reflejados en el agua negra, debajo de la barca. Durante unos minutos no sabes si estás bajo tierra o flotando en mitad de la noche.</p>
+{foto("2018-07-07-waitomo-luciernagas", "Mirando hacia arriba bajo un techo lleno de puntitos de luz azul en la cueva", "Así me sentía, mirando hacia arriba", ancha=True, pos="50% 40%")}
+<p>Ahí dentro está prohibido hacer fotos, así que estas son las de recuerdo que te hacen a la entrada, con fondo de cueva. Lo de dentro no está en ninguna foto. Solo me lo puedo llevar en la memoria.</p>
+<p>Quizá sea lo mejor. Hay cosas que no caben en una cámara: una barca a oscuras, un techo de estrellas que no son estrellas y la sensación de estar empezando a despedirme de este país.</p>
+<p class="remate">Primer día del último viaje. Y ya me ha brillado el techo.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39}
 
 
 def pagina_articulo(a, prev=None):
