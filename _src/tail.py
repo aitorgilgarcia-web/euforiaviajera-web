@@ -558,7 +558,49 @@ ARTICULOS = [
         "hero": ("2018-07-08-waiotapu-champagne-yo", "Agachado en la pasarela de madera junto a la Champagne Pool humeante, con colinas verdes al fondo", "40% 50%"),
         "pie_hero": ("Wai-O-Tapu", "Champagne Pool"),
         "card": ("2018-07-08-waiotapu-geiser", "Selfie con gorra hacia atrás delante del géiser Lady Knox en erupción"),
-        "teaser": ("Próxima parada", "Sigue el último viaje."),
+        "teaser": ("Próxima parada", "La península de Coromandel."),
+    },
+    {
+        "slug": "coromandel-y-la-catedral-de-roca",
+        "cap": 41,
+        "fecha": "2018-07-09", "fecha_txt": "9 de julio de 2018",
+        "titulo": "Coromandel y la catedral de roca",
+        "lead": "Playas enormes y vacías, troncos que ha traído el mar, miradores sobre islotes y, al final del día, un arco de piedra gigante en Cathedral Cove. Hoy he tenido la península de Coromandel casi para mí solo.",
+        "desc": "9 de julio de 2018: la península de Coromandel en invierno. Playas vacías, el mirador sobre los islotes y el atardecer bajo el arco de Cathedral Cove. Capítulo 41 del diario.",
+        "resumen": "Playas vacías, islotes y el atardecer bajo el arco de Cathedral Cove.",
+        "desde": "Escrito en Coromandel, con arena en las zapatillas",
+        "hero": ("2018-07-09-coromandel-yo-arco", "Silueta de pie bajo el gran arco de roca de Cathedral Cove, con la roca Te Hoho en el mar al fondo", "50% 60%"),
+        "pie_hero": ("Coromandel", "Cathedral Cove"),
+        "card": ("2018-07-09-coromandel-banco", "Sentado en un banco de madera mirando al mar y los islotes al atardecer"),
+        "teaser": ("Próxima parada", "Una playa con agua caliente."),
+    },
+    {
+        "slug": "un-jacuzzi-en-la-arena",
+        "cap": 42,
+        "fecha": "2018-07-10", "fecha_txt": "10 de julio de 2018",
+        "titulo": "Un jacuzzi en la arena",
+        "lead": "Hay una playa en Nueva Zelanda donde cavas un agujero en la arena y sale agua caliente. No es una leyenda. Hoy me he hecho mi propia piscina en Hot Water Beach, en pleno invierno y con el mar rompiendo a unos metros.",
+        "desc": "10 de julio de 2018: Hot Water Beach, en la península de Coromandel. Cavar en la arena con la marea baja y bañarse en agua caliente que sale del suelo. Capítulo 42 del diario.",
+        "resumen": "Cavar un agujero en la arena y bañarse en agua caliente en Hot Water Beach.",
+        "desde": "Escrito en Coromandel, todavía calentito",
+        "hero": ("2018-07-10-hotwater-poza", "Sentado dentro de una poza cavada en la arena llena de agua caliente, con el mar detrás", "50% 50%"),
+        "pie_hero": ("Hot Water Beach", "Mi piscina"),
+        "card": ("2018-07-10-hotwater-sentado", "De espaldas, sentado en la arena con camiseta blanca, mirando el mar y las nubes"),
+        "teaser": ("Próximo capítulo", "El último trekking."),
+    },
+    {
+        "slug": "pinnacles-el-ultimo-trekking",
+        "cap": 43,
+        "fecha": "2018-07-11", "fecha_txt": "11 de julio de 2018",
+        "titulo": "Pinnacles, el último trekking",
+        "lead": "Un camino de leñadores, escalones de piedra, escaleras clavadas en la roca y, arriba, toda la península a mis pies. El último trekking en Nueva Zelanda. Mañana, Australia.",
+        "desc": "11 de julio de 2018: el Pinnacles Track en el valle de Kauaeranga, Coromandel, último trekking en Nueva Zelanda. Noche en Auckland en casa de MA y Esther y, al día siguiente, rumbo a Sídney. Capítulo 43 del diario.",
+        "resumen": "Último trekking en Nueva Zelanda, una noche en Auckland y mañana, Australia.",
+        "desde": "Escrito en Auckland, la última noche",
+        "hero": ("2018-07-11-pinnacles-yo", "Subiendo entre rocas con las agujas de piedra de los Pinnacles detrás y valles verdes al fondo", "50% 40%"),
+        "pie_hero": ("Pinnacles", "Coromandel"),
+        "card": ("2018-07-11-pinnacles-aguja", "Agujas de roca cubiertas de vegetación sobre un valle verde"),
+        "teaser": ("Próximo capítulo", "Australia. Empezando por Sídney."),
     },
 ]
 
@@ -2305,7 +2347,91 @@ def cuerpo_capitulo_40():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40}
+
+def cuerpo_capitulo_41():
+    return f"""
+<p>De Rotorua al norte, hacia la península de Coromandel. Es invierno, es entre semana y se nota: las playas están vacías. Kilómetros de arena con troncos que ha ido dejando el mar, viento, olas y nadie. Ni una sola persona hasta donde alcanza la vista.</p>
+
+{trayecto(["Rotorua", "Coromandel", "Cathedral Cove"], 2, estoy=True)}
+
+<h2>Playas para mí solo</h2>
+<p>He parado en una de esas playas inmensas y me he sentado en un tronco a mirar el mar. Sin prisa. Sin nada que hacer. Es raro, pero cuanto más se acerca el final, más ganas tengo de estar quieto en sitios así, solo mirando.</p>
+{foto("2018-07-09-coromandel-tronco", "Sentado en un tronco sobre la arena mirando el mar con olas y el cielo azul", "Un tronco, el mar y yo", ancha=True, pos="60% 50%")}
+{pareja(("2018-07-09-coromandel-tronco-colina", "Sentado en un tronco a contraluz con una colina de bosque detrás", "Viento y calma"), ("2018-07-09-coromandel-paseo", "Caminando solo por la orilla de una playa enorme bajo un cielo azul", "Kilómetros de arena"))}
+
+<h2>El mirador</h2>
+<p>Después, hacia Cathedral Cove. Antes de bajar a la playa hay un mirador desde donde se ve toda la bahía: el mar plateado por el sol, islotes de roca sueltos por todas partes y las montañas de la península al fondo.</p>
+{foto("2018-07-09-coromandel-mirador", "Vista desde un mirador de una bahía con islotes de roca y montañas al fondo, con el sol bajo", "La bahía desde arriba", ancha=True)}
+
+<h2>Cathedral Cove</h2>
+<p>Se baja andando por un sendero entre árboles hasta la playa. Y ahí está: un arco enorme de roca blanca que atraviesa el acantilado de lado a lado, como la nave de una catedral. Por eso el nombre. Al otro lado del arco, otra playa, y en el agua, una roca altísima en forma de proa, con arbolitos encima.</p>
+{pareja(("2018-07-09-coromandel-arco", "El gran arco de roca de Cathedral Cove con el mar al otro lado", "La catedral"), ("2018-07-09-coromandel-arco-vertical", "El arco de roca visto de frente con la arena y un tronco en primer plano", "Por dentro"))}
+<p>He llegado con el sol ya bajando, casi sin gente, y me he quedado ahí hasta que la luz se ha puesto rosa. Desde dentro del arco, la roca del mar se recorta contra el cielo como en una postal.</p>
+{foto("2018-07-09-coromandel-te-hoho", "Silueta del arco de roca enmarcando una gran roca en el mar al atardecer", "El marco perfecto", ancha=True)}
+{foto("2018-07-09-coromandel-yo-arco", "Silueta de pie bajo el arco, con la roca en el mar y el cielo claro detrás", "Bajo el arco", ancha=True, pos="40% 60%")}
+{pareja(("2018-07-09-coromandel-orilla", "Caminando descalzo por la orilla junto a un acantilado con árboles al atardecer", "Paseo al atardecer"), ("2018-07-09-coromandel-roca", "Sentado en una roca de espaldas mirando el mar y una isla al atardecer", "Mirando al horizonte"))}
+{pareja(("2018-07-09-coromandel-ramas", "Ramas retorcidas de un árbol sobre rocas y el mar", "Árboles sobre el agua"), ("2018-07-09-coromandel-acantilado", "Acantilado blanco visto entre las ramas de un árbol junto al agua", "Último rato de luz"))}
+
+<h2>Un banco frente al mar</h2>
+<p>A la vuelta, ya casi de noche, un banco de madera en lo alto con vistas a los islotes. Me he sentado y no me he movido en un buen rato. Tres días para irme. Y yo aquí, despidiéndome de este país como quien se despide de alguien a quien quiere.</p>
+{foto("2018-07-09-coromandel-banco", "Sentado en un banco de madera en lo alto mirando el mar y los islotes al atardecer", "Despidiéndome", ancha=True, pos="30% 50%")}
+<p class="remate">Hay sitios que parecen hechos para decir adiós. Este es uno.</p>
+"""
+
+
+def cuerpo_capitulo_42():
+    return f"""
+<p>Hoy tocaba una de esas cosas que solo pasan en Nueva Zelanda. A pocos kilómetros de Cathedral Cove hay una playa que se llama, literalmente, Hot Water Beach. Playa de agua caliente. Y el nombre no engaña.</p>
+
+{trayecto(["Cathedral Cove", "Hot Water Beach", "Pinnacles"], 1, estoy=True)}
+
+<h2>Cavar para bañarse</h2>
+<p>El truco es este: bajo la arena hay agua caliente que sube del subsuelo. Si vas cuando la marea está baja y cavas un agujero en el sitio correcto, se llena de agua caliente. A veces tan caliente que quema. Te haces tu propia piscina, te metes dentro y te quedas a remojo con el mar rompiendo a unos metros.</p>
+<p>Cuando he llegado, la playa estaba llena de gente con palas, cavando como locos. Familias, mochileros, niños. Todos en la misma franja de arena, buscando el punto caliente.</p>
+{foto("2018-07-10-hotwater-cavando", "Gente cavando agujeros en la arena de la playa con palas, con el mar y una isla al fondo", "Todo el mundo con su pala", ancha=True)}
+
+<h2>Mi piscina</h2>
+<p>Con la pala en la mano he cavado mi propio agujero. Primero sale agua templada, luego más caliente. Y de repente estás sentado en una bañera de arena, en invierno, en bañador, con el agua caliente hasta la cintura y el viento frío en la cara. Una sensación rarísima y buenísima.</p>
+{foto("2018-07-10-hotwater-poza", "Sentado sonriendo dentro de una poza de agua caliente cavada en la arena", "Mi jacuzzi particular", ancha=True)}
+
+<h2>Paseo por la orilla</h2>
+<p>Después, a secarme paseando por la orilla. La playa es larga, con casas en la colina al fondo, acantilados con árboles y un pájaro negro con el pico naranja picoteando la arena mojada.</p>
+{pareja(("2018-07-10-hotwater-paseo", "Caminando descalzo por la orilla con camiseta blanca y bañador azul, con la colina y las casas al fondo", "Secándome al sol"), ("2018-07-10-hotwater-pajaro", "Un pájaro negro en la orilla con las olas rompiendo detrás", "Compañía en la orilla"))}
+{foto("2018-07-10-hotwater-playa", "La playa larga con la arena mojada, las olas y una colina con casas al fondo", "Hot Water Beach", ancha=True)}
+<p>Y otra vez, como ayer, me he sentado a mirar el mar. Cada vez lo hago más. Creo que es mi forma de guardarme estos sitios dentro antes de irme.</p>
+{pareja(("2018-07-10-hotwater-sentado", "De espaldas, sentado en la arena mirando el mar y un cielo con nubes", "Mirando el mar"), ("2018-07-10-hotwater-contraluz", "Sentado en la arena a contraluz con el sol detrás de las nubes y una colina al fondo", "Contraluz"))}
+<p class="remate">Agua caliente bajo la arena fría. Este país no deja de sorprenderme, ni siquiera al final.</p>
+"""
+
+
+def cuerpo_capitulo_43():
+    return f"""
+<p>Último día en Nueva Zelanda. Y no se me ocurría mejor forma de despedirme que como empecé a enamorarme de este país: caminando hacia arriba.</p>
+
+{trayecto(["Hot Water Beach", "Pinnacles", "Auckland", "Sídney"], 1, estoy=True)}
+
+<h2>El camino de los leñadores</h2>
+<p>El Pinnacles Track sale del valle de Kauaeranga, cerca de Thames. Sigue el antiguo camino por el que subían los caballos con provisiones para los leñadores que talaban los kauris, hace cien años. Puentes colgantes, ríos, bosque cerrado y escalones de piedra que no se acaban nunca.</p>
+<p>Lo último es lo mejor: para llegar a la cima hay que subir por escaleras metálicas clavadas en la roca, con caídas a los lados. Y arriba, a 759 metros, las agujas de piedra que dan nombre al sitio.</p>
+{foto("2018-07-11-pinnacles-yo", "Subiendo entre rocas con las agujas de piedra y una escalera metálica detrás, y valles verdes al fondo", "Casi arriba", ancha=True, pos="50% 40%")}
+{foto("2018-07-11-pinnacles-aguja", "Agujas de roca cubiertas de vegetación sobre un valle verde", "Las agujas", vertical=True)}
+
+<h2>Toda la península a mis pies</h2>
+<p>Desde arriba se ve todo: valles cubiertos de bosque hasta donde alcanza la vista, montañas en capas, nubes que se enganchan en las cumbres y, a lo lejos, el mar a ambos lados de la península.</p>
+{foto("2018-07-11-pinnacles-valle", "Vista de montañas y valles cubiertos de bosque desde la cima, con una roca en primer plano", "Valles infinitos", ancha=True)}
+{foto("2018-07-11-pinnacles-crestas", "Crestas de montaña cubiertas de bosque bajo nubes grises, con el mar al fondo", "Hasta el mar", ancha=True)}
+<p>Después de las fotos, he guardado la cámara y me he quedado un buen rato arriba, solo mirando. Pensando en el chico que llegó a Auckland en noviembre sin saber muy bien qué iba a hacer aquí. En los trabajos, las casas, los amigos, los coches, las montañas, los glaciares, las olas. En todo lo que ha pasado en estos ocho meses.</p>
+
+{posdata("11 de julio, por la noche", f"""
+<p>Bajada, coche y carretera hasta Auckland. Esta noche duermo en casa de MA y Esther. Una última noche en la ciudad donde empezó todo, con amigos, antes de cerrar la mochila otra vez.</p>
+<p>Mañana cojo un avión. Destino: Australia. Primera parada, Sídney.</p>
+<p>Nueva Zelanda se acaba aquí. Pero el viaje no.</p>
+""")}
+<p class="remate">Gracias, Nueva Zelanda. Me voy siendo otro.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43}
 
 
 def pagina_articulo(a, prev=None):
