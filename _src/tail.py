@@ -308,6 +308,19 @@ ARTICULOS = [
         "pie_hero": ("Riverton", "La costa sur"),
         "card": ("2018-03-28-monkey-island-yo", "En la playa de arena con Monkey Island detrás bajo un cielo gris"),
         "teaser": ("Próxima parada", "La costa sur sigue y la carretera no se acaba."),
+    },    {
+        "slug": "del-faro-al-maletero",
+        "cap": 22,
+        "fecha": "2018-03-29", "fecha_txt": "29 de marzo de 2018",
+        "titulo": "Del faro al maletero",
+        "lead": "Una torre de ladrillo, el poste amarillo del fin de la carretera, un faro blanco y pingüinos al atardecer. Y para terminar, mi primera noche durmiendo dentro del coche. No será la última.",
+        "desc": "29 de marzo de 2018: Invercargill, el poste de Bluff, el faro de Waipapa Point y pingüinos en Curio Bay, con la primera noche durmiendo en el coche. Capítulo 22 del diario.",
+        "resumen": "Invercargill, Bluff, el faro de Waipapa Point, pingüinos en Curio Bay y la primera noche en el coche.",
+        "desde": "Escrito dentro del coche, en Curio Bay",
+        "hero": ("2018-03-29-bluff-letrero-yo", "Junto al poste amarillo de Bluff con flechas a medio mundo y la costa verde detrás", "60% 50%"),
+        "pie_hero": ("Bluff", "El final de la carretera"),
+        "card": ("2018-03-29-waipapa-faro-yo", "Delante del faro blanco de Waipapa Point con la puerta roja"),
+        "teaser": ("Próxima parada", "La costa de los Catlins, con el coche como casa."),
     },
 ]
 
@@ -1415,7 +1428,43 @@ def cuerpo_capitulo_21():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21}
+
+def cuerpo_capitulo_22():
+    return f"""
+<p>Hoy el día ha empezado con sol y cielo azul, después de unos días grises. Pantalón corto rojo, camisa de cuadros y carretera hacia el punto más al sur al que se puede llegar en coche en esta isla.</p>
+
+{trayecto(["Riverton", "Invercargill", "Bluff", "Waipapa Point", "Curio Bay"], 4, estoy=True)}
+
+<h2>Una torre en Invercargill</h2>
+<p>Primera parada, Invercargill, la ciudad más al sur de Nueva Zelanda. No me he quedado mucho, pero sí lo suficiente para encontrarme con una torre de ladrillo rojo enorme, con una cúpula plateada arriba, en mitad de un parque. Es un depósito de agua. Aquí hasta los depósitos de agua parecen palacios.</p>
+{foto("2018-03-29-invercargill-torre", "De espaldas mirando hacia arriba una torre de ladrillo rojo con cúpula plateada bajo un cielo azul intenso", "Mirando hacia arriba", vertical=True)}
+
+<h2>Bluff: el final de la carretera</h2>
+<p>Un poco más al sur, Bluff. Aquí se acaba la carretera. Un faro pequeño, blanco con la linterna roja, sobre unas rocas donde rompe el mar. Y el famoso poste amarillo con flechas hacia medio mundo.</p>
+{foto("2018-03-29-bluff-faro", "Con camisa de cuadros y gafas de sol delante de un faro blanco octogonal con la linterna roja sobre las rocas", "El faro de Bluff", ancha=True, pos="35% 50%")}
+<p>Me he puesto a leer las flechas una a una: el ecuador, a 5.133 kilómetros. Tokio, a 9.567. Wellington, a 784. Y Cape Reinga, a 1.401.</p>
+<p>Cape Reinga. Hace cuatro meses estaba allí, en la otra punta del país, delante de otro poste amarillo igual que este, con Anais. El primer viaje de verdad que hice aquí. Y hoy estoy en el otro extremo. De punta a punta.</p>
+{pareja(("2018-03-29-bluff-letrero", "Poste amarillo de Bluff con flechas al ecuador, Tokio, Cape Reinga, Wellington y Dog Island", "De aquí a todas partes"), ("2018-03-29-bluff-letrero-yo", "Junto al poste amarillo de Bluff con la costa verde y el mar detrás", "Del norte al sur", "45% 50%"))}
+
+<h2>Waipapa Point</h2>
+<p>Siguiendo la costa hacia el este, Waipapa Point: rocas oscuras, mar azul y un faro blanco de madera con la puerta roja, solo en lo alto, entre matas de hierba que el viento no deja en paz.</p>
+{foto("2018-03-29-waipapa-rocas", "Rocas oscuras y pulidas en una cala de cantos negros con el mar azul rompiendo", "La costa de Waipapa", ancha=True)}
+{pareja(("2018-03-29-waipapa-faro", "El faro blanco de Waipapa Point con la puerta roja al final de unas escaleras entre hierbas", "Subiendo al faro"), ("2018-03-29-waipapa-faro-yo", "De pie delante del faro blanco con la puerta y la base rojas", "Faro y yo", "50% 60%"))}
+<p>Por esta zona hay árboles que el viento ha doblado tanto que crecen casi tumbados, retorcidos, con el tronco formando una cueva. Me he metido debajo de uno. Si el viento es capaz de hacer esto con un árbol, mejor no imaginar lo que sopla aquí en invierno.</p>
+{foto("2018-03-29-arbol-viento", "Agachado bajo un árbol retorcido y doblado por el viento que forma una especie de cueva", "Esculpido por el viento", ancha=True, pos="60% 50%")}
+
+<h2>Pingüinos en Curio Bay</h2>
+<p>Y al caer la tarde, Curio Bay. Me he sentado en las rocas a esperar, en silencio. Y aparecieron: pingüinos saliendo del mar, uno a uno, subiendo despacio por las rocas hacia sus nidos. Pingüinos. En libertad. A unos metros de mí. No tengo fotos que les hagan justicia, así que los guardo aquí, en la memoria.</p>
+
+<h2>Una cama con ruedas</h2>
+<p>Entre faro y faro, pingüinos y carretera, se me ha hecho tardísimo. Tenía un hostal reservado, ya ni sé dónde, pero no llegaba. Así que en Curio Bay he alquilado una plaza en una especie de camping, he echado los asientos para atrás y he montado la cama dentro del coche.</p>
+<p>Es mi primera noche durmiendo así. No será la última. No es la mejor forma de dormir, eso está claro: frío, poco espacio, las piernas que no se estiran. Pero forma parte de la aventura. Y lo llevo muy bien, de verdad.</p>
+<p>Porque, ahora mismo, no hay nada en el mundo que me haga más feliz que este viaje.</p>
+<p class="remate">Hoy he dormido en un coche. Y nunca he estado tan a gusto en ningún sitio.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22}
 
 
 def pagina_articulo(a, prev=None):
