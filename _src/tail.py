@@ -236,11 +236,25 @@ ARTICULOS = [
         "lead": "Se acabaron las cocinas. Iñigo me ha llevado al aeropuerto después de desayunar, he volado a Christchurch y me espera un coche de alquiler. Empieza el viaje para el que llevo meses ahorrando.",
         "desc": "21 y 22 de marzo de 2018: despedida de Auckland, vuelo a Christchurch, reencuentro con Anais y dos días recorriendo la ciudad, entre jardines, una catedral herida y un museo lleno de sorpresas. Capítulo 16 del diario.",
         "resumen": "Último adiós a Auckland, vuelo a Christchurch y dos días recorriendo la ciudad.",
-        "desde": "Escrito en Christchurch, la segunda noche",
+        "desde": "Escrito en Christchurch",
         "hero": ("2018-03-21-rio-avon", "El río Avon entre césped verde, un sauce llorón y un puente de piedra al fondo", "50% 60%"),
         "pie_hero": ("Christchurch", "El río Avon"),
         "card": ("2018-03-21-catedral", "La catedral de Christchurch con una parte derrumbada y estructuras metálicas que la sostienen"),
         "teaser": ("Oamaru", "Primera parada de la ruta por la isla Sur."),
+    },
+    {
+        "slug": "oamaru-donde-empece-a-enamorarme",
+        "cap": 17,
+        "fecha": "2018-03-22", "fecha_txt": "22 de marzo de 2018",
+        "titulo": "Oamaru, donde empecé a enamorarme",
+        "lead": "Primera etapa por carretera en la isla Sur: un faro en Timaru y, al final del día, Oamaru. Un pueblo de piedra blanca junto a un mar gris y revuelto. No sé explicarlo, pero aquí he sentido paz.",
+        "desc": "22 de marzo de 2018: carretera de Christchurch a Oamaru con parada en el faro de Timaru. Bahía con barcos, piedra blanca, steampunk y la sensación de empezar a enamorarse de Nueva Zelanda. Capítulo 17 del diario.",
+        "resumen": "Faro en Timaru, piedra blanca y mar revuelto en Oamaru: aquí empecé a enamorarme de Nueva Zelanda.",
+        "desde": "Escrito en un hostal de Oamaru",
+        "hero": ("2018-03-22-rocas-sentado", "Sentado en una roca junto al mar revuelto, con algas rojas en la orilla y el cielo gris", "60% 55%"),
+        "pie_hero": ("Oamaru", "Mar gris, paz"),
+        "card": ("2018-03-22-bahia-espalda", "De espaldas mirando la bahía de Oamaru con barcos fondeados y una colina"),
+        "teaser": ("Próxima parada", "La carretera sigue hacia el sur."),
     },
 ]
 
@@ -1143,7 +1157,7 @@ def cuerpo_capitulo_16():
 <p>Y por la noche, una cara conocida. Anais, mi compañera de piso en Auckland, la de las fajitas en Paihia, se vino a Christchurch hace un tiempo y ya trabaja aquí, siguiendo su propia aventura. Hemos cenado juntos y nos hemos puesto al día de todo. Encontrarte con alguien de tu historia en otra isla tiene algo de mágico.</p>
 
 <h2>Veintidós de marzo: la ciudad, a mi aire</h2>
-<p>Hoy he recorrido Christchurch por mi cuenta, sin prisa y sin plan. Empecé por los jardines botánicos: rosales enormes en flor, un templete blanco con el techo de madera y el sol de marzo, que aquí ya es otoño.</p>
+<p>Esta mañana he recorrido Christchurch por mi cuenta, sin prisa y sin plan. Empecé por los jardines botánicos: rosales enormes en flor, un templete blanco con el techo de madera y el sol de marzo, que aquí ya es otoño.</p>
 {pareja(("2018-03-21-rosaleda", "Sentado en el césped con gafas de sol delante de rosales en flor", "Entre rosas", "50% 50%"), ("2018-03-21-templete", "De pie en un templete blanco con columnas y techo de madera, rodeado de árboles", "Bandsmens Memorial", "50% 60%"))}
 <p>Y luego, el río Avon cruzando la ciudad entre sauces llorones y césped recién cortado. Es de esos sitios donde te sientas un rato y se te olvida mirar el reloj.</p>
 {foto("2018-03-21-rio-avon", "El río Avon entre césped, hierba alta y un sauce llorón, con un puente al fondo", "El Avon, tranquilo", ancha=True)}
@@ -1156,12 +1170,51 @@ def cuerpo_capitulo_16():
 {pareja(("2018-03-21-piano", "Tocando un piano antiguo de madera instalado en la calle", "Un piano para cualquiera", "40% 50%"), ("2018-03-21-mural-banco", "Sentado en un banco a rayas delante de un mural de labios rojos gigantes", "Murales en cada esquina", "45% 55%"))}
 {foto("2018-03-21-tranvia", "Un tranvía antiguo verde y crema de Christchurch Tramways circulando bajo los árboles", "El tranvía de siempre", ancha=True)}
 {pareja(("2018-03-21-torre-reloj", "Torre del reloj victoriana de piedra y hierro con la inscripción Diamond Jubilee 1837-1897", "Diamond Jubilee, 1837-1897"), ("2018-03-21-reina-victoria", "Estatua de la reina Victoria sobre un pedestal rodeado de flores rojas", "La reina, vigilando"))}
-<p>Segunda noche en Christchurch. Mañana arranco el coche y pongo rumbo al sur. Primera parada: Oamaru.</p>
+<p>Después de comer, arranco el coche y pongo rumbo al sur. Primera parada: Oamaru.</p>
 <p class="remate">He venido a recorrer el país. Y la primera ciudad que me encuentro me enseña cómo se vuelve a empezar.</p>
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16}
+
+def cuerpo_capitulo_17():
+    return f"""
+<p>Primer día de verdad en la carretera. Sin cocina, sin horarios, sin nadie esperándome en ningún sitio. Solo yo, el coche y la costa este de la isla Sur bajando hacia el sur.</p>
+
+{trayecto(["Christchurch", "Timaru", "Oamaru"], 2, estoy=True)}
+
+<h2>Un faro en Timaru</h2>
+<p>A mitad de camino he parado en Timaru para estirar las piernas. Un faro blanco de madera, con la cúpula roja, entre cipreses oscuros y con el mar de color jade detrás. El cielo, gris. Hacía frío de otoño y no he tenido ninguna prisa por volver al coche.</p>
+{foto("2018-03-22-timaru-faro", "De pie con chaqueta junto a un faro blanco de madera con la cúpula roja, entre árboles oscuros y el mar detrás", "Primera parada: Timaru", ancha=True, pos="50% 45%")}
+
+<h2>Llegar a Oamaru</h2>
+<p>A media tarde he llegado a Oamaru. He dejado la mochila en el hostal: literas de madera con cortinas llenas de nombres de lugares de Nueva Zelanda y un salón con un ventanal, un sillón rojo y un telescopio apuntando al puerto. Me ha parecido una buena señal.</p>
+{pareja(("2018-03-22-hostal-literas", "Literas de madera oscura con cortinas estampadas con nombres de lugares", "Mi cama esta noche"), ("2018-03-22-hostal-salon", "Salón con sofá gris, sillón rojo y un telescopio junto al ventanal con vistas al puerto", "Un telescopio mirando al mar"))}
+<p>Y luego, a caminar. El pueblo baja hasta una bahía con barcos de pesca y veleros fondeados, un parque de césped junto al agua y una colina verde cerrando el puerto.</p>
+{foto("2018-03-22-puerto-parque", "Parque de césped junto a la bahía de Oamaru con barcos fondeados y una colina al fondo", "La bahía de Oamaru", ancha=True)}
+
+<h2>El mar revuelto</h2>
+<p>Al otro lado del espigón el mar estaba bravo. Olas rompiendo contra las rocas, arena oscura y la orilla cubierta de algas rojas. Me he apoyado en una barandilla y me he quedado mirando un buen rato. Hasta las gaviotas parecían estar haciendo lo mismo, en fila, quietas, mirando al agua.</p>
+{foto("2018-03-22-costa-olas", "Olas rompiendo en una playa de arena oscura con algas rojas y rocas, bajo un cielo de tormenta", "Mar del sur", ancha=True)}
+{pareja(("2018-03-22-barandilla", "Apoyado en una barandilla de madera mirando las olas en la playa", "Mirando el mar", "20% 50%"), ("2018-03-22-gaviotas", "Cinco gaviotas en fila sobre una barandilla de madera frente al mar revuelto", "Compañeras de barandilla"))}
+
+<h2>Paz</h2>
+<p>Y entonces ha pasado algo que no sé muy bien cómo contar. Me he sentado en una roca, frente a las olas, y he sentido paz. Una tranquilidad que no recordaba. Ni prisa, ni turnos, ni cuentas pendientes. Solo el ruido del mar y la sensación de estar exactamente donde tenía que estar.</p>
+{foto("2018-03-22-rocas-sentado", "Sentado en una roca mirando el mar revuelto, con algas rojas en la orilla y la costa al fondo", "Aquí, sin más", ancha=True)}
+<p>Después he bajado a la bahía, donde el agua estaba en calma y los barcos ni se movían. El contraste entre un lado y otro del espigón me ha parecido una metáfora de estos meses.</p>
+{foto("2018-03-22-bahia-barcos", "Barcos fondeados en el agua tranquila de la bahía con la espuma de una ola pequeña en la orilla", "El otro lado: calma", ancha=True)}
+{pareja(("2018-03-22-bahia-espalda", "De espaldas con chaqueta mirando los barcos de la bahía", "Mirando los barcos", "25% 50%"), ("2018-03-22-bahia-jersey", "De espaldas con un jersey blanco mirando la bahía y la colina", "Sin querer irme", "25% 50%"))}
+
+<h2>Piedra blanca y máquinas de vapor</h2>
+<p>Oamaru es famoso por sus edificios victorianos de piedra blanca, una caliza de la zona que le da a todo un tono claro y elegante. En el barrio antiguo, almacenes con letreros de otra época y vías oxidadas. Y de repente, el Steampunk HQ: una locomotora retorcida llena de tubos, engranajes y chatarra, como sacada de una novela de ciencia ficción del siglo XIX.</p>
+{pareja(("2018-03-22-whitestone", "Posando junto a unas ruedas de tren oxidadas delante de un almacén de piedra con el rótulo Whitestone City", "Whitestone City", "30% 50%"), ("2018-03-22-steampunk", "Locomotora steampunk de chatarra y tubos delante de un edificio victoriano de piedra con el rótulo Steampunk HQ", "Steampunk HQ"))}
+<p>Ya con la luz de la tarde, he subido hasta una iglesia de piedra con una aguja altísima y me he sentado en un banco curvo, también de piedra, rodeado de flores.</p>
+{pareja(("2018-03-22-iglesia-banco", "Sentado en un banco curvo de piedra con una iglesia de aguja alta detrás", "Bajo la aguja", "50% 55%"), ("2018-03-22-iglesia-perfil", "Sentado de perfil junto al remate tallado de un banco de piedra, con la iglesia y flores", "Un rato más", "40% 50%"))}
+<p>Escribo esto en el salón del hostal, al lado del telescopio. Llevo casi cinco meses en este país y hoy, por primera vez, he sentido algo distinto. No es solo que me guste. Es que empiezo a quererlo.</p>
+<p class="remate">Hoy, en un pueblo de piedra blanca, he empezado a enamorarme de Nueva Zelanda.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17}
 
 
 def pagina_articulo(a, prev=None):
