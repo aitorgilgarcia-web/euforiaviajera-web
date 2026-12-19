@@ -979,6 +979,20 @@ ARTICULOS = [
         "card": ("2019-03-16-whitsundays-salto", "Saltando con los brazos abiertos en una playa de arena blanca bajo nubes enormes"),
         "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
     },
+    {
+        "slug": "airlie-beach-con-erica-y-kristy",
+        "cap": 71,
+        "fecha": "2019-03-17", "fecha_txt": "17 de marzo de 2019",
+        "titulo": "Airlie Beach, con Erica y Kristy",
+        "lead": "Kristy, la misma que me despidió en el muelle de Tangalooma, ahora vive en Airlie Beach. Así que hoy toca juntarnos: Erica, Kristy, Héctor y yo. Un día sin plan, de los que no necesitan nada más que buena compañía.",
+        "desc": "17 de marzo de 2019: Airlie Beach con Erica y Kristy, amigas del resort de Tangalooma, y Héctor. Una furgoneta pintada de colores, piscina y un día tranquilo de reencuentro. Capítulo 71 del diario.",
+        "resumen": "Reencuentro con Kristy y Erica, amigas del resort, en Airlie Beach.",
+        "desde": "Escrito en Airlie Beach",
+        "hero": ("2019-03-17-airlie-furgo-pintada", "Con Héctor y Erica posando en una furgoneta pintada con un arrecife de coral y una tortuga", "50% 50%"),
+        "pie_hero": ("Airlie Beach", "Queensland"),
+        "card": ("2019-03-17-airlie-kristy-erica", "Selfie sonriendo con Kristy y Erica delante de una furgoneta"),
+        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+    },
 ]
 
 
@@ -3567,7 +3581,28 @@ def cuerpo_capitulo_70():
 <p class="remate">Un amigo de casa, una amiga del resort y una playa blanca en mitad del mar. Así sabe Australia en ruta.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70}
+
+def cuerpo_capitulo_71():
+    return f"""
+<p>Segundo día en Airlie Beach. Y el mundo de Tangalooma sigue apareciendo por el camino.</p>
+
+{trayecto(["Townsville", "Airlie Beach", "Costa este"], 1, estoy=True)}
+
+<h2>Kristy</h2>
+<p>Kristy, compañera del resort, se ha venido a vivir aquí. La última vez que la vi fue en el muelle de la isla, junto a Isi y Nina, despidiéndome mientras el ferry se alejaba. Hoy nos juntamos otra vez, con Erica también. Abrazos, risas y ese momento raro de ver fuera de la isla, sin uniforme, a gente con la que has compartido turnos durante meses.</p>
+{foto("2019-03-17-airlie-kristy-erica", "Selfie sonriendo con Kristy y Erica al sol, delante de una furgoneta", "Con Kristy y Erica", ancha=True)}
+
+<h2>La furgoneta de colores</h2>
+<p>Y la foto del día: una furgoneta pintada de arriba abajo con un arrecife de coral, peces y una tortuga enorme en el capó. Héctor asomado por la puerta, yo subido detrás, Erica sentada delante. Parecemos la portada de un disco de los setenta.</p>
+{foto("2019-03-17-airlie-furgo-pintada", "Con Héctor y Erica posando en una furgoneta pintada con un arrecife de coral, peces y una tortuga, entre palmeras", "La banda del arrecife", ancha=True)}
+
+<h2>Un baño y nada más</h2>
+<p>El resto del día, sin planes. Un baño en la piscina, flotar un rato bajo las palmeras y dejar pasar las horas. Después de varios días seguidos de carretera y excursiones, se agradece.</p>
+{foto("2019-03-17-airlie-piscina", "Bañándome solo en una piscina turquesa rodeada de palmeras", "Flotando", vertical=True)}
+<p class="remate">Dejé la isla, pero la isla no me ha dejado a mí. Sigue apareciendo, en forma de amigos, en cada parada.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71}
 
 
 def pagina_articulo(a, prev=None):
