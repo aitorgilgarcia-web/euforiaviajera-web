@@ -1441,6 +1441,20 @@ ARTICULOS = [
         "card": ("2019-05-29-ninhbinh-trangan-mirador", "De espaldas con sombrero cónico en un mirador, con un río verde entre montañas de roca envueltas en bruma"),
         "teaser": ("Próximo capítulo", "Seguimos por Vietnam."),
     },
+    {
+        "slug": "hue-la-pagoda-junto-al-rio-del-perfume",
+        "cap": 104,
+        "fecha": "2019-05-31", "fecha_txt": "Mayo de 2019",
+        "titulo": "Hue: la pagoda junto al río del Perfume",
+        "lead": "Vuelo de Hanói a Hue, la antigua capital imperial de Vietnam. Antes de reunirme con los chicos, una mañana a solas: una torre de siete pisos sobre el río del Perfume, barcas con cabeza de dragón y un coche azul con una historia que pone la piel de gallina.",
+        "desc": "Mayo de 2019: llegada a Hue, en el centro de Vietnam. La pagoda de Thien Mu junto al río del Perfume, sus barcas dragón y el coche del monje Thich Quang Duc. Capítulo 104 del diario.",
+        "resumen": "Hue, la antigua capital: la pagoda de Thien Mu, el río del Perfume y el coche azul del monje.",
+        "desde": "Escrito en Hue",
+        "hero": ("2019-05-31-hue-rio", "Una barca dragón de colores amarrada en el río del Perfume, con otras barcas y montañas verdes reflejadas en el agua", "50% 60%"),
+        "pie_hero": ("Hue", "Vietnam"),
+        "card": ("2019-05-31-hue-pagoda-yo", "Junto a un incensario de bronce delante de una pagoda de piedra de varios pisos rodeada de pinos"),
+        "teaser": ("Próximo capítulo", "Hue en moto."),
+    },
 ]
 
 
@@ -4949,7 +4963,32 @@ def cuerpo_capitulo_103():
 <p class="remate">Cientos de escalones para llegar arriba. Y ni uno solo de ellos me sobró.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103}
+
+def cuerpo_capitulo_104():
+    return f"""
+<p>Me despido del norte. Cojo un avión en Hanói y aterrizo en Hue, en el centro del país, la que fue capital imperial de Vietnam. Los chicos también vienen hacia aquí, y la idea es alquilar unas motos y movernos juntos. Pero hasta que nos reunamos, tengo unas horas para mí. Y las dedico a una pagoda.</p>
+
+{trayecto(["Hanói", "Ninh Binh", "Hue", "España"], 2, estoy=True)}
+
+<h2>El río del Perfume</h2>
+<p>La pagoda de Thien Mu está sobre una pequeña colina a orillas del río del Perfume. Desde arriba, el agua está tan quieta que refleja los árboles y las nubes como un espejo. Y por el río navegan unas barcas preciosas: alargadas, pintadas con escamas rojas, amarillas y azules, y con una cabeza de dragón en la proa.</p>
+{foto("2019-05-31-hue-rio", "Una barca dragón de colores amarrada en el río del Perfume, con otras barcas y montañas verdes reflejadas en el agua quieta", "Barcas dragón en el río del Perfume", ancha=True)}
+
+<h2>La torre de siete pisos</h2>
+<p>Y en lo alto, la torre: siete pisos de ladrillo antiguo, con una ventana en arco en cada uno y la piedra manchada por el tiempo y la humedad. Alrededor, un pinar que da sombra y un silencio que se agradece después del ruido de Hanói.</p>
+{foto("2019-05-31-hue-torre", "La torre de siete pisos de la pagoda de Thien Mu, de ladrillo antiguo, entre árboles y bajo un cielo nublado", "La torre de Thien Mu", vertical=True)}
+<p>Más adentro, entre los pinos, otra pagoda más pequeña de piedra gris con tejados verdes y dorados, y delante un incensario de bronce con asas de dragón. Pido a alguien que me haga una foto. Viajando solo, aprendes a pedirlo sin vergüenza.</p>
+{foto("2019-05-31-hue-pagoda-yo", "Junto a un incensario de bronce con asas de dragón delante de una pagoda de piedra con tejados verdes y dorados, rodeada de pinos", "Entre pinos", ancha=True)}
+
+<h2>El coche azul</h2>
+<p>Y en un rincón del recinto, algo que no esperaba encontrar: un coche antiguo, un Austin azul cielo, guardado en un pequeño garaje con paredes verdes. Parece un coche más, hasta que ves la foto colgada detrás.</p>
+<p>En ese coche viajó en 1963 el monje Thich Quang Duc, que vivía en esta pagoda, hasta Saigón. Allí, en mitad de un cruce, se inmoló en protesta por la persecución que sufrían los budistas en el país. La fotografía de aquel día dio la vuelta al mundo. Y el coche sigue aquí, en silencio.</p>
+{foto("2019-05-31-hue-coche", "Un coche Austin azul antiguo guardado en un garaje con paredes verdes, con un retrato de un monje y una fotografía antigua en la pared", "El coche de Thich Quang Duc", ancha=True)}
+<p>Me quedo un rato mirándolo. Hay sitios que son bonitos. Y hay otros que, además, te recuerdan que detrás de cada lugar hay historias que pesan.</p>
+<p class="remate">Una torre, un río y un coche azul. Hue me ha recibido con calma y con memoria.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104}
 
 
 def pagina_articulo(a, prev=None):
