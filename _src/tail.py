@@ -655,7 +655,35 @@ ARTICULOS = [
         "hero": ("2018-08-26-rocodromo-sala", "Interior de un rocódromo con paredes moradas y azules llenas de presas de colores y gente con arneses", "50% 60%"),
         "pie_hero": ("Brisbane", "Rocódromo"),
         "card": ("2018-08-26-rocodromo-colgado", "Un amigo con camiseta amarilla colgado de la cuerda, riéndose, junto a la pared de escalada"),
-        "teaser": ("Próximo capítulo", "Seguimos en Australia."),
+        "teaser": ("Próximo capítulo", "Trabajo nuevo. Y en una isla."),
+    },
+    {
+        "slug": "camarero-en-tangalooma",
+        "cap": 48,
+        "fecha": "2018-10-01", "fecha_txt": "Octubre de 2018",
+        "titulo": "Camarero en Tangalooma",
+        "lead": "Semanas buscando trabajo en Brisbane, un currículum con más imaginación que experiencia y una llamada que no esperaba. Ahora vivo en una isla, trabajo en la barra de un resort y nunca antes había sido camarero.",
+        "desc": "Octubre de 2018: después de semanas buscando trabajo en Brisbane, consigo un puesto de camarero en el Tangalooma Island Resort, en Moreton Island, y me mudo a la isla. Capítulo 48 del diario.",
+        "resumen": "Un currículum inventado, una entrevista por teléfono y una nueva vida detrás de la barra en Moreton Island.",
+        "desde": "Escrito en Moreton Island, después de mi primer turno",
+        "hero": ("2018-10-01-tangalooma-tiradores", "Sonriendo detrás de los tiradores de cerveza de la barra, con camisa blanca y la placa con mi nombre", "50% 30%"),
+        "pie_hero": ("Tangalooma", "Moreton Island"),
+        "card": ("2018-10-01-tangalooma-coco", "Detrás de la barra con camisa blanca, sujetando un coco con pajita y una sombrilla rosa"),
+        "teaser": ("Próximo capítulo", "Navidad en la isla."),
+    },
+    {
+        "slug": "navidad-detras-de-la-barra",
+        "cap": 49,
+        "fecha": "2018-12-25", "fecha_txt": "25 de diciembre de 2018",
+        "titulo": "Navidad detrás de la barra",
+        "lead": "Hace un año pasaba la Navidad en bañador en Waiheke. Este año la paso con camisa blanca, sirviendo copas en una isla y rodeado de un equipo que, sin darme cuenta, se ha convertido en mi familia.",
+        "desc": "25 de diciembre de 2018: Navidad trabajando en el Tangalooma Island Resort, en Moreton Island, con el equipo del bar, un buffet de marisco y un muñeco de nieve hecho de melón. Capítulo 49 del diario.",
+        "resumen": "Segunda Navidad lejos de casa: trabajando en la isla con un equipo que ya es familia.",
+        "desde": "Escrito en Moreton Island, al acabar el turno",
+        "hero": ("2018-12-25-tangalooma-buffet", "Junto a una barca llena de marisco y fruta con un muñeco de nieve de melón con cuernos de reno, con el mar detrás", "50% 45%"),
+        "pie_hero": ("Tangalooma", "Navidad"),
+        "card": ("2018-12-25-tangalooma-selfie", "Selfie sonriente con tres compañeros del bar, todos con camisa de trabajo"),
+        "teaser": ("Próximo capítulo", "Seguimos en Tangalooma."),
     },
 ]
 
@@ -2613,7 +2641,61 @@ def cuerpo_capitulo_47():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47}
+
+def cuerpo_capitulo_48():
+    return f"""
+<p>Ha costado. Semanas en Brisbane mandando currículums, entrando en bares, restaurantes y tiendas, preguntando si necesitaban a alguien. Respuestas, pocas. Y cada semana sin trabajo se nota en la cuenta y en el ánimo.</p>
+<p>Así que hice algo de lo que no estoy especialmente orgulloso, pero que aquí hace mucha gente: me inventé un poco el currículum. Puse que tenía experiencia de camarero. No la tenía. En mi vida había trabajado detrás de una barra.</p>
+
+{trayecto(["Brisbane", "Moreton Island"], 1, estoy=True)}
+
+<h2>La llamada</h2>
+<p>Y entonces, estando en Brisbane, me sonó el teléfono. Era René, del Tangalooma Island Resort, para hacerme una entrevista. Todavía recuerdo los nervios: en inglés, por teléfono, intentando sonar como alguien que lleva años sirviendo copas. Creo que dudó mucho. Yo también habría dudado.</p>
+<p>Pero unos días después llegó un email: me habían seleccionado.</p>
+<p>Dejé todo lo que tenía en Brisbane, que tampoco era mucho, y me mudé a la isla.</p>
+
+<h2>Una isla de arena</h2>
+<p>Moreton Island está frente a la costa de Brisbane, a algo más de una hora en ferry. Es casi toda arena, dunas y playas de agua clara, y en la costa oeste está Tangalooma, el resort. Ahí viviré, trabajaré y pasaré los próximos meses.</p>
+<p>Lo confieso: los primeros días pensé que esto no era para mí. Lejos de todo, rodeado de gente que no conocía, con un trabajo que no sabía hacer y un inglés que todavía cojeaba. No me veía viviendo así seis meses.</p>
+
+<h2>Aprender a ser camarero</h2>
+<p>Así que tocó aprender rápido. Cómo tirar una cerveza sin que salga toda espuma. Cómo se llaman las cervezas australianas, que no conocía ni de oídas. Cómo preparar un cóctel sin que se note que es el primero. Cómo entender a un cliente con acento australiano cerrado pidiendo algo que no sabes ni qué es.</p>
+{foto("2018-10-01-tangalooma-grifo", "Tirando una cerveza de un grifo de la barra, con camisa blanca y luces moradas", "Mi primera cerveza bien tirada. Bueno, casi.", vertical=True)}
+{pareja(("2018-10-01-tangalooma-tiradores", "Sonriendo detrás de los tiradores de cerveza", "Detrás de la barra"), ("2018-10-01-tangalooma-coco", "Sujetando un coco con pajita y una sombrilla rosa", "Cócteles con sombrillita"))}
+{pareja(("2018-10-01-tangalooma-removiendo", "Removiendo un cóctel en una copa de vino, con camisa hawaiana", "Concentración máxima"), ("2018-10-01-tangalooma-copa", "Presentando una copa en la barra iluminada de morado", "Servido"))}
+
+<h2>Camisas hawaianas</h2>
+<p>Algunos días cambiábamos la camisa blanca por una hawaiana. Los días de crucero la isla se llena de gente que viene a pasar el día, y todo el resort se viste de vacaciones. Flamencos, palmeras, flores, y nosotros corriendo de un lado a otro en carritos de golf.</p>
+{pareja(("2018-10-01-tangalooma-carrito", "Selfie en un carrito de golf con una compañera, los dos con camisas hawaianas", "En el carrito"), ("2018-10-01-tangalooma-camisas", "Con dos compañeros detrás de un mostrador, los tres con camisas hawaianas", "Uniforme de crucero"))}
+<p>Poco a poco, sin darme cuenta, el miedo se ha ido convirtiendo en otra cosa. Las caras nuevas ya tienen nombre. Los turnos ya no me asustan. Y el inglés, a fuerza de usarlo ocho horas al día, por fin empieza a salir solo.</p>
+{foto("2018-10-01-tangalooma-trio", "Con dos compañeros detrás de la barra, los tres con camisa blanca", "El equipo", ancha=True)}
+<p class="remate">Llegué a la isla pensando que no iba a aguantar. Empiezo a pensar que no me voy a querer ir.</p>
+"""
+
+
+def cuerpo_capitulo_49():
+    return f"""
+<p>Hace justo un año pasaba la Navidad en bañador en Waiheke, en Nueva Zelanda, con comida preparada y el mar delante. Hoy vuelvo a estar en una isla, con el mar delante y en pleno verano. Pero esta vez estoy al otro lado: con camisa blanca y trabajando.</p>
+
+<h2>Navidad a treinta grados</h2>
+<p>En Tangalooma la Navidad se celebra a lo grande. Para el buffet han llenado una barca entera de marisco: gambas, ostras, mejillones, cerezas y piñas. Y, presidiéndolo todo, un muñeco de nieve hecho de melón, con cuernos de reno y bufanda de espumillón. Un muñeco de nieve a treinta grados, junto al mar. Solo podía ser aquí.</p>
+{foto("2018-12-25-tangalooma-buffet", "Junto a una barca llena de marisco y fruta con un muñeco de nieve de melón y el mar detrás", "Feliz Navidad desde la isla", vertical=True)}
+
+<h2>Mi otra familia</h2>
+<p>Lo mejor de estos meses no ha sido la isla, aunque sea preciosa. Ha sido la gente. Australianos y gente de medio mundo, casi todos más jóvenes que yo, que me han enseñado a tirar cervezas, me han corregido el inglés mil veces y se han reído conmigo y de mí a partes iguales.</p>
+{pareja(("2018-12-25-tangalooma-equipo", "Con dos compañeras detrás de la barra iluminada de morado", "Compañeras de barra"), ("2018-12-25-tangalooma-barra", "Con dos compañeros detrás de la barra, junto a los tiradores", "Compañeros de barra"))}
+<p>Los turnos son largos, pero se pasan rápido cuando trabajas con amigos. Y los mejores momentos muchas veces ni siquiera son en la barra: son en la cámara del almacén, entre cajas, cuando paramos cinco minutos, nos reímos de cualquier cosa y nos hacemos una foto.</p>
+{foto("2018-12-25-tangalooma-camara", "Apoyado en unas cajas en el almacén del bar, con camisa blanca y acreditación roja", "Mi rincón del almacén", ancha=True)}
+{pareja(("2018-12-25-tangalooma-brindis", "Brindando con dos compañeros en el almacén", "Un brindis rápido"), ("2018-12-25-tangalooma-moet", "Selfie con dos compañeros, uno sujetando una botella de Moët", "Posando con lo caro"))}
+{foto("2018-12-25-tangalooma-selfie", "Selfie sonriente con tres compañeros del bar", "La familia de Tangalooma", ancha=True)}
+
+<h2>Lejos, pero no solo</h2>
+<p>Es mi segunda Navidad lejos de casa. Y, aunque se echa de menos a la familia, este año no me he sentido solo. He tenido otra familia, una de camisa blanca y placa con el nombre, que me ha hecho sentir en casa en mitad de una isla de arena.</p>
+<p class="remate">El año pasado, Navidad en bañador. Este, Navidad con camisa. Lo que no cambia es lo bien acompañado que estoy.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49}
 
 
 def pagina_articulo(a, prev=None):
