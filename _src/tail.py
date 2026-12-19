@@ -1259,6 +1259,34 @@ ARTICULOS = [
         "card": ("2019-04-30-brisbane-noche-casa", "Selfie de noche con cinco amigos alrededor de una mesa de madera en un patio"),
         "teaser": ("Próximo capítulo", "Bali."),
     },
+    {
+        "slug": "bali-uluwatu-y-sus-monos",
+        "cap": 91,
+        "fecha": "2019-05-13", "fecha_txt": "Mayo de 2019",
+        "titulo": "Bali: Uluwatu y sus monos",
+        "lead": "Adiós, Australia. Hola, Bali. Primera parada en el sudeste asiático, donde me espera Héctor. Y primera excursión: un templo colgado de un acantilado sobre el Índico, un sarong morado obligatorio y unos monos que no respetan nada, ni siquiera tu botella de agua.",
+        "desc": "Mayo de 2019: llegada a Bali, primera parada del viaje por el sudeste asiático antes de volver a España, y reencuentro con Héctor. Visita al templo de Uluwatu, sobre los acantilados del Índico, con sarong y monos. Capítulo 91 del diario.",
+        "resumen": "Llegada a Bali y templo de Uluwatu: acantilados sobre el Índico, sarong morado y monos ladrones.",
+        "desde": "Escrito en Bali",
+        "hero": ("2019-05-13-uluwatu-templo", "Un templo balinés en lo alto de un acantilado verde sobre el océano azul, con olas rompiendo abajo", "50% 45%"),
+        "pie_hero": ("Uluwatu", "Bali, Indonesia"),
+        "card": ("2019-05-13-uluwatu-sarong", "Con un sarong morado y gafas de sol apoyado en un muro de piedra sobre el acantilado y el océano"),
+        "teaser": ("Próximo capítulo", "Seguimos en Bali."),
+    },
+    {
+        "slug": "bali-tanah-lot-el-templo-del-mar",
+        "cap": 92,
+        "fecha": "2019-05-14", "fecha_txt": "Mayo de 2019",
+        "titulo": "Bali: Tanah Lot, el templo del mar",
+        "lead": "Un mercado de recuerdos, un dragón de colores guardando unas escaleras, olas rompiendo contra la roca y un templo sobre un islote al que solo se llega con la marea baja. Y allí, en una cueva, una bendición que no esperaba.",
+        "desc": "Mayo de 2019: Tanah Lot, en Bali. El mercado de recuerdos, las escaleras del dragón, las olas sobre las rocas, el templo en el islote con marea baja y una bendición con agua en una cueva. Capítulo 92 del diario.",
+        "resumen": "Tanah Lot: mercado, dragones, olas, un templo en el mar y una bendición en una cueva.",
+        "desde": "Escrito en Bali",
+        "hero": ("2019-05-14-tanahlot-templo", "El templo de Tanah Lot sobre un islote de roca con árboles, con la marea baja y el sol reflejado en el mar", "50% 55%"),
+        "pie_hero": ("Tanah Lot", "Bali, Indonesia"),
+        "card": ("2019-05-14-tanahlot-brazos", "De espaldas con los brazos en alto frente al templo de roca de Tanah Lot, con una ola rompiendo detrás"),
+        "teaser": ("Próximo capítulo", "Seguimos en Bali."),
+    },
 ]
 
 
@@ -4396,7 +4424,62 @@ def cuerpo_capitulo_90():
 <p class="remate">Me despido de Australia sin despedirme del todo. Algo me dice que una parte de mí se queda aquí.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90}
+
+def cuerpo_capitulo_91():
+    return f"""
+<p>Ya está. He dejado Australia. Después de un vuelo desde Brisbane, aterrizo en Bali, la primera parada de lo que va a ser mi último gran viaje antes de volver a España. Y aquí, de viaje él también, está Héctor. Otra vez juntos, ahora en Indonesia.</p>
+
+{trayecto(["Brisbane", "Bali", "Sudeste asiático", "España"], 1, estoy=True)}
+
+<p>Nada más llegar, lo noto todo distinto: el calor húmedo, el tráfico de motos, el olor a incienso, las ofrendas de flores en cada esquina. Después de un año y medio en Nueva Zelanda y Australia, esto es otro mundo.</p>
+
+<h2>Un templo sobre el acantilado</h2>
+<p>La primera excursión es al templo de Uluwatu, en el sur de la isla. Está construido en lo alto de un acantilado enorme, cubierto de vegetación, que cae en vertical sobre el océano Índico. Abajo, las olas rompen en blanco contra la roca.</p>
+{foto("2019-05-13-uluwatu-templo", "Un templo balinés en lo alto de un acantilado verde sobre el océano, con olas rompiendo abajo", "El templo, al borde del abismo", ancha=True)}
+{pareja(("2019-05-13-uluwatu-barandilla", "Un mirador con barandilla de hierro sobre el acantilado y el mar brillando al sol", "Asomarse da vértigo"), ("2019-05-13-uluwatu-acantilados", "Acantilados verdes kilómetros a lo largo de la costa, con olas blancas y el mar azul", "La costa, hasta donde alcanza la vista"))}
+
+<h2>Sarong obligatorio</h2>
+<p>Para entrar en un templo balinés hay que cubrirse las piernas. Así que en la entrada te dan un sarong, una tela que se ata a la cintura con una faja. El mío, morado con la faja naranja. No sé si me queda bien, pero me lo tomo muy en serio.</p>
+{foto("2019-05-13-uluwatu-sarong", "Con un sarong morado y gafas de sol apoyado en un muro de piedra sobre el acantilado y el océano", "Vestido para el templo", ancha=True)}
+{pareja(("2019-05-13-uluwatu-jardin", "De pie con el sarong en un jardín con flores de buganvilla y pórticos de piedra", "Entre buganvillas"), ("2019-05-13-uluwatu-baile", "Con el sarong y los brazos abiertos como bailando, delante de templos y una estatua blanca", "Paso de baile balinés"))}
+
+<h2>Los dueños del templo</h2>
+<p>Pero aquí los que mandan son los monos. Hay decenas, sentados en los muros, paseando entre los turistas y vigilando cualquier cosa que lleves en la mano. Gafas, gorras, móviles, comida. Te avisan nada más entrar: guárdalo todo.</p>
+<p>Y este de aquí lo demuestra. Sentado en el muro, con el océano de fondo, bebiéndose a morro una botella de agua que, desde luego, no ha comprado él.</p>
+{pareja(("2019-05-13-uluwatu-mono-botella", "Un mono sentado en un muro bebiendo de una botella de agua, con el mar detrás", "La botella, ya no es tuya"), ("2019-05-13-uluwatu-mono", "Un mono sentado a la sombra junto a un muro de piedra, mirando de reojo", "Vigilando a su próxima víctima"))}
+<p class="remate">Primer día en Asia: templos al borde del abismo, una falda morada y unos monos con más cara que espalda.</p>
+"""
+
+def cuerpo_capitulo_92():
+    return f"""
+<p>Otro día en Bali, y otro templo de los que salen en todas las postales: Tanah Lot, en la costa oeste de la isla. Un templo construido sobre una roca en el mar.</p>
+
+{trayecto(["Brisbane", "Bali", "Sudeste asiático", "España"], 1, estoy=True)}
+
+<h2>Mercado y dragones</h2>
+<p>Para llegar hay que atravesar primero un mercado larguísimo de recuerdos: vestidos de colores colgando al viento, sombreros de paja, bolsos redondos de mimbre, máscaras, móviles de conchas y figuritas de madera. Cada vendedor te llama, te sonríe y te ofrece un precio "especial para ti".</p>
+{pareja(("2019-05-14-tanahlot-mercado", "Caminando de espaldas con mochila por una calle de puestos con vestidos de colores colgados", "Entre vestidos al viento"), ("2019-05-14-tanahlot-puesto", "Un puesto lleno de bolsos redondos de mimbre, sombreros, máscaras y móviles de colores", "Todo lo que te puedas llevar"))}
+<p>Y al final de una escalera, un dragón. Enorme, verde y dorado, con alas de colores, una corona y los dientes fuera, guardando la entrada a un templo de piedra negra.</p>
+{pareja(("2019-05-14-tanahlot-dragon", "Una escultura de dragón verde y dorado con alas de colores que baja por la barandilla de una escalera de piedra negra", "El guardián de la escalera"), ("2019-05-14-tanahlot-dragon-yo", "Posando apoyado en el dragón, junto a una puerta partida de piedra negra", "Con el dragón"))}
+
+<h2>El templo del mar</h2>
+<p>Bajando hacia la costa, la roca volcánica se llena de musgo y las olas revientan contra ella levantando columnas de espuma. El sol de la tarde convierte el mar en una lámina de plata.</p>
+{pareja(("2019-05-14-tanahlot-rocas", "Rocas cubiertas de musgo y olas rompiendo junto a un acantilado, con el mar brillando", "Roca y espuma"), ("2019-05-14-tanahlot-ola", "Una ola reventando contra las rocas y salpicando hacia arriba", "El mar no para"))}
+<p>Y ahí está Tanah Lot: un islote de roca con árboles y pagodas encima, separado de la costa. Con la marea baja se puede cruzar caminando entre charcas.</p>
+{foto("2019-05-14-tanahlot-templo", "El templo de Tanah Lot sobre un islote con árboles, con la marea baja y gente caminando por las rocas", "Tanah Lot con la marea baja", ancha=True)}
+{foto("2019-05-14-tanahlot-brazos", "De espaldas con los brazos en alto frente al templo de roca, con fieles vestidos de amarillo y una ola rompiendo", "No me lo creo", ancha=True)}
+
+<h2>La bendición</h2>
+<p>En la base de la roca hay una pequeña cueva con ofrendas de flores. Allí, un sacerdote vestido de blanco, con un pañuelo en la cabeza, me moja el pelo y la frente con agua. Es una bendición. No entiendo las palabras, pero entiendo el gesto. Y me quedo muy quieto, por si acaso.</p>
+{foto("2019-05-14-tanahlot-bendicion", "Un sacerdote balinés vestido de blanco le pone la mano en la frente, en la entrada de una cueva con ofrendas", "Bendecido", ancha=True)}
+
+<h2>Un warung para descansar</h2>
+<p>Y para terminar, parada en un warung, uno de esos restaurantes balineses abiertos, con tejados de madera, estatuas de piedra y hasta un bicitaxi aparcado en la entrada. Imposible no subirse.</p>
+{pareja(("2019-05-14-tanahlot-warung", "Sentado en un bicitaxi blanco con capota azul en la entrada de un warung de madera", "Taxi, por favor"), ("2019-05-14-tanahlot-warung-sentado", "Sentado en un banco tallado en un tronco dentro del warung, con estatuas de piedra detrás", "Descanso a la balinesa"))}
+<p class="remate">Un dragón, un templo en el mar y agua bendita en la frente. Bali no deja de sorprenderme.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92}
 
 
 def pagina_articulo(a, prev=None):
