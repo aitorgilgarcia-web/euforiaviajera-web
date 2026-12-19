@@ -1237,10 +1237,10 @@ ARTICULOS = [
         "fecha": "2019-04-13", "fecha_txt": "13 de abril de 2019",
         "titulo": "Darwin, fin de la carretera",
         "lead": "Miles de kilómetros desde Melbourne y, por fin, el mar otra vez. Llego a Darwin, en la punta norte de Australia, entrego la furgoneta y me quedo en un hostel esperando una respuesta. Un trabajo en Uluru, unos meses más en Australia... o un mensaje desde España que lo puede cambiar todo.",
-        "desc": "13 de abril de 2019: llegada a Darwin, fin de la ruta en furgoneta desde Melbourne. La entrega de la furgoneta, días en un hostel, una entrevista para trabajar en un resort de Uluru y un mensaje de Hortensia, desde una startup de Valencia, que cambiaría el rumbo. Capítulo 89 del diario.",
+        "desc": "Del 13 al 29 de abril de 2019: llegada a Darwin, fin de la ruta en furgoneta desde Melbourne. La entrega de la furgoneta, dos semanas en un hostel, la luna sobre el puerto, una entrevista para trabajar en un resort de Uluru y un mensaje de Hortensia, desde una startup de Valencia, que cambiaría el rumbo. Capítulo 89 del diario.",
         "resumen": "Fin de la carretera en Darwin: una entrevista para Uluru que no salió y un mensaje desde Valencia que lo cambió todo.",
         "desde": "Escrito en un hostel de Darwin",
-        "hero": ("2019-04-13-darwin-cocodrilo", "Una escultura de bronce de un cocodrilo con la boca abierta junto al puerto deportivo de Darwin, con veleros y cielo azul", "50% 60%"),
+        "hero": ("2019-04-13-darwin-luna-noche", "Un remolcador iluminado en el puerto de Darwin de noche, con una luna naranja enorme sobre el horizonte", "50% 55%"),
         "pie_hero": ("Darwin", "Territorio del Norte"),
         "card": ("2019-04-13-darwin-puerto", "El puerto deportivo de Darwin con veleros y yates amarrados en agua turquesa"),
         "teaser": ("Próximo capítulo", "¿Y ahora qué?"),
@@ -4323,6 +4323,20 @@ def cuerpo_capitulo_89():
 {foto("2019-04-13-darwin-puerto", "El puerto deportivo con veleros y yates amarrados en agua turquesa y casas blancas al fondo", "Veleros en el puerto", ancha=True)}
 {foto("2019-04-13-darwin-palmeras", "Una explanada de césped con una hilera de palmeras altas y edificios detrás", "Palmeras y césped", ancha=True)}
 
+<h2>Las tardes de espera</h2>
+<p>Los días se parecen mucho entre sí. Por la mañana, ordenador y correo. Por la tarde, a caminar. El paseo marítimo, con una laguna junto al centro de convenciones, palmeras y césped recién cortado. Los pantalanes del puerto, que se meten en el agua como si te invitaran a seguir andando.</p>
+{pareja(("2019-04-13-darwin-laguna", "Una palmera junto a una laguna con una fuente, césped y un edificio de techo curvo al fondo", "La laguna del paseo", None), ("2019-04-13-darwin-pantalan", "Un pantalán de madera y metal que se adentra en el agua del puerto", "Hacia el agua", None))}
+<p>Desde lo alto del acantilado, el mar se ve enorme y tranquilo, con algún barco quieto en el horizonte. Y la calle que baja hacia la costa, entre edificios y una pared de árboles tropicales.</p>
+{pareja(("2019-04-13-darwin-mirador", "Vista desde lo alto de un acantilado: árboles, césped y el mar en calma con un barco a lo lejos", "Desde el acantilado", None), ("2019-04-13-darwin-calle", "Una avenida vista desde arriba bajando hacia el mar entre edificios y árboles", "Calle abajo, el mar", None))}
+<p>Y cada tarde, el mismo ritual: buscar un sitio para ver caer el sol. Aquí los atardeceres son rosas, suaves, sobre una bahía que se queda plateada.</p>
+{foto("2019-04-13-darwin-atardecer", "Atardecer rosa y naranja sobre la bahía de Darwin, con las luces del puerto encendiéndose", "Atardecer en la bahía", ancha=True)}
+
+<h2>La luna del puerto</h2>
+<p>Una de esas noches, en el puerto, junto a un remolcador con todas las luces encendidas, empezó a salir la luna. Enorme, naranja, como una moneda recién acuñada saliendo del mar. Me quedé allí sentado haciendo fotos, una tras otra, mientras el cielo pasaba del lila al negro.</p>
+{foto("2019-04-13-darwin-luna-remolcador", "Un remolcador en el puerto al anochecer, con la luna llena naranja asomando sobre el horizonte y barcos fondeados", "Sale la luna", ancha=True)}
+{pareja(("2019-04-13-darwin-luna-noche", "Un remolcador iluminado de noche y la luna naranja sobre el agua", "Ya de noche", None), ("2019-04-13-darwin-luna-sola", "La luna naranja sobre la bahía oscura, con barcos fondeados y luces en la costa", "Solo la luna", None))}
+<p>Hay noches en las que no pasa nada, y aun así se te quedan para siempre.</p>
+
 <h2>Uluru</h2>
 <p>Mientras tanto, tengo un plan. En un resort de Uluru, en pleno desierto, trabajan amigos que conocí en Tangalooma. Si consigo entrar, podría trabajar allí unos meses, hasta que en julio se acabe mi visado. Volver a una barra, pero esta vez con la roca más famosa de Australia de fondo.</p>
 <p>He hecho la entrevista y salí contento. Muy contento. Ya me veía allí.</p>
@@ -4331,10 +4345,12 @@ def cuerpo_capitulo_89():
 <p>Y hay algo más. Hace unos días, en Alice Springs, cuando estaba a punto de dormirme en la furgoneta, me llegó un mensaje. Era de Hortensia, que trabaja en recursos humanos en una startup de Valencia, Streamloots. Querían hablar conmigo.</p>
 <p>No sé muy bien qué hacer con eso todavía. Estoy en la otra punta del mundo, en un hostel de Darwin, esperando una respuesta de Uluru. Pero algo me dice que no debo dejarlo pasar.</p>
 
-{posdata("una semana después", f"""
-<p>Llevo algo más de una semana en Darwin. Y la respuesta de Uluru ha llegado: no me han seleccionado.</p>
+{posdata("finales de abril de 2019", f"""
+<p>Llevo más de dos semanas en Darwin. Y la respuesta de Uluru ha llegado: no me han seleccionado.</p>
 <p>Creo que fue por el visado: me quedaban pocos meses y supongo que preferían a alguien que pudiera quedarse más tiempo. Pero nunca me lo dijeron. Siempre tendré la duda.</p>
 <p>Así que he contestado a Hortensia. Y han empezado las primeras entrevistas con Valencia. Desde un hostel en Darwin, con el móvil cargando y la cabeza a miles de kilómetros.</p>
+<p>Mientras tanto, la ciudad está de fiesta. Junto a la laguna han montado un escenario enorme para la clausura de los Arafura Games, y la gente se sienta en el césped a mirar cómo lo preparan. Yo también me siento. Darwin celebra algo. Yo, de momento, solo espero.</p>
+{foto("2019-04-13-darwin-arafura", "Gente sentada de espaldas en el césped frente a una laguna, mirando un escenario con pantallas de los Arafura Games junto a un edificio de techo curvo", "Esperando la fiesta", ancha=True)}
 <p>No lo sabía entonces, pero ese mensaje que me llegó una noche en mitad del desierto iba a cambiar el rumbo de todo lo que vino después.</p>
 """)}
 <p class="remate">Una puerta se cerró en Uluru. Otra se estaba abriendo en Valencia.</p>
