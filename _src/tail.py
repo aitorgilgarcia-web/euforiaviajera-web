@@ -1880,6 +1880,19 @@ VIAJES = [
         "pie_hero": ("Cala Moraig", "Alicante"),
         "card": ("2023-08-01-moraig-rocas", "Sentado en una roca con gafas de sol junto al mar turquesa, con un gran acantilado detrás"),
     },
+    {
+        "slug": "benidorm-la-decision-frente-al-mar",
+        "viaje": "Benidorm, 2023",
+        "fecha": "2023-09-25", "fecha_txt": "Septiembre de 2023",
+        "titulo": "Benidorm: la decisión frente al mar",
+        "lead": "Unos días con mis padres y mi abuela a finales de septiembre. Atardeceres desde el Balcón del Mediterráneo, rascacielos que se encienden sobre la playa y, entre paseo y paseo, la decisión que llevaba meses rondándome: empezar algo mío.",
+        "desc": "Septiembre de 2023: unos días en Benidorm con mis padres y mi abuela. El Balcón del Mediterráneo al atardecer, las playas de Levante y Poniente y una escapada a la fábrica de chocolates Valor. Aquí decidí hacerme autónomo y arrancar AGIL Growth.",
+        "resumen": "Unos días con mi familia en Benidorm, atardeceres sobre el mar y la decisión de crear AGIL Growth.",
+        "desde": "Escrito en Benidorm",
+        "hero": ("2023-09-25-benidorm-levante", "La playa de Levante de Benidorm al atardecer, con los rascacielos y el paseo iluminado, el mar en calma y el cielo rosa", "50% 50%"),
+        "pie_hero": ("Benidorm", "Alicante"),
+        "card": ("2023-09-25-benidorm-balcon", "El Balcón del Mediterráneo de Benidorm, un mirador de balaustradas blancas sobre una roca, lleno de gente al atardecer"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -6331,6 +6344,37 @@ def cuerpo_moraig_2023():
 
 
 CUERPOS_VIAJES["cala-moraig-agua-turquesa-bajo-el-acantilado"] = cuerpo_moraig_2023
+
+
+def cuerpo_benidorm_2023():
+    return f"""
+<p>Finales de septiembre. Mis padres y mi abuela están pasando unos días en Benidorm y me escapo a estar con ellos. Un año después de <a href="/experiencias/javea-una-semana-en-familia/">aquella semana en Jávea</a>, otra vez la familia junta frente al mar. Y otra vez, mi padre a mi lado, caminando por el paseo como si aquella llamada de enero de 2018 fuera de otra vida.</p>
+
+{trayecto(["Valencia", "Benidorm"], 1, estoy=True)}
+
+<h2>El balcón sobre el mar</h2>
+<p>El ritual de cada tarde es el mismo: subir al casco antiguo, a la punta que separa las dos playas, y esperar al atardecer en el Balcón del Mediterráneo. Un mirador de balaustradas blancas colgado de una roca sobre el agua, con una rosa de los vientos dibujada en el suelo. Allí se junta medio Benidorm, y todos miran hacia el mismo sitio.</p>
+{foto("2023-09-25-benidorm-balcon", "El Balcón del Mediterráneo, un mirador de balaustradas blancas sobre una roca con una rosa de los vientos en el suelo, lleno de gente al atardecer", "El Balcón del Mediterráneo", vertical=True)}
+{foto("2023-09-25-benidorm-mirador", "La plaza del mirador con una pérgola de madera sobre columnas blancas con azulejos azules, llena de gente y con el cielo rosa del atardecer", "Esperando al atardecer", ancha=True)}
+
+<h2>Dos playas, una ciudad</h2>
+<p>A un lado, la playa de Levante: una curva larguísima de arena con los rascacielos en fila detrás y el paseo encendiéndose con guirnaldas de luces. El cielo se pone rosa, el mar se queda quieto y Benidorm, que de día parece una ciudad de vacaciones más, al atardecer se vuelve otra cosa.</p>
+{foto("2023-09-25-benidorm-levante", "La playa de Levante de Benidorm al atardecer, con los rascacielos y el paseo iluminado, el mar en calma y el cielo rosa", "Levante, al caer el sol", ancha=True)}
+<p>Al otro lado, el puerto, una calita pequeña al pie de la roca y la playa de Poniente, con las torres recortadas contra unas nubes enormes y una montaña con el pico entre la niebla al fondo.</p>
+{pareja(("2023-09-25-benidorm-malpas", "Una cala pequeña al pie del acantilado, con el puerto, el espigón y los rascacielos de Poniente bajo un cielo de nubes al atardecer", "La cala junto al puerto", None), ("2023-09-25-benidorm-poniente", "El espigón del puerto y la playa de Poniente con los rascacielos y una montaña al fondo bajo nubes grises", "Poniente y las nubes", None))}
+
+<h2>Una parada con sabor a chocolate</h2>
+<p>Una mañana nos acercamos a la fábrica de chocolates Valor, a un paso de Benidorm. En la puerta, un camión de reparto antiguo, rojo y dorado, de los de hace un siglo. No me pude resistir a la foto.</p>
+{foto("2023-09-25-benidorm-valor", "Apoyado en un camión de reparto antiguo rojo con el logo de Chocolates Valor, delante de un edificio de cristal con banderas", "El camión de Valor", vertical=True)}
+
+<h2>La decisión</h2>
+<p>Pero lo que de verdad me llevo de estos días no sale en ninguna foto. Llevaba meses con la sensación de que necesitaba un cambio, de que había llegado el momento de dejar de trabajar para otros y empezar algo propio. Y aquí, paseando con mis padres, mirando el mar por las tardes, lo decidí: me doy de alta como autónomo y arranco AGIL Growth, mi propia consultora de estrategia de marketing. Sin dejar el doctorado en la UCJC, que sigue su curso.</p>
+<p>Da vértigo. Pero es el mismo vértigo que sentí en Barajas en 2017 con una maleta envuelta en plástico. Y aquello salió bien.</p>
+<p class="remate">Hay decisiones que se toman en una oficina. Y otras que se toman en un mirador, con tu familia al lado, viendo cómo se pone el sol.</p>
+"""
+
+
+CUERPOS_VIAJES["benidorm-la-decision-frente-al-mar"] = cuerpo_benidorm_2023
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
