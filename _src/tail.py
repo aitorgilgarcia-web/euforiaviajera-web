@@ -1565,6 +1565,20 @@ ARTICULOS = [
         "hero": ("2019-06-05-cuchi-reaparece", "Riendo, saliendo de un agujero en el suelo del bosque con la tapa cubierta de hojas levantada sobre la cabeza", "50% 45%"),
         "pie_hero": ("Cu Chi", "Vietnam"),
         "card": ("2019-06-05-cuchi-tapa", "Asomando la cabeza desde un agujero en el suelo con una tapa cubierta de hojas sobre la cabeza"),
+        "teaser": ("Próximo capítulo", "El delta del Mekong."),
+    },
+    {
+        "slug": "el-delta-del-mekong",
+        "cap": 113,
+        "fecha": "2019-06-05", "fecha_txt": "Junio de 2019",
+        "titulo": "El delta del Mekong",
+        "lead": "Después de los túneles, el mismo día, bajamos hasta el delta del Mekong. Un barco con sillones tallados, abejas sin miedo, un carro tirado por un poni, canciones tradicionales y, para terminar, una canoa con sombrero cónico por canales estrechos entre palmeras.",
+        "desc": "Junio de 2019: excursión al delta del Mekong con mis compañeras de furgoneta, el mismo día que los túneles de Cu Chi. Barco por el río, una granja de abejas, carro tirado por un poni, música tradicional y canoa por los canales entre palmeras. Capítulo 113 del diario.",
+        "resumen": "Barco, abejas, un carro con poni, música tradicional y canoa entre palmeras en el delta del Mekong.",
+        "desde": "Escrito en Saigón, de vuelta del delta",
+        "hero": ("2019-06-05-mekong-canoa", "Selfie en una canoa estrecha por un canal entre palmeras, todos con sombreros cónicos saludando", "50% 40%"),
+        "pie_hero": ("Delta del Mekong", "Vietnam"),
+        "card": ("2019-06-05-mekong-carro", "Con mis tres compañeras en un carro con toldo tirado por un poni, en una carretera entre palmeras"),
         "teaser": ("Próximo capítulo", "Seguimos por el sudeste asiático."),
     },
 ]
@@ -5325,10 +5339,38 @@ def cuerpo_capitulo_112():
 {foto("2019-06-05-cuchi-arroz", "Una mujer vestida de negro haciendo papel de arroz junto a un fogón, con láminas redondas secándose sobre esteras de bambú", "Papel de arroz", ancha=True)}
 <p>Y para terminar, foto con mis compañeras de furgoneta y comida todos juntos. Rollitos, sopa, cerveza y risas. Habíamos empezado el día siendo desconocidos y lo acabamos brindando como amigos.</p>
 {pareja(("2019-06-05-cuchi-grupo", "Con las tres viajeras de la furgoneta, dos sentadas y una de pie a mi lado, sonriendo", "Mis compañeras de furgoneta", None), ("2019-06-05-cuchi-comida", "Brindando con las tres compañeras en una mesa con mantel blanco llena de platos vietnamitas", "Brindis final", None))}
-<p class="remate">Unos segundos bajo tierra bastaron para entender un poco más lo que vivió esta gente. Y unas horas con tres desconocidas, para volver a Saigón con amigas nuevas.</p>
+<p class="remate">Unos segundos bajo tierra bastaron para entender un poco más lo que vivió esta gente. Y el día, con mis tres amigas nuevas, todavía no había terminado.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112}
+
+def cuerpo_capitulo_113():
+    return f"""
+<p>Salimos de los túneles con barro en las zapatillas y el día todavía a medias. Y la furgoneta, en lugar de volver a Saigón, sigue hacia el sur: al delta del Mekong, donde el río más largo del sudeste asiático se abre en cientos de brazos antes de llegar al mar.</p>
+
+{trayecto(["Saigón", "Cu Chi", "Delta del Mekong", "Saigón"], 2, estoy=True)}
+
+<h2>En barco por el río</h2>
+<p>Subimos a un barco que parece un salón flotante: sillones de madera tallados y barnizados, una mesita con cafés helados y tumbonas azules. El río es enorme, marrón, ancho como un lago, lleno de barcazas que van y vienen. Las cuatro, ya como si nos conociéramos de toda la vida.</p>
+{foto("2019-06-05-mekong-barco", "Con mis tres compañeras sentados en sillones de madera tallada alrededor de una mesa con cafés helados, en un barco por el río", "Café helado en el Mekong", ancha=True)}
+
+<h2>Abejas, frutas y un carro con poni</h2>
+<p>En una de las islas del delta paramos en una granja de abejas. Una chica saca un panal lleno de abejas, cientos, y se lo acerca a la cara como si nada. Nosotros, mirándola a una distancia prudente.</p>
+{pareja(("2019-06-05-mekong-abejas", "Una chica con blusa rosa sujetando un panal cubierto de abejas y mirándolo de cerca", "Sin miedo a las abejas", None), ("2019-06-05-mekong-fruta", "Sosteniendo un racimo enorme de frutos de palmera de agua, oscuros y en forma de estrella", "Una fruta rarísima", None))}
+<p>Por el camino, un racimo enorme de frutos de palmera de agua, oscuros, duros, que parecen sacados de otro planeta. Y luego, para movernos entre las casas y los huertos, un carro con toldo tirado por un poni pequeñito, con plumas en la cabeza y una señora con sombrero cónico guiándolo.</p>
+{pareja(("2019-06-05-mekong-carro", "Con mis tres compañeras sentados en un carro con toldo tirado por un poni, en una carretera entre vegetación", "Nuestro carruaje", None), ("2019-06-05-mekong-caballo", "Un poni enganchado a un carro con toldo y una mujer con sombrero cónico a su lado, junto a palmeras y carteles", "La conductora y su poni", None))}
+
+<h2>Música bajo el techo de paja</h2>
+<p>Después, en un merendero bajo un techo de paja, nos sirven té y frutas mientras una chica con un vestido tradicional rosa, un áo dài, canta canciones del sur acompañada por un hombre que toca una especie de guitarra de caja redonda. Una voz aguda, delicada, que no entiendo pero me llega.</p>
+{foto("2019-06-05-mekong-musica", "Una cantante con un vestido tradicional rosa de flores junto a un músico que toca un instrumento de caja redonda bajo un techo de paja", "Canciones del sur", ancha=True)}
+
+<h2>Canoa entre palmeras</h2>
+<p>Y lo mejor para el final. Nos ponemos el sombrero cónico, subimos a una canoa larga y estrecha, de madera azul, y una señora, también con sombrero y con la cara tapada del sol, rema por canales cada vez más estrechos. A los lados, palmeras de agua que casi se tocan sobre nuestras cabezas. Agua color chocolate, silencio y risas.</p>
+{foto("2019-06-05-mekong-canoa", "Selfie en una canoa estrecha por un canal entre palmeras, todos con sombreros cónicos, saludando", "Sombreros cónicos en la canoa", vertical=True)}
+{foto("2019-06-05-mekong-canoa-2", "Selfie en la canoa con mis compañeras y el guía, con la remera y el canal entre palmeras detrás", "Por los canales", vertical=True)}
+<p class="remate">Empezamos la mañana bajo tierra y la terminamos sobre el agua. Y lo mejor del día no estaba en ningún mapa: eran las tres personas sentadas a mi lado.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113}
 
 
 def pagina_articulo(a, prev=None):
