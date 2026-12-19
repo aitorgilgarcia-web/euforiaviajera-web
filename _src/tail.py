@@ -1063,6 +1063,20 @@ ARTICULOS = [
         "card": ("2019-03-24-macquarie-koala-salvaje", "Un koala dormido en la horquilla de un eucalipto alto, visto desde abajo"),
         "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
     },
+    {
+        "slug": "newcastle-una-piscina-en-el-oceano",
+        "cap": 77,
+        "fecha": "2019-03-26", "fecha_txt": "26 de marzo de 2019",
+        "titulo": "Newcastle, una piscina en el océano",
+        "lead": "Última gran parada antes de Sídney. En Newcastle, una piscina excavada en la roca a la orilla del mar: agua quieta y transparente a un lado, olas rompiendo al otro, y solo una cadena entre los dos.",
+        "desc": "26 de marzo de 2019: Newcastle, en Nueva Gales del Sur. Una piscina de agua salada excavada en la roca junto al océano, con las olas rompiendo al otro lado. Capítulo 77 del diario.",
+        "resumen": "Una piscina natural excavada en la roca frente al océano en Newcastle.",
+        "desde": "Escrito en la furgoneta, en Newcastle",
+        "hero": ("2019-03-26-newcastle-poza", "De pie en el borde de una piscina excavada en la roca, con el agua transparente y las olas rompiendo en el mar al fondo", "50% 50%"),
+        "pie_hero": ("Newcastle", "Nueva Gales del Sur"),
+        "card": ("2019-03-26-newcastle-poza", "De pie en el borde de una piscina de roca junto al océano"),
+        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+    },
 ]
 
 
@@ -3804,7 +3818,22 @@ def cuerpo_capitulo_76():
 <p class="remate">Canguros ayer, koalas hoy. Australia no deja de cumplir lo que promete.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76}
+
+def cuerpo_capitulo_77():
+    return f"""
+<p>Los kilómetros pasan y el mapa ya empieza a apuntar a Sídney. Pero antes, una parada en Newcastle.</p>
+
+{trayecto(["Diamond Head", "Newcastle", "Sídney"], 1, estoy=True)}
+
+<h2>La piscina de roca</h2>
+<p>En la costa de Nueva Gales del Sur hay algo que no había visto en ningún otro sitio: piscinas construidas en la roca, a la orilla del mar. Se llenan con las olas y, cuando baja la marea, se quedan ahí, quietas, como una bañera gigante con vistas al océano.</p>
+<p>La de hoy es de esas que te dejan mirando un buen rato. A un lado, el agua transparente, tan clara que se ven las algas y las rocas del fondo. Al otro, el mar abierto, azul oscuro, rompiendo contra el borde y salpicando por encima. Y entre los dos, solo una fila de postes oxidados con una cadena.</p>
+{foto("2019-03-26-newcastle-poza", "De pie en el borde de una piscina excavada en la roca, con el agua transparente a un lado y las olas rompiendo en el mar al otro", "Entre la piscina y el océano", ancha=True)}
+<p>Me quedo de pie en el borde, entre la calma y las olas, pensando que en pocos días se acaba la furgoneta, se acaba la costa y empieza otra cosa.</p>
+<p class="remate">A un lado, el agua quieta. Al otro, el mar que no para. Así está siendo este viaje.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77}
 
 
 def pagina_articulo(a, prev=None):
