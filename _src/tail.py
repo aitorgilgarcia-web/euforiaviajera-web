@@ -1145,7 +1145,21 @@ ARTICULOS = [
         "hero": ("2019-03-31-eden-bahia", "Una bahía enorme con una playa larga de arena dorada y el mar brillando con el sol, vista desde lo alto entre árboles", "50% 55%"),
         "pie_hero": ("Eden", "Costa sur de Nueva Gales del Sur"),
         "card": ("2019-03-31-eden-costa", "Una costa de acantilados de roca rojiza con vegetación y el mar azul hasta el horizonte"),
-        "teaser": ("Próximo capítulo", "Lo que viene después."),
+        "teaser": ("Próximo capítulo", "Melbourne, el final de la ruta."),
+    },
+    {
+        "slug": "melbourne-el-final-de-la-ruta",
+        "cap": 83,
+        "fecha": "2019-04-01", "fecha_txt": "1 de abril de 2019",
+        "titulo": "Melbourne, el final de la ruta",
+        "lead": "Casetas de colores en la playa, un pingüino diminuto bajo un muelle y el sol cayendo sobre la bahía. Melbourne pone el punto final a la costa este. Héctor vuelve a España. Yo me quedo. Y por delante, solo, el sur y el desierto.",
+        "desc": "1 de abril de 2019: un par de noches en Melbourne, final de la ruta por la costa este de Australia con Héctor. Las casetas de colores de Brighton, St Kilda al atardecer y la despedida antes de seguir viajando solo hacia la Great Ocean Road y Darwin. Capítulo 83 del diario.",
+        "resumen": "Fin de la costa este en Melbourne: Héctor vuelve a España y yo sigo solo hacia el sur y el desierto.",
+        "desde": "Escrito en Melbourne, antes de seguir solo",
+        "hero": ("2019-04-01-melbourne-puesta", "El sol poniéndose sobre la bahía de Melbourne, con el cielo naranja y un reflejo dorado en el agua", "50% 50%"),
+        "pie_hero": ("Melbourne", "Victoria"),
+        "card": ("2019-04-01-melbourne-casetas-sentado", "Sentado en la escalera de una caseta de playa pintada con la bandera australiana, junto a otras de colores"),
+        "teaser": ("Próximo capítulo", "Solo, hacia el sur."),
     },
 ]
 
@@ -3973,7 +3987,7 @@ def cuerpo_capitulo_80():
 {foto("2019-03-29-bluemountains-hermanas-cerca", "Las Tres Hermanas de cerca, con una nube pequeña flotando sobre el valle", "Con una nube de compañía", ancha=True)}
 <p>Las fotos de rigor: yo de brazos cruzados, como si esto fuera lo más normal del mundo. Y la última, con Héctor. Cinco días tarde llegó a Cairns. Pero ha estado en cada kilómetro de esta costa.</p>
 {pareja(("2019-03-29-bluemountains-hermanas-yo", "De brazos cruzados en el mirador con las Tres Hermanas detrás", "Brazos cruzados"), ("2019-03-29-bluemountains-hermanas-hector", "Con Héctor en el mirador, con las Tres Hermanas y el valle detrás", "Con Héctor, en el último gran mirador"))}
-<p class="remate">Empezamos en la selva de Daintree y terminamos en estas montañas. Entre medias, toda una costa.</p>
+<p class="remate">Empezamos en la selva de Daintree y ya casi tocamos el final. Entre medias, toda una costa.</p>
 """
 
 
@@ -4025,7 +4039,39 @@ def cuerpo_capitulo_82():
 <p class="remate">Mil kilómetros de costa y todavía no me he cansado del mar.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82}
+
+def cuerpo_capitulo_83():
+    return f"""
+<p>Llegamos a Melbourne. Y con Melbourne, el final de algo.</p>
+<p>Desde que Héctor aterrizó en Cairns hemos recorrido toda la costa este de Australia: selva, arrecife, islas, playas infinitas, montañas y una capital. Miles de kilómetros. Y aquí, en el sur, se acaba la ruta que habíamos planeado juntos.</p>
+
+{trayecto(["Cairns", "Sídney", "Canberra", "Melbourne"], 3, estoy=True)}
+
+<h2>Casetas de colores</h2>
+<p>Pasamos aquí un par de noches. Y uno de los sitios que más me apetecía ver eran las casetas de playa de Brighton: una fila larguísima de casitas de madera, cada una pintada de un color distinto, mirando al mar con la ciudad al fondo.</p>
+{foto("2019-04-01-melbourne-rocas", "De espaldas sobre las rocas de la orilla, con una fila de casetas de colores en la playa y los rascacielos de Melbourne al fondo", "Las casetas, desde las rocas", ancha=True)}
+<p>Y entre todas, tenía que ser esta: la que lleva pintada la bandera australiana en la puerta. Después de casi un año en este país, me pareció la foto perfecta.</p>
+{pareja(("2019-04-01-melbourne-casetas-sentado", "Sentado en la escalera de una caseta con la bandera australiana, junto a casetas de colores", "La caseta de la bandera"), ("2019-04-01-melbourne-caseta", "Apoyado en la puerta de la caseta pintada con la bandera australiana", "Ya casi soy de aquí"))}
+{foto("2019-04-01-melbourne-playa", "Una playa de arena larga y vacía bajo un cielo nublado, con los mástiles del puerto y los rascacielos de Melbourne al fondo", "La ciudad, al otro lado de la arena", ancha=True)}
+
+<h2>Atardecer en la bahía</h2>
+<p>Por la tarde, paseo junto al agua, con la luz dorada pegando en los barcos y la ciudad entera recortada al fondo. Una noria, un muelle largo, gente paseando y veleros fondeados.</p>
+{foto("2019-04-01-melbourne-pantalan", "Caminando por un pantalán al atardecer, con un velero, un muelle largo y una noria al fondo", "Paseo dorado", ancha=True)}
+{pareja(("2019-04-01-melbourne-barcos", "Veleros fondeados en la bahía con los rascacielos de Melbourne iluminados por el atardecer", "Barcos y rascacielos"), ("2019-04-01-melbourne-veleros", "Un puerto lleno de veleros con mástiles altos y la ciudad al fondo, al atardecer", "Un bosque de mástiles"))}
+<p>Y debajo del muelle, escondido entre las rocas, una sorpresa: un pingüino. Pequeñito, despeinado, mirándonos como si los raros fuéramos nosotros.</p>
+{foto("2019-04-01-melbourne-pinguino", "Un pingüino pequeño y despeinado de pie en la arena bajo un muelle de madera", "El vecino del muelle", ancha=True)}
+<p>Y el sol cayendo sobre la bahía, naranja, enorme. El último atardecer de la ruta.</p>
+{foto("2019-04-01-melbourne-puesta", "El sol poniéndose sobre la bahía con el cielo naranja y un reflejo dorado en el agua", "El último atardecer de la costa este", ancha=True)}
+{foto("2019-04-01-melbourne-flinders", "La estación de Flinders Street con su cúpula verde, un tranvía y gente cruzando la calle", "Melbourne, en pleno centro", ancha=True)}
+
+<h2>Y ahora, solo</h2>
+<p>Héctor vuelve a España. Después de tres semanas compartiendo furgoneta, carretera y cervezas, toca despedirse. Se me hace raro pensar que mañana no estará en el asiento de al lado.</p>
+<p>Yo me quedo. Tengo visado para trabajar hasta julio y ninguna idea clara de dónde estaré los próximos meses. Lo único que sé es lo que viene ahora: bajar por la Great Ocean Road, recorrer el sur de Australia y luego cruzar el desierto, durante unas semanas, hasta Darwin. Solo.</p>
+<p>Da un poco de vértigo. Pero también es justo lo que vine a buscar.</p>
+<p class="remate">Se acaba la costa este. Empieza el resto de Australia.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83}
 
 
 def pagina_articulo(a, prev=None):
