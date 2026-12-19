@@ -895,6 +895,34 @@ ARTICULOS = [
         "card": ("2019-03-09-cairns-escultura", "Sentado junto a una escultura metálica de una raya y una ola azul en la Esplanade de Cairns"),
         "teaser": ("Próximo capítulo", "Seguimos por la costa este."),
     },
+    {
+        "slug": "hector-y-la-furgoneta",
+        "cap": 65,
+        "fecha": "2019-03-11", "fecha_txt": "11 de marzo de 2019",
+        "titulo": "Héctor y la furgoneta",
+        "lead": "Cinco días tarde, pero ha llegado. Mi amigo Héctor aterriza desde España en Cairns, recogemos una furgoneta Mercedes y, sin perder un minuto, ponemos rumbo al norte. Por delante, semanas de costa este. Primera parada: Port Douglas.",
+        "desc": "11 de marzo de 2019: Héctor llega desde España a Cairns con cinco días de retraso, recogemos una furgoneta Mercedes para recorrer la costa este de Australia y conducimos hasta Port Douglas. Capítulo 65 del diario.",
+        "resumen": "Llega Héctor desde España, recogemos la furgoneta y arranca la ruta por la costa este en Port Douglas.",
+        "desde": "Escrito en la furgoneta, cerca de Daintree",
+        "hero": ("2019-03-11-portdouglas-muelle", "Un viejo muelle de madera con una casita blanca sobre el agua tranquila de Port Douglas, con palmeras y montañas al fondo", "50% 50%"),
+        "pie_hero": ("Port Douglas", "Queensland tropical"),
+        "card": ("2019-03-11-portdouglas-yo", "De espaldas mirando el muelle de madera con la casita blanca y las palmeras de Port Douglas"),
+        "teaser": ("Próximo capítulo", "Mañana, la selva."),
+    },
+    {
+        "slug": "cocodrilos-en-daintree",
+        "cap": 66,
+        "fecha": "2019-03-12", "fecha_txt": "12 de marzo de 2019",
+        "titulo": "Cocodrilos en Daintree",
+        "lead": "Pasarelas de madera entre helechos gigantes, un barco por el río entre manglares y, tumbado en la orilla con la boca abierta, el primer cocodrilo salvaje de mi vida. Un día en la selva de Daintree.",
+        "desc": "12 de marzo de 2019: un día en el Daintree Rainforest, al norte de Cairns. Pasarelas por la selva tropical, paseo en barco por el río entre manglares, cocodrilos salvajes y una rana verde escondida. Capítulo 66 del diario.",
+        "resumen": "Selva tropical, manglares y cocodrilos salvajes en el Daintree, antes de volver a Cairns.",
+        "desde": "Escrito en Cairns, de vuelta de la selva",
+        "hero": ("2019-03-12-daintree-manglar", "Un canal de agua tranquila entre manglares que forman un túnel verde sobre el río", "50% 50%"),
+        "pie_hero": ("Daintree", "Selva tropical"),
+        "card": ("2019-03-12-daintree-cocodrilo", "Un cocodrilo con la boca abierta tumbado en la arena entre ramas en la orilla del río"),
+        "teaser": ("Próximo capítulo", "La Gran Barrera de Coral."),
+    },
 ]
 
 
@@ -3337,7 +3365,56 @@ def cuerpo_capitulo_64():
 <p class="remate">Meses sirviendo a los demás. Tres días para que me sirvan a mí.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64}
+
+def cuerpo_capitulo_65():
+    return f"""
+<p>Por fin. Héctor ya está aquí.</p>
+<p>Lo teníamos todo planeado: él venía desde España y empezábamos juntos el viaje por la costa este. Pero el viaje se le complicó y llegó con cinco días de retraso. Cinco días que yo he pasado entre Brisbane y Cairns, haciendo tiempo. Hoy, por fin, lo he visto salir por la puerta del aeropuerto.</p>
+
+{trayecto(["Cairns", "Port Douglas", "Daintree", "Costa este"], 1, estoy=True)}
+
+<h2>Nuestra casa sobre ruedas</h2>
+<p>Ni tiempo para deshacer maletas. Del aeropuerto, directos a recoger la furgoneta: una Mercedes que hemos alquilado para recorrer la costa durante semanas. Va a ser nuestra casa, nuestro coche y nuestro salón. Cargamos las mochilas, ajustamos los espejos y, antes de que acabe el día, ya estamos en la carretera rumbo al norte.</p>
+
+<h2>Port Douglas</h2>
+<p>La primera parada es Port Douglas, un pueblo pequeño a una hora de Cairns. Y aquí el cielo, por fin, se ha despejado. Agua quieta, palmeras, montañas al otro lado de la bahía y un viejo muelle de madera con una casita blanca encima, como sacada de una postal.</p>
+{foto("2019-03-11-portdouglas-muelle", "Un viejo muelle de madera con una casita blanca sobre el agua tranquila, con palmeras a la derecha y montañas al fondo", "El muelle de Port Douglas", ancha=True)}
+<p>Me quedo un rato mirándolo. Después de días de nubes en Cairns, este azul sienta de maravilla.</p>
+{foto("2019-03-11-portdouglas-yo", "De espaldas en la orilla mirando el muelle de madera con la casita blanca y las palmeras", "Por fin, cielo azul", ancha=True)}
+
+<h2>Primera noche</h2>
+<p>Seguimos hacia el norte y paramos a dormir cerca del Daintree Rainforest. Primera noche en la furgoneta, con la selva a un paso y los ruidos de la noche tropical alrededor. Mañana nos metemos dentro.</p>
+<p class="remate">Cinco días esperándolo. Y en cinco horas ya estamos en la carretera.</p>
+"""
+
+def cuerpo_capitulo_66():
+    return f"""
+<p>Dicen que el Daintree es la selva tropical más antigua del mundo. Hoy la hemos recorrido, y lo creo.</p>
+
+{trayecto(["Cairns", "Port Douglas", "Daintree", "Cairns"], 2, estoy=True)}
+
+<h2>Dentro de la selva</h2>
+<p>Pasarelas de madera que se meten entre árboles altísimos, lianas, helechos del tamaño de una persona y una humedad que se te pega a la piel. Todo es verde. Todo cruje, gotea o se mueve.</p>
+{foto("2019-03-12-daintree-pasarela", "De espaldas con mochila y gorra caminando por una pasarela de madera entre árboles altos y helechos gigantes", "Pasarela adentro", ancha=True)}
+{foto("2019-03-12-daintree-baranda", "Sentado en una barandilla de madera con gorra granate, mirando hacia la selva", "Un respiro entre los árboles", ancha=True)}
+
+<h2>El río</h2>
+<p>Después, un barco por el río Daintree. Agua marrón, orillas cerradas de manglares y la sensación constante de que algo te está mirando desde la orilla. Porque algo te está mirando.</p>
+{foto("2019-03-12-daintree-barco", "Sentado en el barco con la gorra en la mano, mirando la orilla de manglares del río", "Atento a la orilla", ancha=True)}
+<p>Los manglares forman túneles sobre el agua, con raíces que se clavan en el río como patas.</p>
+{foto("2019-03-12-daintree-manglar", "Un canal de agua tranquila entre manglares que forman un túnel verde", "El túnel verde", ancha=True)}
+
+<h2>El primer cocodrilo</h2>
+<p>Y entonces, en la orilla, entre ramas y sombra: un cocodrilo. Tumbado en la arena, quieto, con la boca abierta enseñando los dientes. Salvaje. A unos metros del barco. Lo había visto mil veces en documentales, pero no es lo mismo. Nadie habla. Solo se oyen las cámaras.</p>
+{foto("2019-03-12-daintree-cocodrilo", "Un cocodrilo con la boca abierta tumbado en la arena entre ramas en la orilla del río", "El rey del río", ancha=True)}
+<p>Después de ese, empiezas a buscar en cada orilla. Y aparecen más, y otras sorpresas camufladas. Hay que fijarse bien.</p>
+{pareja(("2019-03-12-daintree-cria", "Un cocodrilo pequeño tumbado en la arena entre las raíces de los manglares", "¿Lo ves? Hay un cocodrilo"), ("2019-03-12-daintree-rana", "Una rana verde escondida en una rama entre hojas sobre el río", "¿Y aquí? Una rana verde"))}
+
+<p>Por la tarde volvemos a Cairns a pasar la noche. Mañana madrugo: me espera la Gran Barrera de Coral.</p>
+<p class="remate">Ayer, la playa. Hoy, la selva y los cocodrilos. Mañana, el arrecife más grande del mundo.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66}
 
 
 def pagina_articulo(a, prev=None):
