@@ -1841,6 +1841,19 @@ VIAJES = [
         "pie_hero": ("Barranco del Mascarat", "Alicante"),
         "card": ("2023-04-02-mascarat-caminando", "Caminando con sudadera blanca por el fondo de un barranco estrecho entre altas paredes de roca"),
     },
+    {
+        "slug": "loalto-un-cumpleanos-entre-vinedos",
+        "viaje": "Venta del Moro, 2023",
+        "fecha": "2023-06-12", "fecha_txt": "Junio de 2023",
+        "titulo": "LoAlto: un cumpleaños entre viñedos",
+        "lead": "Para celebrar el cumpleaños de Iñigo, seis amigos, una finca a 750 metros de altitud en el interior de Valencia y cepas viejas retorcidas sobre tierra roja. Paseo entre viñas, visita a la bodega y una cata con vistas.",
+        "desc": "Junio de 2023: visita a la bodega LoAlto, en la finca Casa Lo Alto de Venta del Moro (D. O. Utiel-Requena), para celebrar el cumpleaños de Iñigo con Pablo, Alberto, Blanca y Lucho. Viñedos entre pinos, depósitos y una cata con vistas.",
+        "resumen": "Cepas viejas sobre tierra roja, una bodega y una cata con amigos en Venta del Moro.",
+        "desde": "Escrito en Valencia, de vuelta",
+        "hero": ("2023-06-12-loalto-grupo", "Los seis amigos de pie delante de un viñedo de cepas viejas sobre tierra roja, con pinos al fondo", "50% 60%"),
+        "pie_hero": ("Venta del Moro", "Valencia"),
+        "card": ("2023-06-12-loalto-cata", "Los seis amigos sonriendo alrededor de una mesa de cata con copas y tres botellas, delante de un ventanal con vistas al campo"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -6212,6 +6225,43 @@ def cuerpo_mascarat_2023():
 
 
 CUERPOS_VIAJES["altea-un-barranco-bajo-tres-puentes"] = cuerpo_mascarat_2023
+
+
+def cuerpo_loalto_2023():
+    return f"""
+<p>Hay cumpleaños que se celebran con tarta y otros que se celebran con vino. El de Iñigo es de los segundos. Así que este 12 de junio salimos de Valencia hacia el interior: Iñigo, Pablo, Alberto, Blanca, Lucho y yo. Destino, una bodega en Venta del Moro, ya en tierras de Utiel-Requena.</p>
+
+{trayecto(["Valencia", "Venta del Moro"], 1, estoy=True)}
+
+<h2>Una finca en lo alto</h2>
+<p>La bodega se llama LoAlto, y el nombre no es casualidad: la finca, Casa Lo Alto, está sobre una colina a unos 750 metros de altitud. Alrededor, unas 150 hectáreas donde se mezclan viñedos, almendros y pinar mediterráneo. Llegamos con el sol de junio pegando fuerte y el campo en su mejor momento: las cepas recién vestidas de verde sobre una tierra roja que casi brilla.</p>
+{foto("2023-06-12-loalto-pinos", "Un viñedo de hileras verdes sobre tierra rojiza visto entre pinos altos, con una pequeña caseta blanca almenada", "Viñas entre pinos", ancha=True)}
+<p>Bajamos andando hacia las viñas por un camino de tierra. A un lado, una caseta blanca con almenas, como un castillo en miniatura, con un mapa de la finca pintado en la pared: cada parcela de un color, cada color una variedad.</p>
+{pareja(("2023-06-12-loalto-caminando", "El grupo bajando por un camino de tierra hacia el viñedo, junto a una caseta blanca almenada", "Camino de las viñas", None), ("2023-06-12-loalto-caseta", "Una caseta blanca con almenas y un mapa de colores de la finca Casa Lo Alto en la pared", "El mapa de la finca", None))}
+
+<h2>Cepas con historia</h2>
+<p>Nos para la guía al borde del viñedo y empieza a contar. Que aquí se trabaja en ecológico, que se interviene lo mínimo, que cada parcela da un vino distinto. Nosotros escuchamos con los brazos cruzados y el sol en la nuca, mirando unas cepas viejas, bajas y retorcidas, que parecen esculturas.</p>
+{pareja(("2023-06-12-loalto-guia", "La guía explicando al grupo junto a un talud con pinos", "Atentos a la guía", None), ("2023-06-12-loalto-mirando", "El grupo de espaldas mirando el viñedo de cepas verdes sobre tierra roja", "Mirando las viñas", None))}
+{foto("2023-06-12-loalto-cepa", "Una cepa vieja de tronco retorcido con hojas verdes y racimos pequeños, sobre tierra roja", "Una cepa vieja", vertical=True)}
+<p>Y antes de seguir, la foto de grupo. Los seis en fila, con el viñedo detrás bajando hasta el pinar. Gafas de sol, camisas blancas y cara de domingo, aunque fuera lunes.</p>
+{foto("2023-06-12-loalto-grupo", "Los seis amigos de pie y abrazados delante de un viñedo de cepas viejas sobre tierra roja, con pinos al fondo", "Los seis", ancha=True)}
+
+<h2>Dentro de la bodega</h2>
+<p>De la luz del campo pasamos a la penumbra de la nave. Fuera, barricas viejas tumbadas en fila y medias barricas convertidas en maceteros con rosas. Dentro, una fila de depósitos de acero numerados, relucientes, y al fondo las barricas apiladas.</p>
+{pareja(("2023-06-12-loalto-barricas", "Barricas de madera tumbadas sobre grava, con maceteros hechos de media barrica con rosas, delante de una nave", "Barricas al sol", None), ("2023-06-12-loalto-depositos", "Una fila de depósitos de acero inoxidable numerados dentro de una nave, con una escalera apoyada y barricas al fondo", "Los depósitos", None))}
+<p>Lo que más me llama la atención son unos depósitos distintos: cuadrados, de hormigón, uno gris y otro negro, junto a uno de acero y una gran tina de madera. Cada material, nos explican, le da algo diferente al vino.</p>
+{foto("2023-06-12-loalto-hormigon", "Un depósito de acero, dos depósitos cuadrados de hormigón gris y negro y una tina de madera dentro de la bodega", "Acero, hormigón y madera", ancha=True)}
+
+<h2>La cata</h2>
+<p>Y para terminar, lo mejor. Una sala con ventanales enormes que miran a los viñedos y a las sierras del fondo, una mesa larga de madera ya preparada con copas, patatas, frutos secos y unas tostas. Nos sentamos, se abren las botellas y empieza la cata.</p>
+{foto("2023-06-12-loalto-mesa", "Una mesa larga de madera preparada para la cata, con copas, cuencos y tostas, junto a ventanales con vistas al campo", "La mesa preparada", vertical=True)}
+<p>Blancos, tintos, risas y brindis por Iñigo. La última vez que me senté así en una bodega fue en <a href="/experiencias/blenheim-entre-vinedos/">Marlborough, en Nueva Zelanda</a>, con una copa en la mano y la otra punta del mundo alrededor. Esta vez estaba a una hora de casa. Y supo igual de bien.</p>
+{foto("2023-06-12-loalto-cata", "Los seis amigos sonriendo alrededor de la mesa de cata con copas de vino y tres botellas, delante de un ventanal con vistas", "Brindis por Iñigo", ancha=True)}
+<p class="remate">Un cumpleaños, seis amigos y una finca en lo alto. Hay celebraciones que no necesitan nada más.</p>
+"""
+
+
+CUERPOS_VIAJES["loalto-un-cumpleanos-entre-vinedos"] = cuerpo_loalto_2023
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
