@@ -1828,6 +1828,19 @@ VIAJES = [
         "pie_hero": ("Peníscola", "Castellón"),
         "card": ("2022-12-06-peniscola-calle", "Paseando por una calle estrecha de casas blancas con balcones de hierro, con un abrigo marrón"),
     },
+    {
+        "slug": "altea-un-barranco-bajo-tres-puentes",
+        "viaje": "Altea, 2023",
+        "fecha": "2023-04-02", "fecha_txt": "Abril de 2023",
+        "titulo": "Altea: un barranco bajo tres puentes",
+        "lead": "Un domingo de abril con Alberto y Blanca, un barranco tan estrecho que casi se tocan las paredes y tres puentes cruzando el cielo, uno encima de otro. Un día para respirar en una época en la que ya me rondaba la cabeza cambiar de rumbo.",
+        "desc": "Abril de 2023: escapada de un día a Altea con Alberto y Blanca. Un paseo por el fondo del barranco del Mascarat, entre paredes de roca y bajo tres puentes superpuestos, en pleno primer curso del doctorado.",
+        "resumen": "Un barranco estrecho y tres puentes sobre la cabeza, con Alberto y Blanca, cerca de Altea.",
+        "desde": "Escrito en Valencia, de vuelta",
+        "hero": ("2023-04-02-mascarat-puentes", "Tres puentes superpuestos cruzando un barranco de roca anaranjada bajo un cielo azul intenso: uno de piedra con un gran arco, otro blanco de hormigón y uno metálico al fondo", "50% 40%"),
+        "pie_hero": ("Barranco del Mascarat", "Alicante"),
+        "card": ("2023-04-02-mascarat-caminando", "Caminando con sudadera blanca por el fondo de un barranco estrecho entre altas paredes de roca"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -6172,6 +6185,33 @@ def cuerpo_peniscola_2022():
 
 
 CUERPOS_VIAJES["peniscola-un-dia-entre-la-niebla"] = cuerpo_peniscola_2022
+
+
+def cuerpo_mascarat_2023():
+    return f"""
+<p>Abril de 2023. Este curso he empezado el doctorado en la UCJC, y entre los artículos, las lecturas y mi trabajo en Arcadina, los días se me llenan solos. El trabajo va bien, pero hace semanas que noto algo: ganas de cambio. Todavía no sé hacia dónde. Solo sé que lo necesito.</p>
+<p>Así que cuando Alberto y Blanca, los mismos del <a href="/experiencias/xativa-un-castillo-para-levantar-cabeza/">castillo de Xàtiva</a>, proponen bajar a Altea a pasar el domingo, digo que sí antes de que terminen la frase.</p>
+
+{trayecto(["Valencia", "Altea"], 1, estoy=True)}
+
+<h2>Por el fondo del barranco</h2>
+<p>El plan no es la playa, sino lo que hay escondido a un paso de ella: un barranco seco que se abre entre la sierra y el mar. Bajamos al cauce, entre piedras blancas y adelfas, y de repente las paredes empiezan a cerrarse. Primero a lo lejos. Luego a los lados. Luego tan cerca que podría tocarlas las dos a la vez.</p>
+{foto("2023-04-02-mascarat-caminando", "Caminando con sudadera blanca por el fondo de un barranco estrecho, entre altas paredes de roca iluminadas por el sol", "Entre paredes de roca", vertical=True)}
+<p>Ahí abajo el sol entra a trozos, rebota en la roca y la vuelve dorada. Hay un bloque de piedra enorme atascado entre las dos paredes, colgado sobre nuestras cabezas, y más arriba, muy arriba, una pasarela metálica cruzando la grieta. Miras hacia arriba y te sientes pequeño. Muy pequeño.</p>
+{foto("2023-04-02-mascarat-grieta", "Vista hacia arriba desde el fondo de una grieta estrecha, con una roca encajada entre las paredes y una pasarela metálica cruzando el cielo", "Una roca suspendida", vertical=True)}
+
+<h2>Tres puentes, uno encima de otro</h2>
+<p>Y entonces llega la imagen del día. El barranco se abre un poco y, al levantar la vista, aparecen tres puentes cruzándolo a la vez, uno detrás de otro. El primero, de piedra, con un arco enorme. A través de él, uno blanco de hormigón con arcos pequeños. Y al fondo, uno de hierro. Tres épocas distintas, tres formas de cruzar el mismo vacío, todas encajadas en un trozo de cielo azul.</p>
+{foto("2023-04-02-mascarat-puentes", "Tres puentes superpuestos cruzando un barranco de roca anaranjada bajo un cielo azul intenso", "Tres puentes", vertical=True)}
+
+<h2>Pequeñas cosas del camino</h2>
+<p>A la vuelta, sin prisa, me fijo en lo pequeño. Una torre de piedras que alguien ha apilado en equilibrio sobre una roca y que yo completo con una más. Y un árbol cargado de flores amarillas, como pompones, colgando sobre el sendero.</p>
+{pareja(("2023-04-02-mascarat-piedras", "Una torre de seis piedras apiladas en equilibrio sobre una roca, con las paredes del barranco y el cielo azul detrás", "En equilibrio", None), ("2023-04-02-mascarat-mimosa", "Ramas de un árbol con hojas largas y flores amarillas en forma de pompón sobre un sendero", "Flores amarillas", None))}
+<p class="remate">Esa torre de piedras me acompañó todo el camino de vuelta. Cada piedra encima de la anterior, sin caerse. Algo así estaba intentando hacer yo: colocar bien la siguiente pieza.</p>
+"""
+
+
+CUERPOS_VIAJES["altea-un-barranco-bajo-tres-puentes"] = cuerpo_mascarat_2023
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
