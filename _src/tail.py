@@ -1776,6 +1776,19 @@ VIAJES = [
         "pie_hero": ("Altea", "Alicante"),
         "card": ("2020-07-23-costa-paseo-ifach", "Sonriendo con gorra hacia atrás, sentado en la barandilla del paseo de Altea, con el Peñón de Ifach al fondo"),
     },
+    {
+        "slug": "garganta-de-los-montes-una-casa-rural-entre-amigos",
+        "viaje": "Garganta de los Montes, 2021",
+        "fecha": "2021-04-24", "fecha_txt": "Abril de 2021",
+        "titulo": "Garganta de los Montes: una casa rural entre amigos",
+        "lead": "Un año de pandemia, proyectos que no salieron y ofertas de trabajo que no contestaban. Y de repente, un fin de semana en una casa rural en la sierra de Madrid con cuatro amigos del máster. Iglesias de piedra, terrazas al sol y la sensación, por fin, de respirar.",
+        "desc": "Abril de 2021: fin de semana en una casa rural en Garganta de los Montes, en la sierra norte de Madrid, con Irene, Cintia, Juan y Alberto, amigos del máster en marketing digital. Un respiro en una época difícil de pandemia, búsqueda de empleo y proyectos que no salieron.",
+        "resumen": "Una casa rural en la sierra con amigos del máster, en el año más difícil.",
+        "desde": "Escrito en la casa rural, Garganta de los Montes",
+        "hero": ("2021-04-24-garganta-grupo-iglesia", "Los cinco abrazados y sonriendo delante de la torre de piedra de la iglesia de Garganta de los Montes", "50% 55%"),
+        "pie_hero": ("Garganta de los Montes", "Madrid"),
+        "card": ("2021-04-24-garganta-grupo-iglesia", "Los cinco abrazados y sonriendo delante de la torre de piedra de la iglesia"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -5986,6 +5999,39 @@ def cuerpo_costa_2020():
 
 
 CUERPOS_VIAJES["gandia-altea-y-calpe-un-dia-de-verano"] = cuerpo_costa_2020
+
+
+def cuerpo_garganta_2021():
+    return f"""
+<p>Si alguien me hubiera dicho hace dos años, saliendo de Railay con la piel morena y un trabajo esperándome en Valencia, cómo iba a ser este año, no me lo habría creído.</p>
+<p>2020 se lo llevó casi todo por delante. La pandemia, el encierro, el trabajo que se acabó. Y después, este último año: proyectos propios que arrancaban con ilusión y se quedaban por el camino, currículums enviados a ofertas que nunca contestaban, días que se parecían demasiado unos a otros. No lo cuento para dar pena. Lo cuento porque es verdad, y porque este diario siempre ha sido así.</p>
+<p>Lo mejor que me dejó ese año fue el máster en marketing digital. Y, sobre todo, la gente que conocí allí. Así que cuando Irene, Cintia, Juan y Alberto propusieron alquilar una casa rural en la sierra, dije que sí sin pensarlo.</p>
+
+{trayecto(["Madrid", "Garganta de los Montes"], 1, estoy=True)}
+
+<h2>Una casa en la sierra</h2>
+<p>Garganta de los Montes es un pueblo pequeño de la sierra norte de Madrid, en el valle del Lozoya. Casas de piedra oscura con tejados de teja, muros de piedra seca entre prados verdes y montes alrededor. Abril todavía tiene los árboles a medio vestir y el cielo cambia de gris a azul cada media hora.</p>
+{foto("2021-04-24-garganta-camino", "Un camino de tierra junto a un muro de piedra seca y un prado verde, con un árbol sin hojas y el pueblo de casas de piedra y tejados rojos al fondo", "Llegando al pueblo", vertical=True)}
+<p>Nuestra casa, a las afueras: blanca, de una planta, con tejado de teja, dos chimeneas, un porche con un banco de madera y un trozo de campo delante. Nada lujoso. Justo lo que hacía falta.</p>
+{foto("2021-04-24-garganta-casa", "Una casa rural blanca de una planta con tejado de teja, dos chimeneas, un porche con un banco de madera y césped delante", "Nuestra casa", ancha=True)}
+
+<h2>Terraza en la plaza</h2>
+<p>Lo mejor de esos días no fue ningún monumento. Fue sentarnos en la terraza de la plaza, al lado de la iglesia, con el sol de primavera calentando por fin. Mascarilla puesta para llegar y quitada para la caña, que así era la vida en 2021.</p>
+{pareja(("2021-04-24-garganta-mascarilla", "Sentado en una terraza con mascarilla blanca y chaqueta gris, delante de una iglesia de piedra con soportales", "Así era 2021", None), ("2021-04-24-garganta-terraza-yo", "Sonriendo con gafas de sol en la terraza, con los arcos de piedra de la iglesia detrás", "Sin mascarilla, por fin", None))}
+<p>Horas de charla sin mirar el reloj. De marketing, claro, que para eso nos conocimos. Pero también de lo que no estaba saliendo, de lo que queríamos hacer, de lo que daba miedo. Con gente que estaba en el mismo punto que yo, todo pesaba un poco menos.</p>
+{foto("2021-04-24-garganta-terraza-amigos", "Dos amigos sentados en la terraza de un restaurante de piedra en la plaza del pueblo, uno riendo y otro pensativo con gafas redondas", "Charlas sin reloj", ancha=True)}
+{pareja(("2021-04-24-garganta-terraza-amiga", "Una amiga con gafas de sol sonriendo en una terraza con sillas rojas y un muro de piedra detrás", "Sol de abril", None), ("2021-04-24-garganta-abrazo", "Dos amigas abrazadas con los ojos cerrados y una sonrisa, en la terraza", "Abrazos que hacían falta", None))}
+
+<h2>Piedra y campanas</h2>
+<p>Paseamos por el pueblo y por los caminos de alrededor. A las afueras, una ermita pequeña de piedra con una campana en lo alto y un porche con bancos de granito, rodeada de campo. Silencio absoluto.</p>
+{foto("2021-04-24-garganta-ermita", "Una ermita de piedra con espadaña y campana, cruz en lo alto, tejado de teja y un porche con columnas y bancos de granito", "La ermita", vertical=True)}
+<p>Y antes de irnos, la foto de grupo delante de la iglesia, con su torre de piedra y su reloj. Los cinco abrazados, sonriendo de verdad. Es de esas fotos que miras años después y te recuerdan quién estuvo cuando las cosas no iban bien.</p>
+{foto("2021-04-24-garganta-grupo-iglesia", "Los cinco abrazados y sonriendo delante de la torre de piedra con reloj de la iglesia, en la escalinata", "Los cinco", ancha=True)}
+<p class="remate">No fue el viaje más lejano ni el más espectacular. Pero en mitad del año más difícil, un fin de semana con amigos en una casa en la sierra fue exactamente lo que necesitaba para acordarme de que las cosas, tarde o temprano, vuelven a salir.</p>
+"""
+
+
+CUERPOS_VIAJES["garganta-de-los-montes-una-casa-rural-entre-amigos"] = cuerpo_garganta_2021
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
