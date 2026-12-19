@@ -1893,6 +1893,19 @@ VIAJES = [
         "pie_hero": ("Benidorm", "Alicante"),
         "card": ("2023-09-25-benidorm-balcon", "El Balcón del Mediterráneo de Benidorm, un mirador de balaustradas blancas sobre una roca, lleno de gente al atardecer"),
     },
+    {
+        "slug": "albarracin-cuando-las-cosas-empiezan-a-salir",
+        "viaje": "Albarracín, 2023",
+        "fecha": "2023-12-08", "fecha_txt": "Diciembre de 2023",
+        "titulo": "Albarracín: cuando las cosas empiezan a salir",
+        "lead": "Puente de diciembre, cuatro amigos y un pueblo rosa colgado sobre un río, con murallas que trepan por el monte. Y en el bolsillo, una noticia que todavía me cuesta creer: un contrato predoctoral de tres años en la UCJC.",
+        "desc": "Diciembre de 2023: escapada a Albarracín (Teruel) con Pablo, Romana y Alberto. Calles empinadas, casas de color rosa, la catedral, las murallas sobre el monte y un atardecer desde lo alto, justo después de conseguir el contrato predoctoral en la UCJC.",
+        "resumen": "Un pueblo rosa, murallas sobre el monte y la sensación de que, por fin, las cosas salen.",
+        "desde": "Escrito en Albarracín",
+        "hero": ("2023-12-08-albarracin-desde-arriba", "Albarracín visto desde lo alto al atardecer: tejados y casas rosadas, la torre de la catedral con su chapitel de azulejos y las paredes del cañón detrás", "50% 45%"),
+        "pie_hero": ("Albarracín", "Teruel"),
+        "card": ("2023-12-08-albarracin-grupo", "Los cuatro amigos sonriendo en lo alto del pueblo, con una torre de ladrillo, la catedral y el monte detrás"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -6375,6 +6388,47 @@ def cuerpo_benidorm_2023():
 
 
 CUERPOS_VIAJES["benidorm-la-decision-frente-al-mar"] = cuerpo_benidorm_2023
+
+
+def cuerpo_albarracin_2023():
+    return f"""
+<p>Hace dos años, en <a href="/experiencias/xativa-un-castillo-para-levantar-cabeza/">el castillo de Xàtiva</a>, escribía que estaba empezando a levantar cabeza. Hoy puedo decir algo más: las cosas están saliendo. Hace unos días me confirmaron que me conceden el contrato predoctoral en la UCJC. Tres años dedicados a la investigación, a la tesis, a lo que de verdad quiero hacer. Todavía me lo repito para creérmelo.</p>
+<p>Así que el puente de diciembre lo celebramos subiendo a la sierra de Teruel. Somos cuatro: Pablo, Romana, Alberto y yo. Destino: Albarracín.</p>
+
+{trayecto(["Valencia", "Albarracín"], 1, estoy=True)}
+
+<h2>Un pueblo de color rosa</h2>
+<p>Albarracín aparece de golpe, encaramado a una roca que el río ha ido rodeando durante siglos. Casas altas de color rosa y teja, balcones de madera que casi se tocan por encima de las calles, y por encima de todo, la torre de la catedral con su chapitel de azulejos azules y blancos. El sol de diciembre, bajo y frío, lo tiñe todo de un tono cálido que no se parece a nada.</p>
+{foto("2023-12-08-albarracin-sol", "El sol sobre Albarracín, con casas rosadas en primer plano y la torre de la catedral recortada contra el monte", "La primera vista", vertical=True)}
+{foto("2023-12-08-albarracin-arco", "La torre de la catedral con su chapitel de azulejos enmarcada por un arco de piedra, con casas rosadas y tejados delante", "La catedral, a través de un arco", vertical=True)}
+
+<h2>Perderse por las calles</h2>
+<p>Aquí no hay calles rectas. Todo sube, baja y gira. Escaleras de piedra que no sabes adónde llevan, faroles de hierro colgados de las esquinas, una panadería con la puerta en arco y una parra con las últimas hojas amarillas del otoño trepando por la fachada. Te paras cada pocos metros, no por cansancio, sino porque cada rincón pide una foto.</p>
+{pareja(("2023-12-08-albarracin-farol", "Una calle estrecha y empinada con un farol de hierro, casas de color ocre y rosa, balcones de madera y una parra amarilla", "Faroles y balcones", None), ("2023-12-08-albarracin-escalera", "Una escalera de piedra entre casas altas de piedra y rosa, con un rosal y ropa tendida en un balcón", "Calles que suben", None))}
+
+<h2>Las murallas sobre el monte</h2>
+<p>Por encima del pueblo, las murallas trepan por la ladera como una cremallera de piedra hasta una torre en lo más alto. Abajo, las casas se agolpan junto al río, y al fondo, el cañón se abre entre paredes de roca.</p>
+{foto("2023-12-08-albarracin-murallas", "Panorámica de Albarracín con las casas rosadas, la calle principal y las murallas subiendo por el monte hasta una torre", "Las murallas", ancha=True)}
+<p>Subimos por el camino hasta lo alto. Junto a una torre de ladrillo de otra iglesia, con su tejadillo rojo, el pueblo entero se despliega a los pies: la catedral, los tejados, la vega del río con los chopos desnudos y la carretera serpenteando.</p>
+{foto("2023-12-08-albarracin-torre", "Una torre de ladrillo con tejadillo rojo junto a un camino, con la catedral, el pueblo y el monte al fondo bajo un cielo de nubes", "La otra torre", vertical=True)}
+{pareja(("2023-12-08-albarracin-yo-torre", "Sonriendo con chaqueta negra en lo alto del pueblo, con la catedral y la torre de ladrillo detrás", "En lo alto", None), ("2023-12-08-albarracin-mirando-torre", "De espaldas mirando la torre de ladrillo y la catedral al atardecer", "Mirando el pueblo", None))}
+{foto("2023-12-08-albarracin-grupo", "Los cuatro amigos sonriendo en lo alto del pueblo, con la torre de ladrillo, la catedral y el monte detrás", "Los cuatro", vertical=True)}
+
+<h2>El atardecer</h2>
+<p>Seguimos subiendo hasta los restos de la muralla. Me siento en una piedra con las piernas colgando y me quedo mirando. Abajo, Albarracín se va tiñendo de rosa y naranja. Arriba, un cielo lleno de nubes que se encienden por los bordes. No hablo. No hace falta.</p>
+{foto("2023-12-08-albarracin-desde-arriba", "Albarracín visto desde lo alto al atardecer, con los tejados, la catedral y las paredes del cañón", "El pueblo a los pies", vertical=True)}
+{pareja(("2023-12-08-albarracin-sentado", "Sentado de perfil en una roca de la muralla, mirando el atardecer sobre el pueblo", "Sin prisa", None), ("2023-12-08-albarracin-sentado-espaldas", "Sentado de espaldas en la muralla, mirando el pueblo y las nubes doradas", "Viendo caer el sol", None))}
+{foto("2023-12-08-albarracin-panoramica", "Panorámica del atardecer sobre Albarracín, con el valle, el pueblo y el sol entre las nubes", "Se pone el sol", ancha=True)}
+{foto("2023-12-08-albarracin-catedral-nubes", "El pueblo con la catedral bajo un cielo de nubes oscuras atravesado por la luz", "Última luz", vertical=True)}
+
+<h2>Un vermú para celebrarlo</h2>
+<p>Ya de noche, bajamos a entrar en calor en un bar con paredes de piedra, mantel de periódico y un cartel de azulejos que celebraba sus veinticinco años: La Parroquia. Vermú, vino, patatas y risas. Y en algún momento, levanto el vaso y brindo por lo mío: por tres años de investigación por delante.</p>
+{foto("2023-12-08-albarracin-bar", "Selfie de los cuatro amigos sonriendo en un bar con paredes de piedra, vasos y una botella sobre la mesa y un cartel de azulejos detrás", "Brindis en La Parroquia", ancha=True)}
+<p class="remate">Hubo años en que todo costaba. Este diciembre, desde lo alto de una muralla, por primera vez en mucho tiempo, sentí que el camino iba por donde yo quería.</p>
+"""
+
+
+CUERPOS_VIAJES["albarracin-cuando-las-cosas-empiezan-a-salir"] = cuerpo_albarracin_2023
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
