@@ -1021,6 +1021,20 @@ ARTICULOS = [
         "card": ("2019-03-20-goldcoast-salto", "Saltando en la playa de Gold Coast con los rascacielos detrás"),
         "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
     },
+    {
+        "slug": "byron-bay-faro-de-dia-pintura-de-noche",
+        "cap": 74,
+        "fecha": "2019-03-22", "fecha_txt": "22 de marzo de 2019",
+        "titulo": "Byron Bay: faro de día, pintura de noche",
+        "lead": "Byron Bay tiene dos caras y hoy hemos visto las dos. De día, surfistas, rocas y un faro blanco sobre el acantilado. De noche, una fiesta en la que acabas pintado de colores fosforito de la cabeza a los pies. Y para vivirla, Adam y Rachel, compañeros del resort.",
+        "desc": "22 de marzo de 2019: Byron Bay, en Nueva Gales del Sur. El faro de Cape Byron, surfistas y la bahía de día, y fiesta de pintura fluorescente de noche con Adam y Rachel, compañeros del resort de Tangalooma, y Héctor. Capítulo 74 del diario.",
+        "resumen": "El faro y los surfistas de Byron Bay de día, y una fiesta de pintura fluorescente con Adam y Rachel de noche.",
+        "desde": "Escrito en Byron Bay, todavía con pintura en las zapatillas",
+        "hero": ("2019-03-22-byron-trio-pintura", "Con Rachel y Adam en un bar, los tres cubiertos de manchas de pintura fluorescente", "50% 40%"),
+        "pie_hero": ("Byron Bay", "Nueva Gales del Sur"),
+        "card": ("2019-03-22-byron-faro", "De pie delante del faro blanco de Cape Byron, con el cielo azul detrás"),
+        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+    },
 ]
 
 
@@ -3670,7 +3684,39 @@ def cuerpo_capitulo_73():
 <p class="remate">Nueva Zelanda, Tangalooma, España. Cada etapa me ha dejado amigos. Y en esta ruta, todos van apareciendo.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73}
+
+def cuerpo_capitulo_74():
+    return f"""
+<p>Hemos cruzado de Queensland a Nueva Gales del Sur y la primera parada es Byron Bay. Llevaba meses oyendo hablar de este sitio: surf, ambiente relajado, gente de todas partes. Y aquí viven ahora Adam y Rachel, dos compañeros del resort. Así que había plan.</p>
+
+{trayecto(["Gold Coast", "Byron Bay", "Costa este"], 1, estoy=True)}
+
+<h2>De día: el faro</h2>
+<p>Subimos a Cape Byron, el punto más oriental de Australia continental. Desde arriba se ve toda la bahía: una playa larguísima curvándose hacia el horizonte, el agua turquesa y las montañas al fondo.</p>
+{foto("2019-03-22-byron-bahia", "La bahía de Byron Bay vista desde lo alto: una playa larga y curva, agua turquesa y montañas al fondo bajo nubes", "La bahía desde arriba", ancha=True)}
+<p>Abajo, en las rocas, decenas de surfistas esperando su ola. Aquí el surf no es un deporte, es un horario.</p>
+{pareja(("2019-03-22-byron-surfistas", "Surfistas en el agua turquesa esperando olas junto a unas rocas", "Esperando la ola"), ("2019-03-22-byron-rocas", "Olas rompiendo con espuma blanca contra rocas oscuras en el mar", "Las rocas del cabo"))}
+{foto("2019-03-22-byron-roca-yo", "Sentado de espaldas en una roca con camiseta de rayas, mirando a los bañistas y surfistas de la bahía", "Mirando el agua", ancha=True)}
+<p>Y arriba del todo, el faro: blanco, impecable, con almenas como un castillo pequeño y la fecha grabada en la fachada, 1901.</p>
+{foto("2019-03-22-byron-faro", "De pie delante del faro blanco de Cape Byron, con la fecha 1901 en la fachada y el cielo azul detrás", "El faro de Cape Byron", ancha=True)}
+{foto("2019-03-22-byron-mirador", "Apoyado en una barandilla blanca con la bahía, la playa larga y las montañas detrás", "Asomado a la bahía", ancha=True)}
+
+<h2>De noche: Adam y Rachel</h2>
+<p>Al caer la tarde, el reencuentro. Adam y Rachel, del resort, en una terraza llena de gente, con Héctor. Brindis, risas y las anécdotas de la isla, que ya empiezan a sonar a batallitas.</p>
+{foto("2019-03-22-byron-terraza", "Selfie en una terraza con Adam brindando con un vaso y Héctor, bajo sombrillas verdes", "Brindis en la terraza", ancha=True)}
+{foto("2019-03-22-byron-rachel", "Con Rachel en un bar de noche, con un escenario y gente bailando al fondo", "Con Rachel", ancha=True)}
+
+<h2>La fiesta de pintura</h2>
+<p>Y luego, la locura. Una sala con luz negra, cubos de pintura fluorescente y una sola regla: no salir limpio. Te pintan la cara, te salpican la camiseta, tú salpicas a otros y en diez minutos todo el mundo brilla en rosa, verde y naranja.</p>
+{foto("2019-03-22-byron-cara-pintada", "Sonriendo con la cara pintada con puntos fluorescentes bajo luz negra, con paredes salpicadas de pintura", "Primera capa", vertical=True)}
+{foto("2019-03-22-byron-trio-pintura", "Con Rachel y Adam en la barra, los tres cubiertos de manchas de pintura fluorescente", "Los tres, sin salvación", ancha=True)}
+{foto("2019-03-22-byron-sala-pintura", "Una sala con luz negra, paredes cubiertas de plástico pintadas con un arcoíris y gente salpicada de pintura", "La sala de la pintura", ancha=True)}
+<p>De vuelta, ya de madrugada, con la camiseta, los vaqueros y hasta las zapatillas hechas un cuadro. Sin ninguna intención de quitármelo.</p>
+{pareja(("2019-03-22-byron-calle", "En la calle de noche con la camiseta y los vaqueros llenos de manchas de pintura, con los pulgares arriba", "Obra de arte andante"), ("2019-03-22-byron-baile", "Bailando de noche con la ropa llena de pintura fluorescente", "El último baile"))}
+<p class="remate">Byron Bay de día te calma. Byron Bay de noche te pinta. Las dos cosas, a la vez, son difíciles de olvidar.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74}
 
 
 def pagina_articulo(a, prev=None):
