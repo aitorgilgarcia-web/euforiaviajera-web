@@ -951,6 +951,20 @@ ARTICULOS = [
         "card": ("2019-03-14-mission-furgoneta", "Subido al estribo de la furgoneta Mercedes blanca con los brazos abiertos, entre palmeras"),
         "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
     },
+    {
+        "slug": "townsville-desde-castle-hill",
+        "cap": 69,
+        "fecha": "2019-03-15", "fecha_txt": "15 de marzo de 2019",
+        "titulo": "Townsville, desde Castle Hill",
+        "lead": "Seguimos bajando por la costa y paramos en Townsville. La mejor forma de entender una ciudad es verla desde arriba, así que subimos a la roca rosa que la vigila. Abajo, las casas, la bahía turquesa y, enfrente, una isla entera.",
+        "desc": "15 de marzo de 2019: Townsville, en la costa de Queensland, con Héctor. Vistas desde Castle Hill sobre la ciudad, la bahía y Magnetic Island. Capítulo 69 del diario.",
+        "resumen": "Townsville desde lo alto de Castle Hill, con la bahía y Magnetic Island enfrente.",
+        "desde": "Escrito en la furgoneta, en Townsville",
+        "hero": ("2019-03-15-townsville-mirador", "Con Héctor con los brazos en alto en el mirador de Castle Hill, con la ciudad, el mar y Magnetic Island detrás", "50% 45%"),
+        "pie_hero": ("Townsville", "Queensland"),
+        "card": ("2019-03-15-townsville-roca", "Sentado descalzo en la roca rosa de Castle Hill mirando la bahía y Magnetic Island"),
+        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+    },
 ]
 
 
@@ -3493,7 +3507,27 @@ def cuerpo_capitulo_68():
 <p class="remate">Una furgoneta, un amigo y toda la costa por delante. No se me ocurre mejor plan.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68}
+
+def cuerpo_capitulo_69():
+    return f"""
+<p>Otra etapa de furgoneta hacia el sur y hoy toca Townsville, la ciudad más grande del norte de Queensland. Y aquí hay una cosa que no se puede dejar de hacer: subir a Castle Hill.</p>
+
+{trayecto(["Cairns", "Mission Beach", "Townsville", "Costa este"], 2, estoy=True)}
+
+<h2>La roca rosa</h2>
+<p>Castle Hill es una mole de granito rosado que se levanta justo en medio de la ciudad, como si alguien la hubiera dejado ahí caer. Desde arriba se ve todo: las casas desparramadas entre árboles, la curva de la bahía con el agua turquesa y, enfrente, Magnetic Island, una isla entera de montañas verdes flotando en el mar.</p>
+{foto("2019-03-15-townsville-vista", "Vista desde lo alto de Castle Hill: la ciudad de Townsville, una bahía curva de agua turquesa, un cabo verde y montañas al fondo", "Townsville a vista de pájaro", ancha=True)}
+<p>Héctor y yo hacemos lo único que se puede hacer en un sitio así: levantar los brazos y gritar.</p>
+{foto("2019-03-15-townsville-brazos-bahia", "Con Héctor con los brazos en alto en lo alto de Castle Hill, con la bahía y el cabo verde detrás", "Arriba del todo", ancha=True)}
+{foto("2019-03-15-townsville-mirador", "Con Héctor con los brazos en alto en el mirador con barandilla, con la ciudad, el mar y Magnetic Island detrás", "Con Magnetic Island de fondo", ancha=True)}
+
+<h2>Un rato en silencio</h2>
+<p>Después de las fotos y el escándalo, me siento en la roca, descalzo, y me quedo un buen rato mirando. El mar, la isla, las nubes enormes moviéndose despacio. Hace una semana estaba sirviendo copas en Tangalooma. Hoy estoy aquí arriba, con un amigo de casa y una furgoneta esperándonos abajo.</p>
+{foto("2019-03-15-townsville-roca", "Sentado descalzo en la roca rosa con gafas de sol, mirando la bahía turquesa, la ciudad y Magnetic Island", "Mirando lo que queda por delante", ancha=True)}
+<p class="remate">Hay sitios a los que subes por las vistas. Y otros en los que, una vez arriba, te das cuenta de lo lejos que has llegado.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69}
 
 
 def pagina_articulo(a, prev=None):
