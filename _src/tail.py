@@ -1455,6 +1455,20 @@ ARTICULOS = [
         "card": ("2019-05-31-hue-pagoda-yo", "Junto a un incensario de bronce delante de una pagoda de piedra de varios pisos rodeada de pinos"),
         "teaser": ("Próximo capítulo", "Hue en moto."),
     },
+    {
+        "slug": "hue-el-parque-acuatico-abandonado",
+        "cap": 105,
+        "fecha": "2019-06-01", "fecha_txt": "Junio de 2019",
+        "titulo": "Hue: el parque acuático abandonado",
+        "lead": "Nos reunimos, alquilamos unas motos y nos metemos en el bosque a las afueras de Hue. Allí, en mitad de un lago, nos espera un dragón gigante de hormigón. Es lo que queda de un parque acuático abandonado: toboganes que acaban en agua verde, piscinas vacías y grafitis por todas partes.",
+        "desc": "Junio de 2019: en moto por Hue con los amigos del free tour hasta el parque acuático abandonado de Ho Thuy Tien. El dragón gigante sobre el lago, toboganes entre palmeras, piscinas vacías y gradas comidas por la vegetación. Capítulo 105 del diario.",
+        "resumen": "En moto hasta un parque acuático abandonado en Hue: un dragón gigante en el lago y toboganes tragados por la selva.",
+        "desde": "Escrito en Hue",
+        "hero": ("2019-06-01-hue-parque-dragon-lago", "Un dragón gigante de hormigón con la boca abierta sobre una cúpula con grafitis, en mitad de un lago rodeado de pinos", "50% 50%"),
+        "pie_hero": ("Hue", "Vietnam"),
+        "card": ("2019-06-01-hue-parque-puente-yo", "De espaldas con mochila caminando por un puente de piedra hacia un dragón gigante de hormigón"),
+        "teaser": ("Próximo capítulo", "Seguimos por Vietnam."),
+    },
 ]
 
 
@@ -4988,7 +5002,31 @@ def cuerpo_capitulo_104():
 <p class="remate">Una torre, un río y un coche azul. Hue me ha recibido con calma y con memoria.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104}
+
+def cuerpo_capitulo_105():
+    return f"""
+<p>Por fin nos juntamos otra vez. Los chicos ya están en Hue, así que alquilamos unas motos y salimos de la ciudad. Carreteras pequeñas, pinares y la sensación de que, en moto, todo está más cerca. El plan del día es de esos raros que te cuentan otros viajeros: un parque acuático abandonado en mitad del bosque.</p>
+
+{trayecto(["Hanói", "Ninh Binh", "Hue", "España"], 2, estoy=True)}
+
+<h2>El dragón del lago</h2>
+<p>Dejamos las motos y caminamos entre los pinos. Y de repente, al llegar a la orilla de un lago, aparece: un dragón gigante de hormigón, con la boca abierta llena de colmillos, abrazando una cúpula de cristal en mitad del agua. Imponente. Y abandonado. La pintura desconchada, los cristales rotos y grafitis de colores por todas partes.</p>
+{foto("2019-06-01-hue-parque-dragon-lago", "Un dragón gigante de hormigón con la boca abierta sobre una cúpula con grafitis, en mitad de un lago rodeado de pinos", "El dragón del lago", ancha=True)}
+<p>Para llegar hasta él hay un puente de piedra con barandillas en forma de nubes. Caminar por ahí, con el dragón mirándote desde arriba, tiene algo de videojuego.</p>
+{foto("2019-06-01-hue-parque-puente-yo", "De espaldas con mochila caminando por un puente de piedra con barandillas en forma de nubes hacia el dragón gigante", "Hacia el dragón", ancha=True)}
+<p>Dentro, la cúpula está vacía. Paredes cubiertas de grafitis, ventanas redondas, el techo agujereado y cristales azules dejando pasar la luz. Silencio total.</p>
+{foto("2019-06-01-hue-parque-dentro", "El interior de la cúpula abandonada, con paredes cubiertas de grafitis, ventanas redondas y cristales azules en el techo", "Dentro de la cúpula", ancha=True)}
+
+<h2>Un parque tragado por la selva</h2>
+<p>Alrededor, el resto del parque. Toboganes que bajan entre palmeras y terminan en una piscina de agua verde y quieta. Piscinas de azulejos azules con grafitis en las paredes. Una sirena de hormigón en una fuente seca. Y hasta un coche azul de mentira, decorado con mosaicos y un dragón, aparcado entre los pinos.</p>
+{foto("2019-06-01-hue-parque-toboganes", "Tres toboganes, uno amarillo, uno azul y uno verde, que terminan en una piscina de agua verde entre palmeras", "Toboganes a ninguna parte", ancha=True)}
+{pareja(("2019-06-01-hue-parque-piscina", "Una piscina de azulejos azules con grafitis y agua verde reflejando palmeras", "La piscina", None), ("2019-06-01-hue-parque-sirena", "Una estatua de sirena de hormigón en una fuente vacía con grafitis", "La sirena de la fuente", None))}
+{pareja(("2019-06-01-hue-parque-coche", "Un coche azul de hormigón decorado con mosaicos y un dragón, con grafitis, entre pinos", "El coche de mentira", None), ("2019-06-01-hue-parque-gradas", "Unas gradas de hormigón con asientos azules, invadidas por la vegetación", "Gradas sin público", None))}
+<p>Paseas por ahí y te imaginas cómo sería esto lleno de gente: niños gritando por los toboganes, familias en las gradas, música. Ahora solo quedan los árboles, que poco a poco van recuperando lo que era suyo.</p>
+<p class="remate">Un dragón que ya no vigila a nadie. Y una selva que, sin prisa, se lo está tragando todo.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105}
 
 
 def pagina_articulo(a, prev=None):
