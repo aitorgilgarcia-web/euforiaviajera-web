@@ -2740,6 +2740,17 @@ def cuerpo_capitulo_48():
 
 <h2>Una isla de arena</h2>
 <p>Moreton Island está frente a la costa de Brisbane, a algo más de una hora en ferry. Es casi toda arena, dunas y playas de agua clara, y en la costa oeste está Tangalooma, el resort. Ahí viviré, trabajaré y pasaré los próximos meses.</p>
+<h2>El primer día</h2>
+<p>El mismo día que llegué, antes de empezar a trabajar, salí a recorrer la playa. Quería saber dónde me había metido.</p>
+<p>Lo primero que vi fue una hilera de barcos oxidados en mitad del agua, a pocos metros de la orilla: los naufragios de Tangalooma, barcos que hundieron a propósito hace décadas para hacer de rompeolas. Hoy son casi un arrecife. Me senté en la arena a mirarlos un buen rato, sin creerme que esto fuera a ser mi casa.</p>
+{foto("2018-09-11-moreton-sentado-pecios", "Sentado en la arena con camisa blanca y pantalón rojo, mirando el mar con los barcos hundidos al fondo", "Primer día, primera vista", ancha=True)}
+{foto("2018-09-11-moreton-pecios", "La hilera de barcos oxidados y hundidos sobre el agua azul", "Los naufragios de Tangalooma", ancha=True)}
+<p>Seguí andando. Kilómetros de arena sin nadie, con marcas de ruedas de los todoterrenos que recorren la isla por la playa, una duna enorme cayendo hasta el mar con el bosque coronándola, árboles de tronco blanco y ramas caídas en la orilla.</p>
+{foto("2018-09-11-moreton-duna", "Una duna de arena enorme y empinada con árboles en lo alto, junto a la playa con huellas de ruedas", "Una duna que cae al mar", ancha=True)}
+{pareja(("2018-09-11-moreton-playa-tronco", "Playa larga y vacía con agua turquesa y un tronco caído en primer plano", "Kilómetros de playa"), ("2018-09-11-moreton-playa-arbol", "Un árbol de tronco blanco junto a la playa, con el agua turquesa y la isla al fondo", "Bosque hasta la arena"))}
+{foto("2018-09-11-moreton-tumbado-tronco", "Tumbado sobre un tronco caído con gafas de sol, con la playa y el mar turquesa detrás", "Probando mi nueva casa", ancha=True)}
+<p>Y en la orilla, los primeros vecinos: un cormorán caminando entre la espuma como si fuera el dueño de la playa y una estrella de mar naranja y gris esperando a que volviera la ola.</p>
+{pareja(("2018-09-11-moreton-cormoran", "Un cormorán blanco y negro caminando por la orilla junto a la espuma", "El primer vecino"), ("2018-09-11-moreton-estrella", "Una estrella de mar con puntos naranjas sobre la arena mojada junto a la espuma", "Una estrella en la orilla"))}
 <p>Lo confieso: los primeros días pensé que esto no era para mí. Lejos de todo, rodeado de gente que no conocía, con un trabajo que no sabía hacer y un inglés que todavía cojeaba. No me veía viviendo así seis meses.</p>
 
 <h2>Aprender a ser camarero</h2>
