@@ -1413,6 +1413,20 @@ ARTICULOS = [
         "card": ("2019-05-27-hanoi-mausoleo-yo", "De pie delante del mausoleo de Ho Chi Minh, un edificio de piedra gris con columnas y coronas de flores"),
         "teaser": ("Próximo capítulo", "Seguimos por Vietnam."),
     },
+    {
+        "slug": "halong-bay-mil-islas-de-piedra",
+        "cap": 102,
+        "fecha": "2019-05-28", "fecha_txt": "Mayo de 2019",
+        "titulo": "Ha Long Bay: mil islas de piedra",
+        "lead": "Un día en barco por la bahía de Ha Long con los chicos del free tour. Cientos de islas de roca caliza saliendo del agua, una subida a un mirador sobre una cueva y una comida en el barco con viajeros de medio mundo.",
+        "desc": "Mayo de 2019: excursión de un día a la bahía de Ha Long desde Hanói, con los amigos del free tour. Barco entre islotes de roca caliza, subida a un mirador junto a una cueva y comida a bordo. Capítulo 102 del diario.",
+        "resumen": "Un día en barco por Ha Long Bay, entre cientos de islas de roca caliza, con los amigos del free tour.",
+        "desde": "Escrito en Hanói, de vuelta de la bahía",
+        "hero": ("2019-05-28-halong-vista", "La bahía de Ha Long desde lo alto: islotes de roca cubiertos de selva sobre agua verde, con barcos turísticos amarrados y navegando", "50% 55%"),
+        "pie_hero": ("Ha Long Bay", "Vietnam"),
+        "card": ("2019-05-28-halong-trio", "Con dos amigos en la cubierta del barco, abrazados, con las islas de roca de Ha Long detrás"),
+        "teaser": ("Próximo capítulo", "Seguimos por Vietnam."),
+    },
 ]
 
 
@@ -4855,7 +4869,33 @@ def cuerpo_capitulo_101():
 <p class="remate">Viajar solo dura poco. Siempre aparece alguien con quien compartir la siguiente cerveza.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101}
+
+def cuerpo_capitulo_102():
+    return f"""
+<p>Si hay una imagen que todo el mundo asocia a Vietnam, es esta: cientos de islas de piedra saliendo del mar, cubiertas de selva, con barcos navegando entre ellas. Hoy, con los chicos del free tour, nos vamos a verla de cerca: un día en barco por la bahía de Ha Long.</p>
+
+{trayecto(["Hanói", "Ha Long Bay", "Hanói"], 1, estoy=True)}
+
+<h2>Entre gigantes de piedra</h2>
+<p>Salimos de puerto con el cielo gris y el agua quieta. Y enseguida empiezan a aparecer: moles de roca caliza, verticales, con paredes grises y la cima cubierta de vegetación, una detrás de otra hasta perderse en la bruma. Entre ellas, decenas de barcos blancos como el nuestro, todos buscando la misma foto.</p>
+{foto("2019-05-28-halong-barcos", "Barcos turísticos navegando por la bahía con una hilera de islotes de roca caliza al fondo bajo un cielo gris", "Barcos entre gigantes", ancha=True)}
+{foto("2019-05-28-halong-proa", "De espaldas en la proa del barco apoyado en la barandilla, mirando islas de roca y otro barco en la bahía", "Desde la proa", ancha=True)}
+<p>En cubierta, foto de grupo con los dos chicos con los que más estoy compartiendo este tramo del viaje. Hace tres días no nos conocíamos. Hoy parecemos una cuadrilla de toda la vida.</p>
+{foto("2019-05-28-halong-trio", "Con dos amigos abrazados en la cubierta del barco, con las islas de roca de Ha Long detrás", "La cuadrilla, en cubierta", ancha=True)}
+{foto("2019-05-28-halong-roca", "Una isla de roca enorme cubierta de selva sobre agua verde esmeralda, con otras islas al fondo", "Paredes de piedra y selva", ancha=True)}
+
+<h2>El mirador</h2>
+<p>A mitad del recorrido, el barco atraca en una de las islas. Subimos por unas escaleras escarpadas que llevan a una cueva y, antes de entrar, un mirador. Y desde ahí, la vista que justifica el viaje: la bahía entera abriéndose entre los islotes, el agua verde, los barcos amarrados en el muelle y otros navegando hacia el horizonte, que desaparece en la neblina.</p>
+{foto("2019-05-28-halong-vista", "La bahía de Ha Long desde lo alto, con islotes de roca, barcos amarrados en un muelle y otros navegando sobre agua verde", "La bahía, desde arriba", ancha=True)}
+{pareja(("2019-05-28-halong-mirador-yo", "Mirando de lado en el mirador, con una isla de roca enorme y barcos detrás", "Asomado a la bahía", None), ("2019-05-28-halong-mirador-gorra", "De espaldas con gorra apoyado en la barandilla de madera del mirador, mirando los barcos y las islas", "Mirando cómo se mueven los barcos", None))}
+
+<h2>Comida a bordo</h2>
+<p>De vuelta en el barco, toca comer. Mesa con mantel rojo, arroz, rollitos, almejas, ensaladas, y alrededor gente de medio mundo: los chicos del free tour, unas chicas que conocimos en el barco y yo. Hablamos en una mezcla de idiomas, comemos de todo y nos reímos mucho.</p>
+{foto("2019-05-28-halong-comida", "Selfie en la mesa del barco con amigos y viajeras alrededor de un mantel rojo lleno de platos de comida vietnamita", "Comida con vistas", ancha=True)}
+<p class="remate">Mil islas de piedra en mitad del mar. Y lo mejor del día, como casi siempre, la gente con la que lo compartí.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102}
 
 
 def pagina_articulo(a, prev=None):
