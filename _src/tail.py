@@ -1551,6 +1551,20 @@ ARTICULOS = [
         "hero": ("2019-06-04-saigon-correos", "La fachada amarilla de la oficina central de correos de Saigón, con un gran reloj sobre la entrada y la bandera de Vietnam", "50% 50%"),
         "pie_hero": ("Ho Chi Minh", "Vietnam"),
         "card": ("2019-06-04-saigon-catedral", "La catedral de Notre-Dame de Saigón, de ladrillo rojo con dos torres, y una estatua de la Virgen delante"),
+        "teaser": ("Próximo capítulo", "Los túneles de Cu Chi."),
+    },
+    {
+        "slug": "los-tuneles-de-cu-chi",
+        "cap": 112,
+        "fecha": "2019-06-05", "fecha_txt": "Junio de 2019",
+        "titulo": "Los túneles de Cu Chi",
+        "lead": "Excursión desde Saigón a los túneles de Cu Chi, con tres compañeras de furgoneta de lo más simpáticas. En el bosque, un agujero diminuto escondido bajo las hojas. Me meto, cierro la tapa y desaparezco. Literalmente.",
+        "desc": "Junio de 2019: excursión desde Saigón a los túneles de Cu Chi en una furgoneta con tres viajeras, una rusa y dos asiáticas amigas de la universidad. La entrada camuflada bajo las hojas y cómo desaparecer en el suelo del bosque. Capítulo 112 del diario.",
+        "resumen": "Los túneles de Cu Chi: una entrada diminuta bajo las hojas en la que me metí hasta desaparecer.",
+        "desde": "Escrito en Saigón",
+        "hero": ("2019-06-05-cuchi-reaparece", "Riendo, saliendo de un agujero en el suelo del bosque con la tapa cubierta de hojas levantada sobre la cabeza", "50% 45%"),
+        "pie_hero": ("Cu Chi", "Vietnam"),
+        "card": ("2019-06-05-cuchi-tapa", "Asomando la cabeza desde un agujero en el suelo con una tapa cubierta de hojas sobre la cabeza"),
         "teaser": ("Próximo capítulo", "Seguimos por el sudeste asiático."),
     },
 ]
@@ -5265,7 +5279,34 @@ def cuerpo_capitulo_111():
 <p class="remate">Llegué pensando que sería solo una escala. Me voy con ganas de volver.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111}
+
+def cuerpo_capitulo_112():
+    return f"""
+<p>Hoy toca excursión fuera de Saigón. A un par de horas al noroeste están los túneles de Cu Chi, una red enorme de galerías excavadas bajo tierra que se usó durante la guerra. Y para llegar, nada de autobús de mochileros: una furgoneta VIP.</p>
+
+{trayecto(["Hanói", "Hue", "Hoi An", "Saigón"], 3, estoy=True)}
+
+<h2>Mis compañeras de furgoneta</h2>
+<p>En la furgoneta somos cuatro: yo y tres amigas que se conocieron en la universidad, una rusa y dos asiáticas, algo mayores que yo y simpatiquísimas. Desde el primer minuto me adoptan. Charlamos todo el camino, nos reímos, nos hacemos fotos unos a otros. Viajando solo, a veces la compañía aparece donde menos te la esperas.</p>
+
+<h2>Un agujero en el suelo</h2>
+<p>En el bosque, el guía, vestido de verde, se para en un claro cubierto de hojas secas. Aparta unas cuantas, levanta una tapa de madera camuflada y aparece un agujero rectangular. Diminuto. Del tamaño de una caja de zapatos grande. Por ahí entraban.</p>
+<p>Y claro, me toca probar. Pie dentro, el otro. Me siento en el borde. Y empiezo a bajar.</p>
+{pareja(("2019-06-05-cuchi-entrando", "Metiendo un pie en un agujero diminuto en el suelo del bosque, con el guía de uniforme verde y una de las viajeras sonriendo detrás", "Primer pie", None), ("2019-06-05-cuchi-sentado", "Sentado en el borde del agujero con una pierna dentro, entre las hojas secas", "A ver si quepo", None))}
+{pareja(("2019-06-05-cuchi-metido", "Metido en el agujero hasta las rodillas, con las manos apoyadas en las hojas", "Cabe", None), ("2019-06-05-cuchi-tapa", "Asomando la cabeza desde el agujero sujetando la tapa cubierta de hojas sobre la cabeza", "Con la tapa en alto", None))}
+
+<h2>Desaparecer</h2>
+<p>Y luego, lo increíble. Bajo un poco más, otro poco, hasta que solo asoman los brazos sujetando la tapa. Y la cierro.</p>
+{pareja(("2019-06-05-cuchi-casi", "Ya casi dentro del agujero, solo asoman la cabeza y los brazos con la tapa", "Bajando", None), ("2019-06-05-cuchi-brazos", "Solo se ven los brazos levantando la tapa y la coronilla", "Casi desaparecido", None))}
+<p>Desde fuera, ya no se ve nada. Una rendija entre las hojas y, un momento después, ni eso: el suelo del bosque, lleno de hojas secas, como si allí no hubiera nadie. Y yo, ahí abajo, agachado en la oscuridad, con el corazón un poco acelerado.</p>
+{pareja(("2019-06-05-cuchi-rendija", "La tapa cubierta de hojas casi cerrada, con una pequeña rendija oscura", "Una rendija", None), ("2019-06-05-cuchi-oculto", "El suelo del bosque cubierto de hojas secas sin rastro del agujero", "¿Dónde estoy?", None))}
+<p>Ahí entiendes cómo funcionaba todo esto. Pasabas por encima y no veías nada. Debajo, kilómetros de túneles.</p>
+<p>Y entonces, de golpe, levanto la tapa y salgo riendo, con hojas cayéndome por la cabeza. Las chicas aplauden. Yo me río de nervios.</p>
+{foto("2019-06-05-cuchi-reaparece", "Riendo, saliendo del agujero con la tapa cubierta de hojas levantada sobre la cabeza", "Y reaparezco", ancha=True)}
+<p class="remate">Unos segundos bajo tierra bastaron para entender un poco más lo que vivió esta gente.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112}
 
 
 def pagina_articulo(a, prev=None):
