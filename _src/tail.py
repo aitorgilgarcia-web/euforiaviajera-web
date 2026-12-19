@@ -604,10 +604,10 @@ ARTICULOS = [
     },    {
         "slug": "sidney-y-ahora-que",
         "cap": 44,
-        "fecha": "2018-07-15", "fecha_txt": "15 de julio de 2018",
+        "fecha": "2018-07-12", "fecha_txt": "12 de julio de 2018",
         "titulo": "Sídney, ¿y ahora qué?",
         "lead": "País nuevo, ciudad nueva, cama nueva en un hostel. La Ópera, el puente, cielo azul de invierno y una pregunta que no me quito de la cabeza: qué voy a hacer con los próximos meses.",
-        "desc": "15 de julio de 2018: llegada a Sídney y primera semana en Australia. Hostel, la Ópera, el Harbour Bridge, Hyde Park y la catedral de St Mary, mientras decido qué hacer los próximos meses. Capítulo 44 del diario.",
+        "desc": "12 de julio de 2018: llegada a Sídney y primera semana en Australia. Hostel, la Ópera, el Harbour Bridge, Hyde Park y la catedral de St Mary, mientras decido qué hacer los próximos meses. Capítulo 44 del diario.",
         "resumen": "Llegada a Australia: primera semana en Sídney, en un hostel, pensando qué hacer ahora.",
         "desde": "Escrito en un hostel de Sídney",
         "hero": ("2018-07-15-sidney-colina-puente", "Sentado en el césped de una colina con gafas de sol, mirando el Harbour Bridge y la bahía de Sídney", "60% 50%"),
