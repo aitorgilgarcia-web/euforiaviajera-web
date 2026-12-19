@@ -1035,6 +1035,20 @@ ARTICULOS = [
         "card": ("2019-03-22-byron-faro", "De pie delante del faro blanco de Cape Byron, con el cielo azul detrás"),
         "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
     },
+    {
+        "slug": "blue-pools-y-los-canguros-de-emerald-beach",
+        "cap": 75,
+        "fecha": "2019-03-23", "fecha_txt": "23 de marzo de 2019",
+        "titulo": "Blue Pools y los canguros de Emerald Beach",
+        "lead": "Por la mañana, pozas de agua cristalina entre rocas, junto al mar, y gente lanzándose desde el acantilado. Por la tarde, en Emerald Beach, una colina llena de canguros salvajes pastando con el océano de fondo. Uno de esos días que resumen Australia.",
+        "desc": "23 de marzo de 2019: las Blue Pools, pozas naturales entre rocas junto al mar en la costa de Nueva Gales del Sur, y Emerald Beach al atardecer, con decenas de canguros salvajes pastando frente al océano. Capítulo 75 del diario.",
+        "resumen": "Pozas cristalinas en las Blue Pools y una colina llena de canguros salvajes en Emerald Beach.",
+        "desde": "Escrito en la furgoneta, en Emerald Beach",
+        "hero": ("2019-03-23-emerald-canguro-yo", "Agachado en la hierba junto a un canguro que mira a cámara, al atardecer", "50% 45%"),
+        "pie_hero": ("Emerald Beach", "Nueva Gales del Sur"),
+        "card": ("2019-03-23-bluepools-brazos", "De espaldas con los brazos abiertos sobre una roca en una poza de agua cristalina junto al mar"),
+        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+    },
 ]
 
 
@@ -3716,7 +3730,37 @@ def cuerpo_capitulo_74():
 <p class="remate">Byron Bay de día te calma. Byron Bay de noche te pinta. Las dos cosas, a la vez, son difíciles de olvidar.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74}
+
+def cuerpo_capitulo_75():
+    return f"""
+<p>Dejamos Byron Bay con la pintura todavía en las zapatillas y seguimos hacia el sur. Hoy, dos paradas que no podrían ser más distintas. Y las dos, de las que no se olvidan.</p>
+
+{trayecto(["Byron Bay", "Blue Pools", "Emerald Beach", "Costa este"], 2, estoy=True)}
+
+<h2>Blue Pools</h2>
+<p>Las Blue Pools son pozas naturales encajadas entre rocas planas, a un paso del océano. A un lado, las olas rompiendo con fuerza contra las piedras. Al otro, agua quieta, transparente, en la que se ve cada roca del fondo. Como piscinas que el mar ha dejado ahí olvidadas.</p>
+{pareja(("2019-03-23-bluepools-poza", "Una poza de agua transparente entre rocas planas, con olas rompiendo al fondo", "El mar, al otro lado"), ("2019-03-23-bluepools-rocas", "Pozas de agua quieta entre losas de roca, con un cabo verde al fondo", "Piscinas de roca"))}
+{foto("2019-03-23-bluepools-brazos", "De espaldas con los brazos abiertos de pie en una roca dentro de una poza de agua cristalina, con el mar al fondo", "Agua de cristal", ancha=True)}
+{foto("2019-03-23-bluepools-sentado", "Sentado en una roca dentro de la poza, junto a la pared de piedra, mirando el agua", "Sin prisa", ancha=True)}
+<p>Y en una de las pozas, la de agua más profunda, el espectáculo: un acantilado de roca desde el que la gente se lanza al agua. Se asoman al borde, se lo piensan un segundo y saltan. El golpe contra el agua se oye desde lejos.</p>
+{video_diario("/assets/video/2019-03-23-blue-pools.mp4", "/assets/video/2019-03-23-blue-pools-poster.jpg", "Salto desde el acantilado", vertical=True)}
+
+<h2>Emerald Beach</h2>
+<p>Por la tarde llegamos a Emerald Beach. Desde lo alto del cabo, una playa larga con olas suaves y el bosque detrás.</p>
+{foto("2019-03-23-emerald-playa", "Una playa larga de arena con olas suaves y colinas de bosque detrás, vista desde un cabo con hierba", "Emerald Beach desde el cabo", ancha=True)}
+<p>Pero lo que de verdad nos esperaba estaba en la hierba. Canguros. No uno ni dos: decenas. Salvajes, pastando tranquilamente entre las casas, en la colina, junto a la carretera, con el mar de fondo. Llevaba más de un año en esta parte del mundo y nunca había visto nada así.</p>
+{foto("2019-03-23-emerald-mar", "Decenas de canguros pastando en la hierba con el mar, una bahía y un cabo de rocas al fondo", "Canguros con vistas al mar", ancha=True)}
+{foto("2019-03-23-emerald-colina", "Agachado en la hierba con canguros pastando detrás, en una colina con casas", "Los vecinos", ancha=True)}
+{pareja(("2019-03-23-emerald-banderines", "Un grupo de canguros pastando junto a una cuerda con banderines naranjas, con casas detrás", "Entre las casas"), ("2019-03-23-emerald-dos", "Dos canguros de cerca, uno sentado mirando a cámara", "Nos miran"))}
+<p>Y de repente, dos se ponen de pie, uno frente al otro, y empiezan a darse manotazos. Boxeo de canguros, en directo, delante de un buzón.</p>
+{foto("2019-03-23-emerald-boxeo", "Dos canguros de pie, uno frente al otro, peleando con las patas delanteras junto a una carretera", "Combate en el barrio", ancha=True)}
+<p>Me agacho despacio, sin hacer ruido, y uno se queda quieto a mi lado, mirando a la cámara como si posara. La foto que llevaba más de un año buscando.</p>
+{foto("2019-03-23-emerald-canguro-yo", "Agachado en la hierba junto a un canguro que mira a cámara, al atardecer", "Por fin, la foto", ancha=True)}
+{foto("2019-03-23-emerald-acantilado", "De pie en lo alto del cabo con los brazos levantados al cielo, frente al mar al atardecer", "Gracias, Australia", ancha=True)}
+<p class="remate">Pozas de cristal por la mañana, canguros al atardecer. Si alguien me pregunta qué es Australia, le enseño este día.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75}
 
 
 def pagina_articulo(a, prev=None):
