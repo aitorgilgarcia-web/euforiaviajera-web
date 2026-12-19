@@ -1402,7 +1402,7 @@ ARTICULOS = [
     {
         "slug": "hanoi-pagodas-mausoleos-y-amigos-nuevos",
         "cap": 101,
-        "fecha": "2019-05-27", "fecha_txt": "Mayo de 2019",
+        "fecha": "2019-05-26", "fecha_txt": "Mayo de 2019",
         "titulo": "Hanói: pagodas, mausoleos y amigos nuevos",
         "lead": "Una pagoda roja junto a un lago, farolillos colgando de los árboles, un palacio amarillo y el mausoleo de Ho Chi Minh. Y por las noches, cervezas en la calle con los chicos que conocí en el free tour. Viajar solo dura poco cuando el camino te junta con gente así.",
         "desc": "Mayo de 2019: Hanói con los amigos del free tour. La pagoda de Tran Quoc en el lago del Oeste, el palacio presidencial, el mausoleo de Ho Chi Minh y noches de cena y cervezas en la calle. Capítulo 101 del diario.",
@@ -1416,7 +1416,7 @@ ARTICULOS = [
     {
         "slug": "halong-bay-mil-islas-de-piedra",
         "cap": 102,
-        "fecha": "2019-05-28", "fecha_txt": "Mayo de 2019",
+        "fecha": "2019-05-27", "fecha_txt": "Mayo de 2019",
         "titulo": "Ha Long Bay: mil islas de piedra",
         "lead": "Un día en barco por la bahía de Ha Long con los chicos del free tour. Cientos de islas de roca caliza saliendo del agua, una subida a un mirador sobre una cueva y una comida en el barco con viajeros de medio mundo.",
         "desc": "Mayo de 2019: excursión de un día a la bahía de Ha Long desde Hanói, con los amigos del free tour. Barco entre islotes de roca caliza, subida a un mirador junto a una cueva y comida a bordo. Capítulo 102 del diario.",
@@ -1430,7 +1430,7 @@ ARTICULOS = [
     {
         "slug": "ninh-binh-escaleras-al-cielo",
         "cap": 103,
-        "fecha": "2019-05-29", "fecha_txt": "Mayo de 2019",
+        "fecha": "2019-05-28", "fecha_txt": "Mayo de 2019",
         "titulo": "Ninh Binh: escaleras al cielo",
         "lead": "Cientos de escalones entre dragones de piedra hasta lo alto de una montaña, con un río serpenteando entre arrozales allá abajo. Después, bicicleta, un columpio frente al lago y una barca de remos entre montañas cubiertas de selva. Ninh Binh, la Ha Long de tierra adentro.",
         "desc": "Mayo de 2019: un día en Ninh Binh, en Vietnam, con los amigos del free tour. La subida a Hang Múa entre dragones de piedra, la pagoda en lo alto, bicicleta, barca de remos con sombrero cónico y los miradores de Trang An. Capítulo 103 del diario.",
@@ -1444,7 +1444,7 @@ ARTICULOS = [
     {
         "slug": "hue-la-pagoda-junto-al-rio-del-perfume",
         "cap": 104,
-        "fecha": "2019-05-31", "fecha_txt": "Mayo de 2019",
+        "fecha": "2019-05-29", "fecha_txt": "Mayo de 2019",
         "titulo": "Hue: la pagoda junto al río del Perfume",
         "lead": "Vuelo de Hanói a Hue, la antigua capital imperial de Vietnam. Antes de reunirme con los chicos, una mañana a solas: una torre de siete pisos sobre el río del Perfume, barcas con cabeza de dragón y un coche azul con una historia que pone la piel de gallina.",
         "desc": "Mayo de 2019: llegada a Hue, en el centro de Vietnam. La pagoda de Thien Mu junto al río del Perfume, sus barcas dragón y el coche del monje Thich Quang Duc. Capítulo 104 del diario.",
@@ -1458,10 +1458,10 @@ ARTICULOS = [
     {
         "slug": "hue-el-parque-acuatico-abandonado",
         "cap": 105,
-        "fecha": "2019-06-01", "fecha_txt": "Junio de 2019",
+        "fecha": "2019-05-29", "fecha_txt": "Mayo de 2019",
         "titulo": "Hue: el parque acuático abandonado",
         "lead": "Nos reunimos, alquilamos unas motos y nos metemos en el bosque a las afueras de Hue. Allí, en mitad de un lago, nos espera un dragón gigante de hormigón. Es lo que queda de un parque acuático abandonado: toboganes que acaban en agua verde, piscinas vacías y grafitis por todas partes.",
-        "desc": "Junio de 2019: en moto por Hue con los amigos del free tour hasta el parque acuático abandonado de Ho Thuy Tien. El dragón gigante sobre el lago, toboganes entre palmeras, piscinas vacías y gradas comidas por la vegetación. Capítulo 105 del diario.",
+        "desc": "Mayo de 2019: en moto por Hue con los amigos del free tour hasta el parque acuático abandonado de Ho Thuy Tien. El dragón gigante sobre el lago, toboganes entre palmeras, piscinas vacías y gradas comidas por la vegetación. Capítulo 105 del diario.",
         "resumen": "En moto hasta un parque acuático abandonado en Hue: un dragón gigante en el lago y toboganes tragados por la selva.",
         "desde": "Escrito en Hue",
         "hero": ("2019-06-01-hue-parque-dragon-lago", "Un dragón gigante de hormigón con la boca abierta sobre una cúpula con grafitis, en mitad de un lago rodeado de pinos", "50% 50%"),
@@ -1472,10 +1472,10 @@ ARTICULOS = [
     {
         "slug": "hue-la-tumba-de-khai-dinh",
         "cap": 106,
-        "fecha": "2019-06-02", "fecha_txt": "Junio de 2019",
+        "fecha": "2019-05-30", "fecha_txt": "Mayo de 2019",
         "titulo": "Hue: las tumbas de los emperadores",
         "lead": "Hue es famosa por las tumbas de sus emperadores, y nos lanzamos en moto a verlas. La de Khai Dinh: piedra negra, dragones y mandarines por fuera, y una explosión de mosaicos por dentro. Y la de Tu Duc: un jardín de lotos, pinos y pabellones sobre el agua, hecho para disfrutar en vida.",
-        "desc": "Junio de 2019: ruta en moto por las tumbas imperiales de Hue con los amigos del free tour. La tumba de Khai Dinh, con sus mandarines de piedra y la sala de mosaicos, y la tumba de Tu Duc, con su lago de lotos y pabellones. Capítulo 106 del diario.",
+        "desc": "Mayo de 2019: ruta en moto por las tumbas imperiales de Hue con los amigos del free tour. La tumba de Khai Dinh, con sus mandarines de piedra y la sala de mosaicos, y la tumba de Tu Duc, con su lago de lotos y pabellones. Capítulo 106 del diario.",
         "resumen": "Las tumbas de Khai Dinh y Tu Duc: mandarines de piedra, mosaicos y un lago de lotos.",
         "desde": "Escrito en Hue",
         "hero": ("2019-06-02-hue-khaidinh-estatua", "Una estatua dorada de un emperador sentado bajo un dosel, en una sala cubierta de mosaicos de cristal y porcelana", "50% 40%"),
@@ -1486,10 +1486,10 @@ ARTICULOS = [
     {
         "slug": "hue-la-ciudad-imperial",
         "cap": 107,
-        "fecha": "2019-06-03", "fecha_txt": "Junio de 2019",
+        "fecha": "2019-05-30", "fecha_txt": "Mayo de 2019",
         "titulo": "Hue: la ciudad imperial",
         "lead": "Murallas, fosos y una puerta monumental con tejados de dragones. Dentro, la que fue la ciudad prohibida de los emperadores de Vietnam: estanques de lotos, árboles podados como paraguas y, frente a la muralla, una bandera enorme ondeando contra el cielo azul.",
-        "desc": "Junio de 2019: la ciudadela imperial de Hue y su ciudad prohibida. La puerta de Ngo Mon, la torre de la bandera, los estanques de lotos y los jardines de la antigua residencia de los emperadores de Vietnam. Capítulo 107 del diario.",
+        "desc": "Mayo de 2019: la ciudadela imperial de Hue y su ciudad prohibida. La puerta de Ngo Mon, la torre de la bandera, los estanques de lotos y los jardines de la antigua residencia de los emperadores de Vietnam. Capítulo 107 del diario.",
         "resumen": "La ciudadela imperial de Hue: la puerta de Ngo Mon, la torre de la bandera y estanques de lotos.",
         "desde": "Escrito en Hue",
         "hero": ("2019-06-03-hue-ciudadela-puerta", "Con los brazos abiertos delante de la puerta de Ngo Mon, con tejados de dragones y pabellones sobre una muralla de piedra", "50% 45%"),
@@ -1500,10 +1500,10 @@ ARTICULOS = [
     {
         "slug": "hoi-an-timo-a-la-llegada-y-un-hotel-para-quedarse",
         "cap": 108,
-        "fecha": "2019-06-04", "fecha_txt": "Junio de 2019",
+        "fecha": "2019-05-31", "fecha_txt": "Mayo de 2019",
         "titulo": "Hoi An: timo a la llegada y un hotel para quedarse",
         "lead": "Una noche tumbado en un autobús litera, dos mototaxistas que no saben dónde está mi hotel y me cobran cinco veces más de lo que vale el viaje. Hoi An empezó torcido. Pero luego llegó el hotel: bañera enorme, kimono, playa y precios de risa. Tan a gusto, que me quedé una noche más.",
-        "desc": "Junio de 2019: de Hue a Hoi An en autobús nocturno con literas, un timo de mototaxistas a la llegada y unos días de descanso en un hotel con bañera, playa, moto alquilada y cenas baratas. Capítulo 108 del diario.",
+        "desc": "Mayo de 2019: de Hue a Hoi An en autobús nocturno con literas, un timo de mototaxistas a la llegada y unos días de descanso en un hotel con bañera, playa, moto alquilada y cenas baratas. Capítulo 108 del diario.",
         "resumen": "Autobús litera, un timo de mototaxistas y un hotel tan bueno que me quedé una noche más.",
         "desde": "Escrito en Hoi An, en remojo",
         "hero": ("2019-06-04-hoian-playa", "Una playa larga de arena blanca con sombrillas de paja, palmeras y el mar azul en calma", "50% 55%"),
@@ -1514,7 +1514,7 @@ ARTICULOS = [
     {
         "slug": "hoi-an-la-ciudad-de-los-farolillos",
         "cap": 109,
-        "fecha": "2019-06-05", "fecha_txt": "Junio de 2019",
+        "fecha": "2019-06-01", "fecha_txt": "Junio de 2019",
         "titulo": "Hoi An: la ciudad de los farolillos",
         "lead": "Cuando cae el sol, Hoi An se enciende. Farolillos de seda colgando de los árboles, el río lleno de reflejos de colores, un puente iluminado de oro, casas amarillas de hace siglos y un mercado nocturno que no se acaba nunca.",
         "desc": "Junio de 2019: Hoi An de noche. El casco antiguo con sus casas amarillas, los farolillos de seda, el río iluminado, el mercado nocturno y la puerta del templo de Ba Mu reflejada en el estanque. Capítulo 109 del diario.",
@@ -1523,6 +1523,34 @@ ARTICULOS = [
         "hero": ("2019-06-05-hoian-puente", "Un puente iluminado en dorado sobre el río de Hoi An de noche, con farolillos rojos y luces reflejadas en el agua", "50% 55%"),
         "pie_hero": ("Hoi An", "Vietnam"),
         "card": ("2019-06-05-hoian-farolillos", "Farolillos de seda encendidos colgando de las ramas de un árbol de noche"),
+        "teaser": ("Próximo capítulo", "Saigón."),
+    },
+    {
+        "slug": "saigon-a-dormir-en-una-capsula",
+        "cap": 110,
+        "fecha": "2019-06-02", "fecha_txt": "Junio de 2019",
+        "titulo": "Saigón: a dormir en una cápsula",
+        "lead": "Última parada en Vietnam: Ho Chi Minh, la antigua Saigón. Rascacielos, rotondas con mil motos y, para dormir, una cápsula futurista con luces azules, tele y panel de mandos. Y arriba del todo, una piscina en la azotea. Me enamoré de esta ciudad desde el primer día.",
+        "desc": "Junio de 2019: llegada a Ho Chi Minh (Saigón), última parada en Vietnam. Un hotel cápsula con luces de neón, piscina en la azotea y desayuno bufé, y el tráfico de motos del centro. Capítulo 110 del diario.",
+        "resumen": "Saigón y un hotel cápsula con luces azules, piscina en la azotea y mil motos en la calle.",
+        "desde": "Escrito en Saigón, dentro de una cápsula",
+        "hero": ("2019-06-02-saigon-capsula-tele", "El interior de una cápsula de hotel iluminada de azul, con un panel de mandos, un reloj digital y una tele", "50% 50%"),
+        "pie_hero": ("Ho Chi Minh", "Vietnam"),
+        "card": ("2019-06-02-saigon-rotonda", "Una rotonda llena de motos en el centro de Saigón, con rascacielos y carteles publicitarios"),
+        "teaser": ("Próximo capítulo", "Saigón y su historia."),
+    },
+    {
+        "slug": "saigon-la-ciudad-que-me-enamoro",
+        "cap": 111,
+        "fecha": "2019-06-04", "fecha_txt": "Junio de 2019",
+        "titulo": "Saigón, la ciudad que me enamoró",
+        "lead": "Una catedral de ladrillo rojo, una oficina de correos que parece una estación de tren, una ópera de estilo francés, un palacio donde terminó una guerra y un museo que te deja en silencio. Saigón es historia en cada esquina. Y yo, cada día, la quería un poco más.",
+        "desc": "Junio de 2019: recorriendo Ho Chi Minh (Saigón). La catedral de Notre-Dame, la oficina central de correos, la Ópera, el Palacio de la Reunificación y el Museo de los Vestigios de la Guerra. Capítulo 111 del diario.",
+        "resumen": "Catedral, correos, ópera, palacio y un museo de la guerra: la Saigón más cultural.",
+        "desde": "Escrito en Saigón",
+        "hero": ("2019-06-04-saigon-correos", "La fachada amarilla de la oficina central de correos de Saigón, con un gran reloj sobre la entrada y la bandera de Vietnam", "50% 50%"),
+        "pie_hero": ("Ho Chi Minh", "Vietnam"),
+        "card": ("2019-06-04-saigon-catedral", "La catedral de Notre-Dame de Saigón, de ladrillo rojo con dos torres, y una estatua de la Virgen delante"),
         "teaser": ("Próximo capítulo", "Seguimos por el sudeste asiático."),
     },
 ]
@@ -5191,7 +5219,53 @@ def cuerpo_capitulo_109():
 <p class="remate">Hoi An no se visita. Se pasea de noche, despacio, con los ojos muy abiertos.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109}
+
+def cuerpo_capitulo_110():
+    return f"""
+<p>Último vuelo dentro de Vietnam. Desde el centro del país bajo hasta el sur, a Ho Chi Minh, la ciudad que todo el mundo sigue llamando Saigón. Voy a quedarme tres o cuatro noches. Y ya sé, desde el primer paseo, que van a saber a poco.</p>
+
+{trayecto(["Hanói", "Hue", "Hoi An", "Saigón"], 3, estoy=True)}
+
+<h2>La ciudad de las motos</h2>
+<p>Si Hanói era caos, Saigón es caos con rascacielos. Torres de cristal, carteles publicitarios gigantes, cafeterías en cada esquina y, en cada rotonda, una marea de motos que no se detiene nunca. Gente con casco, niños con uniforme de colegio de paquete, sacos de mercancía atados al sillín. Cruzar la calle es un arte: caminas despacio, sin parar, y las motos te esquivan.</p>
+{foto("2019-06-02-saigon-rotonda", "Una rotonda llena de motos y coches en el centro de Saigón, con una estatua en el centro, rascacielos y carteles publicitarios", "Una rotonda cualquiera", ancha=True)}
+
+<h2>El hotel cápsula</h2>
+<p>Y para dormir, algo nuevo: un hotel cápsula. La primera planta entera está llena de cápsulas, como pequeñas naves espaciales apiladas. El resto del edificio son habitaciones normales. Yo, por supuesto, elijo la cápsula.</p>
+<p>Por dentro es una pasada. Paredes blancas que se iluminan de azul y morado, un panel de mandos con reloj digital, luz de lectura, enchufe USB, botón de emergencia y hasta un modo para dormir. Tele en la pared, una mesita para el portátil y una puerta redonda que se cierra como la escotilla de una nave. Me tumbo, estiro las piernas y me siento astronauta.</p>
+{foto("2019-06-02-saigon-capsula-tele", "El interior de la cápsula iluminado de azul, con un panel de mandos, reloj digital y una tele en la pared", "La cabina de mando", ancha=True)}
+{pareja(("2019-06-02-saigon-capsula-pies", "Tumbado en la cápsula con los pies estirados, la tele encendida y la escotilla redonda a un lado", "Modo astronauta", None), ("2019-06-02-saigon-capsula-portatil", "Un portátil abierto sobre la mesita de la cápsula, con la tele encendida detrás y todo iluminado de azul", "Oficina con luces de neón", None))}
+<p>Y lo mejor está arriba. En la azotea, una piscina con vistas a la ciudad y un restaurante con desayuno bufé. Empezar el día con un café, un plato lleno y los rascacielos de Saigón alrededor. Así cualquiera.</p>
+<p class="remate">Dormir en una nave espacial, desayunar en la azotea. Saigón ha empezado muy fuerte.</p>
+"""
+
+def cuerpo_capitulo_111():
+    return f"""
+<p>Saigón no solo son motos y rascacielos. Es, sobre todo, una ciudad con muchísima historia. Y en unas pocas manzanas del centro está casi toda. Así que estos días los dedico a caminar y a mirar.</p>
+
+{trayecto(["Hanói", "Hue", "Hoi An", "Saigón"], 3, estoy=True)}
+
+<h2>Un pedazo de Francia</h2>
+<p>Lo primero que sorprende es lo francés que es todo. La catedral de Notre-Dame, de ladrillo rojo traído de Francia, con dos torres puntiagudas y un reloj en la fachada. Delante, una estatua de la Virgen sosteniendo el mundo, y un cielo gris que amenaza tormenta tropical.</p>
+{foto("2019-06-04-saigon-catedral", "La catedral de Notre-Dame de Saigón, de ladrillo rojo con dos torres puntiagudas, y una estatua blanca de la Virgen delante bajo un cielo gris", "Notre-Dame de Saigón", vertical=True)}
+<p>Justo al lado, la oficina central de correos. Por fuera, un palacio amarillo con ventanas verdes y un reloj enorme sobre la entrada. Por dentro, parece una estación de tren antigua: techos abovedados con arcos de hierro verde, columnas y, presidiendo la sala, un retrato gigante de Ho Chi Minh. Y sigue funcionando: la gente compra sellos y envía postales.</p>
+{foto("2019-06-04-saigon-correos", "La fachada amarilla de la oficina central de correos, con ventanas verdes, un gran reloj sobre la entrada y la bandera de Vietnam", "La oficina de correos", ancha=True)}
+{foto("2019-06-04-saigon-correos-dentro", "El interior de la oficina de correos con techos abovedados de arcos verdes y un gran retrato de Ho Chi Minh sobre un reloj", "Por dentro, una estación", ancha=True)}
+<p>Y un poco más allá, la Ópera, con su gran arco en la fachada, estatuas de mujeres sosteniendo el balcón y ángeles en lo alto. Podría estar en París.</p>
+{foto("2019-06-04-saigon-opera", "La Ópera de Saigón, un edificio de estilo francés con un gran arco en la fachada, estatuas y relieves", "La Ópera", ancha=True)}
+
+<h2>El palacio donde acabó una guerra</h2>
+<p>Después, el Palacio de la Reunificación. Un edificio blanco de los años sesenta, rodeado de césped y banderas rojas. Fue la sede del gobierno de Vietnam del Sur, y en 1975 los tanques entraron por su verja y la guerra terminó. Hoy se visita como un museo, con todo tal y como quedó.</p>
+{foto("2019-06-04-saigon-palacio", "El Palacio de la Reunificación, un edificio blanco de cuatro plantas con una gran explanada de césped y banderas rojas", "El Palacio de la Reunificación", ancha=True)}
+
+<h2>Un museo que no se olvida</h2>
+<p>Y la visita más dura: el Museo de los Vestigios de la Guerra. Fuera hay aviones, tanques y helicópteros. Dentro, fotografías y testimonios de lo que vivió este país durante la guerra. No es un museo cómodo. Pero creo que hay que verlo para entender un poco mejor el país que llevo días recorriendo. Salgo en silencio y me quedo un rato sentado en la calle.</p>
+{foto("2019-06-04-saigon-museo", "La fachada del Museo de los Vestigios de la Guerra con su nombre en letras doradas y un logo con una paloma", "Museo de los Vestigios de la Guerra", ancha=True)}
+<p>Saigón tiene de todo: historia, ruido, calma, comida, cultura y una energía que engancha. De todas las ciudades de Vietnam, es la que más me ha gustado.</p>
+<p class="remate">Llegué pensando que sería solo una escala. Me voy con ganas de volver.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111}
 
 
 def pagina_articulo(a, prev=None):
