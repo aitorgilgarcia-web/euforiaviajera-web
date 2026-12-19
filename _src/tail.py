@@ -613,6 +613,20 @@ ARTICULOS = [
         "hero": ("2018-07-15-sidney-colina-puente", "Sentado en el césped de una colina con gafas de sol, mirando el Harbour Bridge y la bahía de Sídney", "60% 50%"),
         "pie_hero": ("Sídney", "Australia"),
         "card": ("2018-07-15-sidney-opera-saltando", "Con los brazos abiertos y una pierna en el aire delante de la Ópera de Sídney"),
+        "teaser": ("Próximo capítulo", "Brisbane, y amaneceres en Lennox."),
+    },
+    {
+        "slug": "amanecer-en-lennox-head",
+        "cap": 45,
+        "fecha": "2018-07-22", "fecha_txt": "22 de julio de 2018",
+        "titulo": "Amanecer en Lennox Head",
+        "lead": "Nueva ciudad, Brisbane. Otro hostel, otra vez buscar casa y trabajo. Pero esta vez no estoy solo mucho tiempo: un grupo nuevo, un fin de semana de surf, coches aparcados frente al mar y el sol saliendo del agua a la hora de despertarnos.",
+        "desc": "22 de julio de 2018: de Sídney a Brisbane, un hostel mientras busco casa y trabajo, y un primer fin de semana en Lennox Head con un grupo nuevo de Growpro, surfeando y durmiendo en coches frente al mar. Capítulo 45 del diario.",
+        "resumen": "Llegada a Brisbane, grupo nuevo con Growpro y un fin de semana de surf y amaneceres en Lennox Head.",
+        "desde": "Escrito en Lennox Head, con la arena todavía en el coche",
+        "hero": ("2018-07-22-lennox-amanecer", "El sol saliendo sobre el mar entre nubes, con las olas y su reflejo naranja en la arena mojada", "50% 50%"),
+        "pie_hero": ("Lennox Head", "Al amanecer"),
+        "card": ("2018-07-22-lennox-grupo", "Un grupo de amigos posando en el césped con tablas de surf, una guitarra y una pancarta de Growpro"),
         "teaser": ("Próximo capítulo", "Seguimos en Australia."),
     },
 ]
@@ -2485,7 +2499,40 @@ def cuerpo_capitulo_44():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44}
+
+def cuerpo_capitulo_45():
+    return f"""
+<p>Al final he decidido no quedarme en Sídney. He cogido un avión hacia el norte, a Brisbane, la capital de Queensland, donde el invierno se parece bastante a la primavera. Y he hecho lo que ya sé hacer: dejar la mochila en un hostel, abrir el portátil y ponerme a buscar casa y trabajo. Volver a empezar de cero. Otra vez.</p>
+<p>Lo que no sabía es lo rápido que iba a dejar de estar solo.</p>
+
+{trayecto(["Sídney", "Brisbane", "Lennox Head"], 2, estoy=True)}
+
+<h2>Un grupo nuevo</h2>
+<p>En Nueva Zelanda, Growpro fue la puerta a mi primer grupo de amigos: Iñigo, las barbacoas, las excursiones de domingo. Aquí ha vuelto a pasar lo mismo. A través de Growpro he conocido a un montón de gente en mi misma situación: recién llegados, buscando piso, trabajo y un poco de compañía. En pocos días ya teníamos plan para el primer fin de semana.</p>
+<p>El plan: bajar a Lennox Head, una playa de surf a un par de horas al sur de Brisbane, ya en Nueva Gales del Sur. Tablas, una guitarra, un ukelele, un balón y nada de alojamiento. Dormir en los coches, aparcados frente al mar.</p>
+{foto("2018-07-22-lennox-grupo", "Un grupo de amigos posando con los brazos abiertos sobre el césped, con tablas de surf, una guitarra y una pancarta de Growpro", "La nueva familia", ancha=True)}
+
+<h2>Surf y coches frente al mar</h2>
+<p>Hemos pasado el día entre el agua y el césped. Unos surfeando, otros intentándolo, otros tocando la guitarra en la hierba. Yo, con lo poco que aprendí en Piha, cayéndome de la tabla con algo más de estilo que entonces. Por la noche, cena improvisada, risas y cada uno a su coche, con los asientos echados hacia atrás y el ruido de las olas de fondo.</p>
+<p>Dormir en un coche no es cómodo. Pero lo que viene después lo compensa todo.</p>
+
+<h2>Despertarse con esto</h2>
+<p>Antes de que saliera el sol ya estábamos en la arena. Primero, el cielo se ha puesto rosa, con nubes oscuras pintadas de naranja por debajo y la arena mojada haciendo de espejo.</p>
+{pareja(("2018-07-22-lennox-alba-rosa", "Cielo rosa y azul antes del amanecer sobre el mar, reflejado en la arena mojada", "Antes del sol"), ("2018-07-22-lennox-alba-nubes", "Nubes rosas y oscuras sobre el mar al alba", "El cielo, encendiéndose"))}
+<p>Y luego, el sol. Saliendo del mar, rompiendo entre las nubes en rayos, dejando una línea de fuego sobre el agua que llegaba hasta nuestros pies. En silencio, envueltos en mantas, con frío y sin ganas de movernos.</p>
+{foto("2018-07-22-lennox-amanecer-rayos", "El sol asomando sobre el horizonte del mar con rayos entre las nubes y su reflejo en la arena", "Ahí está", ancha=True)}
+{foto("2018-07-22-lennox-amanecer", "El sol saliendo sobre el mar entre nubes naranjas, con las olas y el reflejo en la arena", "Lennox Head, a primera hora", ancha=True)}
+{pareja(("2018-07-22-lennox-sol-nubes", "El sol entre nubes sobre el mar, con su reflejo dorado en la orilla", "Oro sobre el agua"), ("2018-07-22-lennox-manta", "Una amiga envuelta en una manta de espaldas mirando el amanecer en la orilla", "Con manta y sin palabras"))}
+{foto("2018-07-22-lennox-sol-reflejo", "El sol ya sobre el horizonte, con olas suaves y un reflejo largo en la arena mojada", "Buenos días, Australia", ancha=True)}
+
+<h2>Empezar a hacer comunidad</h2>
+<p>Hace una semana estaba solo en una litera de Sídney preguntándome qué hacer con mi vida. Hoy he visto amanecer en una playa con gente a la que conozco desde hace días y que ya se siente como un equipo.</p>
+<p>Todavía no tengo casa. Todavía no tengo trabajo. Pero tengo con quién buscarlo. Y eso, aquí lejos, lo cambia todo.</p>
+<p class="remate">Brisbane empieza con un amanecer. No se me ocurre mejor señal.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45}
 
 
 def pagina_articulo(a, prev=None):
