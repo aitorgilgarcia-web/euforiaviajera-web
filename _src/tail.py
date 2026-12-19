@@ -800,10 +800,10 @@ ARTICULOS = [
     {
         "slug": "fuera-de-la-barra",
         "cap": 58,
-        "fecha": "2019-03-01", "fecha_txt": "Marzo de 2019",
+        "fecha": "2019-02-20", "fecha_txt": "Febrero de 2019",
         "titulo": "Fuera de la barra",
         "lead": "En una isla donde trabajas y vives con la misma gente, los compañeros acaban siendo mucho más. Comidas en el comedor, poses absurdas en la carpa de eventos, jarras de cerveza al acabar el turno y noches que se alargan. Esto también es Tangalooma.",
-        "desc": "Marzo de 2019: la vida con los compañeros del Tangalooma Island Resort, dentro y fuera del trabajo. Charlie, Nina, Jackson, Dominic, jarras de cerveza y noches en la isla. Capítulo 58 del diario.",
+        "desc": "Febrero de 2019: la vida con los compañeros del Tangalooma Island Resort, dentro y fuera del trabajo. Charlie, Nina, Jackson, Dominic, jarras de cerveza y noches en la isla. Capítulo 58 del diario.",
         "resumen": "Compañeros que se vuelven amigos: comidas, poses, cervezas y noches en la isla.",
         "desde": "Escrito en Moreton Island, en mi día libre",
         "hero": ("2019-03-01-tangalooma-cervezas", "Selfie con cinco amigos alrededor de una mesa llena de jarras de cerveza", "50% 50%"),
@@ -814,10 +814,10 @@ ARTICULOS = [
     {
         "slug": "dias-libres-en-la-isla",
         "cap": 59,
-        "fecha": "2019-03-15", "fecha_txt": "Marzo de 2019",
+        "fecha": "2019-02-25", "fecha_txt": "Febrero de 2019",
         "titulo": "Días libres en la isla",
         "lead": "Cuando no estoy detrás de la barra, estoy delante del mar. Un puf en la arena, una cerveza fría, comidas con vistas, cenas con amigos y atardeceres que se vuelven rosas. Así son mis días libres en Tangalooma.",
-        "desc": "Marzo de 2019: los días libres trabajando en el Tangalooma Island Resort, en Moreton Island. Playa, puf en la arena, comidas frente al mar, cenas con amigos, el ferry y los atardeceres. Capítulo 59 del diario.",
+        "desc": "Febrero de 2019: los días libres trabajando en el Tangalooma Island Resort, en Moreton Island. Playa, puf en la arena, comidas frente al mar, cenas con amigos, el ferry y los atardeceres. Capítulo 59 del diario.",
         "resumen": "Playa, puf, cervezas, comidas con vistas y atardeceres: mis días libres en la isla.",
         "desde": "Escrito en la playa de Tangalooma, tumbado en un puf",
         "hero": ("2019-03-15-tangalooma-puf", "Recostado en un puf negro en la arena blanca junto a una palmera, con una red de voleibol y el mar turquesa detrás", "50% 55%"),
@@ -828,7 +828,7 @@ ARTICULOS = [
     {
         "slug": "en-kayak-por-tangalooma",
         "cap": 60,
-        "fecha": "2019-03-30", "fecha_txt": "Marzo de 2019",
+        "fecha": "2019-03-02", "fecha_txt": "Marzo de 2019",
         "titulo": "En kayak por Tangalooma",
         "lead": "Un chaleco salvavidas, un kayak morado y el agua más transparente que he visto en mucho tiempo. Mis últimas semanas en la isla las estoy exprimiendo: remar por la bahía, cafés con el portátil, cervezas y paseos por la orilla entre gaviotas.",
         "desc": "Marzo de 2019: últimas semanas en Tangalooma, Moreton Island. Kayak por la bahía, paseos por la playa, cafés y cervezas con amigos antes de dejar la isla. Capítulo 60 del diario.",
@@ -842,11 +842,11 @@ ARTICULOS = [
     {
         "slug": "el-paraiso-de-moreton",
         "cap": 61,
-        "fecha": "2019-04-05", "fecha_txt": "Abril de 2019",
+        "fecha": "2019-03-05", "fecha_txt": "Marzo de 2019",
         "titulo": "El paraíso de Moreton",
-        "lead": "Antes de irme, quiero dejar aquí el sitio donde he vivido siete meses. Una playa de arena blanca, pelícanos paseando por la orilla, estrellas de mar varadas y unos atardeceres que cada noche parecían el último. Así era mi casa.",
-        "desc": "Abril de 2019: Moreton Island vista por quien vivió allí siete meses. La playa de Tangalooma, los pelícanos y cormoranes, las estrellas de mar y los atardeceres sobre la bahía. Capítulo 61 del diario.",
-        "resumen": "La playa, los pelícanos, las estrellas de mar y los atardeceres de la isla donde viví siete meses.",
+        "lead": "Antes de irme, quiero dejar aquí el sitio donde he vivido casi seis meses. Una playa de arena blanca, pelícanos paseando por la orilla, estrellas de mar varadas y unos atardeceres que cada noche parecían el último. Así era mi casa.",
+        "desc": "Marzo de 2019: Moreton Island vista por quien vivió allí casi seis meses. La playa de Tangalooma, los pelícanos y cormoranes, las estrellas de mar y los atardeceres sobre la bahía. Capítulo 61 del diario.",
+        "resumen": "La playa, los pelícanos, las estrellas de mar y los atardeceres de la isla donde viví casi seis meses.",
         "desde": "Escrito en Moreton Island, los últimos días",
         "hero": ("2019-04-05-moreton-cielo-rosa", "Atardecer con nubes rosas y naranjas sobre la bahía, con siluetas de gente sentada en la orilla", "50% 50%"),
         "pie_hero": ("Moreton Island", "Mi casa"),
@@ -856,16 +856,30 @@ ARTICULOS = [
     {
         "slug": "adios-tangalooma",
         "cap": 62,
-        "fecha": "2019-04-07", "fecha_txt": "7 de abril de 2019",
+        "fecha": "2019-03-07", "fecha_txt": "7 de marzo de 2019",
         "titulo": "Adiós, Tangalooma",
-        "lead": "Siete meses después de llegar pensando que no aguantaría, hoy me voy de la isla. En el muelle, Isi, Kristy y Nina. Desde el otro lado del cristal del ferry, yo. Y entre medias, una de las mejores etapas de mi vida.",
-        "desc": "7 de abril de 2019: despedida de Tangalooma y de Moreton Island después de siete meses trabajando en el resort. Isi, Kristy y Nina en el muelle. Capítulo 62 del diario.",
-        "resumen": "Último atardecer y despedida en el muelle después de siete meses en la isla.",
+        "lead": "Casi seis meses después de llegar pensando que no aguantaría, hoy me voy de la isla. En el muelle, Isi, Kristy y Nina. Desde el otro lado del cristal del ferry, yo. Y entre medias, una de las mejores etapas de mi vida.",
+        "desc": "7 de marzo de 2019: despedida de Tangalooma y de Moreton Island después de casi seis meses trabajando en el resort. Isi, Kristy y Nina en el muelle. Capítulo 62 del diario.",
+        "resumen": "Último atardecer y despedida en el muelle después de casi seis meses en la isla.",
         "desde": "Escrito en el ferry, mirando cómo se aleja la isla",
         "hero": ("2019-04-07-tangalooma-despedida", "Isi, Kristy y Nina riéndose en el muelle, vistas a través del cristal mojado del ferry", "50% 50%"),
         "pie_hero": ("Tangalooma", "La despedida"),
         "card": ("2019-04-07-tangalooma-silueta", "Silueta de pie en la orilla mirando el mar con el sol brillando entre las nubes"),
-        "teaser": ("Próximo capítulo", "Seguimos en Australia."),
+        "teaser": ("Próximo capítulo", "Empieza la costa este."),
+    },
+    {
+        "slug": "brisbane-empieza-la-costa-este",
+        "cap": 63,
+        "fecha": "2019-03-07", "fecha_txt": "7 de marzo de 2019",
+        "titulo": "Brisbane, empieza la costa este",
+        "lead": "Contrato terminado, mochila a la espalda y la isla quedándose atrás. Empieza mi viaje por la costa este de Australia, y la primera parada es Brisbane: cervezas con Lochie y Mikki, del resort, y una noche de bar con Fran y Javi, mis amigos chilenos de Growpro.",
+        "desc": "7 de marzo de 2019: fin del contrato en Tangalooma y comienzo del viaje por la costa este australiana en Brisbane, con Lochie y Mikki, compañeros del resort, y Fran y Javi, amigos chilenos de Growpro. Capítulo 63 del diario.",
+        "resumen": "Fin del contrato en la isla y primera parada del viaje por la costa este: Brisbane con amigos.",
+        "desde": "Escrito en Brisbane, con la mochila otra vez a cuestas",
+        "hero": ("2019-03-07-brisbane-letras", "Las letras gigantes de colores de BRISBANE junto al río, con los rascacielos del centro al atardecer", "50% 55%"),
+        "pie_hero": ("Brisbane", "Costa este"),
+        "card": ("2019-03-07-brisbane-azotea", "Con Lochie en una azotea de noche, con los rascacielos iluminados y el Story Bridge en morado"),
+        "teaser": ("Próximo capítulo", "Seguimos por la costa este."),
     },
 ]
 
@@ -2946,7 +2960,7 @@ def cuerpo_capitulo_58():
 {foto("2019-03-01-tangalooma-cervezas", "Selfie con cinco amigos alrededor de una mesa llena de jarras de cerveza y patatas", "Ahora nos sirven a nosotros", ancha=True)}
 <p>Algunas noches se alargan. Música, risas, alguna cerveza de más y conversaciones en tres o cuatro idiomas mezclados bajo las sombrillas de paja.</p>
 {pareja(("2019-03-01-tangalooma-fuera-turno", "Con una amiga con dos vasos de cerveza en la terraza del bar", "Fuera de turno"), ("2019-03-01-tangalooma-noche-fiesta", "Con una amiga de noche bajo las sombrillas de paja, con el pulgar arriba", "Noches de isla"))}
-<p>Hace seis meses llegué pensando que no aguantaría aquí. Ahora lo que me cuesta es imaginarme el día que me vaya.</p>
+<p>Hace cinco meses llegué pensando que no aguantaría aquí. Ahora lo que me cuesta es imaginarme el día que me vaya.</p>
 <p class="remate">En la isla no tienes compañeros de trabajo. Tienes compañeros de vida.</p>
 """
 
@@ -3015,7 +3029,7 @@ def cuerpo_capitulo_60():
 def cuerpo_capitulo_62():
     return f"""
 <p>Hoy me voy de Tangalooma.</p>
-<p>Llegué el 11 de septiembre con un currículum inventado, sin haber servido una copa en mi vida y con la sensación de que esto no era para mí. Siete meses después, me voy con la maleta llena de camisas hawaianas, un inglés que por fin sale solo y la cabeza llena de caras y nombres.</p>
+<p>Llegué el 11 de septiembre con un currículum inventado, sin haber servido una copa en mi vida y con la sensación de que esto no era para mí. Casi seis meses después, me voy con la maleta llena de camisas hawaianas, un inglés que por fin sale solo y la cabeza llena de caras y nombres.</p>
 
 <h2>El último atardecer</h2>
 <p>Anoche bajé a la playa por última vez. El sol detrás de las nubes, el agua brillando, un velero a lo lejos y una barca fondeada cerca de la orilla. Me quedé de pie mirando el mar un buen rato, intentando guardármelo todo.</p>
@@ -3036,7 +3050,7 @@ def cuerpo_capitulo_62():
 
 def cuerpo_capitulo_61():
     return f"""
-<p>Quedan pocos días. Y antes de que se me olvide cómo era esto, quiero dejarlo escrito y fotografiado. No la barra, ni los turnos, ni las fiestas. El sitio. La isla en la que me he despertado cada mañana durante siete meses.</p>
+<p>Quedan pocos días. Y antes de que se me olvide cómo era esto, quiero dejarlo escrito y fotografiado. No la barra, ni los turnos, ni las fiestas. El sitio. La isla en la que me he despertado cada mañana durante casi seis meses.</p>
 
 <h2>Una playa de postal</h2>
 <p>Moreton Island es casi toda arena. La playa de Tangalooma es larguísima y blanca, con palmeras, césped junto al paseo, el bosque subiendo por la colina al fondo y el agua de un azul que cambia con cada nube. Delante, el resort, con sus banderas australianas ondeando sobre la arena.</p>
@@ -3057,7 +3071,7 @@ def cuerpo_capitulo_61():
 {pareja(("2019-04-05-moreton-muelle-atardecer", "Barcos fondeados y el muelle con el ferry al atardecer", "El muelle, al caer el sol"), ("2019-04-05-moreton-sol-barca", "El sol brillante sobre el mar con una barca y un velero a lo lejos", "Una barca bajo el sol"))}
 {foto("2019-04-05-moreton-nubes-muelle", "Vista desde lo alto de la playa con el muelle, los kayaks y nubes grandes sobre la bahía al atardecer", "Desde la terraza, la última luz", ancha=True)}
 <p>Muchas noches, al acabar el turno o en mis días libres, bajaba a la arena solo para ver esto. Gente sentada en la orilla, en silencio, mirando lo mismo. Y yo pensando siempre lo mismo: qué suerte he tenido de vivir aquí.</p>
-<p class="remate">Siete meses en el paraíso. Y no me he cansado ni un solo día.</p>
+<p class="remate">Seis meses en el paraíso. Y no me he cansado ni un solo día.</p>
 """
 
 
@@ -3259,7 +3273,33 @@ def cuerpo_capitulo_57():
 <p class="remate">La isla ya me parecía bonita desde la arena. Desde el aire, me ha dejado sin palabras.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62}
+
+def cuerpo_capitulo_63():
+    return f"""
+<p>Se acabó. El contrato en Tangalooma ha terminado y, con él, una de las mejores etapas de este viaje. Pero no me vuelvo todavía. Ahora toca lo que llevaba meses planeando entre turno y turno: recorrer la costa este de Australia.</p>
+<p>Y la primera parada no podía ser otra que Brisbane, la ciudad donde empezó todo esto de Australia en serio.</p>
+
+{trayecto(["Tangalooma", "Brisbane", "Costa este"], 1, estoy=True)}
+
+<h2>Las letras de la ciudad</h2>
+<p>Lo primero, un paseo junto al río. En la orilla de South Bank están las letras gigantes de BRISBANE, cada una pintada de una forma distinta, con niños trepando por ellas y los rascacielos del centro detrás, encendiéndose de dorado con el atardecer. Hasta salía la luna entre los edificios.</p>
+{foto("2019-03-07-brisbane-letras", "Las letras gigantes de colores de BRISBANE junto al río, con niños trepando y los rascacielos al atardecer", "Brisbane, en letras grandes", ancha=True)}
+
+<h2>Lochie y Mikki</h2>
+<p>La isla se queda atrás, pero no todo. Lochie y Mikki, compañeros del resort, también estaban en Brisbane, y nos hemos juntado para una cerveza delante de un mural enorme. Fuera de la barra, sin uniforme y sin placas con el nombre. Como amigos de toda la vida.</p>
+{foto("2019-03-07-brisbane-cervezas", "Selfie con dos amigos, uno con gorra y otra con gafas, con pintas de cerveza delante de un mural de colores", "Cervezas fuera de la isla", ancha=True)}
+<p>Y por la noche, a una azotea con vistas a toda la ciudad: los rascacielos iluminados, el Story Bridge pintado de morado y las luces de los coches allá abajo.</p>
+{foto("2019-03-07-brisbane-azotea", "Con Lochie en una azotea de noche, con los rascacielos iluminados y el Story Bridge en morado", "Con Lochie, Brisbane de noche", ancha=True)}
+
+<h2>Fran y Javi</h2>
+<p>Y luego, un reencuentro con acento chileno. Fran y Javi, amigos de Growpro de mis primeros meses en Brisbane, también seguían por aquí. Una mesa redonda en un bar, velas, gin-tonics, risas en tres idiomas y la sensación de que, aunque vas y vienes, la gente que conoces por el camino se queda.</p>
+{foto("2019-03-07-brisbane-bar", "Con Fran, Javi y Lochie alrededor de una mesa redonda de madera en un bar, con copas y una vela", "Con Fran, Javi y Lochie", ancha=True)}
+{foto("2019-03-07-brisbane-lochie", "Selfie sonriendo con Lochie, que levanta el pulgar, en un bar oscuro", "Última de la noche", ancha=True)}
+<p>Mañana empieza otra cosa: carretera, hostels, playas nuevas y la costa este entera por delante. Pero esta noche era para despedirme de Brisbane como se merece. Con amigos.</p>
+<p class="remate">Cierro una isla, abro una costa. Y sigo sin estar solo.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63}
 
 
 def pagina_articulo(a, prev=None):
