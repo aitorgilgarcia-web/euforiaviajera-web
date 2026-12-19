@@ -1621,6 +1621,34 @@ ARTICULOS = [
         "hero": ("2019-06-07-bangkok-watarun-rio", "Wat Arun a la orilla del río Chao Phraya, con su gran torre blanca, y dos barcas alargadas de colores llenas de gente en primer plano", "50% 50%"),
         "pie_hero": ("Bangkok", "Tailandia"),
         "card": ("2019-06-07-bangkok-watarun-torre", "La torre de Wat Arun vista desde abajo, cubierta de porcelana de colores, con figuras de demonios sosteniendo una de las terrazas"),
+        "teaser": ("Próximo capítulo", "Bang Pa-In y un mercado flotante."),
+    },
+    {
+        "slug": "bang-pa-in-y-un-mercado-flotante",
+        "cap": 117,
+        "fecha": "2019-06-08", "fecha_txt": "Junio de 2019",
+        "titulo": "Bang Pa-In y un mercado flotante",
+        "lead": "Excursión de un día desde Bangkok. Primera parada, el palacio de verano de los reyes de Siam: un pabellón dorado en medio de un estanque, un faro a rayas y un palacio chino. Después, un mercado donde las tiendas son barcas.",
+        "desc": "Junio de 2019: excursión desde Bangkok al palacio real de verano de Bang Pa-In, con su pabellón sobre el agua, la torre a rayas y el palacio chino, y al mercado flotante de Ayothaya. Capítulo 117 del diario.",
+        "resumen": "El palacio de verano de Bang Pa-In y un mercado donde se compra desde las barcas.",
+        "desde": "Escrito en Bangkok",
+        "hero": ("2019-06-08-bangpain-pabellon", "Un pabellón tailandés dorado con tejado de colores en medio de un estanque, reflejado en el agua, con un edificio de columnas blancas detrás", "50% 55%"),
+        "pie_hero": ("Bang Pa-In", "Tailandia"),
+        "card": ("2019-06-08-bangpain-buganvilla", "Apoyado en una balaustrada blanca junto a una buganvilla, con el pabellón dorado sobre el estanque detrás"),
+        "teaser": ("Próximo capítulo", "Ayutthaya, la capital en ruinas."),
+    },
+    {
+        "slug": "ayutthaya-la-capital-en-ruinas",
+        "cap": 118,
+        "fecha": "2019-06-08", "fecha_txt": "Junio de 2019",
+        "titulo": "Ayutthaya, la capital en ruinas",
+        "lead": "Una cabeza de Buda atrapada entre las raíces de un árbol, filas de budas sin cabeza, torres de ladrillo rojo y tres estupas que guardan las cenizas de reyes. Ayutthaya fue una de las ciudades más ricas de Asia. Hoy es un campo de ruinas, y es precioso.",
+        "desc": "Junio de 2019: las ruinas de Ayutthaya, la antigua capital de Siam. La cabeza de Buda entre las raíces de Wat Mahathat, los budas decapitados, las tres estupas de Wat Phra Si Sanphet y el gran Buda dorado de Wihan Phra Mongkhon Bophit. Capítulo 118 del diario.",
+        "resumen": "Una cabeza de Buda entre raíces, budas sin cabeza y tres estupas de reyes en la antigua capital de Siam.",
+        "desde": "Escrito en Bangkok, de vuelta de Ayutthaya",
+        "hero": ("2019-06-08-ayutthaya-yo-chedis", "De espaldas con la mochila, mirando las tres grandes estupas grises de Wat Phra Si Sanphet entre árboles", "50% 45%"),
+        "pie_hero": ("Ayutthaya", "Tailandia"),
+        "card": ("2019-06-08-ayutthaya-cabeza-yo", "Sentado con las piernas cruzadas delante de un árbol cuyas raíces rodean una cabeza de Buda de piedra"),
         "teaser": ("Próximo capítulo", "Seguimos por Tailandia."),
     },
 ]
@@ -5493,10 +5521,70 @@ def cuerpo_capitulo_116():
 <h2>El último Buda del día</h2>
 <p>Antes de irme, entro en el salón del templo. Un Buda dorado sentado, con una banda brillante cruzada sobre el pecho, delante de un arco puntiagudo rojo y verde. Dos lámparas de cristal a los lados y unas paredes blancas cubiertas de florecitas pintadas. Es más pequeño y más tranquilo que los que he visto antes, y quizá por eso me gusta tanto.</p>
 {foto("2019-06-07-bangkok-watarun-buda", "Un Buda dorado sentado con una banda brillante sobre el pecho, delante de un arco rojo y verde, con dos lámparas de cristal y paredes blancas con flores pintadas", "Un Buda más tranquilo", vertical=True)}
-<p class="remate">Tres templos en un día y la sensación de haber visto más oro que en toda mi vida. Me quedan pocos días en el sudeste asiático. Y pienso aprovecharlos.</p>
+<p class="remate">Tres templos en un día y la sensación de haber visto más oro que en toda mi vida. Me quedan pocos días en el sudeste asiático. Y mañana salgo de Bangkok de excursión.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116}
+
+def cuerpo_capitulo_117():
+    return f"""
+<p>Hoy toca salir de Bangkok. Excursión de un día hacia el norte, siguiendo el río, con tres paradas: un palacio de verano, un mercado flotante y las ruinas de Ayutthaya, la antigua capital. El día promete.</p>
+
+{trayecto(["Bangkok", "Bang Pa-In", "Mercado flotante", "Ayutthaya", "Bangkok"], 1, estoy=True)}
+
+<h2>El palacio de verano</h2>
+<p>Bang Pa-In era el sitio donde los reyes de Siam venían a escapar del calor. Y se nota que tenían buen gusto. Jardines enormes, estanques tranquilos, puentes blancos y, en medio del agua, un pabellón tailandés dorado que parece flotar.</p>
+{foto("2019-06-08-bangpain-pabellon", "Un pabellón tailandés dorado con tejado de colores en medio de un estanque, reflejado en el agua, con un edificio de columnas blancas detrás", "El pabellón sobre el agua", ancha=True)}
+<p>Lo curioso es todo lo que lo rodea. Un edificio con columnas que parece un templo griego, otro blanco con arcos que podría estar en cualquier ciudad europea. Mezcla de estilos sin ningún complejo. Y yo, en vaqueros y camiseta, posando como si fuera de la familia real.</p>
+{pareja(("2019-06-08-bangpain-barandilla", "Apoyado en una barandilla blanca de hierro forjado, con el pabellón dorado y un edificio blanco de estilo europeo reflejados en el estanque", "Con el pabellón detrás", None), ("2019-06-08-bangpain-buganvilla", "Apoyado en una balaustrada blanca junto a una buganvilla, con el pabellón dorado sobre el estanque detrás", "Entre buganvillas", None))}
+
+<h2>Un faro a rayas y un palacio chino</h2>
+<p>Seguimos paseando y el palacio sigue sorprendiendo. Una torre de vigilancia a rayas rojas y amarillas, con balcones de hierro, que parece un faro que se ha perdido tierra adentro.</p>
+{foto("2019-06-08-bangpain-torre", "Una torre alta a rayas rojas y amarillas con balcones de hierro, sobre una base redonda con arcos, al final de un puente blanco", "Un faro sin mar", vertical=True)}
+<p>Y un poco más allá, un palacio completamente chino: rojo, con tejados amarillos de cerámica y dragones subidos en cada esquina. En el mismo jardín, Tailandia, Europa y China. Como si el rey hubiera querido traerse el mundo entero a casa.</p>
+{foto("2019-06-08-bangpain-chino", "Un palacio de estilo chino de dos pisos, rojo con tejados amarillos y dragones de cerámica en lo alto, rodeado de césped", "China en el jardín", ancha=True)}
+
+<h2>Las tiendas son barcas</h2>
+<p>Siguiente parada: el mercado flotante de Ayothaya. Casas de madera con techos de paja sobre el agua, puentes cubiertos de flores y canales de agua verdosa.</p>
+<p>Aquí las tiendas son barcas. Una señora con blusa morada vende cocos desde su barca, bajo una sombrilla, sin moverse de la silla. Por debajo de los puentes pasan barcas con toldo llenas de gente, y en las orillas todo el mundo bebe, come y se hace fotos.</p>
+{foto("2019-06-08-mercado-cocos", "Una mujer con blusa morada vendiendo cocos desde una barca de madera bajo dos sombrillas, junto a un puesto con techo de paja lleno de gente", "La tienda de cocos", ancha=True)}
+{foto("2019-06-08-mercado-barca", "Una barca con toldo llena de turistas pasando bajo un puente de madera cubierto de flores, junto a casas con techo de paja", "Bajo el puente de flores", ancha=True)}
+<p class="remate">Un palacio de reyes y un mercado sobre el agua. Y todavía faltaba lo mejor del día: una ciudad entera en ruinas.</p>
+"""
+
+
+def cuerpo_capitulo_118():
+    return f"""
+<p>Ayutthaya fue la capital de Siam durante más de cuatrocientos años. Una de las ciudades más ricas de Asia, con cientos de templos y palacios. Hasta que en 1767 el ejército birmano la arrasó. Lo que queda hoy son ruinas de ladrillo rojo repartidas por toda la ciudad. Y solo caminar entre ellas ya pone la piel de gallina.</p>
+
+{trayecto(["Bangkok", "Bang Pa-In", "Mercado flotante", "Ayutthaya", "Bangkok"], 3, estoy=True)}
+
+<h2>La cabeza entre las raíces</h2>
+<p>Empezamos por Wat Mahathat y por la imagen más famosa de Ayutthaya. Junto a un muro de ladrillo, un árbol enorme con raíces que caen como cortinas. Y entre ellas, atrapada, una cabeza de Buda de piedra, con los ojos cerrados y una sonrisa tranquila, como si no le importara nada estar ahí.</p>
+{foto("2019-06-08-ayutthaya-cabeza", "Una cabeza de Buda de piedra atrapada entre las raíces grises de un árbol, delante de un muro de ladrillo y sobre el césped", "Atrapada por el árbol", ancha=True)}
+<p>Nadie sabe con seguridad cómo llegó hasta ahí. La teoría más repetida es que cayó durante la destrucción de la ciudad y que, con los años, el árbol creció a su alrededor hasta abrazarla. Para hacerte la foto hay una norma: no puedes quedar por encima de la cabeza de Buda. Así que me siento en el suelo, con las piernas cruzadas, más bajo que él.</p>
+{foto("2019-06-08-ayutthaya-cabeza-yo", "Sentado con las piernas cruzadas delante de un árbol cuyas raíces rodean una cabeza de Buda de piedra", "Siempre por debajo de Buda", vertical=True)}
+
+<h2>Budas sin cabeza</h2>
+<p>El resto del templo cuenta la otra parte de la historia. Torres de ladrillo rojo a medio caer, con algún Buda todavía sentado en su sitio. Y por todas partes, budas sin cabeza. En fila contra un muro, uno detrás de otro, sobre los muros, en los rincones. Los invasores las cortaron, y muchas otras desaparecieron después, robadas.</p>
+{foto("2019-06-08-ayutthaya-buda-prang", "Un Buda de piedra sentado delante de una torre de ladrillo rojo en ruinas, entre árboles", "Uno que conserva la cabeza", vertical=True)}
+{foto("2019-06-08-ayutthaya-fila", "Una fila de budas de piedra sin cabeza sentados contra un muro de ladrillo, junto a un camino y estupas en ruinas", "En fila y sin cabeza", ancha=True)}
+{pareja(("2019-06-08-ayutthaya-sin-cabeza", "Budas sin cabeza sobre muros de ladrillo en ruinas, junto a la base de una gran estupa", "Lo que queda", None), ("2019-06-08-ayutthaya-ruinas", "Restos de un gran templo de ladrillo derrumbado y una estupa alta en pie a la derecha", "Ladrillo y silencio", None))}
+<p>Impresiona. Es como pasear por un sitio al que le arrancaron algo y nunca se lo devolvieron. Y aun así, alguien ha vestido a uno de los budas con una tela amarilla, como si siguiera siendo un templo vivo. Que lo es.</p>
+{foto("2019-06-08-ayutthaya-buda-amarillo", "Un Buda de piedra oscura sentado, cubierto con una tela amarilla y dorada, delante de las ruinas de ladrillo", "Vestido de amarillo", ancha=True)}
+{foto("2019-06-08-ayutthaya-prangs", "Tres torres de ladrillo rojo en ruinas con plantas creciendo en lo alto, entre árboles y césped", "Torres de ladrillo", ancha=True)}
+
+<h2>Las tres estupas de los reyes</h2>
+<p>Después, Wat Phra Si Sanphet. Era el templo del palacio real, el más importante de la ciudad. Y lo que queda son tres estupas grises enormes, en fila, con escaleras empinadísimas a los lados. Guardan las cenizas de tres reyes. Me quedo un rato quieto delante de ellas, con la mochila a la espalda, sin decir nada.</p>
+{foto("2019-06-08-ayutthaya-chedis", "Las tres grandes estupas grises de Wat Phra Si Sanphet en fila, con escaleras a los lados, y una estupa de ladrillo rojo en primer plano", "Las tres estupas", ancha=True)}
+{foto("2019-06-08-ayutthaya-yo-chedis", "De espaldas con la mochila, mirando las tres estupas grises entre árboles", "Sin palabras", ancha=True)}
+
+<h2>Un Buda dorado para terminar</h2>
+<p>Y justo al lado, el contraste: un salón rojo nuevo y, dentro, uno de los budas de bronce más grandes de Tailandia, dorado de arriba abajo, sentado con una mano sobre la rodilla. Después de un día entre ruinas, volver a ver un Buda entero, brillante, mirándote desde arriba, sienta bien.</p>
+{foto("2019-06-08-ayutthaya-buda-dorado", "Un enorme Buda dorado sentado visto desde abajo, con una mano sobre la rodilla, dentro de un salón con techo rojo", "El gigante dorado", vertical=True)}
+<p class="remate">Un palacio, un mercado y una ciudad en ruinas en un solo día. Mañana me despido de Bangkok. Y el viaje, aunque ya huele a final, todavía no ha terminado.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118}
 
 
 def pagina_articulo(a, prev=None):
