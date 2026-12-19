@@ -601,6 +601,19 @@ ARTICULOS = [
         "pie_hero": ("Pinnacles", "Coromandel"),
         "card": ("2018-07-11-pinnacles-aguja", "Agujas de roca cubiertas de vegetación sobre un valle verde"),
         "teaser": ("Próximo capítulo", "Australia. Empezando por Sídney."),
+    },    {
+        "slug": "sidney-y-ahora-que",
+        "cap": 44,
+        "fecha": "2018-07-15", "fecha_txt": "15 de julio de 2018",
+        "titulo": "Sídney, ¿y ahora qué?",
+        "lead": "País nuevo, ciudad nueva, cama nueva en un hostel. La Ópera, el puente, cielo azul de invierno y una pregunta que no me quito de la cabeza: qué voy a hacer con los próximos meses.",
+        "desc": "15 de julio de 2018: llegada a Sídney y primera semana en Australia. Hostel, la Ópera, el Harbour Bridge, Hyde Park y la catedral de St Mary, mientras decido qué hacer los próximos meses. Capítulo 44 del diario.",
+        "resumen": "Llegada a Australia: primera semana en Sídney, en un hostel, pensando qué hacer ahora.",
+        "desde": "Escrito en un hostel de Sídney",
+        "hero": ("2018-07-15-sidney-colina-puente", "Sentado en el césped de una colina con gafas de sol, mirando el Harbour Bridge y la bahía de Sídney", "60% 50%"),
+        "pie_hero": ("Sídney", "Australia"),
+        "card": ("2018-07-15-sidney-opera-saltando", "Con los brazos abiertos y una pierna en el aire delante de la Ópera de Sídney"),
+        "teaser": ("Próximo capítulo", "Seguimos en Australia."),
     },
 ]
 
@@ -2431,7 +2444,48 @@ def cuerpo_capitulo_43():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43}
+
+def cuerpo_capitulo_44():
+    return f"""
+<p>Ya estoy en Australia. Hace nada me despedía de Nueva Zelanda en lo alto de los Pinnacles y hoy escribo desde la litera de un hostel en Sídney. Otra vez mochila, otra vez taquilla, otra vez presentarme a gente nueva en la cocina común.</p>
+<p>Y otra vez esa sensación de los primeros días en Auckland: no tengo plan. Bueno, tengo uno: mientras decido qué hacer con los próximos meses, voy a patearme la ciudad.</p>
+
+{trayecto(["Auckland", "Sídney", "¿Y ahora?"], 1, estoy=True)}
+
+<h2>El puente y la bahía</h2>
+<p>Lo primero, ir a verlo. El Harbour Bridge, el puente de hierro que sale en todas las fotos de Sídney. Es invierno, pero aquí el invierno es cielo azul, sol y gente tirada en el césped en manga larga. Me he subido a una colina con vistas a la bahía y me he sentado un buen rato, como uno más.</p>
+{foto("2018-07-15-sidney-colina-puente", "Sentado en el césped de una colina mirando el Harbour Bridge y los rascacielos al otro lado de la bahía", "Primera vista del puente", ancha=True, pos="60% 50%")}
+{foto("2018-07-15-sidney-puente-ferry", "El Harbour Bridge a contraluz con el sol brillando y un ferry cruzando la bahía", "Ferries arriba y abajo", ancha=True)}
+
+<h2>La Ópera</h2>
+<p>Y luego, la Ópera. La he visto mil veces en fotos y aun así, cuando la tienes delante, impresiona. Las velas blancas son enormes, y de cerca se ve que están cubiertas de miles de azulejos que brillan con el sol. He vuelto varias veces esta semana. A distintas horas, desde distintos lados. No me canso.</p>
+{foto("2018-07-15-sidney-opera-saltando", "Con los brazos abiertos y una pierna levantada delante de las velas de la Ópera", "Llegué, la vi y salté", ancha=True)}
+{pareja(("2018-07-15-sidney-opera-de-pie", "De pie con camiseta blanca y un jersey al cuello delante de la Ópera", "Otro día, otra visita"), ("2018-07-15-sidney-opera-escaleras", "Sentado en las escaleras de la Ópera con las velas detrás", "En las escaleras"))}
+{foto("2018-07-15-sidney-opera-velas", "Las velas de la Ópera de cerca, cubiertas de azulejos, con el cielo azul", "Azulejo a azulejo", ancha=True)}
+{foto("2018-07-15-sidney-opera-muro", "Apoyado en un muro junto al agua con gafas de sol y la Ópera detrás", "Con vistas", ancha=True, pos="70% 40%")}
+
+<h2>La postal perfecta</h2>
+<p>Bordeando el jardín botánico se llega a unas rocas desde donde se ven juntos la Ópera y el puente, uno delante del otro. Es la postal de Sídney. Me he quedado sentado en las rocas, a contraluz, viendo cómo el sol bajaba sobre los dos.</p>
+{foto("2018-07-15-sidney-contraluz-opera", "Silueta a contraluz mirando la Ópera y el Harbour Bridge desde unas rocas, con el sol en lo alto", "La postal", ancha=True)}
+{foto("2018-07-15-sidney-skyline", "Los rascacielos del centro de Sídney y la torre de Sídney sobre el jardín botánico y el agua", "El centro, desde el agua", ancha=True)}
+
+<h2>Paseando sin rumbo</h2>
+<p>El resto de la semana, a pie. Hyde Park, con su fuente y la catedral de St Mary al fondo, enorme, de piedra color arena, como si la hubieran traído de Europa. Por los parques se pasean unos pájaros blancos con el pico negro y curvo, los ibis, que aquí son tan normales como las palomas en Madrid y se meten hasta en las papeleras.</p>
+{foto("2018-07-15-sidney-catedral-parque", "La catedral de St Mary vista desde Hyde Park, con flores, farolas y la fuente", "St Mary, desde Hyde Park", ancha=True)}
+{pareja(("2018-07-15-sidney-ibis", "Un ibis blanco con el cuello negro caminando por el césped junto a un parterre", "El vecino más pesado"), ("2018-07-15-sidney-baldosas", "Un pie sobre un suelo de granito con pequeñas baldosas de flores incrustadas", "Mirando al suelo"))}
+<p>Y en una callejuela entre oficinas, de repente, cientos de jaulas de pájaros vacías colgando sobre la cabeza. Es una instalación artística y de ella salen cantos de pájaros. Una de esas sorpresas que solo encuentras cuando caminas sin rumbo.</p>
+{foto("2018-07-15-sidney-jaulas", "Cientos de jaulas de pájaros colgando sobre una calle estrecha entre edificios", "Jaulas en el cielo", vertical=True)}
+{foto("2018-07-15-sidney-darling-harbour", "Un estanque con piedras para cruzar, gaviotas y edificios modernos en Darling Harbour", "Darling Harbour", ancha=True)}
+
+<h2>¿Y ahora qué?</h2>
+<p>Por las noches, en el hostel, toca pensar. Esto ya no es empezar de cero como en Auckland: ahora sé lo que es buscar casa, buscar trabajo, equivocarme en inglés y salir adelante. Pero Australia es enorme y tengo que decidir qué hago con los próximos meses. Dónde, cómo, con quién.</p>
+<p>Todavía no lo sé. Y, por primera vez, no me agobia no saberlo.</p>
+{foto("2018-07-15-sidney-catedral-anochecer", "Sentado en el césped sonriendo delante de la catedral de St Mary al anochecer", "Al anochecer, frente a St Mary", ancha=True)}
+<p class="remate">Nuevo país, la misma mochila. Y muchas ganas de ver qué viene.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44}
 
 
 def pagina_articulo(a, prev=None):
