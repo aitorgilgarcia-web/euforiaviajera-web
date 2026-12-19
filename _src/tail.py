@@ -1469,6 +1469,20 @@ ARTICULOS = [
         "card": ("2019-06-01-hue-parque-puente-yo", "De espaldas con mochila caminando por un puente de piedra hacia un dragón gigante de hormigón"),
         "teaser": ("Próximo capítulo", "Seguimos por Vietnam."),
     },
+    {
+        "slug": "hue-la-tumba-de-khai-dinh",
+        "cap": 106,
+        "fecha": "2019-06-02", "fecha_txt": "Junio de 2019",
+        "titulo": "Hue: la tumba de Khai Dinh",
+        "lead": "Hue es famosa por las tumbas de sus emperadores, y nos lanzamos en moto a verlas. La primera, la de Khai Dinh: por fuera, piedra negra, dragones y un ejército de mandarines de piedra en formación. Por dentro, una explosión de mosaicos de cristal y porcelana que deja sin palabras.",
+        "desc": "Junio de 2019: visita en moto a la tumba imperial de Khai Dinh, en Hue, con los amigos del free tour. El patio de los mandarines de piedra, el pabellón de la estela y la sala de mosaicos con la estatua dorada del emperador. Capítulo 106 del diario.",
+        "resumen": "La tumba de Khai Dinh: mandarines de piedra, dragones negros y una sala entera de mosaicos.",
+        "desde": "Escrito en Hue",
+        "hero": ("2019-06-02-hue-khaidinh-estatua", "Una estatua dorada de un emperador sentado bajo un dosel, en una sala cubierta de mosaicos de cristal y porcelana", "50% 40%"),
+        "pie_hero": ("Hue", "Vietnam"),
+        "card": ("2019-06-02-hue-khaidinh-pabellon-yo", "De pie en la escalera de un pabellón de piedra negra con columnas talladas y dragones en el tejado"),
+        "teaser": ("Próximo capítulo", "Seguimos en Hue."),
+    },
 ]
 
 
@@ -5026,7 +5040,29 @@ def cuerpo_capitulo_105():
 <p class="remate">Un dragón que ya no vigila a nadie. Y una selva que, sin prisa, se lo está tragando todo.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105}
+
+def cuerpo_capitulo_106():
+    return f"""
+<p>Hue fue la capital de los últimos emperadores de Vietnam, y ellos se hicieron enterrar a lo grande, en las colinas que rodean la ciudad. Así que hoy toca ruta de tumbas. Motos, casco y a la carretera, entre pinares y curvas.</p>
+
+{trayecto(["Hanói", "Ninh Binh", "Hue", "España"], 2, estoy=True)}
+
+<h2>Un ejército de piedra</h2>
+<p>La primera es la de Khai Dinh, construida en la ladera de una colina. Se llega subiendo escalinatas de piedra con barandillas en forma de dragón. Y arriba, en un patio, te recibe su guardia de honor: dos filas de mandarines, soldados, caballos y elefantes de piedra gris, en formación, mirando al frente desde hace casi un siglo.</p>
+{foto("2019-06-02-hue-khaidinh-mandarines", "Dos filas de estatuas de piedra de mandarines y soldados en un patio, con escalinatas y un obelisco de piedra negra detrás", "La guardia de honor", ancha=True)}
+<p>Más arriba, un pabellón de piedra negra, ennegrecida por el tiempo y la humedad, con columnas talladas con dragones y más dragones retorciéndose en el tejado. Dentro guarda una estela enorme con inscripciones. Me pongo en la escalera para la foto y parezco diminuto.</p>
+{foto("2019-06-02-hue-khaidinh-pabellon-yo", "De pie en la escalera de un pabellón de piedra negra con columnas talladas, arcos y dragones en el tejado", "El pabellón de la estela", ancha=True)}
+
+<h2>Por dentro, otro mundo</h2>
+<p>Por fuera todo es gris y negro. Pero al entrar en el edificio principal, el contraste es brutal. Paredes, columnas y techos cubiertos por completo de mosaicos hechos con trozos de cristal, porcelana y cerámica de colores: dragones, flores, nubes, bambúes. No queda un centímetro libre.</p>
+{foto("2019-06-02-hue-khaidinh-altar", "Un altar con un incensario dorado y un retrato en blanco y negro del emperador, rodeado de paredes cubiertas de mosaicos de colores y caracteres dorados", "El altar del emperador", ancha=True)}
+<p>Y en el centro, bajo un dosel de mosaico que parece de encaje, la estatua dorada del propio emperador, sentado en su trono, con un abanico de rayos dorados y rojos a un lado. Debajo, dicen, descansan sus restos.</p>
+{foto("2019-06-02-hue-khaidinh-estatua", "Una estatua dorada de un emperador sentado bajo un dosel, en una sala cubierta de mosaicos de cristal y porcelana", "El emperador dorado", ancha=True)}
+<p>Me quedo un buen rato mirando los detalles. Cada flor, cada nube, cada dragón está hecho con trocitos de platos y botellas rotas. Paciencia infinita convertida en arte.</p>
+<p class="remate">Por fuera, piedra negra. Por dentro, un caleidoscopio. Hay sitios que no se pueden juzgar por la fachada.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106}
 
 
 def pagina_articulo(a, prev=None):
