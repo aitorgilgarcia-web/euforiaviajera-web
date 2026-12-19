@@ -1117,6 +1117,20 @@ ARTICULOS = [
         "hero": ("2019-03-29-bluemountains-hermanas", "Las Tres Hermanas, tres agujas de roca naranja sobre un valle inmenso de bosque, con nubes y cielo azul", "50% 55%"),
         "pie_hero": ("Blue Mountains", "Nueva Gales del Sur"),
         "card": ("2019-03-29-bluemountains-hermanas-hector", "Con Héctor en el mirador, con las Tres Hermanas y el valle detrás"),
+        "teaser": ("Próximo capítulo", "Canberra, la capital."),
+    },
+    {
+        "slug": "canberra-la-capital-que-nadie-espera",
+        "cap": 81,
+        "fecha": "2019-03-30", "fecha_txt": "30 de marzo de 2019",
+        "titulo": "Canberra, la capital que nadie espera",
+        "lead": "Casi todo el mundo cree que la capital de Australia es Sídney. No lo es. Hoy, con Héctor, visitamos Canberra: el Parlamento por dentro, un memorial de guerra que te deja en silencio y la ciudad entera desde lo alto de una colina.",
+        "desc": "30 de marzo de 2019: un día en Canberra, la capital de Australia, con Héctor. El Parlamento por dentro, el Australian War Memorial y las vistas de la ciudad desde Mount Ainslie. Capítulo 81 del diario.",
+        "resumen": "El Parlamento, el memorial de guerra y Canberra desde lo alto, con Héctor.",
+        "desde": "Escrito en Canberra",
+        "hero": ("2019-03-30-canberra-vista", "Canberra vista desde lo alto: una avenida roja recta que cruza el lago hasta el Parlamento, con montañas y nubes al fondo", "50% 60%"),
+        "pie_hero": ("Canberra", "Territorio de la Capital Australiana"),
+        "card": ("2019-03-30-canberra-fachada-hector", "Con Héctor espalda con espalda delante de la fachada del Parlamento de Australia"),
         "teaser": ("Próximo capítulo", "Lo que viene después."),
     },
 ]
@@ -3948,7 +3962,38 @@ def cuerpo_capitulo_80():
 <p class="remate">Empezamos en la selva de Daintree y terminamos en estas montañas. Entre medias, toda una costa.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80}
+
+def cuerpo_capitulo_81():
+    return f"""
+<p>Pregunta rápida: ¿cuál es la capital de Australia? Si has dicho Sídney, no te preocupes, yo también lo pensaba antes de venir. Es Canberra, una ciudad pensada y construida a propósito para ser capital, a medio camino entre Sídney y Melbourne. Y hoy nos ha tocado conocerla.</p>
+
+{trayecto(["Sídney", "Blue Mountains", "Canberra"], 2, estoy=True)}
+
+<h2>El Parlamento</h2>
+<p>Lo primero, el Parlamento. Por fuera, una fachada blanca enorme, con columnas y un mástil gigantesco en lo alto del que ondea la bandera. Delante, una plaza con un mosaico de piedras de colores que forma círculos en el suelo.</p>
+{foto("2019-03-30-canberra-fachada-yo", "De pie en la plaza de mosaico de piedras delante de la fachada blanca del Parlamento, con el mástil y la bandera arriba", "El Parlamento de Australia", ancha=True)}
+{foto("2019-03-30-canberra-fachada-hector", "Con Héctor espalda con espalda delante del Parlamento, él con las gafas de sol en la frente", "Pose de campaña electoral", ancha=True)}
+<p>Y lo mejor: se puede entrar. Te asomas desde la galería del público a las dos cámaras, vacías, con sus escaños perfectamente ordenados. Una es roja: el Senado.</p>
+{pareja(("2019-03-30-canberra-senado-yo", "Apoyado en la barandilla de la galería con la sala roja del Senado detrás", "En el Senado"), ("2019-03-30-canberra-senado", "La sala del Senado vista desde arriba, con escaños rojos en semicírculo y la mesa central", "Todo en rojo"))}
+<p>La otra es verde: la Cámara de Representantes, donde se sientan los diputados, gobierno a un lado y oposición al otro.</p>
+{foto("2019-03-30-canberra-camara", "La Cámara de Representantes vacía, con escaños verdes en herradura, la mesa central y banderas australianas", "La Cámara, en verde", ancha=True)}
+{pareja(("2019-03-30-canberra-camara-yo", "Sonriendo en la galería con la Cámara verde detrás", "Diputado por un día"), ("2019-03-30-canberra-camara-hector", "Con Héctor abrazados en la galería sobre la Cámara verde", "Con Héctor, en la galería"))}
+
+<h2>El memorial de guerra</h2>
+<p>Después, el Australian War Memorial. Un edificio de piedra con cúpula, un patio largo con un estanque, flores blancas, coronas en el suelo y, en las paredes, los nombres de miles de soldados australianos que no volvieron. Aquí se habla bajito sin que nadie te lo pida.</p>
+{foto("2019-03-30-canberra-memorial-yo", "De pie junto al estanque del patio del memorial, entre arcadas de piedra y cipreses, con la cúpula al fondo", "El patio del memorial", ancha=True)}
+<p>Dentro, un museo enorme que recorre las guerras en las que ha participado el país. Maquetas gigantes con cientos de figuras, trincheras, caballos, hasta un camello. Y al final, un helicóptero de verdad con un canguro pintado en el morro, iluminado como si acabara de aterrizar.</p>
+{foto("2019-03-30-canberra-diorama", "Una maqueta enorme de una batalla, con soldados saliendo de las trincheras entre humo y el mar al fondo", "Una batalla en miniatura", ancha=True)}
+{pareja(("2019-03-30-canberra-caballo", "Figura de un soldado arrodillado junto a un caballo ensillado en un paisaje pintado", "El soldado y su caballo"), ("2019-03-30-canberra-camello", "Un camello disecado con arreos de cuero en una vitrina", "Hasta un camello"))}
+{foto("2019-03-30-canberra-helicoptero", "Un helicóptero militar verde con un canguro pintado en el morro, con figuras de soldados y fotos en blanco y negro proyectadas detrás", "El canguro del helicóptero", ancha=True)}
+
+<h2>Canberra desde arriba</h2>
+<p>Y para cerrar, subimos a una colina a las afueras para ver la ciudad entera. Y ahí entiendes Canberra: una línea recta. Desde el memorial sale una avenida roja que baja hasta el lago, lo cruza con la mirada y llega, al otro lado, hasta el Parlamento. Todo encaja, todo está pensado. Una ciudad dibujada con regla.</p>
+{foto("2019-03-30-canberra-vista", "Canberra vista desde lo alto: el memorial abajo, una avenida roja recta hasta el lago y el Parlamento al otro lado, con montañas y nubes", "Una ciudad dibujada con regla", ancha=True)}
+<p class="remate">Llevaba meses en Australia y no conocía su capital. Ya no me pillan con esa pregunta.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81}
 
 
 def pagina_articulo(a, prev=None):
