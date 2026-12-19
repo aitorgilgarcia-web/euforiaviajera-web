@@ -1175,6 +1175,20 @@ ARTICULOS = [
         "card": ("2019-04-06-oceanroad-arco-yo", "Con gafas de sol delante del arco de troncos con el cartel de Great Ocean Road"),
         "teaser": ("Próximo capítulo", "Rumbo a Darwin."),
     },
+    {
+        "slug": "coober-pedy-un-pueblo-bajo-tierra",
+        "cap": 85,
+        "fecha": "2019-04-09", "fecha_txt": "9 de abril de 2019",
+        "titulo": "Coober Pedy, un pueblo bajo tierra",
+        "lead": "Dejo atrás el mar y empieza el desierto. Primera parada: Coober Pedy, un pueblo minero de ópalo en mitad de la nada, donde el calor es tan bestia que la gente vive bajo tierra. Salones con lámpara de araña excavados en la roca, minas, montañas de escombros hasta el horizonte y una nave espacial abandonada.",
+        "desc": "9 de abril de 2019: Coober Pedy, en el desierto de Australia Meridional. Casas excavadas bajo tierra, la mina de ópalo, el paisaje lunar de montículos y el comienzo de la ruta por el desierto hacia Darwin. Capítulo 85 del diario.",
+        "resumen": "Empieza el desierto en Coober Pedy: casas bajo tierra, minas de ópalo y un paisaje de otro planeta.",
+        "desde": "Escrito en Coober Pedy, en mitad del desierto",
+        "hero": ("2019-04-09-cooberpedy-carretera", "Una carretera recta en el desierto rojo con montículos claros de escombros de mina hasta el horizonte, bajo un cielo azul con nubes finas", "50% 60%"),
+        "pie_hero": ("Coober Pedy", "Australia Meridional"),
+        "card": ("2019-04-09-cooberpedy-salon", "Un salón excavado en la roca bajo tierra, con sofá de cuero, lámpara de araña y paredes de piedra rosada"),
+        "teaser": ("Próximo capítulo", "Más desierto, rumbo a Darwin."),
+    },
 ]
 
 
@@ -4121,7 +4135,51 @@ def cuerpo_capitulo_84():
 <p class="remate">Melbourne queda atrás. Darwin, a miles de kilómetros. Y entre medias, todo lo que me quede por descubrir.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84}
+
+def cuerpo_capitulo_85():
+    return f"""
+<p>Se acabó el mar. Después de la Great Ocean Road, la furgoneta ha girado hacia el interior, y kilómetro a kilómetro el verde ha ido desapareciendo. Primero campos, luego arbustos secos, y al final, solo tierra roja y un cielo enorme. Ha empezado el desierto.</p>
+
+{trayecto(["Melbourne", "Great Ocean Road", "Coober Pedy", "Darwin"], 2, estoy=True)}
+
+<h2>Mi casa, en mitad de la nada</h2>
+<p>Paro en una explanada de grava, sin nada alrededor más que una roca y el horizonte, y le hago una foto a mi compañera de viaje: una furgoneta Mercedes blanca, todoterreno, que tengo que llevar hasta Darwin. Abajo, a la derecha, mi sombra haciendo la foto. Somos los dos solos.</p>
+{foto("2019-04-09-cooberpedy-furgoneta", "Una furgoneta Mercedes blanca aparcada en una explanada de tierra junto a una roca, con el desierto plano al fondo y la sombra del fotógrafo en primer plano", "Mi compañera de viaje", ancha=True)}
+
+<h2>Coober Pedy</h2>
+<p>Y entonces aparece Coober Pedy. Un pueblo minero en mitad del desierto, famoso por una cosa: el ópalo. Y por otra todavía más curiosa: aquí, para escapar del calor, mucha gente vive bajo tierra. Desde arriba solo ves casas bajas, chapas, coches viejos y montones de tierra por todas partes.</p>
+{foto("2019-04-09-cooberpedy-pueblo", "Vista desde lo alto de Coober Pedy: casas bajas, naves, caminos de tierra y montículos en mitad de un desierto plano", "Coober Pedy desde arriba", ancha=True)}
+<p>Esos montículos no son colinas. Son la tierra que sale de las minas y de las casas. Y esas columnitas blancas que asoman en lo alto son chimeneas de ventilación: debajo hay alguien viviendo.</p>
+{pareja(("2019-04-09-cooberpedy-subiendo", "Caminando de espaldas hacia un montículo de tierra rosada y blanca con una chimenea blanca de ventilación al lado", "Debajo vive alguien"), ("2019-04-09-cooberpedy-monticulo-yo", "De pie con gorra delante de un montículo de escombros de mina con carteles de Keep Off", "Prohibido subir"))}
+<p>Y como todo aquí es un poco de otro planeta, en una esquina del pueblo hay una nave espacial abandonada, medio enterrada entre las rocas. Parece sacada de una película de ciencia ficción. Pose de explorador obligatoria.</p>
+{foto("2019-04-09-cooberpedy-nave", "Posando con gorra delante de una enorme nave espacial abandonada y medio rota sobre tierra roja", "Aterrizaje forzoso", ancha=True)}
+
+<h2>La vida bajo tierra</h2>
+<p>En la mina-museo de Umoona se puede bajar a ver cómo se vivía, y cómo se vive, aquí abajo.</p>
+{foto("2019-04-09-cooberpedy-carreta", "Haciendo visera con la mano junto a una carreta de madera antigua delante de la entrada de piedra de la mina Umoona", "Buscando ópalo", ancha=True)}
+<p>Primero, las casas de los primeros mineros: cuevas excavadas a pico, con un catre, una jarra para lavarse, sartenes colgadas de la roca y un farol. Nada más.</p>
+{pareja(("2019-04-09-cooberpedy-cocina-antigua", "Una cocina antigua excavada en la roca con sartenes colgadas, un farol, cuencos de madera y una cubeta", "La cocina del minero"), ("2019-04-09-cooberpedy-cuarto-minero", "Un cuarto excavado en la roca con un catre, una jarra y una palangana, ropa colgada y un farol", "Dormir dentro de la roca"))}
+<p>Y luego, la versión moderna. Te quedas con la boca abierta: un salón enorme con sofá de cuero, tele, lámparas de pie y una lámpara de araña colgando de un techo de piedra rosada. Una cocina con nevera y fogones. Un dormitorio con cama de matrimonio. Todo excavado en la roca, sin ventanas, a una temperatura agradable todo el año mientras arriba el desierto arde.</p>
+{foto("2019-04-09-cooberpedy-salon", "Un salón excavado bajo tierra con sofá de cuero negro, tele, lámparas de pie y una lámpara de araña en un techo de roca rosada", "Un salón dentro de la montaña", ancha=True)}
+{pareja(("2019-04-09-cooberpedy-cocina", "Una cocina bajo tierra con nevera, fogones y armarios blancos, con paredes de roca", "Cocina con paredes de piedra"), ("2019-04-09-cooberpedy-dormitorio", "Un dormitorio excavado en la roca con una cama de matrimonio blanca y una lámpara de mesilla", "Sin ventanas y sin calor"))}
+
+<h2>La mina</h2>
+<p>Más abajo, la mina de verdad. Túneles estrechos, figuras de mineros empujando bidones llenos de roca y un pozo por el que uno baja con las botas por delante y el pico en la mano.</p>
+{pareja(("2019-04-09-cooberpedy-pozo", "Figura de un minero bajando por un pozo vertical, visto desde abajo con las botas por delante", "Bajando al pozo"), ("2019-04-09-cooberpedy-minero", "Figura de un minero con barba empujando un bidón lleno de roca blanca por un túnel", "Sacando roca"))}
+<p>Y ahí, incrustado en la pared, lo que todos buscan: el ópalo. Una veta que brilla en verde, azul y rosa cuando le da la luz. Por esto la gente lleva décadas haciendo agujeros en el desierto.</p>
+{foto("2019-04-09-cooberpedy-opalo", "Una veta de ópalo incrustada en la roca, con destellos verdes, azules y rosas", "El ópalo", ancha=True)}
+
+<h2>Un paisaje de otra galaxia</h2>
+<p>A las afueras, los campos de minas. Máquinas oxidadas, camiones viejos convertidos en aspiradoras de tierra y un cartel enorme anunciando una mina en funcionamiento.</p>
+{pareja(("2019-04-09-cooberpedy-camion-rojo", "Un camión rojo antiguo con una máquina de extracción y un tubo junto a un agujero de mina", "Maquinaria de minero"), ("2019-04-09-cooberpedy-camion-amarillo", "Un camión amarillo viejo con un cartel gigante de Tom's Working Opal Mine en el desierto", "Mina en marcha"))}
+<p>Y alrededor, miles de montículos de tierra blanca y rosada salpicando el desierto hasta donde alcanza la vista. Cada uno es un agujero. Cada agujero, el sueño de alguien de hacerse rico.</p>
+{foto("2019-04-09-cooberpedy-montones", "Cientos de montículos de escombros de mina, blancos y rosados, salpicando el desierto rojo hasta el horizonte", "Miles de agujeros", ancha=True)}
+<p>Vuelvo a la furgoneta y a la carretera. Recta, roja, infinita. Por delante, miles de kilómetros de desierto hasta Darwin.</p>
+{foto("2019-04-09-cooberpedy-carretera", "Una carretera recta de asfalto rojo en el desierto con montículos de mina en el horizonte y nubes finas", "Y la carretera sigue", ancha=True)}
+<p class="remate">Ayer, acantilados sobre el océano. Hoy, un pueblo que vive bajo tierra. Australia no deja de cambiar de planeta.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85}
 
 
 def pagina_articulo(a, prev=None):
