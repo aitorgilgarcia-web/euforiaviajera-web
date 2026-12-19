@@ -1229,7 +1229,21 @@ ARTICULOS = [
         "hero": ("2019-04-12-katherine-garganta", "Un río marrón serpenteando entre paredes de roca cubiertas de vegetación verde, visto desde lo alto bajo un cielo azul", "50% 60%"),
         "pie_hero": ("Katherine", "Territorio del Norte"),
         "card": ("2019-04-12-katherine-mirador", "De espaldas con un pie sobre una roca mirando la garganta del río Katherine desde arriba"),
-        "teaser": ("Próximo capítulo", "Rumbo a Darwin."),
+        "teaser": ("Próximo capítulo", "Darwin, fin de la carretera."),
+    },
+    {
+        "slug": "darwin-fin-de-la-carretera",
+        "cap": 89,
+        "fecha": "2019-04-13", "fecha_txt": "13 de abril de 2019",
+        "titulo": "Darwin, fin de la carretera",
+        "lead": "Miles de kilómetros desde Melbourne y, por fin, el mar otra vez. Llego a Darwin, en la punta norte de Australia, entrego la furgoneta y me quedo en un hostel esperando una respuesta. Un trabajo en Uluru, unos meses más en Australia... o un mensaje desde España que lo puede cambiar todo.",
+        "desc": "13 de abril de 2019: llegada a Darwin, fin de la ruta en furgoneta desde Melbourne. La entrega de la furgoneta, días en un hostel, una entrevista para trabajar en un resort de Uluru y un mensaje de Hortensia, desde una startup de Valencia, que cambiaría el rumbo. Capítulo 89 del diario.",
+        "resumen": "Fin de la carretera en Darwin: una entrevista para Uluru que no salió y un mensaje desde Valencia que lo cambió todo.",
+        "desde": "Escrito en un hostel de Darwin",
+        "hero": ("2019-04-13-darwin-cocodrilo", "Una escultura de bronce de un cocodrilo con la boca abierta junto al puerto deportivo de Darwin, con veleros y cielo azul", "50% 60%"),
+        "pie_hero": ("Darwin", "Territorio del Norte"),
+        "card": ("2019-04-13-darwin-puerto", "El puerto deportivo de Darwin con veleros y yates amarrados en agua turquesa"),
+        "teaser": ("Próximo capítulo", "¿Y ahora qué?"),
     },
 ]
 
@@ -4250,6 +4264,7 @@ def cuerpo_capitulo_86():
 <p>Y el final, detrás de unas rejas: un cocodrilo de agua salada. Desde arriba parece tranquilo. Pero cuando bajas a la ventana que da al fondo de la piscina y lo ves caminar bajo el agua, enseñando todos los dientes, se te quitan las ganas de bañarte en cualquier río del norte.</p>
 {foto("2019-04-10-alice-cocodrilo-rejas", "Un cocodrilo visto desde arriba a través de unas rejas, en una piscina de agua clara", "Detrás de las rejas", ancha=True)}
 {foto("2019-04-10-alice-cocodrilo-agua", "Un cocodrilo caminando por el fondo de una piscina, visto a través del cristal, con su reflejo en la superficie", "Bajo el agua", ancha=True)}
+<p>Esta noche duermo en la furgoneta, a las afueras. Y justo antes de dormir, el móvil vibra: un mensaje desde España. No sé todavía lo que significa. Ya lo contaré.</p>
 <p class="remate">En el centro exacto de Australia, rodeado de desierto. Y todavía me quedan más de mil kilómetros hasta Darwin.</p>
 """
 
@@ -4289,7 +4304,43 @@ def cuerpo_capitulo_88():
 <p class="remate">El rojo se ha vuelto verde. Y Darwin ya está casi a la vista.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88}
+
+def cuerpo_capitulo_89():
+    return f"""
+<p>Fin de la carretera. Después de la Great Ocean Road, el desierto, Coober Pedy, Alice Springs, las canicas del diablo y Katherine, hoy he llegado a Darwin, en la punta norte de Australia. Delante, otra vez, el mar.</p>
+
+{trayecto(["Melbourne", "Coober Pedy", "Alice Springs", "Darwin"], 3, estoy=True)}
+
+<h2>Adiós, compañera</h2>
+<p>Lo primero, entregar la furgoneta. La Mercedes blanca que me ha llevado de punta a punta del país, que ha sido mi casa, mi coche y mi única compañía durante días. La dejo, firmo los papeles y me voy con la mochila al hombro. Se me hace raro caminar sin llaves en el bolsillo.</p>
+<p>Me instalo en un hostel. Y ahora, a esperar.</p>
+
+<h2>Darwin</h2>
+<p>Darwin es tropical de verdad: calor húmedo, palmeras altísimas, césped verde y un mar de un azul turquesa que parece de mentira. Doy paseos largos por la costa, por playas de arena clara con espigones de roca y casi nadie alrededor.</p>
+{pareja(("2019-04-13-darwin-playa", "Una playa de arena clara con hierba verde, agua turquesa y un espigón de rocas al fondo", "La costa de Darwin"), ("2019-04-13-darwin-espigon", "Una playa curva con agua turquesa en calma y un espigón de roca bajo un cielo azul", "Agua en calma"))}
+<p>Eso sí, el agua se mira, pero no se toca mucho: aquí arriba hay cocodrilos de agua salada y medusas. Hasta en el puerto deportivo te lo recuerdan con un cocodrilo de bronce, con la boca abierta, vigilando los barcos.</p>
+{foto("2019-04-13-darwin-cocodrilo", "Una escultura de bronce de un cocodrilo con la boca abierta en un paseo de ladrillo junto al puerto, con veleros detrás", "El guardián del puerto", ancha=True)}
+{foto("2019-04-13-darwin-puerto", "El puerto deportivo con veleros y yates amarrados en agua turquesa y casas blancas al fondo", "Veleros en el puerto", ancha=True)}
+{foto("2019-04-13-darwin-palmeras", "Una explanada de césped con una hilera de palmeras altas y edificios detrás", "Palmeras y césped", ancha=True)}
+
+<h2>Uluru</h2>
+<p>Mientras tanto, tengo un plan. En un resort de Uluru, en pleno desierto, trabajan amigos que conocí en Tangalooma. Si consigo entrar, podría trabajar allí unos meses, hasta que en julio se acabe mi visado. Volver a una barra, pero esta vez con la roca más famosa de Australia de fondo.</p>
+<p>He hecho la entrevista y salí contento. Muy contento. Ya me veía allí.</p>
+
+<h2>Un mensaje desde España</h2>
+<p>Y hay algo más. Hace unos días, en Alice Springs, cuando estaba a punto de dormirme en la furgoneta, me llegó un mensaje. Era de Hortensia, que trabaja en recursos humanos en una startup de Valencia, Streamloots. Querían hablar conmigo.</p>
+<p>No sé muy bien qué hacer con eso todavía. Estoy en la otra punta del mundo, en un hostel de Darwin, esperando una respuesta de Uluru. Pero algo me dice que no debo dejarlo pasar.</p>
+
+{posdata("una semana después", f"""
+<p>Llevo algo más de una semana en Darwin. Y la respuesta de Uluru ha llegado: no me han seleccionado.</p>
+<p>Creo que fue por el visado: me quedaban pocos meses y supongo que preferían a alguien que pudiera quedarse más tiempo. Pero nunca me lo dijeron. Siempre tendré la duda.</p>
+<p>Así que he contestado a Hortensia. Y han empezado las primeras entrevistas con Valencia. Desde un hostel en Darwin, con el móvil cargando y la cabeza a miles de kilómetros.</p>
+<p>No lo sabía entonces, pero ese mensaje que me llegó una noche en mitad del desierto iba a cambiar el rumbo de todo lo que vino después.</p>
+""")}
+<p class="remate">Una puerta se cerró en Uluru. Otra se estaba abriendo en Valencia.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89}
 
 
 def pagina_articulo(a, prev=None):
