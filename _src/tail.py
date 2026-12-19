@@ -627,6 +627,20 @@ ARTICULOS = [
         "hero": ("2018-07-22-lennox-amanecer", "El sol saliendo sobre el mar entre nubes, con las olas y su reflejo naranja en la arena mojada", "50% 50%"),
         "pie_hero": ("Lennox Head", "Al amanecer"),
         "card": ("2018-07-22-lennox-grupo", "Un grupo de amigos posando en el césped con tablas de surf, una guitarra y una pancarta de Growpro"),
+        "teaser": ("Próximo capítulo", "Un domingo en Gold Coast."),
+    },
+    {
+        "slug": "un-domingo-en-gold-coast",
+        "cap": 46,
+        "fecha": "2018-08-19", "fecha_txt": "19 de agosto de 2018",
+        "titulo": "Un domingo en Gold Coast",
+        "lead": "Un mes en Brisbane: noches junto al río, el puente iluminado de rojo y un grupo de amigos que ya es casi familia. Hoy, domingo, nos hemos escapado a Gold Coast. Rascacielos sobre la arena, agua azul y saltos para la foto.",
+        "desc": "19 de agosto de 2018: un mes de vida en Brisbane, con el Story Bridge y el río de noche, y un domingo de playa con amigos en Surfers Paradise, en Gold Coast. Capítulo 46 del diario.",
+        "resumen": "Un mes en Brisbane y un domingo de playa con amigos en Surfers Paradise.",
+        "desde": "Escrito en Brisbane, con la piel todavía caliente del sol",
+        "hero": ("2018-08-19-goldcoast-rascacielos", "Rascacielos altísimos junto a la arena de la playa de Surfers Paradise bajo un cielo azul", "50% 40%"),
+        "pie_hero": ("Gold Coast", "Surfers Paradise"),
+        "card": ("2018-08-19-goldcoast-grupo-torre", "Un grupo de amigos en bañador posando en la arena con un rascacielos detrás"),
         "teaser": ("Próximo capítulo", "Seguimos en Australia."),
     },
 ]
@@ -2532,7 +2546,34 @@ def cuerpo_capitulo_45():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45}
+
+def cuerpo_capitulo_46():
+    return f"""
+<p>Ya llevo un mes en Brisbane. Ha pasado rápido, como pasan las cosas cuando la vida vuelve a tener rutina: buscar, preguntar, moverse por la ciudad, y por las noches, salir a caminar junto al río.</p>
+
+{trayecto(["Brisbane", "Gold Coast"], 1, estoy=True)}
+
+<h2>Brisbane de noche</h2>
+<p>Si algo me gusta de esta ciudad es cómo se pone cuando se hace de noche. El río Brisbane serpentea entre los rascacielos, los edificios se encienden uno a uno y el Story Bridge, el gran puente de hierro, se ilumina entero. A veces de rojo, con todas sus luces reflejadas en el agua.</p>
+{foto("2018-08-19-brisbane-story-bridge", "El Story Bridge iluminado con luces rojas y blancas de noche, con los rascacielos detrás y su reflejo en el río", "El Story Bridge, encendido", ancha=True)}
+<p>Son paseos sin nada especial, solo caminar, mirar el agua y pensar. Pero son de esos momentos que hacen que una ciudad empiece a sentirse un poco tuya.</p>
+{foto("2018-08-19-brisbane-rio-noche", "Los rascacielos del centro de Brisbane iluminados de noche junto al río y un paseo con farolas", "El río, al caer la noche", ancha=True)}
+
+<h2>Escapada a Gold Coast</h2>
+<p>Y hoy, domingo, plan con el grupo: Gold Coast. A una hora en coche al sur de Brisbane, una costa larguísima de arena fina con una ciudad de rascacielos plantada encima de la playa. La zona más famosa se llama Surfers Paradise, y el nombre ya lo dice todo.</p>
+<p>La imagen es rarísima: estás tumbado en la arena, con las olas a un lado, y al otro, torres de cincuenta, sesenta, casi ochenta pisos. Como si alguien hubiera puesto Manhattan en mitad de una playa.</p>
+{foto("2018-08-19-goldcoast-rascacielos", "Rascacielos muy altos junto a la arena de la playa bajo un cielo completamente azul", "Rascacielos sobre la arena", ancha=True)}
+
+<h2>Playa, sol y amigos</h2>
+<p>En pleno invierno australiano, veintitantos grados y ni una nube. Así que bañadores, toallas, agua azul turquesa y el día entero en la arena. Fotos en grupo, más fotos en grupo, y un concurso improvisado de saltos que nadie ganó pero todos intentamos.</p>
+{foto("2018-08-19-goldcoast-grupo-mar", "Un grupo de amigos en bañador posando en la arena con el mar turquesa detrás", "La cuadrilla de Brisbane", ancha=True)}
+{pareja(("2018-08-19-goldcoast-grupo-torre", "Un grupo de amigos posando con los brazos abiertos en la arena con un rascacielos detrás", "Con los rascacielos de fondo"), ("2018-08-19-goldcoast-salto", "Una amiga saltando en la arena con los brazos abiertos mientras yo corro detrás", "El salto"))}
+<p>Hace un mes no conocía a ninguna de estas personas. Hoy he pasado con ellas uno de los mejores domingos desde que llegué a Australia.</p>
+<p class="remate">Invierno en bañador. Esto de Australia no está nada mal.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46}
 
 
 def pagina_articulo(a, prev=None):
