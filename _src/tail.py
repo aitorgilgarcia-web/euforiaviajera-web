@@ -1215,6 +1215,20 @@ ARTICULOS = [
         "hero": ("2019-04-11-tennant-rocas", "Rocas gigantes redondas y anaranjadas apiladas unas sobre otras al atardecer, bajo un cielo azul intenso", "50% 70%"),
         "pie_hero": ("Tennant Creek", "Territorio del Norte"),
         "card": ("2019-04-11-tennant-yo", "Con gorra y gafas de sol apoyado en la furgoneta, con el puño en alto delante de las rocas redondas"),
+        "teaser": ("Próximo capítulo", "Katherine, el desierto se vuelve verde."),
+    },
+    {
+        "slug": "katherine-el-desierto-se-vuelve-verde",
+        "cap": 88,
+        "fecha": "2019-04-12", "fecha_txt": "12 de abril de 2019",
+        "titulo": "Katherine, el desierto se vuelve verde",
+        "lead": "Después de días de tierra roja, el paisaje cambia de golpe: árboles, hierba verde y un río que se abre paso entre paredes de roca. En Katherine, a un paso de Darwin, subo a lo alto de la garganta a mirar el agua desde arriba.",
+        "desc": "12 de abril de 2019: Katherine, en el Territorio del Norte, en el último tramo de la ruta por el desierto hacia Darwin. Caminata hasta los miradores sobre la garganta del río Katherine. Capítulo 88 del diario.",
+        "resumen": "El desierto se vuelve verde en Katherine: la garganta del río desde lo alto, a un paso de Darwin.",
+        "desde": "Escrito en Katherine, ya cerca de Darwin",
+        "hero": ("2019-04-12-katherine-garganta", "Un río marrón serpenteando entre paredes de roca cubiertas de vegetación verde, visto desde lo alto bajo un cielo azul", "50% 60%"),
+        "pie_hero": ("Katherine", "Territorio del Norte"),
+        "card": ("2019-04-12-katherine-mirador", "De espaldas con un pie sobre una roca mirando la garganta del río Katherine desde arriba"),
         "teaser": ("Próximo capítulo", "Rumbo a Darwin."),
     },
 ]
@@ -4257,7 +4271,25 @@ def cuerpo_capitulo_87():
 <p class="remate">Hay sitios que parecen puestos ahí solo para que el que pasa por la carretera se pare a mirar.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87}
+
+def cuerpo_capitulo_88():
+    return f"""
+<p>Algo ha cambiado por la ventanilla. Después de días de tierra roja, arbustos secos y horizontes infinitos, de repente todo empieza a ponerse verde. Más árboles, más hierba, más humedad en el aire. El desierto se va quedando atrás. Estoy entrando en el trópico del norte.</p>
+
+{trayecto(["Alice Springs", "Tennant Creek", "Katherine", "Darwin"], 2, estoy=True)}
+
+<h2>La garganta</h2>
+<p>Paro en Katherine, la última gran parada antes de Darwin. Aquí el río Katherine ha excavado una garganta entre paredes de roca oscura, y se puede subir caminando hasta unos miradores que se asoman al agua.</p>
+<p>Sol de mediodía, camiseta pegada a la espalda y piedras que queman. Pero merece la pena. Desde arriba, el río se ve como una serpiente marrón que se mete entre los acantilados, con los árboles colgando de las paredes y el bosque cubriéndolo todo.</p>
+{foto("2019-04-12-katherine-garganta", "Un río marrón serpenteando entre paredes de roca oscura cubiertas de vegetación verde, visto desde lo alto entre rocas rosadas", "El río Katherine, desde arriba", ancha=True)}
+<p>Junto a un cartel que cuenta la historia aborigen del origen del río, me subo a una roca, pongo las manos en la cintura y me quedo un rato así, mirando. Pose de explorador, versión norte.</p>
+{foto("2019-04-12-katherine-cartel", "De espaldas con un pie sobre una roca junto a un cartel sobre el origen del río Katherine, mirando la garganta", "Junto al cartel", ancha=True)}
+{foto("2019-04-12-katherine-mirador", "De espaldas con un pie sobre una roca y las manos en la cintura, mirando el río entre las paredes de la garganta", "Asomado a la garganta", ancha=True)}
+<p>Desde Melbourne han pasado casi una semana y miles de kilómetros. Mar, desierto, pueblos bajo tierra, rocas redondas y ahora esto. Solo me queda un último tramo hasta Darwin. Y ahí, entregar la furgoneta y empezar otra vez a pensar qué hago con mi vida.</p>
+<p class="remate">El rojo se ha vuelto verde. Y Darwin ya está casi a la vista.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88}
 
 
 def pagina_articulo(a, prev=None):
