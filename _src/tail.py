@@ -1867,6 +1867,19 @@ VIAJES = [
         "pie_hero": ("Jávea", "Alicante"),
         "card": ("2023-07-15-javea-barco-2", "Los cinco amigos mojados y sonriendo en la cubierta de un barco, con aletas y gafas de bucear, en una cala con barcos y acantilados"),
     },
+    {
+        "slug": "cala-moraig-agua-turquesa-bajo-el-acantilado",
+        "viaje": "Cala Moraig, 2023",
+        "fecha": "2023-08-01", "fecha_txt": "Agosto de 2023",
+        "titulo": "Cala Moraig: agua turquesa bajo el acantilado",
+        "lead": "Agosto, Alberto, Romana y una cala escondida al pie de un acantilado gigante. Bajada entre pinos, piedras blancas, agua turquesa y, para terminar, una cerveza fría junto a una piscina.",
+        "desc": "Agosto de 2023: día de playa en Cala Moraig, en Benitatxell (Alicante), con Alberto y Romana. Una cala de cantos al pie de un acantilado, agua turquesa y una cerveza para cerrar el día.",
+        "resumen": "Una cala de cantos al pie de un acantilado enorme y agua turquesa, con Alberto y Romana.",
+        "desde": "Escrito en Valencia, de vuelta",
+        "hero": ("2023-08-01-moraig-vista", "Cala Moraig desde arriba: una playa de cantos con sombrillas al pie de acantilados y un gran peñasco sobre el mar azul", "50% 55%"),
+        "pie_hero": ("Cala Moraig", "Alicante"),
+        "card": ("2023-08-01-moraig-rocas", "Sentado en una roca con gafas de sol junto al mar turquesa, con un gran acantilado detrás"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -6294,6 +6307,30 @@ def cuerpo_javea_2023():
 
 
 CUERPOS_VIAJES["javea-un-cumpleanos-en-el-mar"] = cuerpo_javea_2023
+
+
+def cuerpo_moraig_2023():
+    return f"""
+<p>Si el verano pasado fue de familia y el mes pasado de barco, agosto es de calas. Alberto, Romana y yo bajamos otra vez hacia la costa de Alicante, esta vez a una que llevaba tiempo queriendo conocer: Cala Moraig, en Benitatxell, a un paso de Jávea.</p>
+
+{trayecto(["Valencia", "Cala Moraig"], 1, estoy=True)}
+
+<h2>Desde arriba</h2>
+<p>La primera vista es desde la carretera que baja serpenteando entre pinos. Y te paras, claro. Abajo, una lengua de cantos blancos llena de sombrillas de colores; al lado, una pared de roca dorada que cae a pico; y al fondo, un peñasco enorme que se mete en el mar como la proa de un barco. El agua, en la orilla, es de un turquesa casi irreal, y unos metros más allá se vuelve azul marino.</p>
+{foto("2023-08-01-moraig-vista", "Cala Moraig desde arriba: una playa de cantos con sombrillas al pie de acantilados y un gran peñasco sobre el mar azul", "Cala Moraig, desde el camino", vertical=True)}
+
+<h2>Entre rocas y agua</h2>
+<p>Abajo no hay arena, hay piedras. Grandes, blancas, calientes. Me siento en una, con el acantilado detrás y el mar delante, y me quedo un buen rato así, mirando las boyas amarillas y las lanchas que pasan. El agua está tan clara que se ve el fondo desde la orilla.</p>
+{foto("2023-08-01-moraig-rocas", "Sentado en una roca con gafas de sol junto al mar turquesa, con un gran acantilado y la costa detrás", "Con el acantilado de fondo", vertical=True)}
+
+<h2>Una cerveza para cerrar</h2>
+<p>Después de la playa, a comer. Una terraza con sombrillas blancas junto a una piscina, el monte lleno de casas al fondo y una jarra de cerveza fría que entra como si fuera agua. No hace falta más.</p>
+{foto("2023-08-01-moraig-cerveza", "Bebiendo una jarra de cerveza en una terraza junto a una piscina, con sombrillas blancas y un monte con casas detrás", "La mejor cerveza del verano", vertical=True)}
+<p class="remate">Cinco veranos en Valencia y todavía me sorprende lo que tengo a un par de horas de casa. Esta costa no se acaba nunca.</p>
+"""
+
+
+CUERPOS_VIAJES["cala-moraig-agua-turquesa-bajo-el-acantilado"] = cuerpo_moraig_2023
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
