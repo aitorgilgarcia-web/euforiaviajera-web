@@ -1385,6 +1385,34 @@ ARTICULOS = [
         "card": ("2019-05-24-singapur-molino", "Un molino holandés de piedra rodeado de rosas bajo una cúpula de cristal"),
         "teaser": ("Próximo capítulo", "Seguimos por el sudeste asiático."),
     },
+    {
+        "slug": "hanoi-cinco-estrellas-por-error",
+        "cap": 100,
+        "fecha": "2019-05-25", "fecha_txt": "Mayo de 2019",
+        "titulo": "Hanói: cinco estrellas por error",
+        "lead": "Llego a Vietnam de noche, cansado, con la reserva de un hostel baratísimo. El taxista me deja en la puerta de un hotel de cinco estrellas con el mismo nombre, y el personal sale a recogerme las maletas. Era un error. Pero, a ese precio, no pensaba corregirlo esa noche. Y al día siguiente, un tren pasando a un palmo de las casas.",
+        "desc": "Mayo de 2019: llegada a Hanói, en Vietnam. Una noche en un hotel de cinco estrellas por una confusión de nombres, un free tour en español, el mercado, la calle del tren, el café Đinh y el lago Hoan Kiem. Capítulo 100 del diario.",
+        "resumen": "Una noche de cinco estrellas por error, un free tour en español y un tren rozando las casas de Hanói.",
+        "desde": "Escrito en Hanói",
+        "hero": ("2019-05-26-hanoi-tren-pasa", "Una locomotora roja pasando por una calle estrechísima de Hanói, rozando las terrazas de un café, con gente haciendo fotos", "50% 50%"),
+        "pie_hero": ("Hanói", "Vietnam"),
+        "card": ("2019-05-26-hanoi-tren-yo", "De pie sobre las vías del tren en una calle estrecha de Hanói, entre casas y terrazas"),
+        "teaser": ("Próximo capítulo", "Seguimos en Hanói."),
+    },
+    {
+        "slug": "hanoi-pagodas-mausoleos-y-amigos-nuevos",
+        "cap": 101,
+        "fecha": "2019-05-27", "fecha_txt": "Mayo de 2019",
+        "titulo": "Hanói: pagodas, mausoleos y amigos nuevos",
+        "lead": "Una pagoda roja junto a un lago, farolillos colgando de los árboles, un palacio amarillo y el mausoleo de Ho Chi Minh. Y por las noches, cervezas en la calle con los chicos que conocí en el free tour. Viajar solo dura poco cuando el camino te junta con gente así.",
+        "desc": "Mayo de 2019: Hanói con los amigos del free tour. La pagoda de Tran Quoc en el lago del Oeste, el palacio presidencial, el mausoleo de Ho Chi Minh y noches de cena y cervezas en la calle. Capítulo 101 del diario.",
+        "resumen": "La pagoda de Tran Quoc, el mausoleo de Ho Chi Minh y noches de cervezas con amigos nuevos.",
+        "desde": "Escrito en Hanói",
+        "hero": ("2019-05-27-hanoi-tranquoc", "La pagoda de Tran Quoc, una torre roja de varios pisos entre árboles junto a un lago, con farolillos y banderas", "50% 55%"),
+        "pie_hero": ("Hanói", "Vietnam"),
+        "card": ("2019-05-27-hanoi-mausoleo-yo", "De pie delante del mausoleo de Ho Chi Minh, un edificio de piedra gris con columnas y coronas de flores"),
+        "teaser": ("Próximo capítulo", "Seguimos por Vietnam."),
+    },
 ]
 
 
@@ -4770,7 +4798,64 @@ def cuerpo_capitulo_99():
 <p class="remate">Tulipanes bajo cristal, una mezquita dorada y una flor de luz sobre el agua. Singapur se despide a lo grande.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99}
+
+def cuerpo_capitulo_100():
+    return f"""
+<p>Nuevo país. Después de Singapur, aterrizo en Hanói, la capital de Vietnam, ya de noche. Cansado, con la mochila a cuestas y una reserva en un hostel baratísimo. Y esta noche empieza con una de esas historias que solo pasan viajando.</p>
+
+{trayecto(["Singapur", "Hanói", "Vietnam", "España"], 1, estoy=True)}
+
+<h2>Cinco estrellas por error</h2>
+<p>Cojo un taxi en el aeropuerto, le enseño el nombre del hostel y me deja… en la puerta de un hotel de cinco estrellas. Mismo nombre, otro mundo. Antes de que pueda reaccionar, sale el personal a recibirme, me abren la puerta del coche y me cogen la mochila como si fuera un huésped importante.</p>
+<p>Obviamente, era un error. Pero estaba agotado, y lo que me iban a cobrar era lo de mi reserva, baratísimo. Así que hice lo que habría hecho cualquiera en mi lugar: me quedé. Primera noche en Vietnam, en sábanas de cinco estrellas a precio de mochilero. Ya habrá tiempo mañana para el hostel de verdad.</p>
+
+<h2>Un free tour en español</h2>
+<p>A la mañana siguiente me apunto a un free tour en español por la ciudad. Y ahí conozco a un grupo de chicos con los que conecto desde el primer momento. Llevamos rutas parecidas, así que la cosa pinta a que nos vamos a ir encontrando.</p>
+<p>Hanói te atrapa enseguida. Calles estrechas, motos por todas partes, cables colgando de los postes, mujeres con sombrero cónico vendiendo fruta desde la bicicleta. Un caos que, de alguna manera, funciona.</p>
+{foto("2019-05-26-hanoi-mercado", "Una calle de mercado en Hanói con motos, gente y una mujer con sombrero cónico vendiendo fruta desde una bicicleta", "El caos que funciona", ancha=True)}
+
+<h2>La calle del tren</h2>
+<p>Y entonces, una de las imágenes más increíbles del viaje. Una calle estrechísima, con casas a los dos lados, terrazas, ropa tendida… y una vía de tren justo por el medio. La gente vive aquí, cocina aquí, aparca las motos aquí. A un palmo de los raíles.</p>
+{pareja(("2019-05-26-hanoi-tren-calle", "Una vía de tren entre dos filas de casas con plantas, motos aparcadas y ropa tendida", "Vivir junto a la vía", None), ("2019-05-26-hanoi-tren-yo", "De pie sobre las vías del tren, con terrazas y gente a los lados", "En mitad de la vía", None))}
+<p>Varias veces al día pasa el tren. Te avisan, te apartas a la pared, recogen las sillas de las terrazas y, de repente, la locomotora roja aparece y pasa rozando las mesas, los balcones y las narices de los que la miramos con el móvil en la mano. Impresiona.</p>
+{foto("2019-05-26-hanoi-tren-pasa", "Una locomotora roja pasando por la calle estrecha, rozando las terrazas de un café, con gente haciendo fotos desde las paredes y los balcones", "El tren, a un palmo", ancha=True)}
+
+<h2>Café con amigos nuevos</h2>
+<p>Después, una parada en el café Đinh, un sitio pequeño y oscuro, con fotos antiguas en las paredes, mesas bajas y cafés en tacitas. Con los chicos del tour, sentados en taburetes, como si nos conociéramos de toda la vida.</p>
+{foto("2019-05-26-hanoi-cafe", "Con el grupo de amigos del free tour sentados en mesas bajas dentro del café Đinh, con tacitas de café", "Cafés en el café Đinh", vertical=True)}
+
+<h2>El lago</h2>
+<p>Y para terminar, el corazón de la ciudad: el lago Hoan Kiem, con su puente rojo de madera cruzando hacia un pequeño templo entre árboles. Un remanso de calma en medio del ruido.</p>
+{foto("2019-05-26-hanoi-lago", "El lago Hoan Kiem con un puente rojo de madera hacia un templo entre árboles, reflejado en el agua verde", "El puente rojo del lago", ancha=True)}
+{foto("2019-05-26-hanoi-estatua", "Un monumento blanco de tres figuras, una mujer, un soldado con una antorcha y otro arrodillado con un fusil, en un parque", "Un monumento en el parque", ancha=True)}
+<p class="remate">Llegué a Vietnam durmiendo en un cinco estrellas por error. Y al día siguiente ya tenía amigos para seguir el viaje.</p>
+"""
+
+def cuerpo_capitulo_101():
+    return f"""
+<p>Segundo día en Hanói, y ya no voy solo. Los chicos del free tour y yo hemos decidido seguir viendo la ciudad juntos.</p>
+
+{trayecto(["Singapur", "Hanói", "Vietnam", "España"], 1, estoy=True)}
+{pareja(("2019-05-27-hanoi-grupo", "Selfie con el grupo de amigos en un paseo con banderas de colores", "La nueva cuadrilla", None), ("2019-05-27-hanoi-farolillos", "Farolillos rojos con letras doradas colgando de las ramas de un árbol", "Farolillos entre los árboles", None))}
+
+<h2>La pagoda del lago</h2>
+<p>Primera parada: la pagoda de Tran Quoc, en el lago del Oeste. Una torre roja de muchos pisos, con una pequeña estatua de buda blanca en cada ventana, levantándose entre árboles y palmeras sobre una isleta unida a la orilla. Farolillos rojos, banderas al viento y el agua quieta reflejándolo todo.</p>
+{foto("2019-05-27-hanoi-tranquoc", "La pagoda de Tran Quoc, una torre roja de varios pisos entre árboles junto a un lago, con farolillos y banderas", "La pagoda sobre el lago", ancha=True)}
+{pareja(("2019-05-27-hanoi-tranquoc-yo", "Sentado en una barandilla de piedra con la pagoda roja y farolillos detrás", "Con la pagoda de fondo", None), ("2019-05-27-hanoi-pagoda-sombrero", "La pagoda de ladrillo rojo vista desde abajo con budas blancos en cada piso y una persona con sombrero cónico delante", "Budas en cada piso", None))}
+
+<h2>El palacio y el mausoleo</h2>
+<p>Después, la zona de Ba Dinh, la plaza grande de la ciudad. Primero, un palacio amarillo de estilo francés, con tejado rojo, jardines con bonsáis y la bandera de Vietnam ondeando delante.</p>
+{foto("2019-05-27-hanoi-palacio", "Un palacio colonial amarillo de estilo francés con tejado rojo, jardines con bonsáis y la bandera de Vietnam", "El palacio amarillo", ancha=True)}
+<p>Y al lado, el mausoleo de Ho Chi Minh: un edificio enorme de piedra gris, con columnas y su nombre escrito arriba, coronas de flores amarillas en la entrada y soldados vestidos de blanco haciendo guardia, inmóviles. Todo es solemne, ordenado y silencioso.</p>
+{pareja(("2019-05-27-hanoi-mausoleo", "El mausoleo de piedra gris con una gran pancarta roja y verde y mástiles, con un guardia de blanco", "La plaza de Ba Dinh", None), ("2019-05-27-hanoi-mausoleo-yo", "De pie delante del mausoleo de Ho Chi Minh, con coronas de flores y un guardia de blanco en la puerta", "Delante del mausoleo", None))}
+
+<h2>Las noches de Hanói</h2>
+<p>Y cuando cae la noche, la mejor parte. Cenas en sitios pequeños, cuencos de comida vietnamita y botellas de cerveza local. Y después, a la calle: taburetes de plástico en la acera, letreros de neón, música y motos pasando a un metro. Brindando con gente que hace dos días no conocía.</p>
+{pareja(("2019-05-27-hanoi-cena", "Selfie con dos amigos en un restaurante con cuencos de comida y botellas de cerveza", "Cena vietnamita", None), ("2019-05-27-hanoi-cervezas", "Selfie con dos amigos brindando con botellas de cerveza en una calle con neones de noche", "Cervezas en la calle", None))}
+<p class="remate">Viajar solo dura poco. Siempre aparece alguien con quien compartir la siguiente cerveza.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101}
 
 
 def pagina_articulo(a, prev=None):
