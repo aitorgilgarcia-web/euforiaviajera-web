@@ -881,6 +881,20 @@ ARTICULOS = [
         "card": ("2019-03-07-brisbane-azotea", "Con Lochie en una azotea de noche, con los rascacielos iluminados y el Story Bridge en morado"),
         "teaser": ("Próximo capítulo", "Seguimos por la costa este."),
     },
+    {
+        "slug": "cairns-bajo-las-nubes",
+        "cap": 64,
+        "fecha": "2019-03-09", "fecha_txt": "9 de marzo de 2019",
+        "titulo": "Cairns, bajo las nubes",
+        "lead": "Un vuelo hacia el norte y aterrizo en el trópico. Tres días en Cairns, en un resort con piscina entre palmeras, sin barra que atender ni turnos que cubrir. Por primera vez en meses, el que se sienta a desayunar soy yo.",
+        "desc": "9 al 11 de marzo de 2019: vuelo de Brisbane a Cairns, en el norte tropical de Queensland. Tres días en un resort, desayunos junto a la piscina, la Esplanade y la bahía con marea baja bajo las nubes. Capítulo 64 del diario.",
+        "resumen": "Vuelo al norte tropical: tres días en un resort de Cairns, ahora como huésped.",
+        "desde": "Escrito en Cairns, Queensland tropical",
+        "hero": ("2019-03-09-cairns-marea", "De espaldas en la bahía de Cairns con marea baja, frente a montañas verdes y nubes cargadas", "50% 60%"),
+        "pie_hero": ("Cairns", "Queensland tropical"),
+        "card": ("2019-03-09-cairns-escultura", "Sentado junto a una escultura metálica de una raya y una ola azul en la Esplanade de Cairns"),
+        "teaser": ("Próximo capítulo", "Seguimos por la costa este."),
+    },
 ]
 
 
@@ -3295,11 +3309,35 @@ def cuerpo_capitulo_63():
 <p>Y luego, un reencuentro con acento chileno. Fran y Javi, amigos de Growpro de mis primeros meses en Brisbane, también seguían por aquí. Una mesa redonda en un bar, velas, gin-tonics, risas en tres idiomas y la sensación de que, aunque vas y vienes, la gente que conoces por el camino se queda.</p>
 {foto("2019-03-07-brisbane-bar", "Con Fran, Javi y Lochie alrededor de una mesa redonda de madera en un bar, con copas y una vela", "Con Fran, Javi y Lochie", ancha=True)}
 {foto("2019-03-07-brisbane-lochie", "Selfie sonriendo con Lochie, que levanta el pulgar, en un bar oscuro", "Última de la noche", ancha=True)}
-<p>Mañana empieza otra cosa: carretera, hostels, playas nuevas y la costa este entera por delante. Pero esta noche era para despedirme de Brisbane como se merece. Con amigos.</p>
+<p>En un par de días empieza otra cosa: la costa este entera por delante. Pero esta noche era para despedirme de Brisbane como se merece. Con amigos.</p>
 <p class="remate">Cierro una isla, abro una costa. Y sigo sin estar solo.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63}
+
+def cuerpo_capitulo_64():
+    return f"""
+<p>Hoy he cogido un avión hacia el norte. Dejo Brisbane atrás y aterrizo en Cairns, en el Queensland tropical: calor pegajoso, montañas cubiertas de selva y un cielo que no termina de decidir si va a llover o no.</p>
+
+{trayecto(["Tangalooma", "Brisbane", "Cairns", "Costa este"], 2, estoy=True)}
+
+<h2>Al otro lado de la barra</h2>
+<p>Me quedo hasta el día 11 en un resort. Y tiene gracia: después de meses sirviendo copas a huéspedes en Tangalooma, ahora el huésped soy yo. Habitación con cama enorme, sábanas blancas recién puestas y una puerta corredera que da a un jardín lleno de plantas tropicales. Dejo la maleta en una esquina y me quedo un rato mirándolo todo.</p>
+{foto("2019-03-09-cairns-habitacion", "Habitación de hotel con una cama grande de sábanas blancas, la maleta en una esquina y una puerta corredera abierta al jardín tropical", "Esta vez, la habitación es para mí", ancha=True)}
+<p>Y por la mañana, desayuno frente a la piscina: huevos revueltos, beicon, tostada, fruta y zumo. El suelo de la terraza todavía brilla por la lluvia de la noche, y entre las palmeras se ve el agua turquesa de la piscina con las tumbonas vacías. Nadie me pide nada. Nadie me espera en la barra. Solo yo y el café, sin prisa.</p>
+{foto("2019-03-09-cairns-desayuno", "Desayuno con huevos revueltos, beicon, tostada, fruta y zumo en una mesa de madera frente a una piscina entre palmeras", "Desayuno con vistas a la piscina", vertical=True)}
+
+<h2>La Esplanade</h2>
+<p>Cairns se vive en su paseo marítimo, la Esplanade: césped, palmeras y esculturas frente al mar. Me siento junto a una de ellas, una raya plateada que sale de una ola enorme de acero azul y espejo. Al fondo, las montañas verdes que rodean la ciudad.</p>
+{foto("2019-03-09-cairns-escultura", "Sentado junto a una escultura metálica de una raya plateada y una ola azul en la Esplanade de Cairns, con palmeras y montañas al fondo", "La raya y la ola", ancha=True)}
+
+<h2>La bahía, vacía</h2>
+<p>Con la marea baja, el mar se retira tanto que la bahía se convierte en una llanura de arena mojada. Camino hasta donde puedo y me quedo de pie, mirando las montañas medio tapadas por las nubes. El cielo, cargado, de un azul casi violeta.</p>
+{foto("2019-03-09-cairns-marea", "De espaldas en la arena mojada de la bahía de Cairns con marea baja, frente a montañas verdes bajo nubes cargadas", "Cuando el mar se va", ancha=True)}
+<p>No es el Cairns de postal, con sol y agua turquesa. Pero me gusta así. Gris, húmedo y tranquilo, como si la ciudad también se estuviera tomando un descanso.</p>
+<p class="remate">Meses sirviendo a los demás. Tres días para que me sirvan a mí.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64}
 
 
 def pagina_articulo(a, prev=None):
