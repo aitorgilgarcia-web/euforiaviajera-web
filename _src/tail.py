@@ -937,6 +937,20 @@ ARTICULOS = [
         "card": ("2019-03-13-barrera-gafas", "Selfie con traje de licra azul, gafas de buceo amarillas y tubo, con el pulgar arriba dentro del barco"),
         "teaser": ("Próximo capítulo", "Seguimos por la costa este."),
     },
+    {
+        "slug": "mission-beach-y-nuestra-casa-con-ruedas",
+        "cap": 68,
+        "fecha": "2019-03-14", "fecha_txt": "14 de marzo de 2019",
+        "titulo": "Mission Beach y nuestra casa con ruedas",
+        "lead": "Primer día de verdad en ruta con Héctor. Por la mañana, visita guiada a la furgoneta que va a ser nuestra casa. Por la tarde, una playa infinita bordeada de cocoteros y prácticamente para nosotros solos. Y para cerrar, una cerveza bien fría.",
+        "desc": "14 de marzo de 2019: Mission Beach, en la costa de Queensland, con Héctor. Tour por la furgoneta Mercedes que alquilamos para la costa este, playa desierta entre cocoteros y cervezas al final del día. Capítulo 68 del diario.",
+        "resumen": "Tour por la furgoneta, una playa infinita entre cocoteros y cervezas con Héctor en Mission Beach.",
+        "desde": "Escrito en la furgoneta, en Mission Beach",
+        "hero": ("2019-03-14-mission-hector", "Con Héctor caminando descalzos por la arena de Mission Beach, con cocoteros y el mar detrás", "50% 40%"),
+        "pie_hero": ("Mission Beach", "Queensland"),
+        "card": ("2019-03-14-mission-furgoneta", "Subido al estribo de la furgoneta Mercedes blanca con los brazos abiertos, entre palmeras"),
+        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+    },
 ]
 
 
@@ -3452,7 +3466,34 @@ def cuerpo_capitulo_67():
 <p class="remate">No buceé en la Gran Barrera. Pero estuve en ella. Y eso no me lo quita nadie.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67}
+
+def cuerpo_capitulo_68():
+    return f"""
+<p>Hoy empieza de verdad. Ya sin aeropuertos ni excursiones organizadas: Héctor, yo, una furgoneta y la costa este entera hacia el sur.</p>
+
+{trayecto(["Cairns", "Mission Beach", "Costa este"], 1, estoy=True)}
+
+<h2>Bienvenidos a casa</h2>
+<p>Amanecemos en un camping lleno de palmeras, con césped verde y sol de verdad. Y yo no puedo con la emoción: me subo al estribo de la furgoneta y abro los brazos como si acabara de comprarme una mansión.</p>
+{foto("2019-03-14-mission-furgoneta", "Subido al estribo de la furgoneta Mercedes blanca con los brazos abiertos, en un camping entre palmeras", "Nuestra mansión", ancha=True)}
+<p>Porque eso es lo que es. Una Mercedes blanca con todo lo necesario para vivir: asientos que se convierten en cama, una cocina en el maletero con fregadero y grifo, cajones con platos, tazas y vasos, y una nevera. Así que, como buen propietario orgulloso, grabé la visita guiada. Héctor de anfitrión.</p>
+{video_diario("/assets/video/2019-03-14-furgoneta.mp4", "/assets/video/2019-03-14-furgoneta-poster.jpg", "Visita guiada a la furgoneta", vertical=True)}
+
+<h2>Una playa para nosotros</h2>
+<p>Y luego, Mission Beach. Kilómetros de arena dorada, una fila interminable de cocoteros a un lado y el mar tranquilo al otro. Y casi nadie. Caminas y caminas, y la playa sigue.</p>
+{foto("2019-03-14-mission-playa", "Una playa enorme de arena dorada casi vacía, bordeada de cocoteros, con el mar a la derecha y un cabo verde al fondo", "Kilómetros de arena", ancha=True)}
+{foto("2019-03-14-mission-yo", "Caminando descalzo por la orilla de una playa desierta, con cocoteros y nubes al fondo", "Y la playa sigue", ancha=True)}
+<p>Por fin tengo fotos con Héctor. Después de meses viendo a mis amigos de España solo a través de una pantalla, aquí estamos, paseando descalzos por la orilla como si fuera lo más normal del mundo.</p>
+{foto("2019-03-14-mission-hector", "Con Héctor caminando descalzos por la arena mojada, riéndonos, con cocoteros y el mar detrás", "Con Héctor, por fin", ancha=True)}
+{foto("2019-03-14-mission-palmeras", "De pie bajo cocoteros altísimos y árboles frondosos, pequeño en comparación", "Bajo los cocoteros", ancha=True)}
+
+<h2>La cerveza del final</h2>
+<p>Y para acabar el día, a un bar. Dos botellas de XXXX Gold, cada una en su funda de corcho blanco para que no se caliente, que aquí el calor no perdona. Gafas de sol, la lengua fuera de Héctor y la sensación de que esto acaba de empezar.</p>
+{foto("2019-03-14-mission-cervezas", "Selfie con Héctor brindando con dos botellas de cerveza en fundas blancas, los dos con gafas de sol", "Brindis de inicio de ruta", ancha=True)}
+<p class="remate">Una furgoneta, un amigo y toda la costa por delante. No se me ocurre mejor plan.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68}
 
 
 def pagina_articulo(a, prev=None):
