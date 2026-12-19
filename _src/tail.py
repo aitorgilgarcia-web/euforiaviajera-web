@@ -1049,6 +1049,20 @@ ARTICULOS = [
         "card": ("2019-03-23-bluepools-brazos", "De espaldas con los brazos abiertos sobre una roca en una poza de agua cristalina junto al mar"),
         "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
     },
+    {
+        "slug": "port-macquarie-koalas-y-diamond-head",
+        "cap": 76,
+        "fecha": "2019-03-24", "fecha_txt": "24 de marzo de 2019",
+        "titulo": "Port Macquarie: koalas y Diamond Head",
+        "lead": "Piedras pintadas junto al río, un hospital donde curan a koalas heridos y, al caer la tarde, los acantilados de Diamond Head. Un día de ruta en el que, por fin, los koalas dejaron de ser una foto de postal.",
+        "desc": "24 de marzo de 2019: Port Macquarie, en Nueva Gales del Sur. Las piedras pintadas del paseo junto al río, el hospital de koalas y los acantilados de roca de Diamond Head al atardecer. Capítulo 76 del diario.",
+        "resumen": "Piedras pintadas, el hospital de koalas de Port Macquarie y los acantilados de Diamond Head.",
+        "desde": "Escrito en la furgoneta, cerca de Diamond Head",
+        "hero": ("2019-03-24-macquarie-koala-mira", "Un koala agarrado a un tronco mirando a cámara, entre hojas de eucalipto", "50% 35%"),
+        "pie_hero": ("Port Macquarie", "Nueva Gales del Sur"),
+        "card": ("2019-03-24-macquarie-koala-salvaje", "Un koala dormido en la horquilla de un eucalipto alto, visto desde abajo"),
+        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+    },
 ]
 
 
@@ -3760,7 +3774,37 @@ def cuerpo_capitulo_75():
 <p class="remate">Pozas de cristal por la mañana, canguros al atardecer. Si alguien me pregunta qué es Australia, le enseño este día.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75}
+
+def cuerpo_capitulo_76():
+    return f"""
+<p>Ayer fueron los canguros. Hoy, por fin, tocaba el otro animal que todo el mundo espera ver en Australia. Y lo hemos visto de la mejor manera posible.</p>
+
+{trayecto(["Emerald Beach", "Port Macquarie", "Diamond Head", "Costa este"], 1, estoy=True)}
+
+<h2>Las piedras pintadas</h2>
+<p>Port Macquarie nos recibe con un paseo junto a la desembocadura del río, protegido por un muro de rocas enormes. Y cada roca está pintada: nombres, fechas, banderas, dibujos, mensajes de gente que pasó por aquí y quiso dejar su huella. Un libro de visitas gigante, al aire libre.</p>
+{foto("2019-03-24-macquarie-piedras", "Sentado en el muro de rocas pintadas con nombres, banderas y fechas, junto a la desembocadura del río", "El libro de visitas de piedra", vertical=True)}
+
+<h2>El hospital de koalas</h2>
+<p>Y luego, la visita que más ganas tenía de hacer: el hospital de koalas. Aquí traen a los que aparecen heridos, atropellados, enfermos o quemados, los curan y, si pueden, los devuelven a la naturaleza. En la entrada te recibe un koala de peluche gigante en silla de ruedas, con vendas en las patas y la cabeza llena de eucalipto. Imposible no sonreír.</p>
+{foto("2019-03-24-macquarie-peluche", "Un koala de peluche gigante en silla de ruedas, con vendas en las patas y ramas de eucalipto en la cabeza", "El paciente de la entrada", vertical=True)}
+<p>Dentro, los de verdad. Uno, agarrado a su tronco, nos mira con esa cara de no haber roto nunca un plato. Y entonces llega la cuidadora con una jeringa y se la acerca a la boca. Él la coge con la pata y se la bebe sin rechistar, como quien se toma un jarabe.</p>
+{pareja(("2019-03-24-macquarie-koala-mira", "Un koala agarrado a un tronco mirando a cámara, entre hojas de eucalipto", "Paciente atento"), ("2019-03-24-macquarie-koala-jeringa", "Un koala tomando algo de una jeringa que le acerca una cuidadora", "Hora de la medicina"))}
+<p>Otros simplemente hacen lo que mejor se les da: dormir. Dicen que se pasan así la mayor parte del día. Viéndolos, me lo creo.</p>
+{pareja(("2019-03-24-macquarie-koala-rama", "Un koala sentado en una rama, agarrado a un palo, con eucaliptos altos detrás", "En su rama"), ("2019-03-24-macquarie-koala-duerme", "Un koala dormido abrazado a un tronco en su recinto", "Siesta"))}
+<p>Y al salir, la sorpresa: mirando hacia arriba, en lo alto de un eucalipto, uno libre. Dormido en una horquilla, sin vallas ni cuidadores. Ojalá alguno de los de dentro acabe así.</p>
+{foto("2019-03-24-macquarie-koala-salvaje", "Un koala dormido en la horquilla de un eucalipto alto, visto desde abajo contra el cielo azul", "Uno libre", ancha=True)}
+
+<h2>Diamond Head</h2>
+<p>Por la tarde, unos kilómetros al sur, Diamond Head. Un rincón de la costa donde la roca se rompe en paredes verticales y bloques enormes, con cantos rodados a los pies y el mar entrando entre las grietas. Desde dentro de una de esas hendiduras, el océano aparece enmarcado como en una ventana.</p>
+{foto("2019-03-24-macquarie-diamond-hueco", "El mar visto entre dos paredes de roca, con cantos rodados y bloques de piedra en primer plano", "La ventana de roca", ancha=True)}
+{pareja(("2019-03-24-macquarie-diamond-pared", "Apoyado en una pared de roca de colores, de pie sobre una cornisa", "Contra la pared"), ("2019-03-24-macquarie-diamond-rocas", "Bloques de roca dorada y cantos rodados junto al mar al atardecer", "Piedra y mar"))}
+<p>Y para acabar, de pie sobre las rocas, mirando las olas entrar al caer la tarde.</p>
+{foto("2019-03-24-macquarie-diamond-yo", "De espaldas sobre las rocas mirando el mar entre bloques de piedra al atardecer", "Mirando el mar entrar", ancha=True)}
+<p class="remate">Canguros ayer, koalas hoy. Australia no deja de cumplir lo que promete.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76}
 
 
 def pagina_articulo(a, prev=None):
