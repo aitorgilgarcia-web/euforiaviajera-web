@@ -1243,7 +1243,21 @@ ARTICULOS = [
         "hero": ("2019-04-13-darwin-luna-noche", "Un remolcador iluminado en el puerto de Darwin de noche, con una luna naranja enorme sobre el horizonte", "50% 55%"),
         "pie_hero": ("Darwin", "Territorio del Norte"),
         "card": ("2019-04-13-darwin-puerto", "El puerto deportivo de Darwin con veleros y yates amarrados en agua turquesa"),
-        "teaser": ("Próximo capítulo", "¿Y ahora qué?"),
+        "teaser": ("Próximo capítulo", "Vuelta a Brisbane."),
+    },
+    {
+        "slug": "brisbane-quince-dias-para-decidir",
+        "cap": 90,
+        "fecha": "2019-04-30", "fecha_txt": "Finales de abril de 2019",
+        "titulo": "Brisbane, quince días para decidir",
+        "lead": "Vuelo de Darwin a Brisbane, a casa de mis amigos chilenos. Quince días para buscar trabajo, hacer entrevistas con Valencia por videollamada y despedirme de la gente que me ha hecho sentir en casa. Y al final, la decisión más difícil de todo el viaje.",
+        "desc": "Finales de abril y mayo de 2019: quince días en Brisbane en casa de amigos chilenos, buscando trabajo en Australia mientras hacía entrevistas con Streamloots. Despedidas con Nina, Lochie y Mikki, y la decisión de volver a España pasando antes por el sudeste asiático. Capítulo 90 del diario.",
+        "resumen": "Quince días en Brisbane entre entrevistas, despedidas y la decisión de volver a España.",
+        "desde": "Escrito en Brisbane, en casa de amigos",
+        "hero": ("2019-04-30-brisbane-batidos", "Selfie sonriendo con una amiga, brindando con un batido de mango y un café helado con nata en una cafetería", "50% 40%"),
+        "pie_hero": ("Brisbane", "Queensland"),
+        "card": ("2019-04-30-brisbane-noche-casa", "Selfie de noche con cinco amigos alrededor de una mesa de madera en un patio"),
+        "teaser": ("Próximo capítulo", "Bali."),
     },
 ]
 
@@ -4356,7 +4370,33 @@ def cuerpo_capitulo_89():
 <p class="remate">Una puerta se cerró en Uluru. Otra se estaba abriendo en Valencia.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89}
+
+def cuerpo_capitulo_90():
+    return f"""
+<p>Ha pasado Semana Santa y Darwin se queda atrás. Hoy he cogido un avión de vuelta a Brisbane, la ciudad donde empezó de verdad mi Australia. Y vuelvo a casa de mis amigos chilenos, que me abren la puerta como si nunca me hubiera ido.</p>
+
+{trayecto(["Darwin", "Brisbane", "¿?"], 1, estoy=True)}
+
+<h2>Dos caminos a la vez</h2>
+<p>Todavía no quiero rendirme con Australia. Así que hago lo mismo que hace un año, cuando llegué sin nada: currículums, webs de empleo, mensajes a todos los contactos que tengo. Todos los recursos que están a mi alcance.</p>
+<p>Y al mismo tiempo, el otro camino sigue avanzando. Desde aquí, con el portátil en la mesa del salón, hago las entrevistas con Streamloots: una con el CEO y otra con el CMO. Y van bien. Muy bien. Lo noto.</p>
+<p>Es una sensación rara. Una parte de mí sigue mirando ofertas en Brisbane. Otra ya se imagina en una oficina en Valencia.</p>
+
+<h2>Las despedidas</h2>
+<p>Estos días también son para la gente. Nina, Lochie y Mikki, mis amigos de Tangalooma, viven aquí. Quedamos, hacemos planes, alargamos las tardes. Cafés, batidos, cenas. Nadie lo dice en voz alta, pero todos sabemos que cada plan puede ser el último.</p>
+{foto("2019-04-30-brisbane-batidos", "Selfie sonriendo con una amiga, brindando con un batido de mango y un café helado con nata y chocolate", "Batidos de despedida", ancha=True)}
+<p>Y las noches en casa, alrededor de la mesa de madera del patio, con risas, acentos mezclados y la sensación de que esta gente ya es un poco mi familia en este lado del mundo.</p>
+{foto("2019-04-30-brisbane-noche-casa", "Selfie de noche con cinco amigos alrededor de una mesa de madera en un patio", "Noches en el patio", ancha=True)}
+
+{posdata("mediados de mayo de 2019", f"""
+<p>Quince días después, lo he decidido. Vuelvo a España.</p>
+<p>No ha sido fácil. Australia me ha dado más de lo que vine a buscar: trabajo, amigos, una isla, una costa entera y un desierto. Pero hay un tren que pasa una vez, y creo que es este.</p>
+<p>Eso sí, no me voy directo. Antes quiero recorrer parte del sudeste asiático. Y la primera parada ya la tengo: Bali, donde está Héctor de viaje. El mismo con el que recorrí la costa este. Parece que el destino se empeña en juntarnos.</p>
+""")}
+<p class="remate">Me despido de Australia sin despedirme del todo. Algo me dice que una parte de mí se queda aquí.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90}
 
 
 def pagina_articulo(a, prev=None):
