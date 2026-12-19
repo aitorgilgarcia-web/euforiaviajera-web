@@ -641,6 +641,20 @@ ARTICULOS = [
         "hero": ("2018-08-19-goldcoast-rascacielos", "Rascacielos altísimos junto a la arena de la playa de Surfers Paradise bajo un cielo azul", "50% 40%"),
         "pie_hero": ("Gold Coast", "Surfers Paradise"),
         "card": ("2018-08-19-goldcoast-grupo-torre", "Un grupo de amigos en bañador posando en la arena con un rascacielos detrás"),
+        "teaser": ("Próximo capítulo", "Una tarde colgados de una pared."),
+    },
+    {
+        "slug": "una-tarde-en-el-rocodromo",
+        "cap": 47,
+        "fecha": "2018-08-26", "fecha_txt": "26 de agosto de 2018",
+        "titulo": "Una tarde en el rocódromo",
+        "lead": "Domingo con plan nuevo: trepar. Arneses rojos, pies de gato prestados, cuerdas colgando del techo y un grupo de amigos turnándose para subir y para sujetar. Una tarde de Brisbane a unos metros del suelo.",
+        "desc": "26 de agosto de 2018: tarde de escalada con amigos en un rocódromo de Brisbane. Arneses, cuerdas, asegurar y confiar en el de abajo. Capítulo 47 del diario.",
+        "resumen": "Tarde de escalada con amigos en un rocódromo de Brisbane.",
+        "desde": "Escrito en Brisbane, con los antebrazos ardiendo",
+        "hero": ("2018-08-26-rocodromo-sala", "Interior de un rocódromo con paredes moradas y azules llenas de presas de colores y gente con arneses", "50% 60%"),
+        "pie_hero": ("Brisbane", "Rocódromo"),
+        "card": ("2018-08-26-rocodromo-colgado", "Un amigo con camiseta amarilla colgado de la cuerda, riéndose, junto a la pared de escalada"),
         "teaser": ("Próximo capítulo", "Seguimos en Australia."),
     },
 ]
@@ -2573,7 +2587,33 @@ def cuerpo_capitulo_46():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46}
+
+def cuerpo_capitulo_47():
+    return f"""
+<p>Después del domingo de playa en Gold Coast, este domingo tocaba algo distinto. Alguien del grupo propuso escalada y nadie dijo que no. Así que esta tarde hemos acabado en un rocódromo de Brisbane, una nave enorme con paredes de colores hasta el techo.</p>
+
+{trayecto(["Gold Coast", "Rocódromo"], 1, estoy=True)}
+
+<h2>La nave</h2>
+<p>Desde la puerta ya impresiona: paredes moradas, azules y grises cubiertas de presas de todos los colores y formas, cuerdas colgando de las vigas del techo y gente subiendo por todas partes. Niños que trepan como si nada, gente que lleva años haciéndolo y gente como nosotros, mirando hacia arriba con cara de «¿de verdad vamos a subir ahí?».</p>
+{pareja(("2018-08-26-rocodromo-cartel", "El logotipo de Urban Climb pintado en una pared de ladrillo blanco", "Urban Climb"), ("2018-08-26-rocodromo-sala", "Interior del rocódromo con paredes de colores llenas de presas y gente con arneses", "Paredes hasta el techo"))}
+<p>Primero, lo básico: arnés, pies de gato, una explicación rápida de cómo hacer el nudo y cómo asegurar. Porque aquí la cosa va por parejas: uno sube y otro, desde abajo, sujeta la cuerda. Si el de arriba se suelta, el de abajo lo para. Así de simple. Y así de importante.</p>
+
+<h2>Uno sube, otro sujeta</h2>
+{foto("2018-08-26-rocodromo-asegurando", "Una amiga asegurando la cuerda desde abajo mientras dos amigos escalan la pared gris", "Uno sube, otro sujeta", vertical=True)}
+<p>Hemos ido turnándonos toda la tarde. Subir, bajar, cambiar de pared, volver a probar. Las primeras vías parecen fáciles, hasta que a mitad de pared descubres que los brazos no dan para más y que la siguiente presa está justo un poco más lejos de lo que te llega la mano.</p>
+{pareja(("2018-08-26-rocodromo-amiga-pared", "Una amiga escalando la pared gris con presas de colores y arnés rojo", "Paso a paso"), ("2018-08-26-rocodromo-amiga-arriba", "Una amiga ya cerca del techo, colgada de la pared", "Casi arriba"))}
+{pareja(("2018-08-26-rocodromo-camiseta-negra", "Un amigo con camiseta negra trepando por la pared con arnés rojo", "Buscando la siguiente presa"), ("2018-08-26-rocodromo-camiseta-amarilla", "Un amigo con camiseta amarilla y el número 9 escalando", "El número 9, en acción"))}
+
+<h2>Y luego, soltarse</h2>
+<p>Lo mejor llega al final de cada vía: soltarte de la pared y dejar que la cuerda te sujete. Los primeros segundos da un poco de vértigo. Luego te ríes, te balanceas y bajas despacio mientras el de abajo va soltando cuerda.</p>
+{foto("2018-08-26-rocodromo-colgado", "Un amigo con camiseta amarilla colgado de la cuerda, riéndose, con los pies apoyados en la pared", "Colgado y feliz", vertical=True)}
+<p>Hemos salido con los antebrazos hinchados, las manos llenas de magnesio y con hambre. Y con la sensación de que este grupo funciona: un mes juntos y ya nos fiamos lo suficiente como para dejar que el otro nos sujete a varios metros del suelo.</p>
+<p class="remate">En Australia he aprendido a surfear, a dormir en un coche y ahora a fiarme de una cuerda. Y de quien la sujeta.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47}
 
 
 def pagina_articulo(a, prev=None):
