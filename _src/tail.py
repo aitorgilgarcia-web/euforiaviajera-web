@@ -1007,6 +1007,20 @@ ARTICULOS = [
         "card": ("2019-03-18-bundaberg-posando", "Con Héctor apoyados en la botella gigante de ron Bundaberg delante de la destilería"),
         "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
     },
+    {
+        "slug": "de-noosa-a-gold-coast",
+        "cap": 73,
+        "fecha": "2019-03-20", "fecha_txt": "20 de marzo de 2019",
+        "titulo": "De Noosa a Gold Coast",
+        "lead": "Un día de playa en Noosa, en la Sunshine Coast, y después Gold Coast: rascacielos sobre la arena, rocas, olas y un reencuentro que viene de muy lejos. Aroa, mi amiga de Nueva Zelanda, ahora vive aquí.",
+        "desc": "18 a 20 de marzo de 2019: día de playa en Noosa, en la Sunshine Coast, y llegada a Gold Coast, donde nos reencontramos con Aroa, amiga de Nueva Zelanda que se había mudado allí. Capítulo 73 del diario.",
+        "resumen": "Playa en Noosa y reencuentro con Aroa, amiga de Nueva Zelanda, en Gold Coast.",
+        "desde": "Escrito en la furgoneta, en Gold Coast",
+        "hero": ("2019-03-20-goldcoast-rocas", "De espaldas con los brazos abiertos sobre unas rocas frente al mar turquesa de Gold Coast", "50% 40%"),
+        "pie_hero": ("Gold Coast", "Queensland"),
+        "card": ("2019-03-20-goldcoast-salto", "Saltando en la playa de Gold Coast con los rascacielos detrás"),
+        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+    },
 ]
 
 
@@ -3633,7 +3647,30 @@ def cuerpo_capitulo_72():
 <p class="remate">Meses sirviéndolo desde el otro lado de la barra. Hoy, por fin, le he visto la cara a la botella.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72}
+
+def cuerpo_capitulo_73():
+    return f"""
+<p>Los últimos días se han ido entre carretera y arena. Y el mapa ya empieza a sonarme: estamos otra vez cerca de Brisbane, donde empezó todo esto.</p>
+
+{trayecto(["Bundaberg", "Noosa", "Gold Coast", "Costa este"], 2, estoy=True)}
+
+<h2>Noosa</h2>
+<p>El día 18 paramos en Noosa, en la Sunshine Coast. Un pueblo de playa con paseo, césped, pandanos inclinados sobre la arena y agua azul. Sin plan: toalla al hombro, poncho de surfero y a la playa. Hay días de viaje que no necesitan más.</p>
+{foto("2019-03-18-noosa-selfie", "Selfie con Héctor en el paseo de Noosa, él con una toalla al cuello y yo con poncho y gorra, con la playa detrás", "Día de playa en Noosa", ancha=True)}
+
+<h2>Gold Coast</h2>
+<p>Y luego, Gold Coast. Ya estuve aquí hace unos meses, un domingo con amigos de Brisbane, pero llegar en furgoneta, después de recorrer media costa, se siente distinto. La playa larguísima, los rascacielos asomándose a la arena, y yo saltando delante como si fueran míos.</p>
+{foto("2019-03-20-goldcoast-salto", "Saltando en la arena de Gold Coast con los rascacielos y una torre altísima detrás", "Saltando delante de los rascacielos", ancha=True)}
+<p>Más allá de los edificios, rocas negras, agua turquesa y surfistas esperando la ola. Me subo a una roca, abro los brazos y me quedo así un rato.</p>
+{foto("2019-03-20-goldcoast-rocas", "De espaldas con poncho y los brazos abiertos sobre unas rocas negras frente al mar turquesa con surfistas", "Brazos abiertos", ancha=True)}
+
+<h2>Aroa</h2>
+<p>Y el reencuentro del día. Aroa, con la que compartí escapada a <a href="/experiencias/tres-noches-en-new-plymouth/">New Plymouth</a> en Nueva Zelanda, se ha mudado a Gold Coast. Así que, un año después y a miles de kilómetros de aquel viaje, nos sentamos a tomar algo en el camping bajo los eucaliptos, con Héctor. Como si nada.</p>
+{foto("2019-03-20-goldcoast-aroa", "Selfie con Aroa y Héctor sentados bajo los eucaliptos en un camping", "Con Aroa y Héctor", ancha=True)}
+<p class="remate">Nueva Zelanda, Tangalooma, España. Cada etapa me ha dejado amigos. Y en esta ruta, todos van apareciendo.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73}
 
 
 def pagina_articulo(a, prev=None):
