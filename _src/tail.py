@@ -993,6 +993,20 @@ ARTICULOS = [
         "card": ("2019-03-17-airlie-kristy-erica", "Selfie sonriendo con Kristy y Erica delante de una furgoneta"),
         "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
     },
+    {
+        "slug": "bundaberg-la-botella-gigante",
+        "cap": 72,
+        "fecha": "2019-03-18", "fecha_txt": "18 de marzo de 2019",
+        "titulo": "Bundaberg, la botella gigante",
+        "lead": "Durante meses serví ron Bundaberg en la barra de Tangalooma, copa tras copa. Así que, si la ruta pasaba por Bundaberg, había que parar en la destilería. Y allí, en la puerta, nos esperaba una botella más alta que una casa.",
+        "desc": "18 de marzo de 2019: parada con Héctor en la destilería de ron Bundaberg, en Queensland, el ron que tanto serví en el bar de Tangalooma. Fotos con la botella gigante de la entrada. Capítulo 72 del diario.",
+        "resumen": "Parada en la destilería de Bundaberg, el ron que tanto serví en Tangalooma, y su botella gigante.",
+        "desde": "Escrito en la furgoneta, en Bundaberg",
+        "hero": ("2019-03-18-bundaberg-empujando", "Con Héctor haciendo como que empujamos una botella gigante de ron Bundaberg delante de la destilería", "50% 45%"),
+        "pie_hero": ("Bundaberg", "Queensland"),
+        "card": ("2019-03-18-bundaberg-posando", "Con Héctor apoyados en la botella gigante de ron Bundaberg delante de la destilería"),
+        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+    },
 ]
 
 
@@ -3602,7 +3616,24 @@ def cuerpo_capitulo_71():
 <p class="remate">Dejé la isla, pero la isla no me ha dejado a mí. Sigue apareciendo, en forma de amigos, en cada parada.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71}
+
+def cuerpo_capitulo_72():
+    return f"""
+<p>Si has trabajado en un bar en Queensland, conoces esta etiqueta amarilla con el oso polar. En la barra de Tangalooma, el ron Bundaberg era de lo que más se pedía: solo, con cola, en combinados. He perdido la cuenta de cuántas copas he servido.</p>
+<p>Así que hoy, cuando la carretera nos ha traído a Bundaberg, no había discusión posible. Teníamos que conocer la fábrica.</p>
+
+{trayecto(["Airlie Beach", "Bundaberg", "Costa este"], 1, estoy=True)}
+
+<h2>La botella</h2>
+<p>Lo primero que ves al llegar a la destilería, entre los edificios de ladrillo con el oso pintado en la fachada, es una botella gigante. La misma que yo cogía de la estantería cada noche, pero de varios metros de alto. Imposible no hacerse fotos.</p>
+{foto("2019-03-18-bundaberg-yo", "Apoyado con gafas de sol en una botella gigante de ron Bundaberg delante de la destilería de ladrillo", "Por fin nos conocemos", ancha=True)}
+{foto("2019-03-18-bundaberg-posando", "Con Héctor apoyados en la botella gigante, los dos con gafas de sol y una pierna doblada", "Pose de anuncio", ancha=True)}
+<p>Y, cómo no, la foto absurda: los dos intentando mover la botella. Por si alguien se lo pregunta: no se movió.</p>
+{foto("2019-03-18-bundaberg-empujando", "Con Héctor haciendo como que empujamos la botella gigante de ron Bundaberg", "Ni un centímetro", ancha=True)}
+<p class="remate">Meses sirviéndolo desde el otro lado de la barra. Hoy, por fin, le he visto la cara a la botella.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72}
 
 
 def pagina_articulo(a, prev=None):
