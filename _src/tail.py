@@ -1736,8 +1736,43 @@ WHV_DESTACADOS = [1, 16, 26, 38, 48, 62, 65, 84, 96, 110, 118, 122]
 # "Japón, 2023"), fecha, fecha_txt, titulo, lead, desc, resumen, desde, hero (foto, alt, pos),
 # pie_hero (lugar, país), card (foto, alt). El texto va en CUERPOS_VIAJES[slug] (función sin argumentos).
 # Las fotos van en assets/img/diario/ con el mismo formato que el diario.
-VIAJES = []
+VIAJES = [
+    {
+        "slug": "mallorca-un-reencuentro-de-nueva-zelanda",
+        "viaje": "Mallorca, 2020",
+        "fecha": "2020-01-24", "fecha_txt": "Enero de 2020",
+        "titulo": "Mallorca: un reencuentro de Nueva Zelanda",
+        "lead": "Siete meses en Valencia, un trabajo nuevo y la vida otra vez con horarios. Y de repente, un mensaje de Isa, mi amiga de Nueva Zelanda: ven a Mallorca. Así que voy. Un castillo redondo, Palma a mis pies, una cena entre toneles gigantes y alguien nuevo a quien conocer: Xisco.",
+        "desc": "Enero de 2020: escapada a Mallorca para ver a Isa, mi amiga de Nueva Zelanda, y conocer a su pareja, Xisco. El castillo de Bellver, Palma desde arriba y una cena entre toneles. Primer viaje después de la Working Holiday.",
+        "resumen": "Isa, mi amiga de Nueva Zelanda, me espera en Mallorca. Y con ella, el castillo de Bellver y Palma desde arriba.",
+        "desde": "Escrito en Palma",
+        "hero": ("2020-01-24-mallorca-bellver", "El patio circular del castillo de Bellver visto desde arriba, con dos pisos de arcos y la torre del homenaje detrás", "50% 40%"),
+        "pie_hero": ("Palma", "Mallorca"),
+        "card": ("2020-01-24-mallorca-celler", "Selfie sonriendo con Isa en una mesa de restaurante, delante de un tonel de madera gigante"),
+    },
+    {
+        "slug": "mallorca-la-bahia-de-palma-en-velero",
+        "viaje": "Mallorca, 2020",
+        "fecha": "2020-01-25", "fecha_txt": "Enero de 2020",
+        "titulo": "Mallorca: la bahía de Palma en velero",
+        "lead": "Cubierta de teca, mástiles por todas partes y un mar gris y tranquilo de enero. Xisco nos saca a navegar en su barco por la bahía de Palma. Y desde el agua, la catedral parece flotar sobre la ciudad.",
+        "desc": "Enero de 2020: paseo en el velero de Xisco por la bahía de Palma, con la catedral vista desde el mar. El último viaje tranquilo antes de un año que lo cambió todo.",
+        "resumen": "Un paseo en el velero de Xisco por la bahía de Palma, con la catedral vista desde el mar.",
+        "desde": "Escrito en Palma, de vuelta al puerto",
+        "hero": ("2020-01-25-mallorca-catedral", "La cubierta de un velero con la bahía en calma y, al fondo, la catedral de Palma sobre la ciudad", "50% 55%"),
+        "pie_hero": ("Bahía de Palma", "Mallorca"),
+        "card": ("2020-01-25-mallorca-barco-proa", "Sonriendo en la proa de un velero amarrado, con parka y zapatillas rojas, entre mástiles"),
+    },
+]
 CUERPOS_VIAJES = {}
+
+
+def viajes_ordenados():
+    """Viajes del más reciente al más antiguo; dentro de cada viaje, los artículos en orden."""
+    inicio = {}
+    for v in VIAJES:
+        inicio[v["viaje"]] = min(inicio.get(v["viaje"], v["fecha"]), v["fecha"])
+    return sorted(VIAJES, key=lambda v: (-int(inicio[v["viaje"]].replace("-", "")), v["fecha"]))
 
 
 def tarjeta_diario(a, sizes="(max-width:640px) 80vw, 25vw"):
@@ -1787,7 +1822,7 @@ if VIAJES:
         <a class="enlace" href="/experiencias/">Ver todos los viajes</a>
       </div>
       <div class="carrusel aparece">
-""" + "\n".join("        " + tarjeta_viaje(v) for v in sorted(VIAJES, key=lambda v: v["fecha"], reverse=True)[:8]) + """
+""" + "\n".join("        " + tarjeta_viaje(v) for v in viajes_ordenados()[:8]) + """
       </div>
     </div>
   </section>
@@ -1997,7 +2032,7 @@ def entrada_viaje(v):
 
 if VIAJES:
     viajes_html = '      <div class="rejilla-blog">\n' + "\n".join(
-        entrada_viaje(v) for v in sorted(VIAJES, key=lambda v: v["fecha"], reverse=True)) + '\n      </div>'
+        entrada_viaje(v) for v in viajes_ordenados()) + '\n      </div>'
 else:
     viajes_html = """      <div class="vacio aparece">
         <p class="mano">Próximamente</p>
@@ -5844,6 +5879,68 @@ def cuerpo_capitulo_122():
 {posdata("Diciembre de 2026", "<p>Leyendo esto años después, me hace gracia lo tranquilo que subí a ese tren. Ni yo mismo sabía lo que estaba por llegar: los años en Valencia, la startup, todos los cambios que vinieron después… y hasta una pandemia que pararía el mundo entero. Pero esa ya es otra historia.</p>")}
 """
 
+
+def cuerpo_mallorca_1():
+    return f"""
+<p>Hace siete meses bajaba de un AVE en Valencia con la mochila de la Working Holiday todavía a la espalda. Hoy tengo piso, rutina, oficina y un trabajo en una startup que me tiene la cabeza a mil. Y ayer cumplí 33. La vida, otra vez, con horarios.</p>
+<p>Pero hay cosas que no cambian. Isa, mi amiga de Nueva Zelanda, la de <a href="/experiencias/por-la-izquierda-hasta-el-tongariro/">las carreteras por la izquierda</a> y la tienda de campaña comprada por el camino, vive ahora en Mallorca. Y me ha dicho que venga. No he necesitado que me lo dijera dos veces.</p>
+
+{trayecto(["Valencia", "Palma"], 1, estoy=True)}
+
+<h2>Como si no hubiera pasado el tiempo</h2>
+<p>Hay amigos con los que el tiempo no cuenta. Dos años después de Auckland, nos sentamos a la mesa y es como si nos hubiéramos visto la semana pasada. Allí conozco también a Xisco, su pareja. Mallorquín, tranquilo y con un plan para mañana que todavía no me quiere contar.</p>
+{pareja(("2020-01-24-mallorca-abrazo", "Abrazado a Isa, los dos riendo, en un salón", "Reencuentro", None), ("2020-01-24-mallorca-abrazo-2", "Isa abrazándome por el cuello, los dos con una sonrisa enorme", "Dos años después", None))}
+
+<h2>Un castillo redondo</h2>
+<p>Primera visita: el castillo de Bellver, en lo alto de un monte de pinos sobre Palma. Y la sorpresa es su forma. Es redondo. Una torre enorme separada del resto, unida al castillo solo por un arco de piedra, como si la hubieran dejado ahí de guardia.</p>
+{foto("2020-01-24-mallorca-torre", "La torre del homenaje del castillo de Bellver, redonda y de piedra dorada, unida al castillo por un arco", "La torre que vigila", vertical=True)}
+<p>Dentro, un patio circular con dos pisos de arcos, redondos abajo y góticos arriba, que parece un teatro romano en pequeño. Lo construyeron a principios del siglo XIV para los reyes de Mallorca, y es uno de los pocos castillos redondos de Europa. Más tarde se usó como prisión. En una de las paredes cuelga un cartel de Jovellanos, que pasó aquí unos años encerrado.</p>
+{foto("2020-01-24-mallorca-patio", "El patio circular de Bellver, con arcos de medio punto abajo y arcos góticos con tréboles arriba", "El patio redondo", ancha=True)}
+{pareja(("2020-01-24-mallorca-escalera", "Una escalera estrecha de piedra con barandillas que sube hacia una puerta en arco", "Subiendo a la terraza", None), ("2020-01-24-mallorca-escenario", "El patio de Bellver visto desde arriba, con un escenario montado entre los arcos", "Desde lo alto", None))}
+
+<h2>Palma a mis pies</h2>
+<p>Subimos por una escalera estrecha de piedra hasta la terraza. Y desde arriba, toda Palma: el puerto con los ferris y un crucero enorme amarrado, miles de mástiles en el muelle y, al fondo, la catedral asomando entre los tejados. El cielo está gris, de enero, pero la vista no necesita sol.</p>
+{foto("2020-01-24-mallorca-bellver", "El patio circular del castillo de Bellver visto desde arriba, con la torre del homenaje y gente paseando por la terraza", "La terraza del castillo", vertical=True)}
+{pareja(("2020-01-24-mallorca-puerto", "La bahía de Palma vista desde Bellver, con el puerto, ferris, un crucero y pinos en primer plano", "El puerto", None), ("2020-01-24-mallorca-palma", "Palma vista desde arriba, con el puerto deportivo lleno de veleros y la catedral al fondo", "La catedral entre los tejados", None))}
+
+<h2>Entre toneles</h2>
+<p>Para cenar, Isa nos lleva a un sitio que no se parece a ningún otro: un local antiguo con toneles de madera gigantes en las paredes, más altos que una persona, numerados y con las tablas agrietadas por los años. Encima de la mesa, caracoles, un plato de carne con patatas y pimiento, alioli y unas cañas. Y nosotros, poniéndonos al día de dos años en una noche.</p>
+{foto("2020-01-24-mallorca-celler", "Selfie sonriendo con Isa en una mesa con caracoles, un plato de carne con patatas y cañas, delante de un tonel de madera gigante", "Cena entre toneles", ancha=True)}
+
+<h2>Dos vecinos curiosos</h2>
+<p>Y entre plan y plan, por un camino entre olivos y muros de piedra seca, dos burros se acercan a la valla a ver quién pasa. Uno mete el hocico entre el alambre, el otro me mira de reojo. Mallorca también es esto: campo, piedra y calma.</p>
+{foto("2020-01-24-mallorca-burros", "Dos burros marrones asomando el hocico por una valla de alambre sobre un muro de piedra, con olivos detrás", "Los vecinos", vertical=True)}
+<p class="remate">Volver a ver a alguien de la otra punta del mundo, en una isla a un salto de casa. Y mañana, Xisco nos saca al mar.</p>
+"""
+
+
+def cuerpo_mallorca_2():
+    return f"""
+<p>El plan secreto de Xisco era este: tiene un velero. Y hoy, aunque el cielo amanece gris, salimos a navegar por la bahía de Palma.</p>
+
+<h2>Entre mástiles</h2>
+<p>El puerto deportivo es un bosque de mástiles. Cientos, uno al lado del otro, reflejándose en un agua tan quieta que parece un espejo. Subimos a bordo: cubierta de madera de teca, cabos enrollados, cojines azul marino y un ruido suave de drizas golpeando contra los palos.</p>
+{foto("2020-01-25-mallorca-barco-jarcia", "De pie en la cubierta de un velero amarrado, visto entre cabos y la barandilla, con otros veleros detrás", "Subiendo a bordo")}
+<p>Me voy directo a la proa, que es donde quería estar. Con la parka cerrada, porque enero en el mar es enero, y una sonrisa que no me quito en toda la mañana.</p>
+{pareja(("2020-01-25-mallorca-barco-proa", "Sonriendo en la proa del velero amarrado, con parka y zapatillas rojas, entre mástiles", "En la proa", None), ("2020-01-25-mallorca-barco-mirando", "En la proa, con la mano en el estay, mirando hacia el puerto", "Listo para salir", None))}
+
+<h2>Mar adentro</h2>
+<p>Soltamos amarras y salimos despacio. El agua pasa de verde a gris, la ciudad se va haciendo pequeña y de repente estamos en mitad de la bahía, con el ruido del motor y nada más. Me agarro a un cabo, me apoyo en la barandilla y me dejo llevar.</p>
+{pareja(("2020-01-25-mallorca-barco-navegando", "De pie en la cubierta navegando, agarrado a la barandilla, mirando el mar con el puerto al fondo", "Navegando", None), ("2020-01-25-mallorca-barco-cabo", "En la borda, sujetando un cabo con un brazo estirado, con el agua pasando al lado y edificios de Palma detrás", "Con el viento de cara", None))}
+<p>Bordeamos la costa. Acantilados bajos de piedra clara, pinos agarrados a la roca y, encima, casas amarillas que miran al mar desde lo alto.</p>
+{foto("2020-01-25-mallorca-acantilado", "Casas de color amarillo entre pinos y palmeras, en lo alto de un acantilado de piedra clara sobre el mar", "Casas sobre el acantilado", ancha=True)}
+
+<h2>La catedral desde el mar</h2>
+<p>Y lo mejor, para el final. Damos la vuelta y, desde el agua, aparece Palma entera, con la catedral por encima de todo. Desde aquí se entiende por qué la construyeron junto al mar: es lo primero que ves al llegar. Parece flotar sobre la ciudad.</p>
+{foto("2020-01-25-mallorca-catedral", "La cubierta de un velero con la bahía en calma y, al fondo, la catedral de Palma sobre la ciudad", "La Seu, desde el agua", ancha=True)}
+<p class="remate">Un fin de semana con amigos, un castillo y un barco. A veces el mejor viaje no está en la otra punta del mundo. Está a un salto de casa.</p>
+{posdata("Diciembre de 2026", "<p>Leyéndolo ahora, este fin de semana tiene otro sabor. Fue la última escapada tranquila de una vida que estaba a punto de dar un giro. En marzo llegó la pandemia y nos encerró a todos en casa. Ese mismo año me quedé sin trabajo en Streamloots y empecé un máster en marketing digital en la UCJC. 2020 fue un año duro. Pero eso, mejor contarlo poco a poco.</p>")}
+"""
+
+
+CUERPOS_VIAJES.update({"mallorca-un-reencuentro-de-nueva-zelanda": cuerpo_mallorca_1,
+                       "mallorca-la-bahia-de-palma-en-velero": cuerpo_mallorca_2})
+
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
 
@@ -5854,7 +5951,7 @@ def pagina_articulo(a, prev=None, coleccion=None):
     url = f"/experiencias/{a['slug']}/"
     hf, halt, hpos = a["hero"]
     kicker = (f"Diario de la Working Holiday · <time datetime=\"{a['fecha']}\">{a['fecha_txt']}</time>" if es_whv
-              else f"{a['viaje']} · <time datetime=\"{a['fecha']}\">{a['fecha_txt']}</time>")
+              else f"<time datetime=\"{a['fecha']}\">{a['fecha_txt']}</time>")
     hero = f"""  <section class="hero hero-pagina hero-articulo">
     <div class="hero-foto">{dimg(hf, halt, sizes="100vw", eager=True, pos=hpos)}</div>
     <div class="wrap hero-inner">
