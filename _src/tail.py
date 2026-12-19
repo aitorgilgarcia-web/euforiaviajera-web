@@ -739,15 +739,29 @@ ARTICULOS = [
         "hero": ("2018-12-31-nochevieja-mikki", "Con sombrero dorado de Happy New Year detrás de la barra, con dos compañeras y cajas de Moët al fondo", "50% 40%"),
         "pie_hero": ("Tangalooma", "Nochevieja"),
         "card": ("2018-12-31-nochevieja-barra-equipo", "Con sombrero dorado y camisa blanca detrás de la barra, con Erica, Mikki y un compañero"),
+        "teaser": ("Próximo capítulo", "Un día libre a todo motor."),
+    },
+    {
+        "slug": "un-dia-libre-con-nina",
+        "cap": 54,
+        "fecha": "2019-01-22", "fecha_txt": "22 de enero de 2019",
+        "titulo": "Un día libre con Nina",
+        "lead": "Día libre y por delante todo lo que el resort ofrece a los turistas. Con Nina: quads por las dunas con el mar turquesa debajo, snorkel entre los barcos hundidos y, para terminar, segways por la orilla. Hoy los turistas éramos nosotros.",
+        "desc": "22 de enero de 2019: día libre en Tangalooma, Moreton Island, con Nina. Quads por las dunas, snorkel junto a los naufragios y segways por la playa. Capítulo 54 del diario.",
+        "resumen": "Quads por las dunas, snorkel en los naufragios y segways por la playa en un día libre con Nina.",
+        "desde": "Escrito en Moreton Island, con arena hasta en el casco",
+        "hero": ("2019-01-22-dialibre-quads-mirador", "Con Nina en dos quads rojos en lo alto de una duna, con el mar turquesa y un velero detrás", "50% 55%"),
+        "pie_hero": ("Tangalooma", "Día libre"),
+        "card": ("2019-01-22-dialibre-segway-nina", "Con Nina en dos segways en la playa, con cascos negros y troncos detrás"),
         "teaser": ("Próximo capítulo", "Seguimos en Tangalooma."),
     },
     {
         "slug": "un-dia-cualquiera-en-tangalooma",
-        "cap": 54,
+        "cap": 55,
         "fecha": "2019-02-01", "fecha_txt": "Febrero de 2019",
         "titulo": "Un día cualquiera en Tangalooma",
         "lead": "Cinco meses en la isla y ya tengo rutina: turnos en la barra, comidas en el comedor del personal, camisas hawaianas, compañeros que ya son amigos y atardeceres sobre el mar al acabar. Así es un día cualquiera aquí.",
-        "desc": "Febrero de 2019: la rutina de trabajar y vivir en el Tangalooma Island Resort, en Moreton Island. Turnos en la barra, el comedor del personal, los compañeros y los atardeceres. Capítulo 54 del diario.",
+        "desc": "Febrero de 2019: la rutina de trabajar y vivir en el Tangalooma Island Resort, en Moreton Island. Turnos en la barra, el comedor del personal, los compañeros y los atardeceres. Capítulo 55 del diario.",
         "resumen": "La rutina en la isla: turnos, compañeros, camisas hawaianas y atardeceres sobre el mar.",
         "desde": "Escrito en Moreton Island, entre turno y turno",
         "hero": ("2019-02-01-tangalooma-hawaianas", "Sirviendo una copa detrás de la barra con camisa hawaiana, entre dos compañeros también con camisas de flores y sandías", "50% 45%"),
@@ -757,11 +771,11 @@ ARTICULOS = [
     },
     {
         "slug": "fuera-de-la-barra",
-        "cap": 55,
+        "cap": 56,
         "fecha": "2019-03-01", "fecha_txt": "Marzo de 2019",
         "titulo": "Fuera de la barra",
         "lead": "En una isla donde trabajas y vives con la misma gente, los compañeros acaban siendo mucho más. Comidas en el comedor, poses absurdas en la carpa de eventos, jarras de cerveza al acabar el turno y noches que se alargan. Esto también es Tangalooma.",
-        "desc": "Marzo de 2019: la vida con los compañeros del Tangalooma Island Resort, dentro y fuera del trabajo. Charlie, Nina, Jackson, Dominic, jarras de cerveza y noches en la isla. Capítulo 55 del diario.",
+        "desc": "Marzo de 2019: la vida con los compañeros del Tangalooma Island Resort, dentro y fuera del trabajo. Charlie, Nina, Jackson, Dominic, jarras de cerveza y noches en la isla. Capítulo 56 del diario.",
         "resumen": "Compañeros que se vuelven amigos: comidas, poses, cervezas y noches en la isla.",
         "desde": "Escrito en Moreton Island, en mi día libre",
         "hero": ("2019-03-01-tangalooma-cervezas", "Selfie con cinco amigos alrededor de una mesa llena de jarras de cerveza", "50% 50%"),
@@ -771,11 +785,11 @@ ARTICULOS = [
     },
     {
         "slug": "dias-libres-en-la-isla",
-        "cap": 56,
+        "cap": 57,
         "fecha": "2019-03-15", "fecha_txt": "Marzo de 2019",
         "titulo": "Días libres en la isla",
         "lead": "Cuando no estoy detrás de la barra, estoy delante del mar. Un puf en la arena, una cerveza fría, comidas con vistas, cenas con amigos y atardeceres que se vuelven rosas. Así son mis días libres en Tangalooma.",
-        "desc": "Marzo de 2019: los días libres trabajando en el Tangalooma Island Resort, en Moreton Island. Playa, puf en la arena, comidas frente al mar, cenas con amigos, el ferry y los atardeceres. Capítulo 56 del diario.",
+        "desc": "Marzo de 2019: los días libres trabajando en el Tangalooma Island Resort, en Moreton Island. Playa, puf en la arena, comidas frente al mar, cenas con amigos, el ferry y los atardeceres. Capítulo 57 del diario.",
         "resumen": "Playa, puf, cervezas, comidas con vistas y atardeceres: mis días libres en la isla.",
         "desde": "Escrito en la playa de Tangalooma, tumbado en un puf",
         "hero": ("2019-03-15-tangalooma-puf", "Recostado en un puf negro en la arena blanca junto a una palmera, con una red de voleibol y el mar turquesa detrás", "50% 55%"),
@@ -785,11 +799,11 @@ ARTICULOS = [
     },
     {
         "slug": "en-kayak-por-tangalooma",
-        "cap": 57,
+        "cap": 58,
         "fecha": "2019-03-30", "fecha_txt": "Marzo de 2019",
         "titulo": "En kayak por Tangalooma",
         "lead": "Un chaleco salvavidas, un kayak morado y el agua más transparente que he visto en mucho tiempo. Mis últimas semanas en la isla las estoy exprimiendo: remar por la bahía, cafés con el portátil, cervezas y paseos por la orilla entre gaviotas.",
-        "desc": "Marzo de 2019: últimas semanas en Tangalooma, Moreton Island. Kayak por la bahía, paseos por la playa, cafés y cervezas con amigos antes de dejar la isla. Capítulo 57 del diario.",
+        "desc": "Marzo de 2019: últimas semanas en Tangalooma, Moreton Island. Kayak por la bahía, paseos por la playa, cafés y cervezas con amigos antes de dejar la isla. Capítulo 58 del diario.",
         "resumen": "Kayak por la bahía, paseos entre gaviotas y cafés con amigos en las últimas semanas en la isla.",
         "desde": "Escrito en Tangalooma, con los brazos cansados de remar",
         "hero": ("2019-03-30-tangalooma-kayak-orilla", "Sentado en un kayak morado con el remo en alto, junto a la orilla con cabañas y bosque detrás", "50% 55%"),
@@ -799,11 +813,11 @@ ARTICULOS = [
     },
     {
         "slug": "el-paraiso-de-moreton",
-        "cap": 58,
+        "cap": 59,
         "fecha": "2019-04-05", "fecha_txt": "Abril de 2019",
         "titulo": "El paraíso de Moreton",
         "lead": "Antes de irme, quiero dejar aquí el sitio donde he vivido siete meses. Una playa de arena blanca, pelícanos paseando por la orilla, estrellas de mar varadas y unos atardeceres que cada noche parecían el último. Así era mi casa.",
-        "desc": "Abril de 2019: Moreton Island vista por quien vivió allí siete meses. La playa de Tangalooma, los pelícanos y cormoranes, las estrellas de mar y los atardeceres sobre la bahía. Capítulo 58 del diario.",
+        "desc": "Abril de 2019: Moreton Island vista por quien vivió allí siete meses. La playa de Tangalooma, los pelícanos y cormoranes, las estrellas de mar y los atardeceres sobre la bahía. Capítulo 59 del diario.",
         "resumen": "La playa, los pelícanos, las estrellas de mar y los atardeceres de la isla donde viví siete meses.",
         "desde": "Escrito en Moreton Island, los últimos días",
         "hero": ("2019-04-05-moreton-cielo-rosa", "Atardecer con nubes rosas y naranjas sobre la bahía, con siluetas de gente sentada en la orilla", "50% 50%"),
@@ -813,11 +827,11 @@ ARTICULOS = [
     },
     {
         "slug": "adios-tangalooma",
-        "cap": 59,
+        "cap": 60,
         "fecha": "2019-04-07", "fecha_txt": "7 de abril de 2019",
         "titulo": "Adiós, Tangalooma",
         "lead": "Siete meses después de llegar pensando que no aguantaría, hoy me voy de la isla. En el muelle, Isi, Kristy y Nina. Desde el otro lado del cristal del ferry, yo. Y entre medias, una de las mejores etapas de mi vida.",
-        "desc": "7 de abril de 2019: despedida de Tangalooma y de Moreton Island después de siete meses trabajando en el resort. Isi, Kristy y Nina en el muelle. Capítulo 59 del diario.",
+        "desc": "7 de abril de 2019: despedida de Tangalooma y de Moreton Island después de siete meses trabajando en el resort. Isi, Kristy y Nina en el muelle. Capítulo 60 del diario.",
         "resumen": "Último atardecer y despedida en el muelle después de siete meses en la isla.",
         "desde": "Escrito en el ferry, mirando cómo se aleja la isla",
         "hero": ("2019-04-07-tangalooma-despedida", "Isi, Kristy y Nina riéndose en el muelle, vistas a través del cristal mojado del ferry", "50% 50%"),
@@ -2850,7 +2864,7 @@ def cuerpo_capitulo_52():
 
 
 
-def cuerpo_capitulo_54():
+def cuerpo_capitulo_55():
     return f"""
 <p>Ya llevo casi cinco meses en la isla. Y lo que al principio era raro, ahora es rutina. Una rutina que, si me lo llegan a decir antes de venir, no me lo habría creído: vivir en una isla, trabajar con vistas al mar y que los compañeros de trabajo sean, a la vez, los vecinos, los amigos y la familia.</p>
 
@@ -2880,7 +2894,7 @@ def cuerpo_capitulo_54():
 
 
 
-def cuerpo_capitulo_55():
+def cuerpo_capitulo_56():
     return f"""
 <p>En la isla no hay forma de separar el trabajo de la vida. Trabajas con tus compañeros, comes con ellos, vives al lado de ellos y, cuando acaba el turno, te tomas algo con ellos. Al principio me parecía demasiado. Ahora no me imagino otra forma.</p>
 
@@ -2909,7 +2923,7 @@ def cuerpo_capitulo_55():
 
 
 
-def cuerpo_capitulo_56():
+def cuerpo_capitulo_57():
     return f"""
 <p>Trabajar en una isla tiene una ventaja que no cambiaría por nada: cuando acabas, estás en una isla. No hay atascos, no hay metro, no hay que ir a ningún sitio. Sales del turno, te cambias, y en cinco minutos tienes los pies en la arena.</p>
 
@@ -2943,7 +2957,7 @@ def cuerpo_capitulo_56():
 
 
 
-def cuerpo_capitulo_57():
+def cuerpo_capitulo_58():
     return f"""
 <p>Me queda poco en la isla y lo noto en cómo uso los días libres. Ya no me vale con tumbarme en el puf. Quiero hacer todo lo que todavía no he hecho. Así que hoy, kayak.</p>
 
@@ -2969,7 +2983,7 @@ def cuerpo_capitulo_57():
 """
 
 
-def cuerpo_capitulo_59():
+def cuerpo_capitulo_60():
     return f"""
 <p>Hoy me voy de Tangalooma.</p>
 <p>Llegué el 11 de septiembre con un currículum inventado, sin haber servido una copa en mi vida y con la sensación de que esto no era para mí. Siete meses después, me voy con la maleta llena de camisas hawaianas, un inglés que por fin sale solo y la cabeza llena de caras y nombres.</p>
@@ -2991,7 +3005,7 @@ def cuerpo_capitulo_59():
 
 
 
-def cuerpo_capitulo_58():
+def cuerpo_capitulo_59():
     return f"""
 <p>Quedan pocos días. Y antes de que se me olvide cómo era esto, quiero dejarlo escrito y fotografiado. No la barra, ni los turnos, ni las fiestas. El sitio. La isla en la que me he despertado cada mañana durante siete meses.</p>
 
@@ -3120,7 +3134,33 @@ def cuerpo_capitulo_53():
 <p class="remate">Año nuevo, misma barra. Y la misma sonrisa.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59}
+
+def cuerpo_capitulo_54():
+    return f"""
+<p>Cuando trabajas en un resort ves pasar cada día a los turistas que se van de quads, de snorkel o de segway. Y un día te dices: ¿y por qué no yo? Hoy, día libre, Nina y yo hemos decidido ser turistas en nuestra propia isla.</p>
+
+{trayecto(["Quads", "Snorkel", "Segways"], 0, estoy=True)}
+
+<h2>Quads por las dunas</h2>
+<p>Primero, los quads. Cascos plateados, gafas de sol, una explicación rápida y en marcha. Una hilera de quads rojos saliendo del resort, subiendo por pistas de arena entre el bosque hasta lo alto de las dunas.</p>
+{pareja(("2019-01-22-dialibre-cascos", "Selfie con Nina con cascos plateados, ella sacando la lengua y haciendo el signo de la paz", "Listos para salir"), ("2019-01-22-dialibre-quads-fila", "Sentado en un quad rojo entre decenas de quads aparcados junto al resort", "Elige quad"))}
+<p>Y arriba, la parada que hace que todo merezca la pena: la arena blanca, el bosque y, debajo, la bahía en todos los tonos de azul posibles, con veleros fondeados. Desde un quad. Con el motor todavía caliente.</p>
+{foto("2019-01-22-dialibre-quads-mirador", "Con Nina en dos quads rojos en lo alto de la duna, con el mar turquesa y un velero detrás", "Con Nina, en lo alto de la duna", ancha=True)}
+{pareja(("2019-01-22-dialibre-quads-selfie", "Selfie en el quad con Nina sonriendo detrás en otro quad, en una pista de arena", "En fila por la arena"), ("2019-01-22-dialibre-quad-yo", "Selfie en el quad con la duna y el mar turquesa detrás", "Vistas desde el manillar"))}
+
+<h2>Snorkel en los naufragios</h2>
+<p>Después, a remojo. Gafas, tubo y aletas, y a nadar hacia los barcos hundidos de Tangalooma, los mismos que vi mi primer día en la isla desde la orilla. Ahora, por fin, desde dentro del agua: hierro oxidado lleno de vida, peces de colores entrando y saliendo y el agua tan clara que parece que flotas en el aire.</p>
+{pareja(("2019-01-22-dialibre-snorkel-toalla", "Gafas de snorkel amarillas y aletas azules sobre una toalla en la arena, con barcos y los naufragios al fondo", "Equipo listo"), ("2019-01-22-dialibre-snorkel-yo", "De pie en la orilla con gafas de snorkel, tubo y aletas, con barcos detrás", "Modo buzo"))}
+{foto("2019-01-22-dialibre-pecios", "Los barcos hundidos de Tangalooma en el agua azul, con lanchas y motos de agua alrededor", "Los naufragios, mi zona de snorkel", ancha=True)}
+
+<h2>Segways por la orilla</h2>
+<p>Y para terminar, algo que no había probado nunca: segways. Dos ruedas enormes, un manillar y la sensación de que te vas a caer hacia delante hasta que descubres que basta con inclinarte un poco. Al rato, Nina y yo íbamos por la arena como si lleváramos años haciéndolo.</p>
+{pareja(("2019-01-22-dialibre-segway-nina", "Con Nina en dos segways en la playa, con cascos negros, el mar y troncos detrás", "Con Nina, en segway"), ("2019-01-22-dialibre-segway-yo", "De pie en un segway en la playa con camiseta de diana y bañador de hojas, con el resort al fondo", "Dominando la máquina"))}
+<p>Ha sido uno de esos días en los que no paras desde por la mañana hasta por la tarde. Y lo mejor: mañana, cuando vuelva a la barra y vea pasar a los turistas en quad, sabré exactamente lo bien que se lo están pasando.</p>
+<p class="remate">Trabajo para los turistas. Pero hoy, por un día, el turista he sido yo.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60}
 
 
 def pagina_articulo(a, prev=None):
