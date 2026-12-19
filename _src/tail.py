@@ -713,6 +713,20 @@ ARTICULOS = [
         "card": ("2019-03-01-tangalooma-pose", "Cuatro compañeros posando como agentes secretos con las manos en forma de pistola en una carpa de eventos"),
         "teaser": ("Próximo capítulo", "Seguimos en Tangalooma."),
     },
+    {
+        "slug": "dias-libres-en-la-isla",
+        "cap": 52,
+        "fecha": "2019-03-15", "fecha_txt": "Marzo de 2019",
+        "titulo": "Días libres en la isla",
+        "lead": "Cuando no estoy detrás de la barra, estoy delante del mar. Un puf en la arena, una cerveza fría, comidas con vistas, cenas con amigos y atardeceres que se vuelven rosas. Así son mis días libres en Tangalooma.",
+        "desc": "Marzo de 2019: los días libres trabajando en el Tangalooma Island Resort, en Moreton Island. Playa, puf en la arena, comidas frente al mar, cenas con amigos, el ferry y los atardeceres. Capítulo 52 del diario.",
+        "resumen": "Playa, puf, cervezas, comidas con vistas y atardeceres: mis días libres en la isla.",
+        "desde": "Escrito en la playa de Tangalooma, tumbado en un puf",
+        "hero": ("2019-03-15-tangalooma-puf", "Recostado en un puf negro en la arena blanca junto a una palmera, con una red de voleibol y el mar turquesa detrás", "50% 55%"),
+        "pie_hero": ("Tangalooma", "Día libre"),
+        "card": ("2019-03-15-tangalooma-comida-mar", "Comiendo con una amiga en una terraza con palmeras y el mar turquesa de fondo"),
+        "teaser": ("Próximo capítulo", "Seguimos en Tangalooma."),
+    },
 ]
 
 
@@ -2785,7 +2799,41 @@ def cuerpo_capitulo_51():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51}
+
+def cuerpo_capitulo_52():
+    return f"""
+<p>Trabajar en una isla tiene una ventaja que no cambiaría por nada: cuando acabas, estás en una isla. No hay atascos, no hay metro, no hay que ir a ningún sitio. Sales del turno, te cambias, y en cinco minutos tienes los pies en la arena.</p>
+
+<h2>Mi oficina de los días libres</h2>
+<p>En la playa, delante del resort, hay unos pufs negros enormes junto a la red de voleibol. Ya los considero míos. Camiseta, bañador, gafas de sol, una lata fría en la mano y el ferry atracado al fondo, en el muelle. Podría pasarme así el día entero. Y algunos días lo hago.</p>
+{foto("2019-03-15-tangalooma-puf", "Recostado en un puf en la arena junto a una palmera, con la red de voleibol, el muelle y el ferry al fondo", "Mi sitio en la playa", ancha=True)}
+{pareja(("2019-03-15-tangalooma-puf-lata", "Sentado en el puf con una lata en la mano y el mar brillando al fondo", "Sin prisa"), ("2019-03-15-tangalooma-siesta", "Tumbado sin camiseta en el puf, con los ojos cerrados y una cerveza al lado", "Siesta oficial"))}
+
+<h2>Playa con amigos</h2>
+<p>Otras veces bajamos en grupo. Toallas en el césped delante del hotel, un cubo de hielo con latas en la arena, una botella de vino blanco y nadie mirando el reloj. Los mismos con los que discuto por quién repone las neveras, ahora tirados al sol sin hacer nada.</p>
+{foto("2019-03-15-tangalooma-cesped", "Selfie en el césped con tres amigos en bañador, con el edificio del resort y palmeras detrás", "Toallas en el césped", ancha=True)}
+{pareja(("2019-03-15-tangalooma-playa-cubo", "Selfie en la arena con dos amigos, un cubo de hielo y latas bajo una palmera", "Cubo de hielo y arena"), ("2019-03-15-tangalooma-vino", "Una cubitera con una botella de chardonnay y dos copas, con la playa y el mar turquesa detrás", "Vino con vistas"))}
+{foto("2019-03-15-tangalooma-comida-mar", "Comiendo con una amiga en una terraza con palmeras y el mar turquesa detrás", "Comida con vistas al mar", ancha=True)}
+
+<h2>Cenas y noches</h2>
+<p>Por la noche, el plan casi siempre es el mismo y nunca cansa: cena con los compañeros, jarras de cerveza y sobremesas largas. Un restaurante chino con farolillos donde siempre acabamos pidiendo arroz frito, mesas redondas llenas de vasos y gente de cinco países distintos riéndose de lo mismo.</p>
+{foto("2019-03-15-tangalooma-grupo-mesa", "Selfie con un grupo grande de amigos alrededor de una mesa redonda llena de jarras de cerveza", "La mesa grande", ancha=True)}
+{pareja(("2019-03-15-tangalooma-chino", "Cenando con dos amigos en un restaurante chino al aire libre, uno de ellos con palillos", "Noche de chino"), ("2019-03-15-tangalooma-terraza", "Con tres amigas en una terraza con cervezas y platos", "Cervezas en la terraza"))}
+{pareja(("2019-03-15-tangalooma-restaurante", "Selfie con una amiga con gafas en un restaurante con vigas rojas", "Antes de cenar"), ("2019-03-15-tangalooma-barra-amiga", "Selfie con una compañera con camisa hawaiana que apoya la barbilla en mi hombro", "Visita a la barra en mi día libre"))}
+{foto("2019-03-15-tangalooma-noche", "Selfie nocturno con tres amigos en una terraza con luces, brindando con vasos y latas", "Noches que se alargan", ancha=True)}
+
+<h2>Salir de la isla</h2>
+<p>De vez en cuando también hay que salir. Coger el ferry, sentarse en la popa con el viento en la cara y ver cómo la isla se va haciendo pequeña: el bosque, la duna de arena blanca, el agua revuelta detrás del barco. Y lo bonito es que siempre sabes que vas a volver.</p>
+{foto("2019-03-15-tangalooma-ferry", "Selfie en la popa del ferry con gafas de sol, con la estela blanca y la isla con una duna al fondo", "Rumbo a tierra firme", vertical=True)}
+
+<h2>El momento del día</h2>
+<p>Pero si tengo que quedarme con algo, es con la última hora de luz. Cuando la playa se vacía, las nubes se vuelven rosas sobre las palmeras y el agua se queda quieta. Me siento en la toalla, sin hacer nada, y pienso que dentro de unos años voy a echar muchísimo de menos esto.</p>
+{pareja(("2019-03-15-tangalooma-atardecer", "Sentado en la toalla al atardecer con gafas de sol, con nubes rosas y palmeras detrás", "Nubes rosas"), ("2019-03-15-tangalooma-sonrisa", "Sonriendo en la arena al atardecer, con el resort y las palmeras al fondo", "Feliz"))}
+<p class="remate">Trabajo en una isla. Y en mis días libres, vivo en ella.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52}
 
 
 def pagina_articulo(a, prev=None):
