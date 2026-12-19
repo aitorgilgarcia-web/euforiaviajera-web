@@ -1343,6 +1343,34 @@ ARTICULOS = [
         "card": ("2019-05-18-moto-surf", "Con Héctor a los lados de una tabla de surf larga, con palmeras detrás"),
         "teaser": ("Próximo capítulo", "Un mes más de viaje."),
     },
+    {
+        "slug": "singapur-tres-religiones-en-una-manana",
+        "cap": 97,
+        "fecha": "2019-05-22", "fecha_txt": "Mayo de 2019",
+        "titulo": "Singapur: tres religiones en una mañana",
+        "lead": "Me despido de Bali y de Héctor y vuelo solo a Singapur. Primera mañana en la ciudad: una mezquita con cúpula dorada en pleno Ramadán, un templo hindú con cientos de dioses de colores en el tejado y un templo budista rojo y dorado donde se reza en silencio. Todo a unas calles de distancia.",
+        "desc": "Mayo de 2019: llegada a Singapur, viajando solo desde Bali. La mezquita del Sultán durante el Ramadán, el templo hindú de Sri Mariamman, el templo budista del Diente de Buda y las calles de Chinatown. Capítulo 97 del diario.",
+        "resumen": "Primer día en Singapur: mezquita, templo hindú, templo budista y Chinatown, a unas calles de distancia.",
+        "desde": "Escrito en Singapur",
+        "hero": ("2019-05-22-singapur-buda-fuera", "El templo budista del Diente de Buda, un edificio rojo de varios pisos con tejados curvos, entre rascacielos de Singapur", "50% 45%"),
+        "pie_hero": ("Singapur", "Sudeste asiático"),
+        "card": ("2019-05-22-singapur-mezquita-dentro", "De pie dentro de la mezquita del Sultán, con un sarong largo y la sala de oración verde y dorada detrás"),
+        "teaser": ("Próximo capítulo", "Seguimos en Singapur."),
+    },
+    {
+        "slug": "singapur-el-leon-que-escupe-agua",
+        "cap": 98,
+        "fecha": "2019-05-23", "fecha_txt": "Mayo de 2019",
+        "titulo": "Singapur: el león que escupe agua",
+        "lead": "Un paseo por el río hasta la bahía: niños de bronce lanzándose al agua, un teatro colonial blanco, un edificio con forma de fruta llena de pinchos, un león con cola de pez escupiendo agua y, al otro lado, tres torres con un barco encima.",
+        "desc": "Mayo de 2019: paseo por el río de Singapur y Marina Bay. La escultura de los niños que se lanzan al río, el Victoria Theatre, la Esplanade, el Merlion y el Marina Bay Sands. Capítulo 98 del diario.",
+        "resumen": "El río y Marina Bay: el Merlion, la Esplanade y el Marina Bay Sands.",
+        "desde": "Escrito en Singapur",
+        "hero": ("2019-05-23-singapur-mbs", "El Marina Bay Sands, tres torres de cristal unidas por una plataforma con forma de barco, junto al museo con forma de flor de loto, sobre la bahía", "50% 45%"),
+        "pie_hero": ("Marina Bay", "Singapur"),
+        "card": ("2019-05-23-singapur-merlion-brazos", "De espaldas con los brazos abiertos frente al Merlion escupiendo agua, con rascacielos detrás"),
+        "teaser": ("Próximo capítulo", "Seguimos en Singapur."),
+    },
 ]
 
 
@@ -4636,7 +4664,67 @@ def cuerpo_capitulo_96():
 <p class="remate">En Bali, la moto te lleva a todas partes. Esta vez, me ha llevado hasta Valencia.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96}
+
+def cuerpo_capitulo_97():
+    return f"""
+<p>Me despido de Bali y de Héctor. Él sigue su camino, yo el mío. Cojo un avión y aterrizo en Singapur, otra vez viajando solo. Tengo unos días para conocer la ciudad antes de seguir. Y la ciudad, desde el primer minuto, no se parece a nada de lo que he visto en este viaje.</p>
+
+{trayecto(["Bali", "Singapur", "Sudeste asiático", "España"], 1, estoy=True)}
+
+<p>Después de templos de piedra entre arrozales, aquí todo es limpio, ordenado, verde y enorme. Rascacielos de cristal, aire acondicionado en cada esquina y calles donde no hay ni un papel en el suelo. Pero lo que más me sorprende es otra cosa: en unas pocas calles conviven culturas y religiones que en otros sitios estarían a miles de kilómetros.</p>
+
+<h2>La mezquita del Sultán</h2>
+<p>Empiezo por el barrio árabe y la mezquita del Sultán, con su cúpula dorada brillando contra el cielo azul. Estamos en pleno Ramadán, y en la puerta han montado un bazar con un arco tallado y puestos de comida que se llenan al caer el sol.</p>
+{foto("2019-05-22-singapur-mezquita", "La mezquita del Sultán con su gran cúpula dorada y minaretes, junto a un arco de entrada al bazar de Ramadán", "Ramadán en la mezquita del Sultán", ancha=True)}
+<p>Para entrar, como en los templos de Bali, hay que cubrirse las piernas. Me dan una especie de falda larga, me quito las zapatillas y paso. Dentro, una sala de oración enorme, verde y dorada, con alfombras infinitas, lámparas de cristal y unos pocos hombres rezando en silencio al fondo.</p>
+{foto("2019-05-22-singapur-mezquita-dentro", "De pie dentro de la mezquita en calcetines y con un sarong largo, con la sala de oración verde, alfombras y lámparas de cristal detrás", "Descalzo y en silencio", vertical=True)}
+
+<h2>Un tejado lleno de dioses</h2>
+<p>A unas calles, el templo hindú de Sri Mariamman. Si la mezquita era sobria, esto es una explosión de color: el tejado está lleno de figuras de dioses, guerreros, vacas, leones y diosas, todos pintados en rosa, azul, verde y dorado, mirando a la calle.</p>
+{foto("2019-05-22-singapur-hindu", "El tejado del templo hindú lleno de figuras de colores de dioses, diosas, una vaca blanca y leones, bajo cúpulas pintadas", "Un tejado lleno de dioses", ancha=True)}
+
+<h2>El templo del Diente de Buda</h2>
+<p>Y un poco más allá, en Chinatown, el templo budista del Diente de Buda: un edificio rojo de varios pisos, con tejados curvos y banderas de colores, encajado entre bloques de viviendas y rascacielos.</p>
+{foto("2019-05-22-singapur-buda-fuera", "El templo del Diente de Buda, rojo y blanco con tejados curvos y banderas budistas, entre edificios altos", "Rojo entre rascacielos", ancha=True)}
+<p>Dentro, una sala roja y dorada, con paredes llenas de pequeños budas iluminados y decenas de personas sentadas en filas, leyendo y rezando en voz baja. Y al fondo, el altar: un buda dorado en un trono, con dos figuras a los lados y dragones pintados detrás.</p>
+{pareja(("2019-05-22-singapur-buda-sala", "Una sala roja y dorada con paredes llenas de pequeños budas y fieles sentados en filas leyendo", "Rezando en filas"), ("2019-05-22-singapur-buda-altar", "Un buda dorado sentado en un trono entre dos figuras de pie, con dragones pintados detrás", "El altar dorado"))}
+
+<h2>Chinatown</h2>
+<p>Salgo a las calles de Chinatown: casas bajas de colores con contraventanas, tiendas de recuerdos, farolillos y carteles en chino colgando sobre la calle, y al fondo, como siempre en esta ciudad, los rascacielos asomando.</p>
+{foto("2019-05-22-singapur-chinatown", "Una calle de Chinatown con casas bajas de colores, carteles colgados con letras chinas y rascacielos al fondo", "Chinatown", ancha=True)}
+<p class="remate">Una mezquita, un templo hindú y uno budista, a un paseo de distancia. Singapur cabe en una mañana. Y el mundo entero, en Singapur.</p>
+"""
+
+def cuerpo_capitulo_98():
+    return f"""
+<p>Hoy toca el Singapur de las postales. Y para llegar a él, nada mejor que seguir el río hasta la bahía.</p>
+
+{trayecto(["Bali", "Singapur", "Sudeste asiático", "España"], 1, estoy=True)}
+
+<h2>Por el río</h2>
+<p>En la orilla del río me encuentro con una escultura que me hace sonreír: un grupo de niños de bronce, desnudos, quitándose la ropa, sentados en el borde y lanzándose al agua uno detrás de otro. Así era el río hace décadas, cuando los chavales del barrio se bañaban aquí.</p>
+{foto("2019-05-23-singapur-ninos-rio", "Esculturas de bronce de cinco niños desnudos en el borde del muelle, uno saltando al río", "Al agua, como antes", ancha=True)}
+<p>Un poco más allá, el Victoria Theatre: un edificio colonial blanco, con una torre del reloj, columnas y un césped perfecto delante. Me tumbo un rato en la hierba, que aquí el calor aprieta.</p>
+{foto("2019-05-23-singapur-victoria", "Sentado en el césped con gafas de sol y camiseta blanca delante del Victoria Theatre, blanco con torre del reloj", "Un respiro en el césped", ancha=True)}
+
+<h2>La bahía</h2>
+<p>Y entonces el río se abre a la bahía, y aparece la Singapur moderna. Rascacielos, una noria gigante y un edificio que parece una fruta llena de pinchos, o un ojo de mosca: la Esplanade, el teatro de la bahía.</p>
+{foto("2019-05-23-singapur-esplanade", "La Esplanade, dos cúpulas cubiertas de pinchos metálicos junto a un puente, con rascacielos y una noria al fondo", "La fruta de pinchos", ancha=True)}
+
+<h2>El Merlion</h2>
+<p>Y en la orilla, el símbolo de la ciudad: el Merlion, un león blanco con cola de pez, escupiendo un chorro de agua a la bahía. Medio león, medio sirena. Todo el mundo hace la misma foto, y yo no iba a ser menos.</p>
+{foto("2019-05-23-singapur-merlion", "El Merlion, un león blanco con cuerpo de pez, escupiendo un chorro de agua a la bahía, con la Esplanade y rascacielos detrás", "Medio león, medio pez", ancha=True)}
+{foto("2019-05-23-singapur-merlion-brazos", "De espaldas con los brazos abiertos frente al Merlion escupiendo agua, con rascacielos y nubes detrás", "La foto obligatoria", ancha=True)}
+
+<h2>Un barco sobre tres torres</h2>
+<p>Al otro lado de la bahía, el edificio más famoso de Singapur: el Marina Bay Sands. Tres torres de cristal unidas arriba por una plataforma enorme con forma de barco, con palmeras y una piscina en lo alto. A su lado, un museo blanco con forma de flor de loto abriéndose.</p>
+{foto("2019-05-23-singapur-mbs", "El Marina Bay Sands, tres torres de cristal con una plataforma en forma de barco encima, junto al museo con forma de flor de loto", "Tres torres y un barco", ancha=True)}
+{pareja(("2019-05-23-singapur-mbs-sentado", "Sentado en un bolardo de piedra junto a la bahía, de perfil, con el Marina Bay Sands detrás", "Mirando la bahía"), ("2019-05-23-singapur-selfie-mbs", "Selfie con gafas de sol con el Marina Bay Sands y la bahía detrás", "Selfie de rigor"))}
+<p>Me siento en la orilla y me quedo mirando. Hace una semana estaba en un arrozal, con un campesino y sus cestas. Hoy, en una de las ciudades más modernas del mundo. Asia es así: cambia de siglo en una hora de avión.</p>
+<p class="remate">En Singapur, hasta los leones tienen cola de pez y los barcos viven en lo alto de los rascacielos.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98}
 
 
 def pagina_articulo(a, prev=None):
