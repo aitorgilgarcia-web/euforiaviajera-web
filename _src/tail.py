@@ -1131,6 +1131,20 @@ ARTICULOS = [
         "hero": ("2019-03-30-canberra-vista", "Canberra vista desde lo alto: una avenida roja recta que cruza el lago hasta el Parlamento, con montañas y nubes al fondo", "50% 60%"),
         "pie_hero": ("Canberra", "Territorio de la Capital Australiana"),
         "card": ("2019-03-30-canberra-fachada-hector", "Con Héctor espalda con espalda delante de la fachada del Parlamento de Australia"),
+        "teaser": ("Próximo capítulo", "Vuelta a la costa."),
+    },
+    {
+        "slug": "eden-de-vuelta-al-mar",
+        "cap": 82,
+        "fecha": "2019-03-31", "fecha_txt": "31 de marzo de 2019",
+        "titulo": "Eden, de vuelta al mar",
+        "lead": "Después de un día entre parlamentos y museos, necesitábamos mar. Bajamos de Canberra hasta Eden, casi en la esquina sureste de Nueva Gales del Sur: bahías enormes, agua que brilla con el sol y acantilados de roca rojiza.",
+        "desc": "31 de marzo de 2019: Eden, en la costa sur de Nueva Gales del Sur, con Héctor. Una bahía enorme de arena dorada y una costa de acantilados de roca rojiza. Capítulo 82 del diario.",
+        "resumen": "Vuelta a la costa en Eden: una bahía enorme y acantilados de roca rojiza.",
+        "desde": "Escrito en la furgoneta, en Eden",
+        "hero": ("2019-03-31-eden-bahia", "Una bahía enorme con una playa larga de arena dorada y el mar brillando con el sol, vista desde lo alto entre árboles", "50% 55%"),
+        "pie_hero": ("Eden", "Costa sur de Nueva Gales del Sur"),
+        "card": ("2019-03-31-eden-costa", "Una costa de acantilados de roca rojiza con vegetación y el mar azul hasta el horizonte"),
         "teaser": ("Próximo capítulo", "Lo que viene después."),
     },
 ]
@@ -3993,7 +4007,25 @@ def cuerpo_capitulo_81():
 <p class="remate">Llevaba meses en Australia y no conocía su capital. Ya no me pillan con esa pregunta.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81}
+
+def cuerpo_capitulo_82():
+    return f"""
+<p>Ayer, la capital: trajes, escaños y piedra. Hoy, el cuerpo pedía otra cosa. Así que bajamos desde Canberra hasta la costa, hasta Eden, un pueblo pequeño casi en la esquina de abajo de Nueva Gales del Sur.</p>
+
+{trayecto(["Canberra", "Eden", "Costa este"], 1, estoy=True)}
+
+<h2>La bahía</h2>
+<p>Desde lo alto de un mirador, entre árboles, aparece la bahía: una playa larguísima de arena dorada que se curva hasta perderse, olas suaves rompiendo en blanco y un mar que, con el sol de frente, brilla como si alguien hubiera tirado purpurina encima.</p>
+{foto("2019-03-31-eden-bahia", "Una bahía enorme con una playa larga de arena dorada y el mar brillando con el sol, vista desde lo alto entre árboles", "El mar, brillando", ancha=True)}
+
+<h2>Roca roja</h2>
+<p>Y hacia el otro lado, la costa cambia. Acantilados de roca rojiza, casi rosa, que caen al agua entre arbustos, calas pequeñas escondidas abajo y un velero blanco solitario en mitad de todo ese azul.</p>
+{foto("2019-03-31-eden-costa", "Una costa de acantilados de roca rojiza con vegetación, calas pequeñas y un velero en el mar azul", "Acantilados de roca roja", ancha=True)}
+<p>Después de semanas de playas tropicales en Queensland, esta costa del sur tiene otro carácter. Más salvaje, más tranquila, menos gente. Y a mí me sigue sorprendiendo que, después de tantos kilómetros, el mar siempre encuentre una forma nueva de ser bonito.</p>
+<p class="remate">Mil kilómetros de costa y todavía no me he cansado del mar.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82}
 
 
 def pagina_articulo(a, prev=None):
