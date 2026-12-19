@@ -1089,7 +1089,21 @@ ARTICULOS = [
         "hero": ("2019-03-27-bondi-tabla", "Con neopreno y una tabla de surf en la arena de Bondi Beach, con el pulgar arriba y las olas detrás", "50% 40%"),
         "pie_hero": ("Bondi Beach", "Sídney"),
         "card": ("2019-03-27-bondi-mural", "Con neopreno y tabla delante de un mural pintado de Bondi Beach"),
-        "teaser": ("Próximo capítulo", "Después de la costa este."),
+        "teaser": ("Próximo capítulo", "Un día más en Sídney."),
+    },
+    {
+        "slug": "sidney-con-otros-ojos",
+        "cap": 79,
+        "fecha": "2019-03-28", "fecha_txt": "28 de marzo de 2019",
+        "titulo": "Sídney, con otros ojos",
+        "lead": "Segundo día en Sídney, esta vez de turista sin prisa con Héctor. El Harbour Bridge desde las escaleras de la Ópera, una fuente con catedral de fondo, un masaje para las espaldas de tantos días de furgoneta y una Volkswagen de las de antes.",
+        "desc": "28 de marzo de 2019: un día por Sídney con Héctor. El Harbour Bridge desde la Ópera, la fuente de Hyde Park frente a la catedral de St Mary, un masaje en un mercado y una furgoneta Volkswagen clásica. Capítulo 79 del diario.",
+        "resumen": "El Harbour Bridge, Hyde Park, un masaje y una Volkswagen clásica: Sídney con Héctor.",
+        "desde": "Escrito en Sídney",
+        "hero": ("2019-03-28-sidney-puente", "Sentado en la barandilla junto a la Ópera, con el Harbour Bridge, ferris y la bahía de Sídney detrás", "50% 45%"),
+        "pie_hero": ("Sídney", "Nueva Gales del Sur"),
+        "card": ("2019-03-28-sidney-fuente", "Con Héctor sentados en una fuente de Hyde Park con la catedral de St Mary detrás"),
+        "teaser": ("Próximo capítulo", "Lo que viene después."),
     },
 ]
 
@@ -3865,7 +3879,30 @@ def cuerpo_capitulo_78():
 <p class="remate">Llegué a Sídney sin saber qué hacer. Vuelvo con una tabla bajo el brazo y toda la costa este a la espalda.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78}
+
+def cuerpo_capitulo_79():
+    return f"""
+<p>La primera vez que estuve en Sídney, hace ocho meses, recorría la ciudad con la cabeza en otra parte, pensando qué iba a hacer con mi vida. Hoy la recorro con calma, con Héctor y con toda la costa este a la espalda. Es la misma ciudad, pero yo ya no soy el mismo que llegó.</p>
+
+{trayecto(["Costa este", "Bondi", "Sídney"], 2, estoy=True)}
+
+<h2>El puente</h2>
+<p>Empezamos por lo obligatorio: la bahía. Desde las escaleras de la Ópera, el Harbour Bridge enorme, con su arco de acero cruzando el agua, y los ferris yendo y viniendo entre barcos de carga y veleros. Es una de esas vistas que has visto mil veces en fotos y que, en persona, sigue impresionando.</p>
+{foto("2019-03-28-sidney-puente", "Sentado en la barandilla junto a la Ópera, con el Harbour Bridge, un ferry y la bahía de Sídney detrás", "Con el Harbour Bridge de fondo", ancha=True)}
+
+<h2>Hyde Park</h2>
+<p>Después, un descanso en Hyde Park. Nos sentamos en el borde de una fuente con estatuas de bronce, chorros de agua y, al fondo, la catedral de St Mary, con sus torres de piedra que parecen sacadas de Europa.</p>
+{foto("2019-03-28-sidney-fuente", "Con Héctor sentados en el borde de una fuente con estatuas de bronce, con la catedral de St Mary detrás", "Con Héctor en Hyde Park", ancha=True)}
+
+<h2>Un masaje y una Volkswagen</h2>
+<p>Semanas durmiendo en una furgoneta pasan factura a la espalda. Así que, en un mercado, nos dimos un capricho: un masaje. Tumbado boca abajo, con los ojos cerrados, por fin noté cómo se iban soltando los kilómetros de carretera.</p>
+{foto("2019-03-28-sidney-masaje", "Tumbado boca abajo en una camilla mientras una masajista le da un masaje en la espalda", "Kilómetros fuera", ancha=True)}
+<p>Y en el mismo mercado, una sorpresa con mensaje: una furgoneta Volkswagen clásica, azul y blanca, impecable. La nuestra no era tan bonita, pero nos ha llevado desde Cairns hasta aquí. No podía irme sin una foto con su abuela.</p>
+{foto("2019-03-28-sidney-furgo", "De pie junto a una furgoneta Volkswagen clásica azul y blanca dentro de un mercado", "La abuela de nuestra furgoneta", ancha=True)}
+<p class="remate">Sídney fue el principio de mi Australia. Ahora empieza a parecerse a un final.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79}
 
 
 def pagina_articulo(a, prev=None):
