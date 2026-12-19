@@ -739,15 +739,29 @@ ARTICULOS = [
         "hero": ("2019-03-30-tangalooma-kayak-orilla", "Sentado en un kayak morado con el remo en alto, junto a la orilla con cabañas y bosque detrás", "50% 55%"),
         "pie_hero": ("Tangalooma", "En kayak"),
         "card": ("2019-03-30-tangalooma-kayak-pie", "De pie en la arena con chaleco salvavidas y remo, junto a un kayak morado y el mar turquesa"),
+        "teaser": ("Próximo capítulo", "El paraíso donde vivía."),
+    },
+    {
+        "slug": "el-paraiso-de-moreton",
+        "cap": 54,
+        "fecha": "2019-04-05", "fecha_txt": "Abril de 2019",
+        "titulo": "El paraíso de Moreton",
+        "lead": "Antes de irme, quiero dejar aquí el sitio donde he vivido siete meses. Una playa de arena blanca, pelícanos paseando por la orilla, estrellas de mar varadas y unos atardeceres que cada noche parecían el último. Así era mi casa.",
+        "desc": "Abril de 2019: Moreton Island vista por quien vivió allí siete meses. La playa de Tangalooma, los pelícanos y cormoranes, las estrellas de mar y los atardeceres sobre la bahía. Capítulo 54 del diario.",
+        "resumen": "La playa, los pelícanos, las estrellas de mar y los atardeceres de la isla donde viví siete meses.",
+        "desde": "Escrito en Moreton Island, los últimos días",
+        "hero": ("2019-04-05-moreton-cielo-rosa", "Atardecer con nubes rosas y naranjas sobre la bahía, con siluetas de gente sentada en la orilla", "50% 50%"),
+        "pie_hero": ("Moreton Island", "Mi casa"),
+        "card": ("2019-04-05-moreton-pelicanos-sol", "Decenas de pelícanos y cormoranes en la arena blanca junto al agua turquesa"),
         "teaser": ("Próximo capítulo", "La despedida."),
     },
     {
         "slug": "adios-tangalooma",
-        "cap": 54,
+        "cap": 55,
         "fecha": "2019-04-07", "fecha_txt": "7 de abril de 2019",
         "titulo": "Adiós, Tangalooma",
         "lead": "Siete meses después de llegar pensando que no aguantaría, hoy me voy de la isla. En el muelle, Isi, Kristy y Nina. Desde el otro lado del cristal del ferry, yo. Y entre medias, una de las mejores etapas de mi vida.",
-        "desc": "7 de abril de 2019: despedida de Tangalooma y de Moreton Island después de siete meses trabajando en el resort. Isi, Kristy y Nina en el muelle. Capítulo 54 del diario.",
+        "desc": "7 de abril de 2019: despedida de Tangalooma y de Moreton Island después de siete meses trabajando en el resort. Isi, Kristy y Nina en el muelle. Capítulo 55 del diario.",
         "resumen": "Último atardecer y despedida en el muelle después de siete meses en la isla.",
         "desde": "Escrito en el ferry, mirando cómo se aleja la isla",
         "hero": ("2019-04-07-tangalooma-despedida", "Isi, Kristy y Nina riéndose en el muelle, vistas a través del cristal mojado del ferry", "50% 50%"),
@@ -2888,7 +2902,7 @@ def cuerpo_capitulo_53():
 """
 
 
-def cuerpo_capitulo_54():
+def cuerpo_capitulo_55():
     return f"""
 <p>Hoy me voy de Tangalooma.</p>
 <p>Llegué el 11 de septiembre con un currículum inventado, sin haber servido una copa en mi vida y con la sensación de que esto no era para mí. Siete meses después, me voy con la maleta llena de camisas hawaianas, un inglés que por fin sale solo y la cabeza llena de caras y nombres.</p>
@@ -2909,7 +2923,34 @@ def cuerpo_capitulo_54():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54}
+
+def cuerpo_capitulo_54():
+    return f"""
+<p>Quedan pocos días. Y antes de que se me olvide cómo era esto, quiero dejarlo escrito y fotografiado. No la barra, ni los turnos, ni las fiestas. El sitio. La isla en la que me he despertado cada mañana durante siete meses.</p>
+
+<h2>Una playa de postal</h2>
+<p>Moreton Island es casi toda arena. La playa de Tangalooma es larguísima y blanca, con palmeras, césped junto al paseo, el bosque subiendo por la colina al fondo y el agua de un azul que cambia con cada nube. Delante, el resort, con sus banderas australianas ondeando sobre la arena.</p>
+{foto("2019-04-05-moreton-playa-alto", "La playa de Tangalooma vista desde arriba, con palmeras, césped, una carpa morada y la colina de bosque al fondo", "La playa, desde arriba", ancha=True)}
+{foto("2019-04-05-moreton-resort", "El edificio del resort frente a la arena, con carpas blancas, banderas australianas y bosque detrás", "Mi lugar de trabajo, visto desde la arena", ancha=True)}
+
+<h2>Los vecinos</h2>
+<p>Aquí los vecinos más fieles no son personas. Son los pelícanos. Se plantan en la orilla con sus picos enormes, rodeados de cormoranes blancos y negros, y se quedan ahí como si la playa fuera suya. Que, en realidad, lo es. Algunos días hay unos pocos; otros, decenas, tomando el sol todos juntos.</p>
+{foto("2019-04-05-moreton-pelicanos-sol", "Decenas de pelícanos y cormoranes en la arena blanca junto al agua turquesa, con barcos y la isla al fondo", "La playa es suya", ancha=True)}
+{foto("2019-04-05-moreton-pelicanos", "Un grupo de pelícanos y cormoranes en la orilla en un día nublado, con la playa curvándose al fondo", "Reunión en la orilla", ancha=True)}
+<p>Y a veces, al bajar la marea, aparecen estrellas de mar en la arena mojada. Una detrás de otra, como si alguien hubiera ido dejando un camino.</p>
+{foto("2019-04-05-moreton-estrellas", "Varias estrellas de mar sobre la arena mojada, una de ellas roja y blanca en primer plano", "Un camino de estrellas", vertical=True)}
+
+<h2>Los atardeceres</h2>
+<p>Pero lo que más voy a echar de menos son los atardeceres. Tangalooma mira hacia tierra firme, así que el sol se pone cada tarde sobre la bahía. Y cada día es distinto: a veces blanco y brillante sobre el agua, a veces rosa, a veces naranja, a veces con nubes de tormenta y un solo rayo de luz colándose entre ellas.</p>
+{foto("2019-04-05-moreton-cielo-rosa", "Nubes rosas y naranjas sobre la bahía al atardecer, con siluetas de gente sentada en la orilla", "El cielo, ardiendo", ancha=True)}
+{pareja(("2019-04-05-moreton-atardecer-rosa", "El sol rosa tocando el horizonte del mar, con olas suaves y gaviotas en la orilla", "Rosa"), ("2019-04-05-moreton-reflejo", "El sol entre nubes oscuras reflejado en el mar y en la arena mojada", "Reflejos"))}
+{pareja(("2019-04-05-moreton-muelle-atardecer", "Barcos fondeados y el muelle con el ferry al atardecer", "El muelle, al caer el sol"), ("2019-04-05-moreton-sol-barca", "El sol brillante sobre el mar con una barca y un velero a lo lejos", "Una barca bajo el sol"))}
+{foto("2019-04-05-moreton-nubes-muelle", "Vista desde lo alto de la playa con el muelle, los kayaks y nubes grandes sobre la bahía al atardecer", "Desde la terraza, la última luz", ancha=True)}
+<p>Muchas noches, al acabar el turno o en mis días libres, bajaba a la arena solo para ver esto. Gente sentada en la orilla, en silencio, mirando lo mismo. Y yo pensando siempre lo mismo: qué suerte he tenido de vivir aquí.</p>
+<p class="remate">Siete meses en el paraíso. Y no me he cansado ni un solo día.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55}
 
 
 def pagina_articulo(a, prev=None):
