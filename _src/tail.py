@@ -725,7 +725,35 @@ ARTICULOS = [
         "hero": ("2019-03-15-tangalooma-puf", "Recostado en un puf negro en la arena blanca junto a una palmera, con una red de voleibol y el mar turquesa detrás", "50% 55%"),
         "pie_hero": ("Tangalooma", "Día libre"),
         "card": ("2019-03-15-tangalooma-comida-mar", "Comiendo con una amiga en una terraza con palmeras y el mar turquesa de fondo"),
-        "teaser": ("Próximo capítulo", "Seguimos en Tangalooma."),
+        "teaser": ("Próximo capítulo", "En kayak por la bahía."),
+    },
+    {
+        "slug": "en-kayak-por-tangalooma",
+        "cap": 53,
+        "fecha": "2019-03-30", "fecha_txt": "Marzo de 2019",
+        "titulo": "En kayak por Tangalooma",
+        "lead": "Un chaleco salvavidas, un kayak morado y el agua más transparente que he visto en mucho tiempo. Mis últimas semanas en la isla las estoy exprimiendo: remar por la bahía, cafés con el portátil, cervezas y paseos por la orilla entre gaviotas.",
+        "desc": "Marzo de 2019: últimas semanas en Tangalooma, Moreton Island. Kayak por la bahía, paseos por la playa, cafés y cervezas con amigos antes de dejar la isla. Capítulo 53 del diario.",
+        "resumen": "Kayak por la bahía, paseos entre gaviotas y cafés con amigos en las últimas semanas en la isla.",
+        "desde": "Escrito en Tangalooma, con los brazos cansados de remar",
+        "hero": ("2019-03-30-tangalooma-kayak-orilla", "Sentado en un kayak morado con el remo en alto, junto a la orilla con cabañas y bosque detrás", "50% 55%"),
+        "pie_hero": ("Tangalooma", "En kayak"),
+        "card": ("2019-03-30-tangalooma-kayak-pie", "De pie en la arena con chaleco salvavidas y remo, junto a un kayak morado y el mar turquesa"),
+        "teaser": ("Próximo capítulo", "La despedida."),
+    },
+    {
+        "slug": "adios-tangalooma",
+        "cap": 54,
+        "fecha": "2019-04-07", "fecha_txt": "7 de abril de 2019",
+        "titulo": "Adiós, Tangalooma",
+        "lead": "Siete meses después de llegar pensando que no aguantaría, hoy me voy de la isla. En el muelle, Isi, Kristy y Nina. Desde el otro lado del cristal del ferry, yo. Y entre medias, una de las mejores etapas de mi vida.",
+        "desc": "7 de abril de 2019: despedida de Tangalooma y de Moreton Island después de siete meses trabajando en el resort. Isi, Kristy y Nina en el muelle. Capítulo 54 del diario.",
+        "resumen": "Último atardecer y despedida en el muelle después de siete meses en la isla.",
+        "desde": "Escrito en el ferry, mirando cómo se aleja la isla",
+        "hero": ("2019-04-07-tangalooma-despedida", "Isi, Kristy y Nina riéndose en el muelle, vistas a través del cristal mojado del ferry", "50% 50%"),
+        "pie_hero": ("Tangalooma", "La despedida"),
+        "card": ("2019-04-07-tangalooma-silueta", "Silueta de pie en la orilla mirando el mar con el sol brillando entre las nubes"),
+        "teaser": ("Próximo capítulo", "Seguimos en Australia."),
     },
 ]
 
@@ -2833,7 +2861,55 @@ def cuerpo_capitulo_52():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52}
+
+def cuerpo_capitulo_53():
+    return f"""
+<p>Me queda poco en la isla y lo noto en cómo uso los días libres. Ya no me vale con tumbarme en el puf. Quiero hacer todo lo que todavía no he hecho. Así que hoy, kayak.</p>
+
+<h2>Chaleco y remo</h2>
+<p>Chaleco salvavidas rojo, un kayak morado y blanco, y la bahía por delante. El agua aquí es tan clara que, remando cerca de la orilla, ves la arena del fondo como si no hubiera agua. Al fondo, el muelle con el ferry, las barcazas que salen a ver los delfines y las motos de agua esperando turistas.</p>
+{pareja(("2019-03-30-tangalooma-kayak-pie", "De pie en la arena con chaleco salvavidas y remo junto al kayak", "Listo para salir"), ("2019-03-30-tangalooma-kayak-amiga", "Una amiga con visera y chaleco posando con el remo junto al kayak", "Compañera de remo"))}
+{foto("2019-03-30-tangalooma-kayak-agua", "Una amiga con chaleco empujando el kayak en el agua transparente, con una barcaza detrás", "Al agua", ancha=True)}
+<p>Remar es más difícil de lo que parece. El kayak gira cuando no quieres, el remo salpica más de la cuenta y, al principio, avanzas más hacia los lados que hacia delante. Pero cuando le coges el truco, te alejas de la orilla y ves la isla entera desde el agua, con la duna de arena asomando entre el bosque.</p>
+{foto("2019-03-30-tangalooma-remando", "Remando en el kayak en aguas tranquilas, con la isla y veleros al fondo", "Bahía adentro", vertical=True)}
+{pareja(("2019-03-30-tangalooma-kayak-orilla", "En el kayak junto a la orilla, con las cabañas del resort detrás", "Con el resort de fondo"), ("2019-03-30-tangalooma-kayak-sonrisa", "Sonriendo en el kayak con el remo, en mitad del agua turquesa", "Feliz en el agua"))}
+
+<h2>La orilla</h2>
+<p>Otros días, solo pasear. Descalzo por la orilla, con las gaviotas abriéndose a mi paso, las barcazas fondeadas y nubes enormes encima del mar. O apoyado en la barandilla de madera, mirando el agua sin pensar en nada.</p>
+{pareja(("2019-03-30-tangalooma-baranda", "Apoyado en una barandilla de madera frente a la playa con barcazas en el mar", "Mirando el agua"), ("2019-03-30-tangalooma-gaviotas", "Paseando por la orilla entre gaviotas, con barcazas y la isla al fondo", "Entre gaviotas"))}
+{pareja(("2019-03-30-tangalooma-cesped", "Selfie en el césped con dos amigas sobre toallas", "Toallas al sol"), ("2019-03-30-tangalooma-playa-amiga", "Sentado en la arena con una amiga, haciendo el signo de la paz, con el edificio del resort detrás", "Tarde de playa"))}
+
+<h2>Cafés, portátil y cervezas</h2>
+<p>Y entre playa y playa, cafés con el portátil abierto, auriculares al cuello y amigos que se asoman a la foto con el taco de billar en la mano. Empiezo a pensar en lo que viene después, en buscar el siguiente paso. Pero sin prisas: todavía estoy aquí.</p>
+{pareja(("2019-03-30-tangalooma-cafe-grupo", "Selfie en la cafetería con el portátil y tres amigos detrás, uno con un taco de billar", "Café con público"), ("2019-03-30-tangalooma-cafe", "Selfie de una amiga riéndose conmigo detrás, con gorra y auriculares", "Pausa para el café"))}
+{foto("2019-03-30-tangalooma-cervezas-mural", "Selfie con dos amigos y dos pintas delante de un mural de colores", "Cervezas con mural", ancha=True)}
+{foto("2019-03-30-tangalooma-amigos-turno", "Con dos amigos, yo con camisa hawaiana y la placa del resort", "Visitas en mi turno", vertical=True)}
+<p class="remate">Cuando sabes que algo se acaba, lo disfrutas el doble.</p>
+"""
+
+
+def cuerpo_capitulo_54():
+    return f"""
+<p>Hoy me voy de Tangalooma.</p>
+<p>Llegué el 11 de septiembre con un currículum inventado, sin haber servido una copa en mi vida y con la sensación de que esto no era para mí. Siete meses después, me voy con la maleta llena de camisas hawaianas, un inglés que por fin sale solo y la cabeza llena de caras y nombres.</p>
+
+<h2>El último atardecer</h2>
+<p>Anoche bajé a la playa por última vez. El sol detrás de las nubes, el agua brillando, un velero a lo lejos y una barca fondeada cerca de la orilla. Me quedé de pie mirando el mar un buen rato, intentando guardármelo todo.</p>
+{foto("2019-04-07-tangalooma-silueta", "Silueta de pie en la orilla mirando el mar, con el sol entre las nubes y una barca", "El último atardecer", ancha=True)}
+
+<h2>En el muelle</h2>
+<p>Esta mañana, el muelle. El ferry esperando y, en la madera, Isi, Kristy y Nina, que han venido a despedirme. Abrazos, risas y alguna lágrima disimulada detrás de las gafas de sol.</p>
+<p>Ya dentro del ferry, con el cristal mojado por el agua, les hice la última foto. Ellas, riéndose al otro lado. Yo, con un nudo en la garganta.</p>
+{foto("2019-04-07-tangalooma-despedida", "Isi, Kristy y Nina riéndose en el muelle, vistas a través del cristal mojado del ferry", "Isi, Kristy y Nina, desde el ferry", ancha=True)}
+
+<h2>Lo que me llevo</h2>
+<p>Me llevo a René, que se arriesgó con un camarero sin experiencia. Me llevo a Erica, a Lochie, a Isabelle, a Storm, a Charlie, a Dominic, a Jackson. Me llevo a Isi, a Kristy y a Nina en el muelle. Me llevo las comidas en el comedor de la tortuga, las cervezas al acabar el turno, el puf de la playa, el kayak y los atardeceres rosas.</p>
+<p>Y me llevo una lección: a veces, lo que al principio parece que no es para ti acaba siendo justo lo que necesitabas.</p>
+<p class="remate">Llegué pensando que no aguantaría seis meses. Me voy deseando quedarme seis más.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54}
 
 
 def pagina_articulo(a, prev=None):
