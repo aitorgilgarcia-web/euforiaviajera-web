@@ -3748,13 +3748,13 @@ def cuerpo_capitulo_75():
 <h2>Emerald Beach</h2>
 <p>Por la tarde llegamos a Emerald Beach. Desde lo alto del cabo, una playa larga con olas suaves y el bosque detrás.</p>
 {foto("2019-03-23-emerald-playa", "Una playa larga de arena con olas suaves y colinas de bosque detrás, vista desde un cabo con hierba", "Emerald Beach desde el cabo", ancha=True)}
-<p>Pero lo que de verdad nos esperaba estaba en la hierba. Canguros. No uno ni dos: decenas. Salvajes, pastando tranquilamente entre las casas, en la colina, junto a la carretera, con el mar de fondo. Llevaba más de un año en esta parte del mundo y nunca había visto nada así.</p>
+<p>Pero lo que de verdad nos esperaba estaba en la hierba. Canguros. No uno ni dos: decenas. Salvajes, pastando tranquilamente entre las casas, en la colina, junto a la carretera, con el mar de fondo. Como si fuera lo más normal del mundo.</p>
 {foto("2019-03-23-emerald-mar", "Decenas de canguros pastando en la hierba con el mar, una bahía y un cabo de rocas al fondo", "Canguros con vistas al mar", ancha=True)}
 {foto("2019-03-23-emerald-colina", "Agachado en la hierba con canguros pastando detrás, en una colina con casas", "Los vecinos", ancha=True)}
 {pareja(("2019-03-23-emerald-banderines", "Un grupo de canguros pastando junto a una cuerda con banderines naranjas, con casas detrás", "Entre las casas"), ("2019-03-23-emerald-dos", "Dos canguros de cerca, uno sentado mirando a cámara", "Nos miran"))}
 <p>Y de repente, dos se ponen de pie, uno frente al otro, y empiezan a darse manotazos. Boxeo de canguros, en directo, delante de un buzón.</p>
 {foto("2019-03-23-emerald-boxeo", "Dos canguros de pie, uno frente al otro, peleando con las patas delanteras junto a una carretera", "Combate en el barrio", ancha=True)}
-<p>Me agacho despacio, sin hacer ruido, y uno se queda quieto a mi lado, mirando a la cámara como si posara. La foto que llevaba más de un año buscando.</p>
+<p>Me agacho despacio, sin hacer ruido, y uno se queda quieto a mi lado, mirando a la cámara como si posara. La foto más australiana de todo el viaje.</p>
 {foto("2019-03-23-emerald-canguro-yo", "Agachado en la hierba junto a un canguro que mira a cámara, al atardecer", "Por fin, la foto", ancha=True)}
 {foto("2019-03-23-emerald-acantilado", "De pie en lo alto del cabo con los brazos levantados al cielo, frente al mar al atardecer", "Gracias, Australia", ancha=True)}
 <p class="remate">Pozas de cristal por la mañana, canguros al atardecer. Si alguien me pregunta qué es Australia, le enseño este día.</p>
