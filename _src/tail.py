@@ -1189,6 +1189,20 @@ ARTICULOS = [
         "card": ("2019-04-09-cooberpedy-salon", "Un salón excavado en la roca bajo tierra, con sofá de cuero, lámpara de araña y paredes de piedra rosada"),
         "teaser": ("Próximo capítulo", "Más desierto, rumbo a Darwin."),
     },
+    {
+        "slug": "alice-springs-en-el-corazon-rojo",
+        "cap": 86,
+        "fecha": "2019-04-10", "fecha_txt": "10 de abril de 2019",
+        "titulo": "Alice Springs, en el corazón rojo",
+        "lead": "Cientos de kilómetros de desierto después, aparece Alice Springs, justo en el centro de Australia. Una vieja estación de telégrafo de piedra, la ciudad rodeada de montañas rojas y una tarde cara a cara con los reptiles del desierto: dragones, varanos, pitones y un cocodrilo enorme.",
+        "desc": "10 de abril de 2019: Alice Springs, en el centro de Australia, durante la ruta por el desierto hacia Darwin. La antigua estación de telégrafo, la ciudad desde lo alto y un centro de reptiles con lagartos, pitones y un cocodrilo. Capítulo 86 del diario.",
+        "resumen": "Alice Springs, en pleno centro de Australia: telégrafo de piedra, montañas rojas y reptiles del desierto.",
+        "desde": "Escrito en Alice Springs, en el centro de Australia",
+        "hero": ("2019-04-10-alice-vista", "Vista de Alice Springs desde lo alto, con la ciudad entre árboles y una cordillera rojiza al fondo bajo un cielo azul", "50% 60%"),
+        "pie_hero": ("Alice Springs", "Territorio del Norte"),
+        "card": ("2019-04-10-alice-clamidosaurio", "Un lagarto de gorguera mirando de frente, con la gorguera de escamas colgando bajo la cabeza"),
+        "teaser": ("Próximo capítulo", "Más desierto, rumbo a Darwin."),
+    },
 ]
 
 
@@ -4179,7 +4193,39 @@ def cuerpo_capitulo_85():
 <p class="remate">Ayer, acantilados sobre el océano. Hoy, un pueblo que vive bajo tierra. Australia no deja de cambiar de planeta.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85}
+
+def cuerpo_capitulo_86():
+    return f"""
+<p>Desde Coober Pedy, la carretera sigue recta hacia el norte. Horas y horas de tierra roja, arbustos y algún camión enorme que pasa como un tren. Cruzo de Australia Meridional al Territorio del Norte y, por fin, en mitad de todo, aparece Alice Springs: la ciudad que está justo en el corazón del país.</p>
+
+{trayecto(["Coober Pedy", "Alice Springs", "Darwin"], 1, estoy=True)}
+
+<h2>La estación del telégrafo</h2>
+<p>Esta ciudad nació por un cable. Aquí se levantó una estación de la línea de telégrafo que cruzaba el continente de sur a norte, y todavía se conserva: casas de piedra, techos de chapa y un cartel que dice <em>Post and Telegraph Office</em>. Bancos de madera a la sombra del porche y un silencio que solo rompen los pájaros.</p>
+{foto("2019-04-10-alice-telegrafo", "Un edificio antiguo de piedra con techo de chapa y un cartel de Post and Telegraph Office, entre árboles y rocas", "La vieja estación del telégrafo", ancha=True)}
+{foto("2019-04-10-alice-bancos", "Una fila de bancos de madera y hierro negro bajo el porche de un edificio de piedra", "A la sombra del porche", ancha=True)}
+<p>Doy un paseo por los senderos de alrededor, entre arbustos secos y árboles retorcidos, con la tierra naranja crujiendo bajo las zapatillas. Hace calor, pero es un calor seco, de desierto.</p>
+{foto("2019-04-10-alice-yo", "Caminando con gorra granate por un sendero de tierra naranja entre árboles secos bajo un cielo azul intenso", "Paseo por el monte", ancha=True)}
+
+<h2>La ciudad desde arriba</h2>
+<p>Subo a una colina para ver la ciudad entera. Y ahí lo entiendes: Alice Springs es un oasis de casas y árboles atrapado entre montañas rojas, con el desierto extendiéndose a todos los lados. Lo más cercano está a cientos de kilómetros.</p>
+{foto("2019-04-10-alice-vista", "Vista de Alice Springs desde lo alto, con la ciudad entre árboles y una cordillera rojiza al fondo", "Un oasis entre montañas rojas", ancha=True)}
+
+<h2>Los dueños del desierto</h2>
+<p>Y por la tarde, un plan que en Australia es casi obligatorio: conocer a los que de verdad mandan aquí. En un centro de reptiles se pueden ver de cerca los animales que viven en este desierto. Y son de película.</p>
+<p>Un geco con el cuerpo lleno de pinchos, del mismo color que la arena, casi invisible. Y un lagarto de gorguera, el que despliega esa especie de cuello enorme para asustar, mirándome de frente como si el intruso fuera yo.</p>
+{pareja(("2019-04-10-alice-geco", "Un geco con el cuerpo cubierto de pinchos sobre arena roja, junto a hierba seca", "Camuflaje perfecto"), ("2019-04-10-alice-clamidosaurio", "Un lagarto de gorguera mirando de frente, con la gorguera de escamas colgando bajo la cabeza", "El de la gorguera"))}
+<p>Dragones barbudos tomando el sol en troncos secos, tan quietos que parecen de madera.</p>
+{pareja(("2019-04-10-alice-dragon-tronco", "Un dragón barbudo subido a un tronco seco junto a una pared", "Escalando"), ("2019-04-10-alice-dragones", "Dos dragones barbudos tomando el sol sobre ramas secas en la arena roja", "Tomando el sol"))}
+<p>Una pitón enroscada sobre sí misma, gorda, con la cabeza apoyada encima del cuerpo. Y un varano enorme, tumbado en la arena con las uñas clavadas en una roca.</p>
+{pareja(("2019-04-10-alice-piton", "Una pitón enroscada con manchas claras y oscuras, con la cabeza apoyada sobre el cuerpo", "Enroscada"), ("2019-04-10-alice-varano", "Un varano grande tumbado en la arena junto a una roca y un tubo", "El varano"))}
+<p>Y el final, detrás de unas rejas: un cocodrilo de agua salada. Desde arriba parece tranquilo. Pero cuando bajas a la ventana que da al fondo de la piscina y lo ves caminar bajo el agua, enseñando todos los dientes, se te quitan las ganas de bañarte en cualquier río del norte.</p>
+{foto("2019-04-10-alice-cocodrilo-rejas", "Un cocodrilo visto desde arriba a través de unas rejas, en una piscina de agua clara", "Detrás de las rejas", ancha=True)}
+{foto("2019-04-10-alice-cocodrilo-agua", "Un cocodrilo caminando por el fondo de una piscina, visto a través del cristal, con su reflejo en la superficie", "Bajo el agua", ancha=True)}
+<p class="remate">En el centro exacto de Australia, rodeado de desierto. Y todavía me quedan más de mil kilómetros hasta Darwin.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86}
 
 
 def pagina_articulo(a, prev=None):
