@@ -1159,7 +1159,21 @@ ARTICULOS = [
         "hero": ("2019-04-01-melbourne-puesta", "El sol poniéndose sobre la bahía de Melbourne, con el cielo naranja y un reflejo dorado en el agua", "50% 50%"),
         "pie_hero": ("Melbourne", "Victoria"),
         "card": ("2019-04-01-melbourne-casetas-sentado", "Sentado en la escalera de una caseta de playa pintada con la bandera australiana, junto a otras de colores"),
-        "teaser": ("Próximo capítulo", "Solo, hacia el sur."),
+        "teaser": ("Próximo capítulo", "La Great Ocean Road."),
+    },
+    {
+        "slug": "great-ocean-road-solo-hacia-darwin",
+        "cap": 84,
+        "fecha": "2019-04-06", "fecha_txt": "6 de abril de 2019",
+        "titulo": "Great Ocean Road, solo hacia Darwin",
+        "lead": "Una furgoneta que tengo que llevar desde Melbourne hasta Darwin, al otro lado del país. Gasolina de mi bolsillo, días pagados. Y para empezar, una de las carreteras más bonitas del mundo: la Great Ocean Road y sus Doce Apóstoles.",
+        "desc": "6 al 8 de abril de 2019: empiezo a viajar solo por Australia con una furgoneta de transfer car de Melbourne a Darwin. La Great Ocean Road, un koala salvaje, los Doce Apóstoles y Loch Ard Gorge. Capítulo 84 del diario.",
+        "resumen": "Furgoneta de transfer car hasta Darwin y primeros días solo por la Great Ocean Road y los Doce Apóstoles.",
+        "desde": "Escrito en la furgoneta, en la Great Ocean Road",
+        "hero": ("2019-04-06-oceanroad-apostoles-sol", "Los Doce Apóstoles, columnas de roca en el mar junto a acantilados, a contraluz con el sol entre nubes", "50% 55%"),
+        "pie_hero": ("Great Ocean Road", "Victoria"),
+        "card": ("2019-04-06-oceanroad-arco-yo", "Con gafas de sol delante del arco de troncos con el cartel de Great Ocean Road"),
+        "teaser": ("Próximo capítulo", "Rumbo a Darwin."),
     },
 ]
 
@@ -4071,7 +4085,43 @@ def cuerpo_capitulo_83():
 <p class="remate">Se acaba la costa este. Empieza el resto de Australia.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83}
+
+def cuerpo_capitulo_84():
+    return f"""
+<p>Héctor ya vuela hacia España. Y yo, por primera vez en semanas, estoy solo. Con una furgoneta, un mapa enorme por delante y una meta: Darwin, en la otra punta de Australia.</p>
+
+{trayecto(["Melbourne", "Great Ocean Road", "Desierto", "Darwin"], 1, estoy=True)}
+
+<h2>Otra vez, transfer car</h2>
+<p>Ya lo hice en Nueva Zelanda, cuando me quedé <a href="/experiencias/atrapado-en-picton/">atrapado en Picton</a>: el <em>transfer car</em>. Empresas de alquiler que necesitan mover sus vehículos de una ciudad a otra y te los dejan si los llevas tú. Esta vez el trato es este: recojo una furgoneta en Melbourne y la tengo que entregar en Darwin. La gasolina la pago yo, pero me pagan los días que la tengo.</p>
+<p>Así que tengo coche, tengo casa sobre ruedas y tengo unos cuantos miles de kilómetros por delante. No suena mal para alguien que no sabe dónde va a estar dentro de un mes.</p>
+
+<h2>La carretera</h2>
+<p>La primera parada es obligatoria: el arco de troncos que marca la entrada de la Great Ocean Road. La carretera se construyó como homenaje a los soldados que volvieron de la Primera Guerra Mundial, y hoy es una de las rutas costeras más famosas del mundo.</p>
+{foto("2019-04-06-oceanroad-arco", "El arco de troncos de la Great Ocean Road sobre la carretera, con cipreses detrás", "La puerta de la carretera", ancha=True)}
+{foto("2019-04-06-oceanroad-arco-yo", "Con gafas de sol delante del arco de troncos con el cartel de Great Ocean Road", "Empieza la ruta", ancha=True)}
+<p>Y enseguida entiendes por qué. La carretera va colgada de la ladera, con el monte verde a un lado y el océano rompiendo contra las rocas al otro.</p>
+{foto("2019-04-06-oceanroad-costa", "La carretera colgada en la ladera de una montaña verde sobre una costa de rocas con olas y agua turquesa", "Colgada sobre el mar", ancha=True)}
+<p>Entre curva y curva, paro en un bosque de eucaliptos. Miro hacia arriba y ahí está: un koala, hecho una bola en la horquilla de un árbol, durmiendo como si el mundo no fuera con él. Salvaje y sin vallas.</p>
+{foto("2019-04-06-oceanroad-koala", "Un koala dormido en la horquilla de un eucalipto alto, visto desde abajo", "Mi primer compañero de viaje", vertical=True)}
+
+<h2>Los Doce Apóstoles</h2>
+<p>Y luego, el plato fuerte. Los Doce Apóstoles: columnas de roca que se levantan del mar, separadas de unos acantilados enormes que el océano lleva miles de años mordiendo. Ya no quedan doce, el mar se ha ido llevando algunos. Pero los que quedan, a contraluz, con el sol reflejado en el agua, parecen de otro planeta.</p>
+{foto("2019-04-06-oceanroad-apostoles-sol", "Los Doce Apóstoles a contraluz, columnas de roca en el mar junto a los acantilados con el sol entre nubes", "Los Apóstoles, a contraluz", ancha=True)}
+{pareja(("2019-04-06-oceanroad-apostoles-bn", "Columnas de roca oscura en un mar plateado junto a una playa y acantilados", "En plata"), ("2019-04-06-oceanroad-apostoles-acantilado", "Los Apóstoles y el acantilado en sombra con un rayo de sol cruzando el cielo", "Rayo de sol"))}
+<p>Al caer la tarde, la luz cambia y la roca se vuelve dorada.</p>
+{foto("2019-04-06-oceanroad-dos-apostoles", "Dos columnas de roca dorada en el mar con olas blancas y acantilados al fondo, bajo nubes oscuras", "Dorados al atardecer", ancha=True)}
+{pareja(("2019-04-06-oceanroad-acantilado-dorado", "Un acantilado amarillo iluminado por el sol sobre el mar, con gente en un mirador al fondo", "El acantilado"), ("2019-04-06-oceanroad-mirador-yo", "Apoyado en la barandilla del mirador con los Doce Apóstoles detrás", "Mirando lo que queda"))}
+
+<h2>Loch Ard Gorge</h2>
+<p>Un poco más allá, una cala escondida entre dos paredes de roca, con una playa pequeña al fondo y el mar entrando por la abertura. Bajo hasta la arena, las olas casi me llegan a las zapatillas y, solo, sin nadie que me haga la foto con prisas, levanto los brazos y miro al cielo.</p>
+{foto("2019-04-06-oceanroad-gorge", "Una cala entre dos acantilados dorados con el mar entrando entre ellos", "Loch Ard Gorge desde arriba", ancha=True)}
+{foto("2019-04-06-oceanroad-gorge-yo", "En la orilla de la cala con los brazos abiertos mirando al cielo, entre las dos paredes de roca", "Solo, y feliz", ancha=True)}
+<p>Viajar solo da un poco de miedo al principio. Pero hay momentos, como este, en los que entiendes que no estás solo. Estás contigo.</p>
+<p class="remate">Melbourne queda atrás. Darwin, a miles de kilómetros. Y entre medias, todo lo que me quede por descubrir.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84}
 
 
 def pagina_articulo(a, prev=None):
