@@ -923,6 +923,20 @@ ARTICULOS = [
         "card": ("2019-03-12-daintree-cocodrilo", "Un cocodrilo con la boca abierta tumbado en la arena entre ramas en la orilla del río"),
         "teaser": ("Próximo capítulo", "La Gran Barrera de Coral."),
     },
+    {
+        "slug": "la-gran-barrera-a-mi-manera",
+        "cap": 67,
+        "fecha": "2019-03-13", "fecha_txt": "13 de marzo de 2019",
+        "titulo": "La Gran Barrera, a mi manera",
+        "lead": "Venía a bucear en el arrecife más grande del mundo. Lo intenté, de verdad. Pero sin experiencia, bajo el agua, aquello no era fácil, y me acabaron sacando. Así que me quedé con lo que sí sé hacer: gafas, tubo y la Gran Barrera de Coral a mis pies.",
+        "desc": "13 de marzo de 2019: excursión en barco desde Cairns a la Gran Barrera de Coral. Un intento de submarinismo sin experiencia que no salió bien y un día de snorkel sobre el arrecife. Capítulo 67 del diario.",
+        "resumen": "Intenté bucear en la Gran Barrera de Coral, no pude, y me quedé con el snorkel.",
+        "desde": "Escrito en Cairns, con sal todavía en la piel",
+        "hero": ("2019-03-13-barrera-mar", "Decenas de personas haciendo snorkel en el mar abierto azul de la Gran Barrera de Coral, con una boya amarilla en primer plano", "50% 55%"),
+        "pie_hero": ("Gran Barrera de Coral", "Queensland"),
+        "card": ("2019-03-13-barrera-gafas", "Selfie con traje de licra azul, gafas de buceo amarillas y tubo, con el pulgar arriba dentro del barco"),
+        "teaser": ("Próximo capítulo", "Seguimos por la costa este."),
+    },
 ]
 
 
@@ -3414,7 +3428,31 @@ def cuerpo_capitulo_66():
 <p class="remate">Ayer, la playa. Hoy, la selva y los cocodrilos. Mañana, el arrecife más grande del mundo.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66}
+
+def cuerpo_capitulo_67():
+    return f"""
+<p>Hoy tocaba uno de esos días que llevas marcados en la lista desde antes de salir de casa: la Gran Barrera de Coral. El arrecife más grande del mundo, a unas horas en barco de Cairns.</p>
+
+{trayecto(["Cairns", "Gran Barrera de Coral", "Cairns"], 1, estoy=True)}
+
+<h2>Vestido para la ocasión</h2>
+<p>En el barco te dan un traje de licra azul de cuerpo entero, con capucha y todo, para protegerte del sol y de las medusas. Elegante no es. Pero aquí vamos todos igual, así que nadie se ríe de nadie. O nos reímos todos.</p>
+{pareja(("2019-03-13-barrera-traje", "Selfie con traje de licra azul con capucha dentro del barco, señalando con el pulgar", "Uniforme de arrecife"), ("2019-03-13-barrera-gafas", "Selfie con el traje azul, gafas de buceo amarillas y tubo en la boca, con el pulgar arriba", "Listo para el agua"))}
+
+<h2>El intento</h2>
+<p>Mi plan era bucear. Con botella, de verdad, bajar hasta el coral. Las botellas estaban alineadas en la plataforma del barco, la tripulación preparada, el agua transparente.</p>
+{foto("2019-03-13-barrera-plataforma", "Vista desde arriba de la plataforma del barco con una fila de botellas de buceo, dos tripulantes y gente haciendo snorkel en el agua turquesa", "La plataforma, desde arriba", ancha=True)}
+<p>Pero no tengo experiencia, y una cosa es imaginarlo y otra muy distinta es estar ahí abajo, respirando por un regulador, con el agua apretando y el cuerpo pidiéndote salir. Lo intenté. De verdad que lo intenté. Pero no era fácil, y al final me sacaron.</p>
+<p>Durante un momento me sentí un poco ridículo. Venir hasta aquí para no poder bajar.</p>
+
+<h2>Con el tubo, mejor</h2>
+<p>Y entonces me puse las gafas, el tubo, y me tiré al agua como todos los demás. Flotando, con la cara dentro del mar y el arrecife ahí debajo. Y ¿sabes qué? Fue suficiente. Más que suficiente.</p>
+{foto("2019-03-13-barrera-mar", "Decenas de personas haciendo snorkel en el mar abierto, con el arrecife oscureciendo el agua y una boya amarilla en primer plano", "Mar abierto, arrecife debajo", ancha=True)}
+<p>Mar abierto hasta el horizonte, sin tierra a la vista, y debajo, todo un mundo. No bajé hasta el fondo, pero lo vi desde arriba, a mi ritmo, sin miedo.</p>
+<p class="remate">No buceé en la Gran Barrera. Pero estuve en ella. Y eso no me lo quita nadie.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67}
 
 
 def pagina_articulo(a, prev=None):
