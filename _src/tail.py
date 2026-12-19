@@ -699,6 +699,20 @@ ARTICULOS = [
         "card": ("2019-02-01-tangalooma-atardecer", "Selfie con camisa blanca en una terraza sobre la playa al atardecer, con barcas en el mar"),
         "teaser": ("Próximo capítulo", "Seguimos en Tangalooma."),
     },
+    {
+        "slug": "fuera-de-la-barra",
+        "cap": 51,
+        "fecha": "2019-03-01", "fecha_txt": "Marzo de 2019",
+        "titulo": "Fuera de la barra",
+        "lead": "En una isla donde trabajas y vives con la misma gente, los compañeros acaban siendo mucho más. Comidas en el comedor, poses absurdas en la carpa de eventos, jarras de cerveza al acabar el turno y noches que se alargan. Esto también es Tangalooma.",
+        "desc": "Marzo de 2019: la vida con los compañeros del Tangalooma Island Resort, dentro y fuera del trabajo. Charlie, Nina, Jackson, Dominic, jarras de cerveza y noches en la isla. Capítulo 51 del diario.",
+        "resumen": "Compañeros que se vuelven amigos: comidas, poses, cervezas y noches en la isla.",
+        "desde": "Escrito en Moreton Island, en mi día libre",
+        "hero": ("2019-03-01-tangalooma-cervezas", "Selfie con cinco amigos alrededor de una mesa llena de jarras de cerveza", "50% 50%"),
+        "pie_hero": ("Tangalooma", "Fuera de turno"),
+        "card": ("2019-03-01-tangalooma-pose", "Cuatro compañeros posando como agentes secretos con las manos en forma de pistola en una carpa de eventos"),
+        "teaser": ("Próximo capítulo", "Seguimos en Tangalooma."),
+    },
 ]
 
 
@@ -2742,7 +2756,36 @@ def cuerpo_capitulo_50():
 """
 
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50}
+
+def cuerpo_capitulo_51():
+    return f"""
+<p>En la isla no hay forma de separar el trabajo de la vida. Trabajas con tus compañeros, comes con ellos, vives al lado de ellos y, cuando acaba el turno, te tomas algo con ellos. Al principio me parecía demasiado. Ahora no me imagino otra forma.</p>
+
+<h2>Caras nuevas, caras de siempre</h2>
+<p>La gente va y viene. Unos acaban su contrato y se marchan, otros llegan con la misma cara de perdidos que tenía yo en septiembre. Y siempre hay alguien nuevo con quien hacerse una foto entre comanda y comanda.</p>
+{pareja(("2019-03-01-tangalooma-charlie", "Selfie con Charlie en la cocina, los dos con camisas de flores", "Con Charlie, en la cocina"), ("2019-03-01-tangalooma-nina", "Con Nina en la cafetería, los dos con camisas hawaianas a juego", "Con Nina, de uniforme"))}
+{pareja(("2019-03-01-tangalooma-dominic", "Abrazado a Dominic detrás de un mostrador", "Con Dominic"), ("2019-03-01-tangalooma-jackson", "Con Jackson y una compañera detrás de la barra, de brazos cruzados", "Con Jackson"))}
+{pareja(("2019-03-01-tangalooma-companero", "Con un compañero del resort de polo negro en el restaurante", "Compañeros de otros departamentos"), ("2019-03-01-tangalooma-selfie-noche", "Selfie nocturno con un compañero en la terraza", "Al acabar el turno"))}
+
+<h2>El comedor del personal</h2>
+<p>El comedor del personal es el centro de todo. Ahí te enteras de quién se va, quién llega y qué ha pasado en cada departamento. Una comida rápida, una jarra de refresco en medio de la mesa y cinco minutos de risas antes de volver.</p>
+{foto("2019-03-01-tangalooma-comedor-charlie", "Selfie en el comedor del personal con Charlie y otros tres compañeros alrededor de la mesa", "Sobremesa exprés", ancha=True)}
+
+<h2>Poses de película</h2>
+<p>Y cuando la carpa de eventos está vacía, antes de montar una boda o una cena de empresa, a alguien siempre se le ocurre una tontería. Esta vez tocaba posar como agentes secretos. No sé muy bien por qué, pero quedó así.</p>
+{foto("2019-03-01-tangalooma-pose", "Cuatro compañeros con las manos en forma de pistola posando en una carpa de eventos con lámparas de cristal", "Los Ángeles de Tangalooma", ancha=True)}
+
+<h2>Cuando se acaba el turno</h2>
+<p>Lo mejor llega después. Quitarte la camisa blanca, ponerte un polo y unos vaqueros y pasar al otro lado de la barra. Jarras de cerveza, patatas para compartir y la misma gente con la que has trabajado ocho horas, pero ahora sin prisas.</p>
+{foto("2019-03-01-tangalooma-cervezas", "Selfie con cinco amigos alrededor de una mesa llena de jarras de cerveza y patatas", "Ahora nos sirven a nosotros", ancha=True)}
+<p>Algunas noches se alargan. Música, risas, alguna cerveza de más y conversaciones en tres o cuatro idiomas mezclados bajo las sombrillas de paja.</p>
+{pareja(("2019-03-01-tangalooma-fuera-turno", "Con una amiga con dos vasos de cerveza en la terraza del bar", "Fuera de turno"), ("2019-03-01-tangalooma-noche-fiesta", "Con una amiga de noche bajo las sombrillas de paja, con el pulgar arriba", "Noches de isla"))}
+<p>Hace seis meses llegué pensando que no aguantaría aquí. Ahora lo que me cuesta es imaginarme el día que me vaya.</p>
+<p class="remate">En la isla no tienes compañeros de trabajo. Tienes compañeros de vida.</p>
+"""
+
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51}
 
 
 def pagina_articulo(a, prev=None):
