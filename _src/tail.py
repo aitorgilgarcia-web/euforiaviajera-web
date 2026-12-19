@@ -44,7 +44,7 @@ ARTICULOS = [
         "hero": ("2017-11-12-auckland-museum-cesped", "Sentado en el césped frente al Auckland War Memorial Museum", "55% 60%"),
         "pie_hero": ("Auckland Museum", "Domingo, 12 de noviembre"),
         "card": ("2017-11-12-auckland-museum-cesped", "Sentado en el césped frente al Auckland Museum"),
-        "teaser": ("Buscando casa y escuela", "Pisos compartidos, visitas a escuelas con Iñigo y la búsqueda de trabajo."),
+        "teaser": ('Próximo capítulo', 'Por fin, una casa. Y cuatro banderas alrededor de la mesa.'),
     },
     {
         "slug": "una-casa-cuatro-banderas",
@@ -58,7 +58,7 @@ ARTICULOS = [
         "hero": ("2017-11-14-cena-piso", "Selfie en la cena de bienvenida con mis compañeros de piso", "50% 55%"),
         "pie_hero": ("Cena de bienvenida", "Mi primera noche en el piso"),
         "card": ("2017-11-14-cena-piso", "Cena de bienvenida en el piso nuevo"),
-        "teaser": ("A la caza del primer trabajo", "Ya tengo casa y escuela. Ahora toca lo más difícil: encontrar trabajo para ahorrar y poder viajar."),
+        "teaser": ('Próximo capítulo', 'Un tour por el norte que se nos escapó. Y lo que pasó después.'),
     },
     {
         "slug": "perdimos-el-tour-ganamos-paihia",
@@ -86,7 +86,7 @@ ARTICULOS = [
         "hero": ("2017-11-15-cabo-reinga-acantilado", "Sentado de espaldas en lo alto de un acantilado mirando una bahía con dunas e islas", "55% 60%"),
         "pie_hero": ("Cabo Reinga", "La punta norte"),
         "card": ("2017-11-15-cabo-reinga-acantilado", "De espaldas en lo alto del cabo Reinga mirando el mar"),
-        "teaser": ("De vuelta en Auckland", "Clases, piso y la búsqueda de trabajo, que sigue pendiente."),
+        "teaser": ('Próximo capítulo', 'Primera escapada de fin de semana: Rotorua y un volcán en el horizonte.'),
     },
     {
         "slug": "bienvenidos-a-rotovegas",
@@ -114,7 +114,7 @@ ARTICULOS = [
         "hero": ("2017-11-19-espalda-nubes", "De espaldas con la mochila mirando un mar de nubes desde la ladera del volcán", "30% 50%"),
         "pie_hero": ("Monte Taranaki", "Por encima de las nubes"),
         "card": ("2017-11-19-sentado-roca", "Sentado en una roca de la ladera del Taranaki mirando las nubes desde arriba"),
-        "teaser": ("Vuelta a la rutina", "Auckland, clases y la búsqueda de trabajo, que sigue esperando."),
+        "teaser": ('Próximo capítulo', 'Arena negra, pizzas y un torito blanco con ganas de hacer amigos.'),
     },
     {
         "slug": "arena-negra-y-un-torito-blanco",
@@ -128,7 +128,7 @@ ARTICULOS = [
         "hero": ("2017-11-26-costa-panoramica", "La costa de Bethells desde lo alto: playa de arena oscura, olas y rocas cubiertas de verde", "50% 60%"),
         "pie_hero": ("Bethells", "La costa oeste de Auckland"),
         "card": ("2017-11-26-torito-pradera", "Un torito blanco en una pradera verde con dos amigos mirándolo detrás"),
-        "teaser": ("Próxima parada", "La búsqueda de trabajo sigue, y Nueva Zelanda todavía tiene mucho que enseñarme."),
+        "teaser": ('Próximo capítulo', 'Conducir por la izquierda por primera vez. Destino: el Tongariro.'),
     },
     {
         "slug": "por-la-izquierda-hasta-el-tongariro",
@@ -142,7 +142,7 @@ ARTICULOS = [
         "hero": ("2017-12-09-lagos-espalda", "De espaldas con gorra mirando un lago verde esmeralda entre la niebla", "55% 60%"),
         "pie_hero": ("Tongariro", "Los lagos esmeralda"),
         "card": ("2017-12-09-crater-rojo", "Con los brazos abiertos y la gorra en la mano delante del cráter rojo del Tongariro"),
-        "teaser": ("Próxima parada", "Diciembre avanza y se acerca mi primera Navidad lejos de casa."),
+        "teaser": ('Próximo capítulo', 'Dos pruebas, dos restaurantes y dos trabajos el mismo día.'),
     },
     {
         "slug": "dos-trabajos-y-ni-un-dia-libre",
@@ -156,7 +156,7 @@ ARTICULOS = [
         "hero": ("2017-12-14-ostro-sala", "Sala de un restaurante de noche con mesas de mármol preparadas y las luces del puerto al fondo", "50% 50%"),
         "pie_hero": ("Ostro, Britomart", "Mi primer trabajo en Nueva Zelanda"),
         "card": ("2017-12-14-ostro-sala", "Sala de Ostro de noche con las mesas preparadas y las luces del puerto"),
-        "teaser": ("Hora de viajar", "Tres meses de cocina, una cuenta con ahorros y un mapa por delante."),
+        "teaser": ('Próximo capítulo', 'Mi primera Navidad lejos de casa. En bañador.'),
     },
     {
         "slug": "navidad-en-banador",
@@ -170,7 +170,7 @@ ARTICULOS = [
         "hero": ("2017-12-25-agua-brazos", "Con los brazos en alto dentro del mar en calma, con un islote verde a la derecha", "30% 65%"),
         "pie_hero": ("Waiheke", "El 25 de diciembre"),
         "card": ("2017-12-25-agua-sentado", "Sentado en la orilla dentro del agua, con un islote cubierto de árboles al fondo"),
-        "teaser": ("Próxima parada", "Más cocina, más ahorro y la cuenta atrás para viajar."),
+        "teaser": ('Próximo capítulo', 'Fin de año en Auckland, doce horas antes que mi familia.'),
     },
     {
         "slug": "feliz-ano-doce-horas-antes",
@@ -184,7 +184,7 @@ ARTICULOS = [
         "hero": ("2017-12-31-fuegos-sky-tower", "Fuegos artificiales rojos alrededor de la Sky Tower iluminada, con gente mirando desde el puerto", "50% 35%"),
         "pie_hero": ("Auckland", "Medianoche en el puerto"),
         "card": ("2017-12-31-fuegos-sky-tower", "Fuegos artificiales alrededor de la Sky Tower en Nochevieja"),
-        "teaser": ("Hora de viajar", "Los tres meses se acaban. Toca coger la mochila."),
+        "teaser": ('Próximo capítulo', 'Una tienda de campaña comprada por el camino y cuatro días de carretera.'),
     },
     {
         "slug": "cuatro-dias-una-tienda-y-la-carretera",
@@ -198,7 +198,7 @@ ARTICULOS = [
         "hero": ("2018-02-05-roadtrip-caballos-costa", "Dos caballos en un prado verde junto a una cala de agua turquesa", "50% 55%"),
         "pie_hero": ("Costa este", "Isla Norte"),
         "card": ("2018-02-05-roadtrip-salto-carretera", "Saltando con brazos y piernas abiertos en medio de una carretera entre pinos"),
-        "teaser": ("Próxima parada", "De vuelta a la cocina, con la cabeza ya en el próximo viaje."),
+        "teaser": ('Próximo capítulo', 'Un duatlón junto al mar. Y yo, de animador.'),
     },
     {
         "slug": "hoy-me-toca-animar",
@@ -212,7 +212,7 @@ ARTICULOS = [
         "hero": ("2018-02-18-transicion", "Zona de boxes llena de bicis junto al mar, con banderas y gente preparándose", "50% 60%"),
         "pie_hero": ("Auckland", "Domingo de carrera"),
         "card": ("2018-02-18-inigo-meta", "Iñigo corriendo hacia la meta por un pasillo de césped con vallas"),
-        "teaser": ("Próxima parada", "De vuelta a la cocina, con la cabeza ya en el próximo viaje."),
+        "teaser": ('Próximo capítulo', 'Cinco amigos y tres noches en la costa de Taranaki.'),
     },
     {
         "slug": "tres-noches-en-new-plymouth",
@@ -226,7 +226,7 @@ ARTICULOS = [
         "hero": ("2018-02-newplymouth-mirando-olas", "De espaldas en la hierba mirando las olas que rompen sobre una playa de piedras negras", "30% 55%"),
         "pie_hero": ("New Plymouth", "Costa de Taranaki"),
         "card": ("2018-02-newplymouth-grupo-troncos", "Tres amigos haciendo equilibrios sobre troncos junto al mar"),
-        "teaser": ("Próxima parada", "De vuelta a la cocina, con la cabeza ya en el próximo viaje."),
+        "teaser": ('Próximo capítulo', 'Se acabaron las cocinas. Empieza la isla Sur.'),
     },
     {
         "slug": "adios-auckland-hola-isla-sur",
@@ -254,7 +254,7 @@ ARTICULOS = [
         "hero": ("2018-03-22-rocas-sentado", "Sentado en una roca junto al mar revuelto, con algas rojas en la orilla y el cielo gris", "60% 55%"),
         "pie_hero": ("Oamaru", "Mar gris, paz"),
         "card": ("2018-03-22-bahia-espalda", "De espaldas mirando la bahía de Oamaru con barcos fondeados y una colina"),
-        "teaser": ("Próxima parada", "La carretera sigue hacia el sur."),
+        "teaser": ('Próximo capítulo', 'Una plaza libre en la Kepler Track. Y no me lo pienso.'),
     },
     {
         "slug": "kepler-track-primer-dia",
@@ -294,7 +294,7 @@ ARTICULOS = [
         "hero": ("2018-03-26-kepler-rayos-espalda", "De espaldas sentado en un tronco a la orilla del lago, con rayos de sol entre nubes sobre las montañas", "35% 55%"),
         "pie_hero": ("Kepler Track", "Tercer día"),
         "card": ("2018-03-26-kepler-tronco-perfil", "Sentado en un tronco a la orilla del lago con montañas y nubes detrás"),
-        "teaser": ("Kepler Track, último día", "El tramo final, de vuelta a donde empezó todo."),
+        "teaser": ('Próximo capítulo', 'Kepler terminada. Otra vez al volante, rumbo al sur.'),
     },    {
         "slug": "rumbo-al-sur-hasta-riverton",
         "cap": 21,
@@ -307,7 +307,7 @@ ARTICULOS = [
         "hero": ("2018-03-28-riverton-pantalan-yo", "Sentado al final de un pantalán de madera mirando la bahía de Riverton con barcos y casas", "60% 55%"),
         "pie_hero": ("Riverton", "La costa sur"),
         "card": ("2018-03-28-monkey-island-yo", "En la playa de arena con Monkey Island detrás bajo un cielo gris"),
-        "teaser": ("Próxima parada", "La costa sur sigue y la carretera no se acaba."),
+        "teaser": ('Próximo capítulo', 'Pingüinos al atardecer y mi primera noche dentro del coche.'),
     },    {
         "slug": "del-faro-al-maletero",
         "cap": 22,
@@ -346,7 +346,7 @@ ARTICULOS = [
         "hero": ("2018-03-31-tunnel-arco", "Un cabo de arenisca con un arco sobre el mar turquesa revuelto, visto desde lo alto", "35% 55%"),
         "pie_hero": ("Dunedin", "Acantilados del sur"),
         "card": ("2018-03-31-estacion-yo", "Delante de la estación de tren de Dunedin, un edificio de piedra oscura y blanca con torres"),
-        "teaser": ("Próxima parada", "La carretera sigue hacia el norte."),
+        "teaser": ('Próximo capítulo', 'Queenstown, sin una cama libre en toda la ciudad.'),
     },    {
         "slug": "queenstown-sin-sitio-para-dormir",
         "cap": 25,
@@ -359,7 +359,7 @@ ARTICULOS = [
         "hero": ("2018-04-01-queenstown-mirador", "Vista desde lo alto del lago Wakatipu con una península verde y la cordillera de los Remarkables", "50% 60%"),
         "pie_hero": ("Queenstown", "Lago Wakatipu"),
         "card": ("2018-04-01-queenstown-arbol-lago", "Apoyado en un árbol a la orilla del lago Wakatipu con el pueblo detrás"),
-        "teaser": ("Próxima parada", "Más carretera, más lagos, más montañas."),
+        "teaser": ('Próximo capítulo', 'Un puente, una cuerda y 43 metros de caída.'),
     },    {
         "slug": "43-metros-sobre-el-kawarau",
         "cap": 26,
@@ -372,7 +372,7 @@ ARTICULOS = [
         "hero": ("2018-04-02-bungy-plataforma", "En la plataforma del puente con los brazos abiertos y el río turquesa abajo", "55% 55%"),
         "pie_hero": ("Kawarau Bridge", "43 metros"),
         "card": ("2018-04-02-bungy-caida", "Cayendo cabeza abajo atado a la cuerda sobre el río turquesa"),
-        "teaser": ("Próxima parada", "Más carretera, más lagos, más montañas."),
+        "teaser": ('Próximo capítulo', 'La subida más dura y la vista más famosa de Nueva Zelanda.'),
     },    {
         "slug": "roys-peak-la-montana-del-lago",
         "cap": 27,
@@ -385,7 +385,7 @@ ARTICULOS = [
         "hero": ("2018-04-03-roys-cumbre-cresta", "La cresta del Roys Peak bajando hacia el lago Wanaka, con islas y montañas al fondo", "50% 65%"),
         "pie_hero": ("Roys Peak", "Lago Wanaka"),
         "card": ("2018-04-03-roys-cumbre-yo", "Agachado en la cumbre con camiseta de New Zealand y el lago Wanaka detrás"),
-        "teaser": ("Próxima parada", "Más carretera, más lagos, más montañas."),
+        "teaser": ('Próximo capítulo', 'Un glaciar azul en mitad de la selva.'),
     },    {
         "slug": "franz-josef-un-glaciar-entre-la-selva",
         "cap": 28,
@@ -398,7 +398,7 @@ ARTICULOS = [
         "hero": ("2018-04-04-fj-glaciar-amplio", "El glaciar Franz Josef bajando entre paredes de roca oscura con cascadas, hasta un valle de piedras y un río", "50% 40%"),
         "pie_hero": ("Franz Josef", "Costa oeste"),
         "card": ("2018-04-04-fj-glaciar-yo", "Sonriendo delante del glaciar Franz Josef en el valle de piedras"),
-        "teaser": ("Próxima parada", "La costa oeste sigue hacia el norte."),
+        "teaser": ('Próximo capítulo', 'Una vieja mina que se está tragando el bosque.'),
     },    {
         "slug": "greymouth-y-la-mina-de-brunner",
         "cap": 29,
@@ -411,7 +411,7 @@ ARTICULOS = [
         "hero": ("2018-04-05-greymouth-hornos", "Hornos de ladrillo en ruinas bajo una gran cubierta de madera y metal, con bosque al fondo", "50% 60%"),
         "pie_hero": ("Brunner", "Cerca de Greymouth"),
         "card": ("2018-04-05-greymouth-vagon", "Sentado en un vagón antiguo de carbón sobre raíles oxidados, con el bosque detrás"),
-        "teaser": ("Próxima parada", "La costa oeste sigue hacia el norte."),
+        "teaser": ('Próximo capítulo', 'Un día entero de carretera hasta una playa dorada.'),
     },    {
         "slug": "camino-de-marahau",
         "cap": 30,
@@ -424,7 +424,7 @@ ARTICULOS = [
         "hero": ("2018-04-06-marahau-playa", "Playa de arena dorada con agua azul en calma, barcos fondeados e islotes cubiertos de árboles", "50% 55%"),
         "pie_hero": ("Marahau", "El norte de la isla Sur"),
         "card": ("2018-04-06-marahau-rio-yo", "Agachado en la hierba junto a un río ancho entre montañas cubiertas de bosque"),
-        "teaser": ("Próxima parada", "El norte de la isla Sur, con el mar al lado."),
+        "teaser": ('Próximo capítulo', 'Un día sin hacer absolutamente nada.'),
     },    {
         "slug": "nelson-un-dia-sin-hacer-nada",
         "cap": 31,
@@ -437,7 +437,7 @@ ARTICULOS = [
         "hero": ("2018-04-07-nelson-playa-nubes", "Playa de arena clara con gente a lo lejos en la orilla, mar verde y montañas bajo grandes nubes blancas", "50% 60%"),
         "pie_hero": ("Nelson", "Día de descanso"),
         "card": ("2018-04-07-nelson-playa-casas", "Playa larga de arena clara con casas blancas en la colina y el mar a la izquierda"),
-        "teaser": ("Próxima parada", "Con las pilas cargadas, la ruta continúa."),
+        "teaser": ('Próximo capítulo', 'Viñedos, otoño y una copa de vino.'),
     },    {
         "slug": "blenheim-entre-vinedos",
         "cap": 32,
@@ -450,7 +450,7 @@ ARTICULOS = [
         "hero": ("2018-04-08-blenheim-wither-hills", "Junto a una barrica con una copa de vino delante del cartel de Wither Hills cubierto de hojas de otoño", "55% 50%"),
         "pie_hero": ("Blenheim", "Marlborough"),
         "card": ("2018-04-08-blenheim-vinedo-yo", "Caminando junto a una fila de viñas en un césped verde"),
-        "teaser": ("Próxima parada", "Se acerca el final de la isla Sur."),
+        "teaser": ('Próximo capítulo', 'Un ferry, un temporal y cuatro días atrapado.'),
     },    {
         "slug": "atrapado-en-picton",
         "cap": 33,
@@ -463,7 +463,7 @@ ARTICULOS = [
         "hero": ("2018-04-13-ferry-cubierta-yo", "En la cubierta del ferry con gorra, apoyado en la barandilla junto a un salvavidas naranja, con colinas verdes y el mar azul detrás", "45% 50%"),
         "pie_hero": ("Estrecho de Cook", "Rumbo a la isla Norte"),
         "card": ("2018-04-13-ferry-sounds-barca", "Una barca cruzando un brazo de mar azul entre colinas de bosque"),
-        "teaser": ("Wellington", "De vuelta en la isla Norte."),
+        "teaser": ('Próximo capítulo', 'Cinco meses aquí y todavía no había visto un kiwi.'),
     },    {
         "slug": "por-fin-un-kiwi",
         "cap": 34,
@@ -476,7 +476,7 @@ ARTICULOS = [
         "hero": ("2018-04-13-zoo-panda-rojo", "Un panda rojo caminando sobre la hierba entre piedras", "50% 55%"),
         "pie_hero": ("Wellington", "El zoo"),
         "card": ("2018-04-13-zoo-nutrias", "Un grupo de nutrias jugando junto a un tronco y un estanque"),
-        "teaser": ("Próxima parada", "Wellington, la capital, a pie."),
+        "teaser": ('Próximo capítulo', 'Wellington a pie, una alarma a medianoche y vuelta a Auckland.'),
     },    {
         "slug": "wellington-y-vuelta-a-empezar",
         "cap": 35,
@@ -489,7 +489,7 @@ ARTICULOS = [
         "hero": ("2018-04-14-wellington-puerto", "El puerto de Wellington visto desde lo alto, con muelles, una grúa antigua y edificios junto a una colina verde", "50% 60%"),
         "pie_hero": ("Wellington", "La capital"),
         "card": ("2018-04-14-wellington-beehive", "Apoyado en el pedestal de una estatua delante del Beehive, el edificio circular del Parlamento"),
-        "teaser": ("Próxima parada", "Auckland, segunda parte."),
+        "teaser": ('Próximo capítulo', 'Auckland, segunda parte. Y mi primera ola.'),
     },    {
         "slug": "mi-primera-ola-en-piha",
         "cap": 36,
@@ -767,7 +767,7 @@ ARTICULOS = [
         "hero": ("2019-01-23-cumple-balcon", "De pie en un balcón alto con el río Brisbane, veleros y la ciudad detrás", "50% 45%"),
         "pie_hero": ("Brisbane", "32 años"),
         "card": ("2019-01-23-cumple-tarta", "Plato con Happy Birthday Aitor escrito con sirope y una porción de tarta"),
-        "teaser": ("Próximo capítulo", "Seguimos en Tangalooma."),
+        "teaser": ('Próximo capítulo', 'Un día cualquiera en la isla. Que no es poco.'),
     },
     {
         "slug": "un-dia-cualquiera-en-tangalooma",
@@ -795,7 +795,7 @@ ARTICULOS = [
         "hero": ("2019-02-13-helicoptero-pecios-cenital", "Vista cenital de la hilera de barcos hundidos de Tangalooma en el agua turquesa, junto a la playa blanca", "50% 45%"),
         "pie_hero": ("Tangalooma", "Desde el aire"),
         "card": ("2019-02-13-helicoptero-mano", "Selfie con gorra granate sosteniendo en la palma de la mano, en perspectiva, un helicóptero aparcado en el césped junto al mar"),
-        "teaser": ("Próximo capítulo", "Seguimos en Tangalooma."),
+        "teaser": ('Próximo capítulo', 'Lo que pasa en Tangalooma cuando se acaba el turno.'),
     },
     {
         "slug": "fuera-de-la-barra",
@@ -809,7 +809,7 @@ ARTICULOS = [
         "hero": ("2019-03-01-tangalooma-cervezas", "Selfie con cinco amigos alrededor de una mesa llena de jarras de cerveza", "50% 50%"),
         "pie_hero": ("Tangalooma", "Fuera de turno"),
         "card": ("2019-03-01-tangalooma-pose", "Cuatro compañeros posando como agentes secretos con las manos en forma de pistola en una carpa de eventos"),
-        "teaser": ("Próximo capítulo", "Seguimos en Tangalooma."),
+        "teaser": ('Próximo capítulo', 'Mis días libres: un puf, una cerveza y el mar.'),
     },
     {
         "slug": "dias-libres-en-la-isla",
@@ -879,7 +879,7 @@ ARTICULOS = [
         "hero": ("2019-03-07-brisbane-letras", "Las letras gigantes de colores de BRISBANE junto al río, con los rascacielos del centro al atardecer", "50% 55%"),
         "pie_hero": ("Brisbane", "Costa este"),
         "card": ("2019-03-07-brisbane-azotea", "Con Lochie en una azotea de noche, con los rascacielos iluminados y el Story Bridge en morado"),
-        "teaser": ("Próximo capítulo", "Seguimos por la costa este."),
+        "teaser": ('Próximo capítulo', 'Un vuelo al trópico y tres días sin turnos.'),
     },
     {
         "slug": "cairns-bajo-las-nubes",
@@ -893,7 +893,7 @@ ARTICULOS = [
         "hero": ("2019-03-09-cairns-marea", "De espaldas en la bahía de Cairns con marea baja, frente a montañas verdes y nubes cargadas", "50% 60%"),
         "pie_hero": ("Cairns", "Queensland tropical"),
         "card": ("2019-03-09-cairns-escultura", "Sentado junto a una escultura metálica de una raya y una ola azul en la Esplanade de Cairns"),
-        "teaser": ("Próximo capítulo", "Seguimos por la costa este."),
+        "teaser": ('Próximo capítulo', 'Llega Héctor. Y con él, una furgoneta.'),
     },
     {
         "slug": "hector-y-la-furgoneta",
@@ -935,7 +935,7 @@ ARTICULOS = [
         "hero": ("2019-03-13-barrera-mar", "Decenas de personas haciendo snorkel en el mar abierto azul de la Gran Barrera de Coral, con una boya amarilla en primer plano", "50% 55%"),
         "pie_hero": ("Gran Barrera de Coral", "Queensland"),
         "card": ("2019-03-13-barrera-gafas", "Selfie con traje de licra azul, gafas de buceo amarillas y tubo, con el pulgar arriba dentro del barco"),
-        "teaser": ("Próximo capítulo", "Seguimos por la costa este."),
+        "teaser": ('Próximo capítulo', 'La furgoneta que va a ser nuestra casa.'),
     },
     {
         "slug": "mission-beach-y-nuestra-casa-con-ruedas",
@@ -949,7 +949,7 @@ ARTICULOS = [
         "hero": ("2019-03-14-mission-hector", "Con Héctor caminando descalzos por la arena de Mission Beach, con cocoteros y el mar detrás", "50% 40%"),
         "pie_hero": ("Mission Beach", "Queensland"),
         "card": ("2019-03-14-mission-furgoneta", "Subido al estribo de la furgoneta Mercedes blanca con los brazos abiertos, entre palmeras"),
-        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+        "teaser": ('Próximo capítulo', 'Townsville, desde lo alto de una roca rosa.'),
     },
     {
         "slug": "townsville-desde-castle-hill",
@@ -963,7 +963,7 @@ ARTICULOS = [
         "hero": ("2019-03-15-townsville-mirador", "Con Héctor con los brazos en alto en el mirador de Castle Hill, con la ciudad, el mar y Magnetic Island detrás", "50% 45%"),
         "pie_hero": ("Townsville", "Queensland"),
         "card": ("2019-03-15-townsville-roca", "Sentado descalzo en la roca rosa de Castle Hill mirando la bahía y Magnetic Island"),
-        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+        "teaser": ('Próximo capítulo', 'Las Whitsundays y un reencuentro.'),
     },
     {
         "slug": "whitsundays-arena-blanca-y-reencuentros",
@@ -977,7 +977,7 @@ ARTICULOS = [
         "hero": ("2019-03-16-whitsundays-salto-erica", "Con Héctor y Erica saltando en una playa de arena blanca, con el mar turquesa, islas y nubes enormes detrás", "50% 45%"),
         "pie_hero": ("Whitsundays", "Queensland"),
         "card": ("2019-03-16-whitsundays-salto", "Saltando con los brazos abiertos en una playa de arena blanca bajo nubes enormes"),
-        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+        "teaser": ('Próximo capítulo', 'Un día sin plan con Erica y Kristy.'),
     },
     {
         "slug": "airlie-beach-con-erica-y-kristy",
@@ -991,7 +991,7 @@ ARTICULOS = [
         "hero": ("2019-03-17-airlie-furgo-pintada", "Con Héctor y Erica posando en una furgoneta pintada con un arrecife de coral y una tortuga", "50% 50%"),
         "pie_hero": ("Airlie Beach", "Queensland"),
         "card": ("2019-03-17-airlie-kristy-erica", "Selfie sonriendo con Kristy y Erica delante de una furgoneta"),
-        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+        "teaser": ('Próximo capítulo', 'Una botella de ron más alta que una casa.'),
     },
     {
         "slug": "bundaberg-la-botella-gigante",
@@ -1005,7 +1005,7 @@ ARTICULOS = [
         "hero": ("2019-03-18-bundaberg-empujando", "Con Héctor haciendo como que empujamos una botella gigante de ron Bundaberg delante de la destilería", "50% 45%"),
         "pie_hero": ("Bundaberg", "Queensland"),
         "card": ("2019-03-18-bundaberg-posando", "Con Héctor apoyados en la botella gigante de ron Bundaberg delante de la destilería"),
-        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+        "teaser": ('Próximo capítulo', 'Noosa, Gold Coast y una amiga de Nueva Zelanda.'),
     },
     {
         "slug": "de-noosa-a-gold-coast",
@@ -1019,7 +1019,7 @@ ARTICULOS = [
         "hero": ("2019-03-20-goldcoast-rocas", "De espaldas con los brazos abiertos sobre unas rocas frente al mar turquesa de Gold Coast", "50% 40%"),
         "pie_hero": ("Gold Coast", "Queensland"),
         "card": ("2019-03-20-goldcoast-salto", "Saltando en la playa de Gold Coast con los rascacielos detrás"),
-        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+        "teaser": ('Próximo capítulo', 'Byron Bay, de día y de noche.'),
     },
     {
         "slug": "byron-bay-faro-de-dia-pintura-de-noche",
@@ -1033,7 +1033,7 @@ ARTICULOS = [
         "hero": ("2019-03-22-byron-trio-pintura", "Con Rachel y Adam en un bar, los tres cubiertos de manchas de pintura fluorescente", "50% 40%"),
         "pie_hero": ("Byron Bay", "Nueva Gales del Sur"),
         "card": ("2019-03-22-byron-faro", "De pie delante del faro blanco de Cape Byron, con el cielo azul detrás"),
-        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+        "teaser": ('Próximo capítulo', 'Pozas cristalinas y una colina llena de canguros.'),
     },
     {
         "slug": "blue-pools-y-los-canguros-de-emerald-beach",
@@ -1047,7 +1047,7 @@ ARTICULOS = [
         "hero": ("2019-03-23-emerald-canguro-yo", "Agachado en la hierba junto a un canguro que mira a cámara, al atardecer", "50% 45%"),
         "pie_hero": ("Emerald Beach", "Nueva Gales del Sur"),
         "card": ("2019-03-23-bluepools-brazos", "De espaldas con los brazos abiertos sobre una roca en una poza de agua cristalina junto al mar"),
-        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+        "teaser": ('Próximo capítulo', 'Un hospital de koalas.'),
     },
     {
         "slug": "port-macquarie-koalas-y-diamond-head",
@@ -1061,7 +1061,7 @@ ARTICULOS = [
         "hero": ("2019-03-24-macquarie-koala-mira", "Un koala agarrado a un tronco mirando a cámara, entre hojas de eucalipto", "50% 35%"),
         "pie_hero": ("Port Macquarie", "Nueva Gales del Sur"),
         "card": ("2019-03-24-macquarie-koala-salvaje", "Un koala dormido en la horquilla de un eucalipto alto, visto desde abajo"),
-        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+        "teaser": ('Próximo capítulo', 'Una piscina excavada en la roca, a la orilla del océano.'),
     },
     {
         "slug": "newcastle-una-piscina-en-el-oceano",
@@ -1075,7 +1075,7 @@ ARTICULOS = [
         "hero": ("2019-03-26-newcastle-poza", "De pie en el borde de una piscina excavada en la roca, con el agua transparente y las olas rompiendo en el mar al fondo", "50% 50%"),
         "pie_hero": ("Newcastle", "Nueva Gales del Sur"),
         "card": ("2019-03-26-newcastle-poza", "De pie en el borde de una piscina de roca junto al océano"),
-        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+        "teaser": ('Próximo capítulo', 'Sídney otra vez. Y una cuenta pendiente con el surf.'),
     },
     {
         "slug": "surf-en-bondi-beach",
@@ -1173,7 +1173,7 @@ ARTICULOS = [
         "hero": ("2019-04-06-oceanroad-apostoles-sol", "Los Doce Apóstoles, columnas de roca en el mar junto a acantilados, a contraluz con el sol entre nubes", "50% 55%"),
         "pie_hero": ("Great Ocean Road", "Victoria"),
         "card": ("2019-04-06-oceanroad-arco-yo", "Con gafas de sol delante del arco de troncos con el cartel de Great Ocean Road"),
-        "teaser": ("Próximo capítulo", "Rumbo a Darwin."),
+        "teaser": ('Próximo capítulo', 'Empieza el desierto. Y un pueblo que vive bajo tierra.'),
     },
     {
         "slug": "coober-pedy-un-pueblo-bajo-tierra",
@@ -1187,7 +1187,7 @@ ARTICULOS = [
         "hero": ("2019-04-09-cooberpedy-carretera", "Una carretera recta en el desierto rojo con montículos claros de escombros de mina hasta el horizonte, bajo un cielo azul con nubes finas", "50% 60%"),
         "pie_hero": ("Coober Pedy", "Australia Meridional"),
         "card": ("2019-04-09-cooberpedy-salon", "Un salón excavado en la roca bajo tierra, con sofá de cuero, lámpara de araña y paredes de piedra rosada"),
-        "teaser": ("Próximo capítulo", "Más desierto, rumbo a Darwin."),
+        "teaser": ('Próximo capítulo', 'Alice Springs, en el centro de Australia.'),
     },
     {
         "slug": "alice-springs-en-el-corazon-rojo",
@@ -1201,7 +1201,7 @@ ARTICULOS = [
         "hero": ("2019-04-10-alice-vista", "Vista de Alice Springs desde lo alto, con la ciudad entre árboles y una cordillera rojiza al fondo bajo un cielo azul", "50% 60%"),
         "pie_hero": ("Alice Springs", "Territorio del Norte"),
         "card": ("2019-04-10-alice-clamidosaurio", "Un lagarto de gorguera mirando de frente, con la gorguera de escamas colgando bajo la cabeza"),
-        "teaser": ("Próximo capítulo", "Más desierto, rumbo a Darwin."),
+        "teaser": ('Próximo capítulo', 'Piedras gigantes en equilibrio en mitad de la nada.'),
     },
     {
         "slug": "tennant-creek-y-las-canicas-del-diablo",
@@ -1271,7 +1271,7 @@ ARTICULOS = [
         "hero": ("2019-05-13-uluwatu-templo", "Un templo balinés en lo alto de un acantilado verde sobre el océano azul, con olas rompiendo abajo", "50% 45%"),
         "pie_hero": ("Uluwatu", "Bali, Indonesia"),
         "card": ("2019-05-13-uluwatu-sarong", "Con un sarong morado y gafas de sol apoyado en un muro de piedra sobre el acantilado y el océano"),
-        "teaser": ("Próximo capítulo", "Seguimos en Bali."),
+        "teaser": ('Próximo capítulo', 'Un templo sobre el mar y una bendición inesperada.'),
     },
     {
         "slug": "bali-tanah-lot-el-templo-del-mar",
@@ -1285,7 +1285,7 @@ ARTICULOS = [
         "hero": ("2019-05-14-tanahlot-templo", "El templo de Tanah Lot sobre un islote de roca con árboles, con la marea baja y el sol reflejado en el mar", "50% 55%"),
         "pie_hero": ("Tanah Lot", "Bali, Indonesia"),
         "card": ("2019-05-14-tanahlot-brazos", "De espaldas con los brazos en alto frente al templo de roca de Tanah Lot, con una ola rompiendo detrás"),
-        "teaser": ("Próximo capítulo", "Seguimos en Bali."),
+        "teaser": ('Próximo capítulo', 'Un templo que flota en un lago de montaña.'),
     },
     {
         "slug": "bali-un-templo-que-flota-en-el-lago",
@@ -1299,7 +1299,7 @@ ARTICULOS = [
         "hero": ("2019-05-15-bratan-pagoda", "La pagoda de once tejados de Ulun Danu Bratan sobre el agua del lago, con jardines y estatuas en primer plano", "50% 50%"),
         "pie_hero": ("Ulun Danu Bratan", "Bali, Indonesia"),
         "card": ("2019-05-15-bratan-lago", "De pie junto al lago con las pagodas del templo y la montaña cubierta de bosque detrás"),
-        "teaser": ("Próximo capítulo", "Seguimos en Bali."),
+        "teaser": ('Próximo capítulo', 'Besakih, el templo madre.'),
     },
     {
         "slug": "bali-besakih-el-templo-madre",
@@ -1313,7 +1313,7 @@ ARTICULOS = [
         "hero": ("2019-05-16-besakih-templo", "El complejo de Besakih con escalinatas, pagodas negras, sombrillas blancas y estatuas envueltas en tela amarilla", "50% 50%"),
         "pie_hero": ("Besakih", "Bali, Indonesia"),
         "card": ("2019-05-16-besakih-hector", "Con Héctor abrazados en el césped, los dos con sarongs verdes y gafas de sol, con el templo detrás"),
-        "teaser": ("Próximo capítulo", "Seguimos en Bali."),
+        "teaser": ('Próximo capítulo', 'Madrugón para ver las terrazas de arroz.'),
     },
     {
         "slug": "bali-las-terrazas-de-arroz-de-tegallalang",
@@ -1327,7 +1327,7 @@ ARTICULOS = [
         "hero": ("2019-05-17-tegallalang-sentado", "De espaldas sentado en lo alto de las terrazas de arroz, con palmeras y niebla al fondo", "50% 50%"),
         "pie_hero": ("Tegallalang", "Bali, Indonesia"),
         "card": ("2019-05-17-tegallalang-sol", "Las terrazas de arroz de Tegallalang a pleno sol, verdes y escalonadas entre palmeras"),
-        "teaser": ("Próximo capítulo", "Seguimos en Bali."),
+        "teaser": ('Próximo capítulo', 'Bali en moto. Y una llamada que lo cambia todo.'),
     },
     {
         "slug": "bali-sobre-dos-ruedas",
@@ -1341,7 +1341,7 @@ ARTICULOS = [
         "hero": ("2019-05-18-moto-arrozal", "Subido a una moto con los brazos abiertos delante de un arrozal verde al atardecer", "50% 55%"),
         "pie_hero": ("Bali", "Indonesia"),
         "card": ("2019-05-18-moto-surf", "Con Héctor a los lados de una tabla de surf larga, con palmeras detrás"),
-        "teaser": ("Próximo capítulo", "Un mes más de viaje."),
+        "teaser": ('Próximo capítulo', 'Un mes más de viaje. Primera parada: Singapur.'),
     },
     {
         "slug": "singapur-tres-religiones-en-una-manana",
@@ -1355,7 +1355,7 @@ ARTICULOS = [
         "hero": ("2019-05-22-singapur-buda-fuera", "El templo budista del Diente de Buda, un edificio rojo de varios pisos con tejados curvos, entre rascacielos de Singapur", "50% 45%"),
         "pie_hero": ("Singapur", "Sudeste asiático"),
         "card": ("2019-05-22-singapur-mezquita-dentro", "De pie dentro de la mezquita del Sultán, con un sarong largo y la sala de oración verde y dorada detrás"),
-        "teaser": ("Próximo capítulo", "Seguimos en Singapur."),
+        "teaser": ('Próximo capítulo', 'Un león que escupe agua y un barco en lo alto de tres torres.'),
     },
     {
         "slug": "singapur-el-leon-que-escupe-agua",
@@ -1369,7 +1369,7 @@ ARTICULOS = [
         "hero": ("2019-05-23-singapur-mbs", "El Marina Bay Sands, tres torres de cristal unidas por una plataforma con forma de barco, junto al museo con forma de flor de loto, sobre la bahía", "50% 45%"),
         "pie_hero": ("Marina Bay", "Singapur"),
         "card": ("2019-05-23-singapur-merlion-brazos", "De espaldas con los brazos abiertos frente al Merlion escupiendo agua, con rascacielos detrás"),
-        "teaser": ("Próximo capítulo", "Seguimos en Singapur."),
+        "teaser": ('Próximo capítulo', 'Jardines bajo cristal y Singapur iluminada.'),
     },
     {
         "slug": "singapur-jardines-bajo-cristal-y-noches-de-luz",
@@ -1383,7 +1383,7 @@ ARTICULOS = [
         "hero": ("2019-05-24-singapur-noche-loto", "El museo con forma de flor de loto iluminado en violeta al anochecer, con los rascacielos encendidos reflejados en la bahía", "50% 55%"),
         "pie_hero": ("Singapur", "Sudeste asiático"),
         "card": ("2019-05-24-singapur-molino", "Un molino holandés de piedra rodeado de rosas bajo una cúpula de cristal"),
-        "teaser": ("Próximo capítulo", "Seguimos por el sudeste asiático."),
+        "teaser": ('Próximo capítulo', 'Vietnam. Y un hotel de cinco estrellas por error.'),
     },
     {
         "slug": "hanoi-cinco-estrellas-por-error",
@@ -1397,7 +1397,7 @@ ARTICULOS = [
         "hero": ("2019-05-26-hanoi-tren-pasa", "Una locomotora roja pasando por una calle estrechísima de Hanói, rozando las terrazas de un café, con gente haciendo fotos", "50% 50%"),
         "pie_hero": ("Hanói", "Vietnam"),
         "card": ("2019-05-26-hanoi-tren-yo", "De pie sobre las vías del tren en una calle estrecha de Hanói, entre casas y terrazas"),
-        "teaser": ("Próximo capítulo", "Seguimos en Hanói."),
+        "teaser": ('Próximo capítulo', 'Pagodas, un mausoleo y amigos nuevos.'),
     },
     {
         "slug": "hanoi-pagodas-mausoleos-y-amigos-nuevos",
@@ -1411,7 +1411,7 @@ ARTICULOS = [
         "hero": ("2019-05-27-hanoi-tranquoc", "La pagoda de Tran Quoc, una torre roja de varios pisos entre árboles junto a un lago, con farolillos y banderas", "50% 55%"),
         "pie_hero": ("Hanói", "Vietnam"),
         "card": ("2019-05-27-hanoi-mausoleo-yo", "De pie delante del mausoleo de Ho Chi Minh, un edificio de piedra gris con columnas y coronas de flores"),
-        "teaser": ("Próximo capítulo", "Seguimos por Vietnam."),
+        "teaser": ('Próximo capítulo', 'Ha Long Bay: mil islas de piedra.'),
     },
     {
         "slug": "halong-bay-mil-islas-de-piedra",
@@ -1425,7 +1425,7 @@ ARTICULOS = [
         "hero": ("2019-05-28-halong-vista", "La bahía de Ha Long desde lo alto: islotes de roca cubiertos de selva sobre agua verde, con barcos turísticos amarrados y navegando", "50% 55%"),
         "pie_hero": ("Ha Long Bay", "Vietnam"),
         "card": ("2019-05-28-halong-trio", "Con dos amigos en la cubierta del barco, abrazados, con las islas de roca de Ha Long detrás"),
-        "teaser": ("Próximo capítulo", "Seguimos por Vietnam."),
+        "teaser": ('Próximo capítulo', 'Cientos de escalones hasta lo alto de Ninh Binh.'),
     },
     {
         "slug": "ninh-binh-escaleras-al-cielo",
@@ -1439,7 +1439,7 @@ ARTICULOS = [
         "hero": ("2019-05-29-ninhbinh-mirador-rio", "Sentado en un muro de piedra en lo alto de la montaña, con un río serpenteando entre montañas de roca cubiertas de selva y arrozales", "50% 55%"),
         "pie_hero": ("Ninh Binh", "Vietnam"),
         "card": ("2019-05-29-ninhbinh-trangan-mirador", "De espaldas con sombrero cónico en un mirador, con un río verde entre montañas de roca envueltas en bruma"),
-        "teaser": ("Próximo capítulo", "Seguimos por Vietnam."),
+        "teaser": ('Próximo capítulo', 'Hue, la antigua capital imperial.'),
     },
     {
         "slug": "hue-la-pagoda-junto-al-rio-del-perfume",
@@ -1467,7 +1467,7 @@ ARTICULOS = [
         "hero": ("2019-06-01-hue-parque-dragon-lago", "Un dragón gigante de hormigón con la boca abierta sobre una cúpula con grafitis, en mitad de un lago rodeado de pinos", "50% 50%"),
         "pie_hero": ("Hue", "Vietnam"),
         "card": ("2019-06-01-hue-parque-puente-yo", "De espaldas con mochila caminando por un puente de piedra hacia un dragón gigante de hormigón"),
-        "teaser": ("Próximo capítulo", "Seguimos por Vietnam."),
+        "teaser": ('Próximo capítulo', 'Las tumbas de los emperadores.'),
     },
     {
         "slug": "hue-la-tumba-de-khai-dinh",
@@ -1481,7 +1481,7 @@ ARTICULOS = [
         "hero": ("2019-06-02-hue-khaidinh-estatua", "Una estatua dorada de un emperador sentado bajo un dosel, en una sala cubierta de mosaicos de cristal y porcelana", "50% 40%"),
         "pie_hero": ("Hue", "Vietnam"),
         "card": ("2019-06-02-hue-khaidinh-pabellon-yo", "De pie en la escalera de un pabellón de piedra negra con columnas talladas y dragones en el tejado"),
-        "teaser": ("Próximo capítulo", "Seguimos en Hue."),
+        "teaser": ('Próximo capítulo', 'La ciudad prohibida de Hue.'),
     },
     {
         "slug": "hue-la-ciudad-imperial",
@@ -1495,7 +1495,7 @@ ARTICULOS = [
         "hero": ("2019-06-03-hue-ciudadela-puerta", "Con los brazos abiertos delante de la puerta de Ngo Mon, con tejados de dragones y pabellones sobre una muralla de piedra", "50% 45%"),
         "pie_hero": ("Hue", "Vietnam"),
         "card": ("2019-06-03-hue-ciudadela-bandera", "De pie en una explanada delante de la torre de la bandera, con la bandera de Vietnam ondeando y nubes blancas"),
-        "teaser": ("Próximo capítulo", "Seguimos por Vietnam."),
+        "teaser": ('Próximo capítulo', 'Un autobús litera, un timo y un hotel para quedarse.'),
     },
     {
         "slug": "hoi-an-timo-a-la-llegada-y-un-hotel-para-quedarse",
@@ -1698,13 +1698,13 @@ ARTICULOS = [
         "cap": 122,
         "fecha": "2019-06-14", "fecha_txt": "Junio de 2019",
         "titulo": "Volver a casa",
-        "lead": "Bangkok, Moscú, Madrid. Dos aviones, una maleta que se queda por el camino y mi familia esperándome en el aeropuerto un viernes por la noche. Se acaba la Working Holiday. Y empieza algo que todavía no sé ni cómo llamar.",
+        "lead": "Bangkok, Moscú, Madrid. Dos aviones, una maleta que se queda por el camino, mi familia esperándome en el aeropuerto un viernes por la noche y mi padre, recuperado, otra vez a mi lado. Se acaba la Working Holiday. Y empieza algo que todavía no sé ni cómo llamar.",
         "desc": "Junio de 2019: vuelta a España con Aeroflot vía Moscú, la maleta que se quedó en la escala, la llegada a Madrid con la familia esperando, el fin de semana juntos y el AVE a Valencia para empezar en Streamloots. Último capítulo de la etapa Working Holiday. Capítulo 122 del diario.",
         "resumen": "Moscú, una maleta perdida, mi familia en Barajas y un AVE a Valencia: el final de la Working Holiday.",
         "desde": "Escrito en Madrid",
         "hero": ("2019-06-15-madrid-parque", "Con familia en un parque de Madrid, una mujer con un bebé en brazos y un chico con gafas, entre árboles", "50% 30%"),
         "pie_hero": ("Madrid", "España"),
-        "card": ("2019-06-15-madrid-azotea", "Selfie de cuatro personas sonriendo en una azotea con los tejados de Madrid detrás"),
+        "card": ("2019-06-15-madrid-azotea", "Selfie de cuatro personas, entre ellas mi padre, sonriendo en una azotea con los tejados de Madrid detrás"),
         "teaser": ("Fin de la etapa", "Gracias por leer hasta aquí."),
     },
 ]
@@ -4596,7 +4596,7 @@ def cuerpo_capitulo_83():
 <h2>Casetas de colores</h2>
 <p>Pasamos aquí un par de noches. Y uno de los sitios que más me apetecía ver eran las casetas de playa de Brighton: una fila larguísima de casitas de madera, cada una pintada de un color distinto, mirando al mar con la ciudad al fondo.</p>
 {foto("2019-04-01-melbourne-rocas", "De espaldas sobre las rocas de la orilla, con una fila de casetas de colores en la playa y los rascacielos de Melbourne al fondo", "Las casetas, desde las rocas", ancha=True)}
-<p>Y entre todas, tenía que ser esta: la que lleva pintada la bandera australiana en la puerta. Después de casi un año en este país, me pareció la foto perfecta.</p>
+<p>Y entre todas, tenía que ser esta: la que lleva pintada la bandera australiana en la puerta. Después de casi nueve meses en este país, me pareció la foto perfecta.</p>
 {pareja(("2019-04-01-melbourne-casetas-sentado", "Sentado en la escalera de una caseta con la bandera australiana, junto a casetas de colores", "La caseta de la bandera"), ("2019-04-01-melbourne-caseta", "Apoyado en la puerta de la caseta pintada con la bandera australiana", "Ya casi soy de aquí"))}
 {foto("2019-04-01-melbourne-playa", "Una playa de arena larga y vacía bajo un cielo nublado, con los mástiles del puerto y los rascacielos de Melbourne al fondo", "La ciudad, al otro lado de la arena", ancha=True)}
 
@@ -4826,7 +4826,7 @@ def cuerpo_capitulo_90():
 {trayecto(["Darwin", "Brisbane", "¿?"], 1, estoy=True)}
 
 <h2>Dos caminos a la vez</h2>
-<p>Todavía no quiero rendirme con Australia. Así que hago lo mismo que hace un año, cuando llegué sin nada: currículums, webs de empleo, mensajes a todos los contactos que tengo. Todos los recursos que están a mi alcance.</p>
+<p>Todavía no quiero rendirme con Australia. Así que hago lo mismo que hace unos meses, cuando llegué sin nada: currículums, webs de empleo, mensajes a todos los contactos que tengo. Todos los recursos que están a mi alcance.</p>
 <p>Y al mismo tiempo, el otro camino sigue avanzando. Desde aquí, con el portátil en la mesa del salón, hago las entrevistas con Streamloots: una con el CEO y otra con el CMO. Y van bien. Muy bien. Lo noto.</p>
 <p>Es una sensación rara. Una parte de mí sigue mirando ofertas en Brisbane. Otra ya se imagina en una oficina en Valencia.</p>
 
@@ -4902,7 +4902,7 @@ def cuerpo_capitulo_92():
 
 def cuerpo_capitulo_93():
     return f"""
-<p>Hoy cambiamos la costa por la montaña. La carretera sube y sube por el centro de Bali, entre selva y campos, y al llegar arriba el aire es otro: fresco, húmedo, con nubes bajas enganchadas en las laderas. Después de un año y medio de calor, casi echo de menos una sudadera.</p>
+<p>Hoy cambiamos la costa por la montaña. La carretera sube y sube por el centro de Bali, entre selva y campos, y al llegar arriba el aire es otro: fresco, húmedo, con nubes bajas enganchadas en las laderas. Después de tantos meses de calor australiano, casi echo de menos una sudadera.</p>
 
 {trayecto(["Brisbane", "Bali", "Sudeste asiático", "España"], 1, estoy=True)}
 
@@ -4995,7 +4995,7 @@ def cuerpo_capitulo_96():
 {foto("2019-05-18-moto-surf", "Con Héctor a los lados de una tabla de surf larga verde menta, con palmeras y un bar de playa detrás", "Más alta que nosotros", vertical=True)}
 <h2>La última entrevista</h2>
 <p>Y entre templo y templo, en Bali, llegó lo que llevaba semanas esperando. La última entrevista con Streamloots, por videollamada, a miles de kilómetros de Valencia. Y al final, la frase: quieren que me incorpore.</p>
-<p>Me dan de plazo hasta mediados de junio. Casi un mes. Y yo, que ya estaba en este lado del mundo con la mochila hecha, lo tengo claro: no me vuelvo todavía. Sigo viajando por el sudeste asiático hasta el último día, y de ahí, directo a la oficina.</p>
+<p>Me dan de plazo hasta mediados de junio. Casi un mes. Y yo, que ya estaba en este lado del mundo con la mochila hecha, lo tengo claro: no me vuelvo todavía. Sigo viajando por el sudeste asiático hasta el último día, y de ahí, a casa y a Valencia.</p>
 <p>Un año y medio después de irme, ya tengo fecha de vuelta. Y un trabajo esperándome.</p>
 <p class="remate">En Bali, la moto te lleva a todas partes. Esta vez, me ha llevado hasta Valencia.</p>
 """
@@ -5718,11 +5718,12 @@ def cuerpo_capitulo_122():
 <p>Me entero en Madrid, delante de la cinta, viendo pasar maletas que no son la mía. No hubo tiempo de cambiarla de avión en Moscú. Después de más de año y medio dando la vuelta al mundo con ella, se queda en Rusia justo en el último tramo. No me lo podía haber escrito mejor.</p>
 
 <h2>Barajas, viernes por la noche</h2>
-<p>Pero da igual. Porque al cruzar la puerta de llegadas está mi familia esperándome. Un viernes por la noche, en Barajas. Abrazos largos, de los que no se olvidan. Sin maleta y con una sonrisa que no me cabía en la cara.</p>
+<p>Pero da igual. Porque al cruzar la puerta de llegadas está mi familia esperándome. Un viernes por la noche, en Barajas, el mismo aeropuerto del que salí hace más de año y medio con una maleta envuelta en plástico y una carpeta llena de papeles. Abrazos largos, de los que no se olvidan. Sin maleta y con una sonrisa que no me cabía en la cara.</p>
 
 <h2>Un fin de semana en casa</h2>
 <p>El fin de semana es solo para ellos. Madrid en junio, con sol y calor. Una azotea con los tejados de la ciudad detrás, paseos por el parque, achuchar a los más pequeños de la familia. Después de tantos meses lejos, tenerlos delante otra vez es lo mejor del viaje entero.</p>
-{foto("2019-06-15-madrid-azotea", "Selfie de cuatro personas sonriendo en una azotea con los tejados de Madrid detrás", "De vuelta en Madrid")}
+<p>Y sobre todo, mi padre. Cuando me fui, estaba pendiente de una llamada: la del trasplante de pulmón. Esa llamada llegó en enero de 2018, en vísperas de mi cumpleaños, conmigo en la otra punta del mundo. Salió bien, y se recuperó mucho más rápido de lo que nadie esperaba. Año y medio después, lo tengo delante, en una azotea de Madrid, sonriendo a la cámara. No hay paisaje en todo el viaje que se pueda comparar con eso.</p>
+{foto("2019-06-15-madrid-azotea", "Selfie de cuatro personas, entre ellas mi padre, sonriendo en una azotea con los tejados de Madrid detrás", "Con mi padre, de vuelta en Madrid")}
 {foto("2019-06-15-madrid-parque", "Con familia en un parque de Madrid, una mujer con un bebé en brazos y un chico con gafas, entre árboles", "En familia", vertical=True)}
 <p>El domingo, vuelta a Barajas. Mi maleta ha llegado por fin de Moscú. La recojo como quien recoge a un viejo amigo que se ha retrasado.</p>
 
