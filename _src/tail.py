@@ -1427,6 +1427,20 @@ ARTICULOS = [
         "card": ("2019-05-28-halong-trio", "Con dos amigos en la cubierta del barco, abrazados, con las islas de roca de Ha Long detrás"),
         "teaser": ("Próximo capítulo", "Seguimos por Vietnam."),
     },
+    {
+        "slug": "ninh-binh-escaleras-al-cielo",
+        "cap": 103,
+        "fecha": "2019-05-29", "fecha_txt": "Mayo de 2019",
+        "titulo": "Ninh Binh: escaleras al cielo",
+        "lead": "Cientos de escalones entre dragones de piedra hasta lo alto de una montaña, con un río serpenteando entre arrozales allá abajo. Después, bicicleta, un columpio frente al lago y una barca de remos entre montañas cubiertas de selva. Ninh Binh, la Ha Long de tierra adentro.",
+        "desc": "Mayo de 2019: un día en Ninh Binh, en Vietnam, con los amigos del free tour. La subida a Hang Múa entre dragones de piedra, la pagoda en lo alto, bicicleta, barca de remos con sombrero cónico y los miradores de Trang An. Capítulo 103 del diario.",
+        "resumen": "Escaleras entre dragones, una pagoda en la cima, barca entre montañas y los miradores de Trang An.",
+        "desde": "Escrito en Ninh Binh",
+        "hero": ("2019-05-29-ninhbinh-mirador-rio", "Sentado en un muro de piedra en lo alto de la montaña, con un río serpenteando entre montañas de roca cubiertas de selva y arrozales", "50% 55%"),
+        "pie_hero": ("Ninh Binh", "Vietnam"),
+        "card": ("2019-05-29-ninhbinh-trangan-mirador", "De espaldas con sombrero cónico en un mirador, con un río verde entre montañas de roca envueltas en bruma"),
+        "teaser": ("Próximo capítulo", "Seguimos por Vietnam."),
+    },
 ]
 
 
@@ -4895,7 +4909,47 @@ def cuerpo_capitulo_102():
 <p class="remate">Mil islas de piedra en mitad del mar. Y lo mejor del día, como casi siempre, la gente con la que lo compartí.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102}
+
+def cuerpo_capitulo_103():
+    return f"""
+<p>Si Ha Long es un mar lleno de montañas, Ninh Binh es lo mismo pero en tierra firme. Moles de roca caliza cubiertas de selva saliendo de los arrozales, ríos que serpentean entre ellas y una bruma que lo envuelve todo. Hoy, otra excursión con los chicos del free tour. Y hoy toca sudar.</p>
+
+{trayecto(["Hanói", "Ninh Binh", "Hanói"], 1, estoy=True)}
+
+<h2>La escalera del dragón</h2>
+<p>Empezamos por Hang Múa, una montaña con una escalera de piedra que sube hasta arriba del todo. Al pie, un dragón enorme y descolorido, con la boca abierta y escamas de colores, marca el comienzo. Su cuerpo de piedra hace de barandilla y acompaña la subida, peldaño a peldaño.</p>
+{foto("2019-05-29-ninhbinh-dragon", "Con gorra y mochila, apoyado en la cabeza de un dragón de piedra de colores al pie de una escalera de piedra con musgo", "El dragón de la entrada", ancha=True)}
+<p>Son cientos de escalones, irregulares, con musgo, húmedos. El calor pegajoso y la humedad hacen el resto. Pero a cada tramo, la vista mejora.</p>
+{pareja(("2019-05-29-ninhbinh-escaleras", "De espaldas con mochila subiendo una escalera de piedra entre muros y rocas", "Escalón a escalón", None), ("2019-05-29-ninhbinh-escalera-gente", "Una escalera de piedra larguísima subiendo por la roca, con gente subiendo y bajando", "Lo que queda por subir", None))}
+{foto("2019-05-29-ninhbinh-valle-lago", "Vista desde la subida: un lago rectangular entre arrozales verdes, con montañas de roca y un pueblo envueltos en bruma", "Arrozales a los pies", ancha=True)}
+
+<h2>Arriba del todo</h2>
+<p>En la cima, sobre un pico de roca afilada, una pequeña pagoda de piedra gris parece estar ahí en equilibrio desde hace siglos. Y al otro lado, sobre la cresta, otro dragón de piedra se retuerce por la montaña hasta un pabellón.</p>
+{pareja(("2019-05-29-ninhbinh-pagoda", "Una pequeña pagoda de piedra en lo alto de un pico de roca afilada, con una montaña verde detrás", "La pagoda de la cima", None), ("2019-05-29-ninhbinh-pagoda-senala", "Con gorra y mochila señalando las rocas afiladas, con la pagoda detrás", "Hasta allí", None))}
+{foto("2019-05-29-ninhbinh-pagoda-sentado", "Sentado en la base de la pagoda de piedra, en lo alto de la roca, con las montañas en bruma detrás", "Al pie de la pagoda", vertical=True)}
+{foto("2019-05-29-ninhbinh-dragon-cresta", "Sentado en una roca mirando la cresta de la montaña, con un dragón de piedra y un pabellón en lo alto", "El dragón de la cresta", ancha=True)}
+<p>Y la recompensa: sentarse en el muro, con las piernas colgando, y mirar. Un río marrón haciendo curvas entre montañas verdes, arrozales a los lados y la bruma borrando el horizonte. Uno de esos paisajes que no parecen de verdad.</p>
+{foto("2019-05-29-ninhbinh-mirador-rio", "Sentado en un muro de piedra con un río serpenteando entre montañas de roca cubiertas de selva y arrozales", "El río entre montañas", ancha=True)}
+
+<h2>Bicicleta y columpio</h2>
+<p>De bajada, cambiamos las escaleras por bicicletas. Unas bicis viejas, de las de antes, para recorrer caminos entre casas de tejado de paja y campos. Y junto a un lago, un columpio de bambú con las montañas reflejadas en el agua.</p>
+{pareja(("2019-05-29-ninhbinh-bici", "Sonriendo subido a una bicicleta antigua junto a una casa blanca con tejado de paja", "Bici a la antigua", None), ("2019-05-29-ninhbinh-columpio", "De espaldas de pie en un columpio de bambú frente a un lago y una montaña de roca", "Columpio con vistas", None))}
+
+<h2>En barca entre montañas</h2>
+<p>Y para terminar, lo más tranquilo del día: una barca de remos. Nos ponemos el sombrero cónico, nos sentamos y un barquero nos lleva por un río verde y quieto, entre árboles y paredes de roca.</p>
+{foto("2019-05-29-ninhbinh-barca-grupo", "Con dos amigos y sombreros cónicos sentados en una barca de remos, con el barquero detrás", "Tripulación con sombrero", vertical=True)}
+{foto("2019-05-29-ninhbinh-barca-sombrero", "De espaldas con sombrero cónico en la proa de la barca, avanzando por un río verde entre árboles y montañas", "Río adentro", ancha=True)}
+<p>Por la orilla aparecen unos árboles podados con forma de seta, uno detrás de otro, como si alguien los hubiera puesto ahí para un cuento.</p>
+{foto("2019-05-29-ninhbinh-arboles-seta", "Una fila de árboles podados con forma de seta junto al río, al pie de una montaña cubierta de selva", "Árboles de cuento", ancha=True)}
+
+<h2>Trang An</h2>
+<p>Ya en la zona de Trang An, un lago de agua verde entre montañas verticales, con peces naranjas nadando en la orilla. Me siento con el sombrero puesto y me quedo un rato quieto. Luego, desde un mirador, la última vista: el río curvándose entre las montañas, perdiéndose en la bruma.</p>
+{foto("2019-05-29-ninhbinh-trangan-lago", "Sentado con sombrero cónico en el borde de un lago verde con peces naranjas, entre montañas de roca cubiertas de selva", "Peces naranjas y montañas", ancha=True)}
+{foto("2019-05-29-ninhbinh-trangan-mirador", "De espaldas con sombrero cónico en un mirador con balaustrada, mirando un río verde entre montañas envueltas en bruma", "La última vista", ancha=True)}
+<p class="remate">Cientos de escalones para llegar arriba. Y ni uno solo de ellos me sobró.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103}
 
 
 def pagina_articulo(a, prev=None):
