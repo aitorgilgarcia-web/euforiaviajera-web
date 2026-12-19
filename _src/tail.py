@@ -660,10 +660,10 @@ ARTICULOS = [
     {
         "slug": "camarero-en-tangalooma",
         "cap": 48,
-        "fecha": "2018-10-01", "fecha_txt": "Octubre de 2018",
+        "fecha": "2018-09-11", "fecha_txt": "11 de septiembre de 2018",
         "titulo": "Camarero en Tangalooma",
         "lead": "Semanas buscando trabajo en Brisbane, un currículum con más imaginación que experiencia y una llamada que no esperaba. Ahora vivo en una isla, trabajo en la barra de un resort y nunca antes había sido camarero.",
-        "desc": "Octubre de 2018: después de semanas buscando trabajo en Brisbane, consigo un puesto de camarero en el Tangalooma Island Resort, en Moreton Island, y me mudo a la isla. Capítulo 48 del diario.",
+        "desc": "11 de septiembre de 2018: después de semanas buscando trabajo en Brisbane, consigo un puesto de camarero en el Tangalooma Island Resort, en Moreton Island, y me mudo a la isla. Capítulo 48 del diario.",
         "resumen": "Un currículum inventado, una entrevista por teléfono y una nueva vida detrás de la barra en Moreton Island.",
         "desde": "Escrito en Moreton Island, después de mi primer turno",
         "hero": ("2018-10-01-tangalooma-tiradores", "Sonriendo detrás de los tiradores de cerveza de la barra, con camisa blanca y la placa con mi nombre", "50% 30%"),
@@ -2666,9 +2666,9 @@ def cuerpo_capitulo_48():
 
 <h2>Camisas hawaianas</h2>
 <p>Algunos días cambiábamos la camisa blanca por una hawaiana. Los días de crucero la isla se llena de gente que viene a pasar el día, y todo el resort se viste de vacaciones. Flamencos, palmeras, flores, y nosotros corriendo de un lado a otro en carritos de golf.</p>
-{pareja(("2018-10-01-tangalooma-carrito", "Selfie en un carrito de golf con una compañera, los dos con camisas hawaianas", "En el carrito"), ("2018-10-01-tangalooma-camisas", "Con dos compañeros detrás de un mostrador, los tres con camisas hawaianas", "Uniforme de crucero"))}
-<p>Poco a poco, sin darme cuenta, el miedo se ha ido convirtiendo en otra cosa. Las caras nuevas ya tienen nombre. Los turnos ya no me asustan. Y el inglés, a fuerza de usarlo ocho horas al día, por fin empieza a salir solo.</p>
-{foto("2018-10-01-tangalooma-trio", "Con dos compañeros detrás de la barra, los tres con camisa blanca", "El equipo", ancha=True)}
+{pareja(("2018-10-01-tangalooma-carrito", "Selfie en un carrito de golf con Isabelle, los dos con camisas hawaianas", "Con Isabelle, en el carrito"), ("2018-10-01-tangalooma-camisas", "Con Isabelle y un compañero detrás de un mostrador, los tres con camisas hawaianas", "Uniforme de crucero"))}
+<p>Poco a poco, sin darme cuenta, el miedo se ha ido convirtiendo en otra cosa. Las caras nuevas ya tienen nombre: Isabelle, Erica, Lochlan, Stephanie, Vano… Los turnos ya no me asustan. Y el inglés, a fuerza de usarlo ocho horas al día, por fin empieza a salir solo.</p>
+{foto("2018-10-01-tangalooma-trio", "Con Lochlan y Erica detrás de la barra, los tres con camisa blanca", "Con Lochlan y Erica", ancha=True)}
 <p class="remate">Llegué a la isla pensando que no iba a aguantar. Empiezo a pensar que no me voy a querer ir.</p>
 """
 
@@ -2683,11 +2683,14 @@ def cuerpo_capitulo_49():
 
 <h2>Mi otra familia</h2>
 <p>Lo mejor de estos meses no ha sido la isla, aunque sea preciosa. Ha sido la gente. Australianos y gente de medio mundo, casi todos más jóvenes que yo, que me han enseñado a tirar cervezas, me han corregido el inglés mil veces y se han reído conmigo y de mí a partes iguales.</p>
-{pareja(("2018-12-25-tangalooma-equipo", "Con dos compañeras detrás de la barra iluminada de morado", "Compañeras de barra"), ("2018-12-25-tangalooma-barra", "Con dos compañeros detrás de la barra, junto a los tiradores", "Compañeros de barra"))}
+{pareja(("2018-12-25-tangalooma-equipo", "Con Stephanie y Erica detrás de la barra iluminada de morado", "Con Stephanie y Erica"), ("2018-12-25-tangalooma-barra", "Con Vano y otro compañero detrás de la barra, junto a los tiradores", "Vano, en su mejor pose"))}
 <p>Los turnos son largos, pero se pasan rápido cuando trabajas con amigos. Y los mejores momentos muchas veces ni siquiera son en la barra: son en la cámara del almacén, entre cajas, cuando paramos cinco minutos, nos reímos de cualquier cosa y nos hacemos una foto.</p>
 {foto("2018-12-25-tangalooma-camara", "Apoyado en unas cajas en el almacén del bar, con camisa blanca y acreditación roja", "Mi rincón del almacén", ancha=True)}
 {pareja(("2018-12-25-tangalooma-brindis", "Brindando con dos compañeros en el almacén", "Un brindis rápido"), ("2018-12-25-tangalooma-moet", "Selfie con dos compañeros, uno sujetando una botella de Moët", "Posando con lo caro"))}
 {foto("2018-12-25-tangalooma-selfie", "Selfie sonriente con tres compañeros del bar", "La familia de Tangalooma", ancha=True)}
+
+<p>Y luego está Nina, que también trabaja en el resort. Cuando le toca libre se pasa por la barra, se pide algo y acabamos haciéndonos una selfie entre comanda y comanda.</p>
+{pareja(("2018-12-25-tangalooma-nina-coctel", "Selfie con Nina en la barra, ella con un cóctel verde", "Con Nina, al otro lado de la barra"), ("2018-12-25-tangalooma-nina-barra", "Selfie de Nina con vestido de cuadros amarillos y yo detrás de la barra", "Visita en mi turno"))}
 
 <h2>Lejos, pero no solo</h2>
 <p>Es mi segunda Navidad lejos de casa. Y, aunque se echa de menos a la familia, este año no me he sentido solo. He tenido otra familia, una de camisa blanca y placa con el nombre, que me ha hecho sentir en casa en mitad de una isla de arena.</p>
