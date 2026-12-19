@@ -1789,6 +1789,19 @@ VIAJES = [
         "pie_hero": ("Garganta de los Montes", "Madrid"),
         "card": ("2021-04-24-garganta-grupo-iglesia", "Los cinco abrazados y sonriendo delante de la torre de piedra de la iglesia"),
     },
+    {
+        "slug": "xativa-un-castillo-para-levantar-cabeza",
+        "viaje": "Xàtiva, 2021",
+        "fecha": "2021-12-05", "fecha_txt": "Diciembre de 2021",
+        "titulo": "Xàtiva: un castillo para levantar cabeza",
+        "lead": "Un trabajo nuevo en Lanzadera, amigos del mundo emprendedor y un domingo de diciembre con el cielo limpio. Subimos al castillo de Xàtiva, que se extiende por toda una sierra, y desde arriba, por primera vez en mucho tiempo, todo parecía otra vez en su sitio.",
+        "desc": "Diciembre de 2021: escapada desde Valencia al castillo de Xàtiva con Alberto, Blanca y Amaia, amigos del mundo emprendedor. Murallas sobre la sierra, cañones, un jardín con un canal de agua y la ciudad a los pies, en el año en que empecé a levantar cabeza.",
+        "resumen": "Un domingo en el castillo de Xàtiva con amigos emprendedores, cuando las cosas empezaban a salir.",
+        "desde": "Escrito en Valencia",
+        "hero": ("2021-12-05-xativa-castillo", "El castillo de Xàtiva sobre una colina rocosa, con sus murallas almenadas, un pino y una bandera, bajo un cielo azul", "50% 40%"),
+        "pie_hero": ("Xàtiva", "Valencia"),
+        "card": ("2021-12-05-xativa-selfie", "Selfie de los cuatro sonriendo en lo alto del castillo, con la llanura y los montes detrás"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -6032,6 +6045,51 @@ def cuerpo_garganta_2021():
 
 
 CUERPOS_VIAJES["garganta-de-los-montes-una-casa-rural-entre-amigos"] = cuerpo_garganta_2021
+
+
+def cuerpo_xativa_2021():
+    return f"""
+<p>Hace ocho meses, en una casa rural de la sierra de Madrid, escribía que las cosas, tarde o temprano, vuelven a salir. Pues empiezan a salir.</p>
+<p>En enero conocí en Demium a un grupo de gente que, como yo, andaba dándole vueltas a montar algo propio. Los proyectos de aquella época no llegaron lejos, pero la gente se quedó. Y ahora tengo trabajo: soy el CMO de Arcadina, una empresa que está en Lanzadera, la aceleradora de Valencia. Después de tanto tiempo llamando a puertas, por fin una se ha abierto de par en par.</p>
+<p>Así que este domingo de diciembre, con el cielo azul y la pandemia dándonos un poco más de margen, cogemos el coche y nos vamos a Xàtiva. Somos cuatro: Alberto, que viene de aquella época de Demium; Blanca, su mujer, a la que conocimos gracias a él; Amaia, del mismo mundo emprendedor, y yo.</p>
+
+{trayecto(["Valencia", "Xàtiva"], 1, estoy=True)}
+
+<h2>Un castillo que ocupa toda una sierra</h2>
+<p>El castillo de Xàtiva no es un castillo. Son dos, el Menor y el Mayor, unidos por murallas que trepan por el lomo de la montaña como una serpiente de piedra. Desde abajo ya impresiona: torres almenadas, un pino solitario agarrado a la roca y una bandera ondeando en lo más alto.</p>
+{foto("2021-12-05-xativa-castillo", "El castillo de Xàtiva sobre una colina rocosa, con sus murallas almenadas, un pino y una bandera, bajo un cielo azul", "La primera vista", ancha=True)}
+<p>Subimos con la mascarilla puesta, entre ruinas y caminos empedrados, parando cada pocos metros. No por el cansancio, sino porque cada recodo pide una foto.</p>
+{pareja(("2021-12-05-xativa-subiendo", "Caminando con mascarilla junto a Alberto y Blanca por un camino de piedra del castillo", "Subiendo", None), ("2021-12-05-xativa-escalones", "Alberto y Blanca sentados en unos escalones de ladrillo al sol, con mascarilla", "Un descanso al sol", None))}
+
+<h2>Fotos con castillo de fondo</h2>
+<p>En una de las terrazas, con el castillo Mayor detrás, nos turnamos la cámara. Una foto para cada uno, como si fuéramos turistas en nuestra propia tierra. Que lo somos.</p>
+{pareja(("2021-12-05-xativa-yo", "Sonriendo con forro polar gris delante del castillo de Xàtiva", "Con el castillo detrás", None), ("2021-12-05-xativa-yo-perfil", "De perfil, sonriendo, con las murallas del castillo y los montes de fondo", "Otra más", None))}
+{pareja(("2021-12-05-xativa-alberto-blanca", "Alberto y Blanca sonriendo con el castillo y las montañas detrás", "Alberto y Blanca", None), ("2021-12-05-xativa-amaia", "Amaia con chaqueta naranja sonriendo delante del castillo y los tejados", "Amaia", None))}
+
+<h2>Un canal entre palmeras</h2>
+<p>Dentro del recinto aparece un rincón que no esperaba: un jardín con palmeras y un canal de agua estrecho y largo que corre entre dos bordillos de ladrillo. Lo justo para que Amaia y yo hagamos el tonto: cada uno en un borde, cogidos de la mano por encima del agua, intentando no caernos.</p>
+{pareja(("2021-12-05-xativa-canal", "Amaia y yo cogidos de la mano, cada uno en un borde de un canal de agua entre palmeras", "Cada uno en su orilla", None), ("2021-12-05-xativa-canal-baile", "Amaia levantando una pierna y yo inclinado hacia ella, cogidos de la mano sobre el canal", "Casi al agua", None))}
+{foto("2021-12-05-xativa-canal-sentado", "Sentado sonriendo en el borde de ladrillo del canal de agua, con la mascarilla colgando del brazo", "Un rato al sol")}
+
+<h2>Piedras con siglos</h2>
+<p>Más arriba, el castillo se vuelve ruina. Arcos de piedra a medio caer, muros con hierba creciendo en las juntas y una muralla altísima que se ha comido el tiempo. Aquí no hay jardín ni barandilla: solo piedra, sol y silencio.</p>
+{foto("2021-12-05-xativa-ruinas", "Arcos de piedra en ruinas entre la hierba, al pie de una muralla alta de piedra dorada", "Arcos que resisten", vertical=True)}
+
+<h2>Todo a los pies</h2>
+<p>Y desde lo alto, la recompensa. A un lado, los montes cubiertos de pinos y un valle lleno de casas entre el verde. Al otro, Xàtiva entera, con la torre y la cúpula de su gran iglesia destacando entre los tejados.</p>
+{pareja(("2021-12-05-xativa-valle", "Un valle verde con casas entre pinos y montañas al fondo, visto desde el castillo", "Hacia la sierra", None), ("2021-12-05-xativa-ciudad", "La ciudad de Xàtiva vista desde arriba, con una gran iglesia de torre y cúpula entre los tejados", "Xàtiva a los pies", None))}
+<p>Y mirando hacia atrás, la imagen que explica este sitio: la muralla bajando por la cresta de la montaña, los patios, las escalinatas y los dos castillos unidos sobre la llanura. Parece una pequeña muralla china en plena Comunidad Valenciana.</p>
+{foto("2021-12-05-xativa-muralla", "La muralla del castillo de Xàtiva recorriendo la cresta de la montaña, con escalinatas, torres y el castillo Mayor al fondo", "La muralla sobre la sierra", vertical=True)}
+{foto("2021-12-05-xativa-selfie", "Selfie de los cuatro sonriendo en lo alto del castillo, con la llanura y los montes detrás", "Los cuatro, arriba del todo", ancha=True)}
+
+<h2>Sentado en un cañón</h2>
+<p>Antes de bajar, un último capricho: un cañón viejo de hierro apuntando al valle. Me subo encima, miro hacia el castillo y me doy cuenta de que estoy sonriendo sin motivo. O con todos los motivos.</p>
+{pareja(("2021-12-05-xativa-canon-espaldas", "Sentado en un cañón de hierro, mirando hacia el castillo sobre la colina", "Mirando atrás", None), ("2021-12-05-xativa-canon", "Sonriendo sentado sobre un cañón de hierro, con el castillo y los montes detrás", "Por fin, sonriendo", None))}
+<p class="remate">Hace un año no sabía hacia dónde iba. Hoy tengo trabajo, amigos que entienden lo que es empezar de cero y un domingo de sol en lo alto de un castillo. Por fin, estoy levantando cabeza.</p>
+"""
+
+
+CUERPOS_VIAJES["xativa-un-castillo-para-levantar-cabeza"] = cuerpo_xativa_2021
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
