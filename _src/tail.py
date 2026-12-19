@@ -3549,7 +3549,7 @@ def cuerpo_capitulo_70():
 {trayecto(["Townsville", "Airlie Beach", "Whitsundays", "Costa este"], 2, estoy=True)}
 
 <h2>Erica</h2>
-<p>Erica, mi amiga canadiense, con la que trabajé en el resort de Tangalooma, también anda por aquí. Hace apenas unos días nos despedíamos en la isla y ahora nos reencontramos al otro lado de Queensland. Así funciona esto: la gente que conoces viajando va apareciendo por el camino.</p>
+<p>Erica, mi amiga canadiense, con la que trabajé en el resort de Tangalooma, también anda por aquí. Y ahora nos reencontramos lejos de la isla, en plena ruta. Así funciona esto: la gente que conoces viajando va apareciendo por el camino.</p>
 <p>Así que nos apuntamos los tres a pasar el día en barco por las islas. Traje de neopreno, gafas y tubo, y a ver qué hay debajo del agua.</p>
 {foto("2019-03-16-whitsundays-barco", "Selfie en el barco con Héctor y Erica, los tres con trajes de neopreno y gafas de buceo", "Los tres, listos para el agua", ancha=True)}
 {foto("2019-03-16-whitsundays-isla", "Islas verdes con rocas en la orilla sobre un mar turquesa transparente, bajo un cielo azul", "El color del agua", ancha=True)}
