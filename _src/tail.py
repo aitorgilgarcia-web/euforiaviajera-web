@@ -1579,7 +1579,49 @@ ARTICULOS = [
         "hero": ("2019-06-05-mekong-canoa", "Selfie en una canoa estrecha por un canal entre palmeras, todos con sombreros cónicos saludando", "50% 40%"),
         "pie_hero": ("Delta del Mekong", "Vietnam"),
         "card": ("2019-06-05-mekong-carro", "Con mis tres compañeras en un carro con toldo tirado por un poni, en una carretera entre palmeras"),
-        "teaser": ("Próximo capítulo", "Seguimos por el sudeste asiático."),
+        "teaser": ("Próximo capítulo", "Bangkok: el Gran Palacio."),
+    },
+    {
+        "slug": "bangkok-el-gran-palacio",
+        "cap": 114,
+        "fecha": "2019-06-07", "fecha_txt": "Junio de 2019",
+        "titulo": "Bangkok: el Gran Palacio",
+        "lead": "Último país del viaje. Tailandia. En una semana estaré en un avión de vuelta a España, así que Bangkok tiene que estar a la altura. Y empieza por todo lo alto: un palacio donde hasta los tejados parecen de oro.",
+        "desc": "Junio de 2019: llegada a Bangkok, la última etapa del viaje por el sudeste asiático. El Gran Palacio, la estupa dorada, el templo del Buda Esmeralda, el salón del trono de estilo europeo y la guardia real. Capítulo 114 del diario.",
+        "resumen": "Último país del viaje: el Gran Palacio de Bangkok, oro por todas partes y un guardia que no parpadea.",
+        "desde": "Escrito en Bangkok",
+        "hero": ("2019-06-07-bangkok-palacio-esmeralda", "El templo del Buda Esmeralda, con columnas doradas y mosaicos de colores, tejados rematados en puntas doradas y turistas con paraguas", "50% 45%"),
+        "pie_hero": ("Bangkok", "Tailandia"),
+        "card": ("2019-06-07-bangkok-palacio-guardia", "De pie junto a un guardia real vestido de blanco con casco y fusil, delante de su garita y una estatua de un elefante"),
+        "teaser": ("Próximo capítulo", "Wat Pho y el Buda reclinado."),
+    },
+    {
+        "slug": "bangkok-wat-pho-y-el-buda-reclinado",
+        "cap": 115,
+        "fecha": "2019-06-07", "fecha_txt": "Junio de 2019",
+        "titulo": "Bangkok: Wat Pho y el Buda reclinado",
+        "lead": "A cinco minutos del Gran Palacio hay un Buda tumbado tan grande que no cabe en ninguna foto. Lo intenté de frente, de lado y desde los pies. Al final me rendí y me hice un selfie con su cabeza al fondo.",
+        "desc": "Junio de 2019: el templo de Wat Pho en Bangkok. El Buda reclinado de 46 metros cubierto de pan de oro, las estupas de cerámica, los budas en fila y el salón principal. Capítulo 115 del diario.",
+        "resumen": "Un Buda dorado de 46 metros tumbado de lado y un templo lleno de estupas de cerámica.",
+        "desde": "Escrito en Bangkok",
+        "hero": ("2019-06-07-bangkok-watpho-reclinado", "El Buda reclinado de Wat Pho visto a lo largo, un cuerpo dorado enorme tumbado de lado con la cabeza al fondo", "50% 50%"),
+        "pie_hero": ("Bangkok", "Tailandia"),
+        "card": ("2019-06-07-bangkok-watpho-cara", "La cara dorada del Buda reclinado vista desde abajo, apoyada sobre la mano, con el techo rojo y dorado detrás"),
+        "teaser": ("Próximo capítulo", "Wat Arun, al otro lado del río."),
+    },
+    {
+        "slug": "bangkok-wat-arun-al-otro-lado-del-rio",
+        "cap": 116,
+        "fecha": "2019-06-07", "fecha_txt": "Junio de 2019",
+        "titulo": "Bangkok: Wat Arun, al otro lado del río",
+        "lead": "Para terminar el día, cruzar el río Chao Phraya entre barcas de colores hasta el Templo del Amanecer. De lejos parece de piedra blanca. De cerca, está hecho de miles de trocitos de porcelana.",
+        "desc": "Junio de 2019: Wat Arun, el Templo del Amanecer de Bangkok, a orillas del río Chao Phraya. Las barcas de colores, la torre cubierta de porcelana con sus demonios guardianes y el Buda del salón principal. Capítulo 116 del diario.",
+        "resumen": "El Templo del Amanecer: una torre de porcelana a la orilla del río Chao Phraya.",
+        "desde": "Escrito en Bangkok",
+        "hero": ("2019-06-07-bangkok-watarun-rio", "Wat Arun a la orilla del río Chao Phraya, con su gran torre blanca, y dos barcas alargadas de colores llenas de gente en primer plano", "50% 50%"),
+        "pie_hero": ("Bangkok", "Tailandia"),
+        "card": ("2019-06-07-bangkok-watarun-torre", "La torre de Wat Arun vista desde abajo, cubierta de porcelana de colores, con figuras de demonios sosteniendo una de las terrazas"),
+        "teaser": ("Próximo capítulo", "Seguimos por Tailandia."),
     },
 ]
 
@@ -5370,7 +5412,91 @@ def cuerpo_capitulo_113():
 <p class="remate">Empezamos la mañana bajo tierra y la terminamos sobre el agua. Y lo mejor del día no estaba en ningún mapa: eran las tres personas sentadas a mi lado.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113}
+
+def cuerpo_capitulo_114():
+    return f"""
+<p>Adiós, Vietnam. Casi dos semanas, de Hanói a Saigón, y me voy con la sensación de haberme dejado medio país por ver. Pero el calendario manda: en Valencia me esperan a mediados de junio y solo queda una parada antes de volver a casa. Tailandia.</p>
+<p>Llegué ayer a Bangkok. Tres noches aquí y después, ya veremos. Es raro escribir esto, pero por primera vez en mucho tiempo el viaje tiene fecha de final.</p>
+
+{trayecto(["Bali", "Singapur", "Vietnam", "Tailandia", "España"], 3, estoy=True)}
+
+<h2>Pantalón largo y mucho oro</h2>
+<p>Primera visita, la obligatoria: el Gran Palacio. Aquí no se entra en pantalón corto ni con los hombros al aire, así que voy de blanco de arriba abajo, con pantalón largo y el calor pegado a la espalda.</p>
+<p>Y nada más cruzar la puerta, lo entiendes todo. Una estupa dorada que brilla como si tuviera luz propia, tejados verdes y naranjas que terminan en puntas curvadas, torres cubiertas de mosaicos. Parece que alguien haya pintado una ciudad entera con purpurina.</p>
+{foto("2019-06-07-bangkok-palacio-patio", "Un patio del Gran Palacio con dos árboles podados en forma de cono, un pabellón blanco con tejados verdes y rojos y, detrás, una estupa dorada y dos torres", "La primera vista", ancha=True)}
+{pareja(("2019-06-07-bangkok-palacio-chedi", "La gran estupa dorada en forma de campana, vista desde la escalera, con una puerta puntiaguda en el centro", "La estupa dorada", None), ("2019-06-07-bangkok-palacio-mondop", "Un edificio cubierto de columnas doradas con un tejado en forma de aguja y, al lado, una torre cubierta de mosaicos", "Columnas de oro", None))}
+<p>La estupa, de cerca, impresiona todavía más. Una campana de oro enorme con una aguja que se pierde en el cielo. Al lado, un edificio entero sostenido por columnas doradas que parecen hechas de encaje.</p>
+
+<h2>El Buda Esmeralda</h2>
+<p>En el centro de todo está el templo más sagrado de Tailandia, el del Buda Esmeralda. Por fuera, columnas cubiertas de mosaicos azules y dorados, un tejado que parece que va a echar a volar y cientos de turistas con paraguas para protegerse del sol.</p>
+{foto("2019-06-07-bangkok-palacio-esmeralda", "El templo del Buda Esmeralda, con columnas doradas y mosaicos de colores, tejados rematados en puntas doradas, palmeras y turistas con paraguas", "El templo del Buda Esmeralda", ancha=True)}
+<p>Para entrar, zapatos fuera. Hay estanterías enteras llenas de zapatillas. Y una sombrilla con un mensaje que me hace gracia y me parece muy justo a la vez: «Buddha is not for decoration». Buda no es un adorno.</p>
+<p>Dentro no se pueden hacer fotos, así que lo guardo en la memoria: un Buda pequeño, de jade verde, subido en lo alto de un altar dorado. Mucho más pequeño de lo que imaginaba. Y aun así, la gente se arrodilla en silencio delante de él como si fuera enorme. Lo visten con ropa distinta según la estación del año, y quien le cambia la ropa es el propio rey.</p>
+{foto("2019-06-07-bangkok-palacio-yo", "De pie junto a un pequeño santuario dorado y azul, con el templo del Buda Esmeralda detrás y una sombrilla con el texto Buddha is not for decoration", "Antes de descalzarme")}
+
+<h2>Un palacio europeo con sombrero tailandés</h2>
+<p>Pasado el templo, empieza la parte de palacio de verdad. Y aquí viene la sorpresa: un edificio que parece sacado de una avenida de París, con columnas, balcones y ventanas en arco, pero con tejados tailandeses dorados encima. Como si a un palacio europeo le hubieran puesto un sombrero de aquí.</p>
+{foto("2019-06-07-bangkok-palacio-chakri", "El salón del trono del Gran Palacio, un edificio blanco de estilo europeo con tres tejados tailandeses dorados terminados en agujas, y árboles podados en forma de bolas", "Europa abajo, Tailandia arriba", ancha=True)}
+{pareja(("2019-06-07-bangkok-palacio-pabellones", "Pabellones con tejados naranjas, verdes y azules, árboles podados en forma de bolas y turistas con paraguas", "Árboles como bonsáis gigantes", None), ("2019-06-07-bangkok-palacio-dusit", "Un salón del trono blanco con tejados dorados y rojos, con andamios en un lateral, delante de un césped con un gran macetero", "Con andamios y todo", None))}
+<p>Los jardines también tienen su cosa: árboles podados en forma de bolas, como bonsáis gigantes. Y un salón del trono blanco y dorado con andamios en un lateral. Hasta los palacios necesitan una mano de pintura.</p>
+
+<h2>El guardia que no parpadea</h2>
+<p>En la entrada del salón, elefantes de bronce a cada lado de la escalera. Y junto a una garita, un guardia real: uniforme blanco impecable, casco con adornos dorados, fusil a un lado y la mirada fija en algún punto del horizonte.</p>
+{pareja(("2019-06-07-bangkok-palacio-elefante", "Una esquina del salón del trono con columnas, puertas negras y doradas y una estatua de bronce de un elefante en primer plano", "Elefantes en la escalera", None), ("2019-06-07-bangkok-palacio-guardia", "De pie junto a un guardia real vestido de blanco con casco y fusil, delante de su garita y una estatua de un elefante", "Firmes los dos", None))}
+<p>Me pongo a su lado, con las manos a la espalda, intentando estar tan serio como él. No lo consigo. Él no mueve ni una pestaña.</p>
+<p class="remate">Salgo del palacio con la cámara llena de oro y la sensación de que Bangkok acaba de empezar. Y a cinco minutos andando me espera un Buda tumbado que no cabe en ninguna foto.</p>
+"""
+
+
+def cuerpo_capitulo_115():
+    return f"""
+<p>Del Gran Palacio a Wat Pho se va andando: solo hay que bordear la muralla. Y por fuera no parece gran cosa. Un templo más, pienso. Hasta que entro en el salón alargado del fondo.</p>
+
+<h2>Un Buda que no cabe en la foto</h2>
+<p>Ahí está, tumbado de lado, con la cabeza apoyada en la mano. Mide 46 metros de largo y 15 de alto, y está cubierto entero de pan de oro. El salón está hecho a su medida, tan justo que las columnas casi le rozan y no hay forma de verlo entero de un vistazo.</p>
+{foto("2019-06-07-bangkok-watpho-reclinado", "El Buda reclinado de Wat Pho visto a lo largo, un cuerpo dorado enorme tumbado de lado con la cabeza al fondo", "Tumbado de lado", ancha=True)}
+<p>Lo intento de todas las maneras. Desde la cabeza, mirando hacia arriba, con la cara dorada apoyada en la mano y una sonrisa tranquila, como si estuviera a punto de quedarse dormido.</p>
+{foto("2019-06-07-bangkok-watpho-cara", "La cara dorada del Buda reclinado vista desde abajo, apoyada sobre la mano, con el techo rojo y dorado detrás", "La cara, desde abajo", ancha=True)}
+<p>Al final hago lo que hace todo el mundo: me rindo y me hago un selfie con su cabeza al fondo. Detrás, un cartel avisa de que cuidado con los carteristas. Hasta delante de Buda hay que vigilar la mochila.</p>
+{foto("2019-06-07-bangkok-watpho-selfie", "Selfie con el Buda reclinado dorado detrás y un cartel que avisa de los carteristas", "Selfie con Buda", vertical=True)}
+
+<h2>Descalzo delante de Buda</h2>
+<p>Wat Pho es mucho más que el Buda tumbado. Es un laberinto de patios, salas y galerías. En una de ellas, un Buda sentado con varios discípulos dorados de espaldas, sentados frente a él, y flores rosas a los lados. Me descalzo, me siento en la alfombra con las piernas cruzadas, junto las manos y me quedo un momento así, en silencio.</p>
+{foto("2019-06-07-bangkok-watpho-sentado", "Sentado con las piernas cruzadas y las manos juntas sobre una alfombra, delante de un gran Buda dorado con discípulos dorados de espaldas y flores rosas", "Un momento de calma", vertical=True)}
+<p>En otro rincón, un pasillo estrecho con budas dorados en fila contra la pared, uno detrás de otro, y al fondo un pequeño altar con retratos antiguos, figuras doradas y ramos de flores frescas.</p>
+{foto("2019-06-07-bangkok-watpho-altar", "Un pasillo con budas dorados sentados en fila contra la pared y, al fondo, un altar con retratos antiguos, figuras doradas y ramos de flores", "Budas en fila", ancha=True)}
+
+<h2>Estupas de cerámica</h2>
+<p>Fuera, en los patios, el templo cambia de color. Las estupas no son de oro, sino que están cubiertas de trocitos de cerámica que forman flores verdes, amarillas y azules. Desde lejos parecen bordadas. Hay decenas, de todos los tamaños, entre árboles y tejados naranjas.</p>
+{foto("2019-06-07-bangkok-watpho-chedis", "Un grupo de estupas cubiertas de cerámica de colores con forma de flores, bajo un árbol y junto a un edificio de tejado naranja", "Estupas bordadas", ancha=True)}
+
+<h2>El salón principal</h2>
+<p>La última sala es la más solemne. Un Buda dorado sentado sobre un altar de varios pisos, bajo un parasol dorado, con las paredes pintadas de escenas antiguas, lámparas de cristal colgando del techo y flores rosas a sus pies. Aquí dentro el ruido de los turistas se apaga solo.</p>
+{foto("2019-06-07-bangkok-watpho-ubosot", "Un Buda dorado sentado bajo un parasol dorado, sobre un altar de varios pisos con flores rosas y amarillas, con murales antiguos en la pared", "El salón principal", vertical=True)}
+<p class="remate">Salgo de Wat Pho con los pies cansados y la cabeza llena de oro. Pero el día todavía no ha terminado: al otro lado del río me espera el Templo del Amanecer.</p>
+"""
+
+
+def cuerpo_capitulo_116():
+    return f"""
+<p>Wat Arun está justo enfrente de Wat Pho, pero en la otra orilla del río Chao Phraya. Así que toca cruzar el agua.</p>
+
+<h2>Barcas de colores</h2>
+<p>El río es ancho, marrón y no para quieto. Barcas alargadas, pintadas de rosa, verde y amarillo, con neumáticos colgando de los lados para no golpearse, van y vienen cargadas de gente. Y al fondo, en la otra orilla, la torre de Wat Arun, alta y blanca, por encima de todo lo demás.</p>
+{foto("2019-06-07-bangkok-watarun-rio", "Wat Arun a la orilla del río Chao Phraya, con su gran torre blanca, y dos barcas alargadas de colores llenas de gente en primer plano", "Cruzando el Chao Phraya", ancha=True)}
+
+<h2>Una torre de porcelana</h2>
+<p>De lejos, la torre parece de piedra blanca. Pero cuando llegas a sus pies y miras hacia arriba, descubres que está cubierta de miles de trocitos de porcelana de colores formando flores, hojas y dibujos. Cada centímetro. Y entre terraza y terraza, figuras de demonios con los brazos en alto que parecen sostener la torre para que no se venga abajo.</p>
+{foto("2019-06-07-bangkok-watarun-torre", "La torre de Wat Arun vista desde abajo, cubierta de porcelana de colores con dibujos de flores, con figuras de demonios sosteniendo una de las terrazas y gente asomada", "Mirando hacia arriba", vertical=True)}
+<p>La gente sube por escaleras empinadísimas hasta las terrazas y se asoma entre los adornos. Desde abajo parecen diminutos.</p>
+
+<h2>El último Buda del día</h2>
+<p>Antes de irme, entro en el salón del templo. Un Buda dorado sentado, con una banda brillante cruzada sobre el pecho, delante de un arco puntiagudo rojo y verde. Dos lámparas de cristal a los lados y unas paredes blancas cubiertas de florecitas pintadas. Es más pequeño y más tranquilo que los que he visto antes, y quizá por eso me gusta tanto.</p>
+{foto("2019-06-07-bangkok-watarun-buda", "Un Buda dorado sentado con una banda brillante sobre el pecho, delante de un arco rojo y verde, con dos lámparas de cristal y paredes blancas con flores pintadas", "Un Buda más tranquilo", vertical=True)}
+<p class="remate">Tres templos en un día y la sensación de haber visto más oro que en toda mi vida. Me quedan pocos días en el sudeste asiático. Y pienso aprovecharlos.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116}
 
 
 def pagina_articulo(a, prev=None):
