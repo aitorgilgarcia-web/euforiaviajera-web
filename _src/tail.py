@@ -1497,6 +1497,34 @@ ARTICULOS = [
         "card": ("2019-06-03-hue-ciudadela-bandera", "De pie en una explanada delante de la torre de la bandera, con la bandera de Vietnam ondeando y nubes blancas"),
         "teaser": ("Próximo capítulo", "Seguimos por Vietnam."),
     },
+    {
+        "slug": "hoi-an-timo-a-la-llegada-y-un-hotel-para-quedarse",
+        "cap": 108,
+        "fecha": "2019-06-04", "fecha_txt": "Junio de 2019",
+        "titulo": "Hoi An: timo a la llegada y un hotel para quedarse",
+        "lead": "Una noche tumbado en un autobús litera, dos mototaxistas que no saben dónde está mi hotel y me cobran cinco veces más de lo que vale el viaje. Hoi An empezó torcido. Pero luego llegó el hotel: bañera enorme, kimono, playa y precios de risa. Tan a gusto, que me quedé una noche más.",
+        "desc": "Junio de 2019: de Hue a Hoi An en autobús nocturno con literas, un timo de mototaxistas a la llegada y unos días de descanso en un hotel con bañera, playa, moto alquilada y cenas baratas. Capítulo 108 del diario.",
+        "resumen": "Autobús litera, un timo de mototaxistas y un hotel tan bueno que me quedé una noche más.",
+        "desde": "Escrito en Hoi An, en remojo",
+        "hero": ("2019-06-04-hoian-playa", "Una playa larga de arena blanca con sombrillas de paja, palmeras y el mar azul en calma", "50% 55%"),
+        "pie_hero": ("Hoi An", "Vietnam"),
+        "card": ("2019-06-04-hoian-espuma", "Sonriendo dentro de una bañera llena de espuma hasta el cuello"),
+        "teaser": ("Próximo capítulo", "Hoi An de noche."),
+    },
+    {
+        "slug": "hoi-an-la-ciudad-de-los-farolillos",
+        "cap": 109,
+        "fecha": "2019-06-05", "fecha_txt": "Junio de 2019",
+        "titulo": "Hoi An: la ciudad de los farolillos",
+        "lead": "Cuando cae el sol, Hoi An se enciende. Farolillos de seda colgando de los árboles, el río lleno de reflejos de colores, un puente iluminado de oro, casas amarillas de hace siglos y un mercado nocturno que no se acaba nunca.",
+        "desc": "Junio de 2019: Hoi An de noche. El casco antiguo con sus casas amarillas, los farolillos de seda, el río iluminado, el mercado nocturno y la puerta del templo de Ba Mu reflejada en el estanque. Capítulo 109 del diario.",
+        "resumen": "Hoi An de noche: farolillos, casas amarillas, el río de luces y la puerta de Ba Mu.",
+        "desde": "Escrito en Hoi An",
+        "hero": ("2019-06-05-hoian-puente", "Un puente iluminado en dorado sobre el río de Hoi An de noche, con farolillos rojos y luces reflejadas en el agua", "50% 55%"),
+        "pie_hero": ("Hoi An", "Vietnam"),
+        "card": ("2019-06-05-hoian-farolillos", "Farolillos de seda encendidos colgando de las ramas de un árbol de noche"),
+        "teaser": ("Próximo capítulo", "Seguimos por el sudeste asiático."),
+    },
 ]
 
 
@@ -5107,7 +5135,63 @@ def cuerpo_capitulo_107():
 <p class="remate">Murallas para proteger a un emperador. Hoy las cruzamos en pantalón corto y con la cámara colgada. Cómo cambian las cosas.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107}
+
+def cuerpo_capitulo_108():
+    return f"""
+<p>Me despido de Hue y de los chicos. Ahora toca bajar por la costa hasta Hoi An. Y para llegar, una experiencia nueva: el autobús nocturno vietnamita.</p>
+
+{trayecto(["Hanói", "Hue", "Hoi An", "España"], 2, estoy=True)}
+
+<h2>Dormir en un autobús</h2>
+<p>No había visto nada igual en mi vida. En lugar de asientos, el autobús tiene literas: tres filas de camas reclinadas, dos pisos, cada uno con su manta y su hueco para meter las piernas. Te quitas los zapatos al subir, te tumbas y la carretera te va meciendo toda la noche. En España no los he visto nunca. Aquí son lo más normal del mundo.</p>
+<p>Dormir, lo que se dice dormir, poco. Pero la experiencia la recomiendo.</p>
+
+<h2>El timo de bienvenida</h2>
+<p>Llego a Hoi An de madrugada, medio dormido. Y en la parada me esperan dos tipos con moto que se ofrecen a llevarme al hotel. Uno coge mi maleta y se la sube a su moto. El otro me lleva a mí. Hasta ahí, bien.</p>
+<p>El problema es que no tenían ni idea de dónde estaba el hotel. Acabé yo poniendo el navegador del móvil y guiándoles. Y al llegar, les doy un billete, y se lo quedan. Me cobran más de cinco veces lo que vale el trayecto y no hay manera de que me devuelvan el cambio. Sonrisas, gestos de no entender y la maleta todavía en su moto.</p>
+<p>Al final, lo dejas estar. Es la tasa del viajero cansado. Aprendes y sigues.</p>
+
+<h2>El hotel</h2>
+<p>Y entonces entro en el hotel, y se me olvida todo. Una habitación enorme con una cama de matrimonio blanca, paredes amarillas, cortinas oscuras y, en el baño, una bañera exenta de piedra blanca, con un abanico gigante colgado en la pared. Hasta me dejan un kimono de seda verde.</p>
+{pareja(("2019-06-04-hoian-cama", "Una cama de matrimonio grande con sábanas blancas y cojines, pared amarilla con un panel blanco calado", "La cama", None), ("2019-06-04-hoian-banera", "Una bañera exenta de piedra blanca llenándose, con un gran abanico de bambú rojo en la pared", "La bañera", None))}
+{pareja(("2019-06-04-hoian-kimono", "Selfie en el espejo con un kimono de seda verde, con la bañera y el abanico detrás", "Kimono de seda", None), ("2019-06-04-hoian-espuma", "Sonriendo dentro de la bañera llena de espuma hasta el cuello", "Después de un timo, espuma", None))}
+<p>Después de semanas de hostels y literas, esto es un lujo. Y lo mejor: el precio. Un hotel así, en España, sería impensable para mí. Aquí cuesta lo que una noche de hostel en Australia. Tan a gusto estoy, que decido quedarme una noche más.</p>
+
+<h2>Moto, playa y nada más</h2>
+<p>Alquilo una moto y me dedico a lo que el cuerpo me pide: no hacer nada. Por la mañana, a la playa: kilómetros de arena blanca, sombrillas de paja, palmeras y un mar tranquilo y templado. Tumbona, gafas de sol y el ruido de las olas.</p>
+{foto("2019-06-04-hoian-playa", "Una playa larga de arena blanca con sombrillas de paja, palmeras y el mar azul en calma", "La playa", ancha=True)}
+{pareja(("2019-06-04-hoian-playa-2", "La orilla de la playa con bañistas, barcas redondas de bambú y una fila de sombrillas de paja", "Barcas redondas en la arena", None), ("2019-06-04-hoian-hamaca", "Selfie tumbado en una hamaca bajo una sombrilla de paja, con gafas de sol", "Modo descanso", None))}
+<p>Y por la noche, en moto al centro, a cenar en restaurantes buenos por cuatro duros. Hoi An es eso: calma, comida rica y todo baratísimo.</p>
+<p class="remate">Empezó con un timo. Terminó en una bañera de espuma. Hoi An sabe compensar.</p>
+"""
+
+def cuerpo_capitulo_109():
+    return f"""
+<p>Si Hoi An de día es calma, de noche es magia. En cuanto se pone el sol, el casco antiguo se llena de luz y de gente, y entiendes por qué todo el mundo habla de esta ciudad.</p>
+
+{trayecto(["Hanói", "Hue", "Hoi An", "España"], 2, estoy=True)}
+
+<h2>La ciudad de los farolillos</h2>
+<p>Lo primero que ves son los farolillos. De seda, de todos los colores, colgando de los árboles, de los balcones, de cables que cruzan la calle. Se encienden todos a la vez y la ciudad se tiñe de naranja.</p>
+{foto("2019-06-05-hoian-farolillos", "Farolillos de seda encendidos colgando de las ramas de un árbol de noche, sobre la entrada de una tienda", "Farolillos entre las ramas", vertical=True)}
+<p>Desde una terraza en lo alto, se ve la calle principal del casco antiguo: casas bajas de fachadas amarillas, tejados de teja curva, tiendas abiertas, farolillos y un río de gente paseando sin prisa.</p>
+{pareja(("2019-06-05-hoian-calle", "Una calle del casco antiguo vista desde arriba de noche, con casas amarillas de tejado de teja y gente paseando", "Casas amarillas", None), ("2019-06-05-hoian-calle-gente", "Una calle llena de gente y tiendas iluminadas vista desde un balcón de noche", "La calle, llena", None))}
+
+<h2>El río de luces</h2>
+<p>Y en el río, el espectáculo. Un puente iluminado en dorado, con arcos y farolillos rojos, y en el agua, los reflejos temblando de todos los colores. Barquitas llenas de velas, gente soltando farolillos de papel al río para pedir un deseo.</p>
+{foto("2019-06-05-hoian-puente", "Un puente iluminado en dorado sobre el río de noche, con farolillos rojos y luces de colores reflejadas en el agua", "El río de las luces", ancha=True)}
+
+<h2>Mercado nocturno</h2>
+<p>Al lado del río, el mercado nocturno: puestos de recuerdos, farolillos para llevarse, cuencos, jabones, dulces de colores y vendedoras sentadas en taburetes de plástico, tomándose un té mientras esperan clientes.</p>
+{foto("2019-06-05-hoian-mercado", "Un mercado nocturno con puestos de dulces, recuerdos y atrapasueños, una vendedora sentada en un taburete", "Mercado nocturno", vertical=True)}
+
+<h2>La puerta de Ba Mu</h2>
+<p>Y paseando, me encuentro con una puerta antigua, iluminada de dorado, con una ventana redonda en el centro, relieves de piedra y tejados curvos. Delante, un estanque que la refleja como un espejo. Una piedra con letras doradas me dice su nombre: la puerta del templo de Ba Mu.</p>
+{pareja(("2019-06-05-hoian-bamu", "La puerta del templo de Ba Mu iluminada de noche, con una ventana redonda y relieves, reflejada en un estanque", "Reflejos dorados", None), ("2019-06-05-hoian-bamu-piedra", "Una piedra con el nombre de la puerta del templo de Ba Mu delante de la puerta iluminada", "La puerta de Ba Mu", None))}
+<p class="remate">Hoi An no se visita. Se pasea de noche, despacio, con los ojos muy abiertos.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109}
 
 
 def pagina_articulo(a, prev=None):
