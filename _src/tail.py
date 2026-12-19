@@ -1334,14 +1334,14 @@ ARTICULOS = [
         "cap": 96,
         "fecha": "2019-05-18", "fecha_txt": "Mayo de 2019",
         "titulo": "Bali sobre dos ruedas",
-        "lead": "En Bali, el que no va en moto no va a ningún sitio. Así que casco, gafas de sol y a meterse en el tráfico. Arrozales al atardecer, un coco junto a un estanque y, para terminar, una tabla de surf con Héctor.",
-        "desc": "Mayo de 2019: recorriendo Bali en moto con Héctor. El tráfico, los arrozales al atardecer, un coco en un restaurante junto al agua y una tarde de surf. Capítulo 96 del diario.",
-        "resumen": "Bali en moto: tráfico, arrozales al atardecer, un coco junto al agua y una tabla de surf.",
+        "lead": "En Bali, el que no va en moto no va a ningún sitio. Así que casco, gafas de sol y a meterse en el tráfico. Arrozales al atardecer, un coco, una tabla de surf con Héctor y, entre medias, la llamada que lo cambia todo: me quieren en Valencia.",
+        "desc": "Mayo de 2019: recorriendo Bali en moto con Héctor. El tráfico, los arrozales al atardecer, un coco junto al agua, una tarde de surf y la última entrevista con Streamloots, que me ofrece incorporarme en Valencia. Capítulo 96 del diario.",
+        "resumen": "Bali en moto, una tabla de surf y la llamada de Streamloots: me quieren en Valencia.",
         "desde": "Escrito en Bali, con casco",
         "hero": ("2019-05-18-moto-arrozal", "Subido a una moto con los brazos abiertos delante de un arrozal verde al atardecer", "50% 55%"),
         "pie_hero": ("Bali", "Indonesia"),
         "card": ("2019-05-18-moto-surf", "Con Héctor a los lados de una tabla de surf larga, con palmeras detrás"),
-        "teaser": ("Próximo capítulo", "Seguimos en Bali."),
+        "teaser": ("Próximo capítulo", "Un mes más de viaje."),
     },
 ]
 
@@ -4629,7 +4629,11 @@ def cuerpo_capitulo_96():
 {foto("2019-05-18-moto-coco", "Selfie con Héctor en una mesa junto a un estanque, yo con un refresco y él con un coco", "Coco con vistas", ancha=True)}
 <p>Y para terminar, lo que me estaba esperando desde Bondi: surf. Una tabla larguísima, más alta que nosotros, olas balinesas y Héctor a mi lado. No sé si cogimos muchas olas. Pero la foto la cogimos seguro.</p>
 {foto("2019-05-18-moto-surf", "Con Héctor a los lados de una tabla de surf larga verde menta, con palmeras y un bar de playa detrás", "Más alta que nosotros", vertical=True)}
-<p class="remate">En Bali, la moto te lleva a todas partes. Y casi siempre a algún sitio mejor del que buscabas.</p>
+<h2>La última entrevista</h2>
+<p>Y entre templo y templo, en Bali, llegó lo que llevaba semanas esperando. La última entrevista con Streamloots, por videollamada, a miles de kilómetros de Valencia. Y al final, la frase: quieren que me incorpore.</p>
+<p>Me dan de plazo hasta mediados de junio. Casi un mes. Y yo, que ya estaba en este lado del mundo con la mochila hecha, lo tengo claro: no me vuelvo todavía. Sigo viajando por el sudeste asiático hasta el último día, y de ahí, directo a la oficina.</p>
+<p>Un año y medio después de irme, ya tengo fecha de vuelta. Y un trabajo esperándome.</p>
+<p class="remate">En Bali, la moto te lleva a todas partes. Esta vez, me ha llevado hasta Valencia.</p>
 """
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96}
