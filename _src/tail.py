@@ -1763,6 +1763,19 @@ VIAJES = [
         "pie_hero": ("Bahía de Palma", "Mallorca"),
         "card": ("2020-01-25-mallorca-barco-proa", "Sonriendo en la proa de un velero amarrado, con parka y zapatillas rojas, entre mástiles"),
     },
+    {
+        "slug": "gandia-altea-y-calpe-un-dia-de-verano",
+        "viaje": "Gandía, Altea y Calpe, 2020",
+        "fecha": "2020-07-23", "fecha_txt": "Julio de 2020",
+        "titulo": "Gandía, Altea y Calpe: un día de verano",
+        "lead": "El primer verano después del confinamiento. Mascarilla en el bolsillo, coche desde Valencia y un día entero por la costa: piscina y arroz con Jon y María en Gandía, el paseo de Altea y la bahía desde lo alto hasta que se puso el sol.",
+        "desc": "Julio de 2020: escapada de un día desde Valencia. Comida con Jon y María en Gandía, paseo marítimo de Altea con el Peñón de Ifach al fondo y Calpe con vistas sobre la bahía hasta última hora de la tarde. El primer verano de la pandemia.",
+        "resumen": "Un día por la costa en el primer verano de la pandemia: Gandía con amigos, Altea y la bahía desde arriba.",
+        "desde": "Escrito en Valencia, de vuelta a casa",
+        "hero": ("2020-07-23-costa-paseo", "Sentado en la barandilla del paseo marítimo de Altea, con la playa de cantos, el mar turquesa, palmeras y una montaña al fondo", "50% 45%"),
+        "pie_hero": ("Altea", "Alicante"),
+        "card": ("2020-07-23-costa-paseo-ifach", "Sonriendo con gorra hacia atrás, sentado en la barandilla del paseo de Altea, con el Peñón de Ifach al fondo"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -5940,6 +5953,39 @@ def cuerpo_mallorca_2():
 
 CUERPOS_VIAJES.update({"mallorca-un-reencuentro-de-nueva-zelanda": cuerpo_mallorca_1,
                        "mallorca-la-bahia-de-palma-en-velero": cuerpo_mallorca_2})
+
+
+def cuerpo_costa_2020():
+    return f"""
+<p>Hace unos meses no podíamos salir de casa. Hoy, con la mascarilla en el bolsillo y el depósito lleno, cojo el coche en Valencia y bajo hacia el sur por la costa. No es Nueva Zelanda ni Bali. Pero después de esta primavera, un día de playa sabe a viaje largo.</p>
+
+{trayecto(["Valencia", "Gandía", "Altea", "Calpe", "Valencia"], 1, estoy=True)}
+
+<h2>Gandía, con Jon y María</h2>
+<p>Primera parada: Gandía, donde Jon y María están pasando unos días de vacaciones. Nos vemos en la piscina de su hotel, con un DJ pinchando bajo una sombrilla y un mural enorme de mosaico en la pared. Los pies en el agua, el sol pegando fuerte y la sensación rara y bonita de volver a algo que se parece a la normalidad.</p>
+{foto("2020-07-23-costa-piscina", "Sentado de espaldas en el borde de una piscina azul, con un DJ y un escenario detrás y un mural de mosaico en la pared", "Los pies en el agua")}
+<p>Y luego, lo que manda en esta tierra: arroz. Una cazuela de hierro que acabamos rebañando, bogavante y vino blanco frío. Comemos sin prisa, con la sobremesa larga de los que llevan meses sin verse.</p>
+{foto("2020-07-23-costa-comida", "Selfie sonriendo con Jon y María en una mesa con una cazuela de arroz casi vacía, bogavante y copas de vino, junto a una ventana", "Arroz con amigos", ancha=True)}
+
+<h2>Altea, blanca y azul</h2>
+<p>Por la tarde seguimos hacia el sur, hasta Altea. Desde la carretera ya se ve lo más bonito del pueblo: la iglesia en lo alto, con sus cúpulas de tejas azules y blancas brillando por encima de las casas encaladas.</p>
+<p>Abajo, el paseo marítimo. Una pasarela de madera, palmeras, una playa de cantos blancos y un agua turquesa con más olas de lo que esperaba. Me siento en la barandilla, con la mascarilla puesta, porque en este verano la mascarilla también sale en las fotos.</p>
+{pareja(("2020-07-23-costa-paseo-mascarilla", "Sentado en la barandilla del paseo de Altea con mascarilla negra, con el mar turquesa y una montaña al fondo", "El verano de las mascarillas", None), ("2020-07-23-costa-paseo-mascarilla-2", "Primer plano con mascarilla negra sentado frente a la playa de cantos y el mar", "Con el mar detrás", None))}
+<p>Me la quito un momento para la foto de verdad. El viento me despeina, el mar hace ruido sobre las piedras y, al fondo, una montaña cae directa al agua.</p>
+{foto("2020-07-23-costa-paseo", "Sentado en la barandilla del paseo marítimo de Altea, con la playa de cantos, el mar turquesa, palmeras y una montaña al fondo", "El paseo de Altea", ancha=True)}
+<p>Y mirando hacia el otro lado, en el horizonte, la silueta inconfundible del Peñón de Ifach, el gigante de roca de Calpe. Nuestra siguiente parada.</p>
+{foto("2020-07-23-costa-paseo-ifach", "Sonriendo con gorra hacia atrás, sentado en la barandilla del paseo, con el Peñón de Ifach en el horizonte", "El Peñón, al fondo", vertical=True)}
+
+<h2>La bahía desde arriba</h2>
+<p>Para terminar el día, Calpe. Y en lugar de bajar a la playa, subimos. Calles empinadas entre pinos, tejados de teja vieja y, de repente, la costa entera a nuestros pies: urbanizaciones blancas entre el verde, la playa dibujando una curva y la montaña cerrando la bahía. Arriba, palmeras y un mar que, a esta hora, se vuelve azul oscuro.</p>
+{foto("2020-07-23-costa-mirador-palmera", "Una palmera en primer plano sobre una ladera con pinos y casas, y el mar azul hasta el horizonte", "Azul hasta el horizonte", vertical=True)}
+{pareja(("2020-07-23-costa-mirador-espaldas", "De espaldas con mascarilla, mirando la bahía con la ciudad, los pinos y una montaña sobre el mar", "Mirando la bahía", None), ("2020-07-23-costa-mirador-sentado", "Sentado en un muro junto a un tejado, mirando la costa y el mar desde lo alto", "Sin prisa por bajar", None))}
+<p>Me siento en un muro y me quedo ahí hasta que la luz empieza a bajar. Luego, coche y vuelta a Valencia, ya de noche.</p>
+<p class="remate">Este año me ha enseñado que un viaje no se mide en kilómetros. A veces basta con un día, unos amigos y el mar al lado.</p>
+"""
+
+
+CUERPOS_VIAJES["gandia-altea-y-calpe-un-dia-de-verano"] = cuerpo_costa_2020
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
