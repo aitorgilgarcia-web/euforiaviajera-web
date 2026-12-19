@@ -1250,11 +1250,11 @@ ARTICULOS = [
         "cap": 90,
         "fecha": "2019-04-30", "fecha_txt": "Finales de abril de 2019",
         "titulo": "Brisbane, quince días para decidir",
-        "lead": "Vuelo de Darwin a Brisbane, a casa de mis amigos chilenos. Quince días para buscar trabajo, hacer entrevistas con Valencia por videollamada y despedirme de la gente que me ha hecho sentir en casa. Y al final, la decisión más difícil de todo el viaje.",
-        "desc": "Finales de abril y mayo de 2019: quince días en Brisbane en casa de amigos chilenos, buscando trabajo en Australia mientras hacía entrevistas con Streamloots. Despedidas con Nina, Lochie y Mikki, y la decisión de volver a España pasando antes por el sudeste asiático. Capítulo 90 del diario.",
+        "lead": "Vuelo de Darwin a Brisbane, a casa de Fran y Javi, mis amigos chilenos. Quince días para buscar trabajo, hacer entrevistas con Valencia por videollamada y despedirme de la gente que me ha hecho sentir en casa. Y al final, la decisión más difícil de todo el viaje.",
+        "desc": "Finales de abril y mayo de 2019: quince días en Brisbane en casa de Fran y Javi, amigos chilenos, buscando trabajo en Australia mientras hacía entrevistas con Streamloots. Despedidas con Nina, Lochie y Mikki, y la decisión de volver a España pasando antes por el sudeste asiático. Capítulo 90 del diario.",
         "resumen": "Quince días en Brisbane entre entrevistas, despedidas y la decisión de volver a España.",
         "desde": "Escrito en Brisbane, en casa de amigos",
-        "hero": ("2019-04-30-brisbane-batidos", "Selfie sonriendo con una amiga, brindando con un batido de mango y un café helado con nata en una cafetería", "50% 40%"),
+        "hero": ("2019-04-30-brisbane-batidos", "Selfie sonriendo con Nina, brindando con un batido de mango y un café helado con nata en una cafetería", "50% 40%"),
         "pie_hero": ("Brisbane", "Queensland"),
         "card": ("2019-04-30-brisbane-noche-casa", "Selfie de noche con cinco amigos alrededor de una mesa de madera en un patio"),
         "teaser": ("Próximo capítulo", "Bali."),
@@ -4373,7 +4373,7 @@ def cuerpo_capitulo_89():
 
 def cuerpo_capitulo_90():
     return f"""
-<p>Ha pasado Semana Santa y Darwin se queda atrás. Hoy he cogido un avión de vuelta a Brisbane, la ciudad donde empezó de verdad mi Australia. Y vuelvo a casa de mis amigos chilenos, que me abren la puerta como si nunca me hubiera ido.</p>
+<p>Ha pasado Semana Santa y Darwin se queda atrás. Hoy he cogido un avión de vuelta a Brisbane, la ciudad donde empezó de verdad mi Australia. Y vuelvo a casa de Fran y Javi, mis amigos chilenos de Growpro. Allí viven también su primo Felipe y más gente de Chile, y todos me abren la puerta como si nunca me hubiera ido.</p>
 
 {trayecto(["Darwin", "Brisbane", "¿?"], 1, estoy=True)}
 
@@ -4384,9 +4384,9 @@ def cuerpo_capitulo_90():
 
 <h2>Las despedidas</h2>
 <p>Estos días también son para la gente. Nina, Lochie y Mikki, mis amigos de Tangalooma, viven aquí. Quedamos, hacemos planes, alargamos las tardes. Cafés, batidos, cenas. Nadie lo dice en voz alta, pero todos sabemos que cada plan puede ser el último.</p>
-{foto("2019-04-30-brisbane-batidos", "Selfie sonriendo con una amiga, brindando con un batido de mango y un café helado con nata y chocolate", "Batidos de despedida", ancha=True)}
-<p>Y las noches en casa, alrededor de la mesa de madera del patio, con risas, acentos mezclados y la sensación de que esta gente ya es un poco mi familia en este lado del mundo.</p>
-{foto("2019-04-30-brisbane-noche-casa", "Selfie de noche con cinco amigos alrededor de una mesa de madera en un patio", "Noches en el patio", ancha=True)}
+{foto("2019-04-30-brisbane-batidos", "Selfie sonriendo con Nina, brindando con un batido de mango y un café helado con nata y chocolate", "Batidos de despedida con Nina", ancha=True)}
+<p>Y las noches en casa, con Fran, Javi, Felipe y el resto de la casa alrededor de la mesa de madera del patio, con risas, acentos mezclados y la sensación de que esta gente ya es un poco mi familia en este lado del mundo.</p>
+{foto("2019-04-30-brisbane-noche-casa", "Selfie de noche con cinco amigos alrededor de una mesa de madera en un patio", "Noches en el patio con los chilenos", ancha=True)}
 
 {posdata("mediados de mayo de 2019", f"""
 <p>Quince días después, lo he decidido. Vuelvo a España.</p>
