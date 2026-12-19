@@ -1677,7 +1677,35 @@ ARTICULOS = [
         "hero": ("2019-06-10-islas-islotes", "Dos islotes de roca caliza cubiertos de selva en medio de un mar turquesa, con una lancha pasando por delante", "50% 50%"),
         "pie_hero": ("Mar de Andamán", "Krabi, Tailandia"),
         "card": ("2019-06-10-islas-lancha-risa", "Sonriendo sentado en la borda de una lancha, en bañador, con una isla verde en el mar detrás"),
-        "teaser": ("Próximo capítulo", "La vuelta a casa."),
+        "teaser": ("Próximo capítulo", "Krabi, el último día en Tailandia."),
+    },
+    {
+        "slug": "krabi-el-ultimo-dia-en-tailandia",
+        "cap": 121,
+        "fecha": "2019-06-13", "fecha_txt": "Junio de 2019",
+        "titulo": "Krabi, el último día en Tailandia",
+        "lead": "Penúltimo día. Una excursión por Krabi, un templo blanco en lo alto de una escalinata de serpientes doradas y un vuelo de vuelta a Bangkok. Mañana, después de más de año y medio fuera, cojo el avión a casa.",
+        "desc": "Junio de 2019: último día en Tailandia. Excursión por Krabi, el templo blanco Wat Kaew Korawaram y vuelo a Bangkok para pasar allí la última noche antes de volver a España. Capítulo 121 del diario.",
+        "resumen": "Un templo blanco en Krabi, un vuelo a Bangkok y la última noche lejos de casa.",
+        "desde": "Escrito en Bangkok, la última noche",
+        "hero": ("2019-06-13-krabi-templo", "Una escalinata blanca con barandillas de serpientes doradas que sube hasta un templo blanco con tejado azul, entre farolas y árboles", "50% 55%"),
+        "pie_hero": ("Krabi", "Tailandia"),
+        "card": ("2019-06-13-krabi-selfie", "Selfie sonriendo con gafas de sol, mochila y camiseta de Nueva Zelanda delante de un templo blanco"),
+        "teaser": ("Próximo capítulo", "Volver a casa."),
+    },
+    {
+        "slug": "volver-a-casa",
+        "cap": 122,
+        "fecha": "2019-06-14", "fecha_txt": "Junio de 2019",
+        "titulo": "Volver a casa",
+        "lead": "Bangkok, Moscú, Madrid. Dos aviones, una maleta que se queda por el camino y mi familia esperándome en el aeropuerto un viernes por la noche. Se acaba la Working Holiday. Y empieza algo que todavía no sé ni cómo llamar.",
+        "desc": "Junio de 2019: vuelta a España con Aeroflot vía Moscú, la maleta que se quedó en la escala, la llegada a Madrid con la familia esperando, el fin de semana juntos y el AVE a Valencia para empezar en Streamloots. Último capítulo de la etapa Working Holiday. Capítulo 122 del diario.",
+        "resumen": "Moscú, una maleta perdida, mi familia en Barajas y un AVE a Valencia: el final de la Working Holiday.",
+        "desde": "Escrito en Madrid",
+        "hero": ("2019-06-15-madrid-parque", "Con familia en un parque de Madrid, una mujer con un bebé en brazos y un chico con gafas, entre árboles", "50% 30%"),
+        "pie_hero": ("Madrid", "España"),
+        "card": ("2019-06-15-madrid-azotea", "Selfie de cuatro personas sonriendo en una azotea con los tejados de Madrid detrás"),
+        "teaser": ("Fin de la etapa", "Gracias por leer hasta aquí."),
     },
 ]
 
@@ -5660,7 +5688,52 @@ def cuerpo_capitulo_120():
 <p class="remate">Quedan pocos días para volver a España. Y por primera vez en todo el viaje, no estoy pensando en el siguiente destino. Estoy pensando en casa.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120}
+
+def cuerpo_capitulo_121():
+    return f"""
+<p>Penúltimo día en Tailandia. Mañana a estas horas estaré subido a un avión rumbo a España. Hacer la mochila por última vez se me ha hecho raro: cada cosa que meto tiene una historia de algún sitio del mundo.</p>
+
+{trayecto(["Railay", "Krabi", "Bangkok", "España"], 1, estoy=True)}
+
+<h2>Un templo blanco</h2>
+<p>Antes de dejar el sur, una última excursión por Krabi. Y una última sorpresa: un templo completamente blanco, con tejados azules, en lo alto de una escalinata. Las barandillas son serpientes doradas con la boca abierta que bajan desde arriba, y a los lados, farolas blancas en fila como si fueran centinelas.</p>
+{foto("2019-06-13-krabi-templo", "Una escalinata blanca con barandillas de serpientes doradas que sube hasta un templo blanco con tejado azul, entre farolas y árboles", "La escalinata de las serpientes", ancha=True)}
+<p>Subo escalón a escalón, con calor y sin prisa. Arriba, el templo es todavía más blanco, lleno de columnas y adornos que parecen de azúcar. Me hago el último selfie del viaje con la camiseta de Nueva Zelanda. No es casualidad: ahí empezó todo.</p>
+{foto("2019-06-13-krabi-selfie", "Selfie sonriendo con gafas de sol, mochila y camiseta de Nueva Zelanda delante de un templo blanco", "La camiseta de Nueva Zelanda", vertical=True)}
+
+<h2>Última noche en Bangkok</h2>
+<p>Por la tarde, vuelo de Krabi a Bangkok. Mi vuelo a casa sale de allí, así que paso la última noche del viaje en la misma ciudad donde empezó Tailandia. Cierro los ojos y repaso: Nueva Zelanda, Australia, Bali, Singapur, Vietnam, Tailandia. Más de año y medio.</p>
+<p class="remate">Es la última noche que duermo lejos de casa. Y no sé si tengo más ganas de llegar o miedo a que se acabe.</p>
+"""
+
+
+def cuerpo_capitulo_122():
+    return f"""
+<p>Bangkok, Moscú, Madrid. Así de fácil se escribe. Así de largo se hace.</p>
+
+{trayecto(["Bangkok", "Moscú", "Madrid", "Valencia"], 2, estoy=True)}
+
+<h2>Una escala demasiado corta</h2>
+<p>Vuelo con Aeroflot: primero de Bangkok a Moscú y, desde allí, a Madrid. La escala es corta, tan corta que llego al segundo avión casi sin respirar. Yo llego. Mi maleta, no.</p>
+<p>Me entero en Madrid, delante de la cinta, viendo pasar maletas que no son la mía. No hubo tiempo de cambiarla de avión en Moscú. Después de más de año y medio dando la vuelta al mundo con ella, se queda en Rusia justo en el último tramo. No me lo podía haber escrito mejor.</p>
+
+<h2>Barajas, viernes por la noche</h2>
+<p>Pero da igual. Porque al cruzar la puerta de llegadas está mi familia esperándome. Un viernes por la noche, en Barajas. Abrazos largos, de los que no se olvidan. Sin maleta y con una sonrisa que no me cabía en la cara.</p>
+
+<h2>Un fin de semana en casa</h2>
+<p>El fin de semana es solo para ellos. Madrid en junio, con sol y calor. Una azotea con los tejados de la ciudad detrás, paseos por el parque, achuchar a los más pequeños de la familia. Después de tantos meses lejos, tenerlos delante otra vez es lo mejor del viaje entero.</p>
+{foto("2019-06-15-madrid-azotea", "Selfie de cuatro personas sonriendo en una azotea con los tejados de Madrid detrás", "De vuelta en Madrid")}
+{foto("2019-06-15-madrid-parque", "Con familia en un parque de Madrid, una mujer con un bebé en brazos y un chico con gafas, entre árboles", "En familia", vertical=True)}
+<p>El domingo, vuelta a Barajas. Mi maleta ha llegado por fin de Moscú. La recojo como quien recoge a un viejo amigo que se ha retrasado.</p>
+
+<h2>Un AVE a Valencia</h2>
+<p>Y esa misma tarde, otra despedida. Cojo un AVE de Madrid a Valencia. Por la ventana pasan campos secos y amarillos que no se parecen en nada a los arrozales de Bali ni a las playas de Railay. En Valencia me espera Streamloots, una startup, un trabajo nuevo y una ciudad nueva.</p>
+<p>Es curioso. Me fui buscando aventura en la otra punta del mundo, y la siguiente empieza a tres horas y media de casa.</p>
+<p class="remate">Aquí termina mi Working Holiday. Gracias por haberla vivido conmigo, capítulo a capítulo. Ahora empieza otra historia.</p>
+{posdata("Diciembre de 2026", "<p>Leyendo esto años después, me hace gracia lo tranquilo que subí a ese tren. Ni yo mismo sabía lo que estaba por llegar: los años en Valencia, la startup, todos los cambios que vinieron después… y hasta una pandemia que pararía el mundo entero. Pero esa ya es otra historia.</p>")}
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
 
 def pagina_articulo(a, prev=None):
