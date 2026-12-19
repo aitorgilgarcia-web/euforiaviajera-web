@@ -1077,6 +1077,20 @@ ARTICULOS = [
         "card": ("2019-03-26-newcastle-poza", "De pie en el borde de una piscina de roca junto al océano"),
         "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
     },
+    {
+        "slug": "surf-en-bondi-beach",
+        "cap": 78,
+        "fecha": "2019-03-27", "fecha_txt": "27 de marzo de 2019",
+        "titulo": "Surf en Bondi Beach",
+        "lead": "La costa este termina donde empezó mi Australia: en Sídney. Un par de días en la ciudad y una cuenta pendiente desde que llegué la primera vez. Neopreno, tabla y al agua en Bondi Beach, la playa más famosa del país.",
+        "desc": "27 de marzo de 2019: un par de días en Sídney al final de la ruta por la costa este de Australia. Surf en Bondi Beach con neopreno y tabla bajo un cielo gris. Capítulo 78 del diario.",
+        "resumen": "Final de la costa este en Sídney: una mañana de surf en Bondi Beach.",
+        "desde": "Escrito en Sídney, con arena todavía en los pies",
+        "hero": ("2019-03-27-bondi-tabla", "Con neopreno y una tabla de surf en la arena de Bondi Beach, con el pulgar arriba y las olas detrás", "50% 40%"),
+        "pie_hero": ("Bondi Beach", "Sídney"),
+        "card": ("2019-03-27-bondi-mural", "Con neopreno y tabla delante de un mural pintado de Bondi Beach"),
+        "teaser": ("Próximo capítulo", "Después de la costa este."),
+    },
 ]
 
 
@@ -3833,7 +3847,25 @@ def cuerpo_capitulo_77():
 <p class="remate">A un lado, el agua quieta. Al otro, el mar que no para. Así está siendo este viaje.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77}
+
+def cuerpo_capitulo_78():
+    return f"""
+<p>Hace más de ocho meses aterricé en Sídney sin saber qué iba a hacer con mi vida en Australia. Lo conté en <a href="/experiencias/sidney-y-ahora-que/">«Sídney, ¿y ahora qué?»</a>. Hoy vuelvo a la misma ciudad, pero por el otro lado: después de una isla, de un resort, de amigos nuevos y de toda la costa este en furgoneta.</p>
+<p>Vamos a pasar aquí un par de días. Y había algo que no me podía ir sin hacer.</p>
+
+{trayecto(["Cairns", "Costa este", "Sídney"], 2, estoy=True)}
+
+<h2>Bondi</h2>
+<p>Bondi Beach es probablemente la playa más famosa de Australia. Una media luna de arena con casas de colores colgadas en los acantilados a cada lado, y el agua siempre llena de surfistas esperando su ola.</p>
+<p>Mi historia con el surf empezó en <a href="/experiencias/mi-primera-ola-en-piha/">Piha</a>, en Nueva Zelanda, cayéndome más veces de las que me levantaba. Desde entonces he visto surfistas en cada playa de esta costa: en Byron, en las rocas de Gold Coast, en todas partes. Y hoy me tocaba a mí.</p>
+<p>Neopreno negro, una tabla blanca ya bastante castigada y un cielo gris que no invitaba mucho. Daba igual. Al agua.</p>
+{foto("2019-03-27-bondi-tabla", "Con neopreno y una tabla de surf en la arena de Bondi Beach, con el pulgar arriba y las olas y las casas del acantilado detrás", "Listo para Bondi", ancha=True)}
+<p>No voy a decir que pillé muchas olas. Pero las que pillé me supieron a gloria. Y al salir, empapado, la foto obligatoria delante del mural del paseo, con el nombre de la playa y sus coordenadas pintadas encima.</p>
+{foto("2019-03-27-bondi-mural", "Con neopreno junto a la tabla delante de un mural de Bondi Beach con sus coordenadas, haciendo el signo de la paz", "Bondi, 33.8950°S", ancha=True)}
+<p class="remate">Llegué a Sídney sin saber qué hacer. Vuelvo con una tabla bajo el brazo y toda la costa este a la espalda.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78}
 
 
 def pagina_articulo(a, prev=None):
