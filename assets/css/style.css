@@ -468,3 +468,4 @@ h3{font-weight:500;font-size:1.45rem}
 .video-diario{margin:36px 0}
 .video-diario video{display:block;width:100%;height:auto;border-radius:var(--r-md);box-shadow:var(--sombra-suave);background:#000}
 .video-diario figcaption{font-family:var(--mano);font-weight:600;font-size:1.55rem;line-height:1.15;color:var(--piedra);margin-top:10px;padding-left:6px;transform:rotate(-1deg)}
+.video-diario.vertical{max-width:400px;margin-left:auto;margin-right:auto}
