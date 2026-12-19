@@ -1287,6 +1287,62 @@ ARTICULOS = [
         "card": ("2019-05-14-tanahlot-brazos", "De espaldas con los brazos en alto frente al templo de roca de Tanah Lot, con una ola rompiendo detrás"),
         "teaser": ("Próximo capítulo", "Seguimos en Bali."),
     },
+    {
+        "slug": "bali-un-templo-que-flota-en-el-lago",
+        "cap": 93,
+        "fecha": "2019-05-15", "fecha_txt": "Mayo de 2019",
+        "titulo": "Bali: un templo que flota en el lago",
+        "lead": "Subimos a las montañas del centro de Bali, donde hace fresco y las nubes se enganchan en los volcanes. Allí, a orillas de un lago, hay un templo que parece flotar sobre el agua: Ulun Danu Bratan.",
+        "desc": "Mayo de 2019: el templo de Ulun Danu Bratan, a orillas del lago Bratan, en las montañas de Bali. Pagodas sobre el agua, jardines, barcas de colores y un arco de roca junto al lago. Capítulo 93 del diario.",
+        "resumen": "Ulun Danu Bratan: pagodas sobre un lago de montaña, entre nubes, jardines y barcas de colores.",
+        "desde": "Escrito en Bali, en las montañas",
+        "hero": ("2019-05-15-bratan-pagoda", "La pagoda de once tejados de Ulun Danu Bratan sobre el agua del lago, con jardines y estatuas en primer plano", "50% 50%"),
+        "pie_hero": ("Ulun Danu Bratan", "Bali, Indonesia"),
+        "card": ("2019-05-15-bratan-lago", "De pie junto al lago con las pagodas del templo y la montaña cubierta de bosque detrás"),
+        "teaser": ("Próximo capítulo", "Seguimos en Bali."),
+    },
+    {
+        "slug": "bali-besakih-el-templo-madre",
+        "cap": 94,
+        "fecha": "2019-05-16", "fecha_txt": "Mayo de 2019",
+        "titulo": "Bali: Besakih, el templo madre",
+        "lead": "En la ladera del volcán más alto de Bali hay un templo que en realidad son decenas: escalinatas, puertas partidas, pagodas negras que se cuentan por docenas y fieles subiendo con ofrendas en la cabeza. Sarong verde puesto, Héctor y yo subimos a Besakih.",
+        "desc": "Mayo de 2019: Besakih, el templo madre de Bali, en la ladera del monte Agung, con Héctor. Escalinatas, puertas partidas, pagodas, sarongs verdes y procesiones de fieles con ofrendas. Capítulo 94 del diario.",
+        "resumen": "Besakih, el templo madre de Bali: escalinatas, pagodas negras y procesiones de ofrendas.",
+        "desde": "Escrito en Bali",
+        "hero": ("2019-05-16-besakih-templo", "El complejo de Besakih con escalinatas, pagodas negras, sombrillas blancas y estatuas envueltas en tela amarilla", "50% 50%"),
+        "pie_hero": ("Besakih", "Bali, Indonesia"),
+        "card": ("2019-05-16-besakih-hector", "Con Héctor abrazados en el césped, los dos con sarongs verdes y gafas de sol, con el templo detrás"),
+        "teaser": ("Próximo capítulo", "Seguimos en Bali."),
+    },
+    {
+        "slug": "bali-las-terrazas-de-arroz-de-tegallalang",
+        "cap": 95,
+        "fecha": "2019-05-17", "fecha_txt": "Mayo de 2019",
+        "titulo": "Bali: las terrazas de arroz de Tegallalang",
+        "lead": "Madrugón para llegar antes que nadie. Con la niebla todavía pegada a las palmeras, las terrazas de arroz de Tegallalang bajan por la ladera como escalones gigantes. Y a mediodía, el mismo valle a pleno sol, con un campesino descansando junto a sus cestas.",
+        "desc": "Mayo de 2019: las terrazas de arroz de Tegallalang, cerca de Ubud, en Bali. Amanecer con niebla entre palmeras, columpios sobre el valle, arrozales recién cosechados y un campesino con sus cestas. Capítulo 95 del diario.",
+        "resumen": "Las terrazas de arroz de Tegallalang, del amanecer con niebla al mediodía a pleno sol.",
+        "desde": "Escrito en Ubud",
+        "hero": ("2019-05-17-tegallalang-sentado", "De espaldas sentado en lo alto de las terrazas de arroz, con palmeras y niebla al fondo", "50% 50%"),
+        "pie_hero": ("Tegallalang", "Bali, Indonesia"),
+        "card": ("2019-05-17-tegallalang-sol", "Las terrazas de arroz de Tegallalang a pleno sol, verdes y escalonadas entre palmeras"),
+        "teaser": ("Próximo capítulo", "Seguimos en Bali."),
+    },
+    {
+        "slug": "bali-sobre-dos-ruedas",
+        "cap": 96,
+        "fecha": "2019-05-18", "fecha_txt": "Mayo de 2019",
+        "titulo": "Bali sobre dos ruedas",
+        "lead": "En Bali, el que no va en moto no va a ningún sitio. Así que casco, gafas de sol y a meterse en el tráfico. Arrozales al atardecer, un coco junto a un estanque y, para terminar, una tabla de surf con Héctor.",
+        "desc": "Mayo de 2019: recorriendo Bali en moto con Héctor. El tráfico, los arrozales al atardecer, un coco en un restaurante junto al agua y una tarde de surf. Capítulo 96 del diario.",
+        "resumen": "Bali en moto: tráfico, arrozales al atardecer, un coco junto al agua y una tabla de surf.",
+        "desde": "Escrito en Bali, con casco",
+        "hero": ("2019-05-18-moto-arrozal", "Subido a una moto con los brazos abiertos delante de un arrozal verde al atardecer", "50% 55%"),
+        "pie_hero": ("Bali", "Indonesia"),
+        "card": ("2019-05-18-moto-surf", "Con Héctor a los lados de una tabla de surf larga, con palmeras detrás"),
+        "teaser": ("Próximo capítulo", "Seguimos en Bali."),
+    },
 ]
 
 
@@ -4479,7 +4535,104 @@ def cuerpo_capitulo_92():
 <p class="remate">Un dragón, un templo en el mar y agua bendita en la frente. Bali no deja de sorprenderme.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92}
+
+def cuerpo_capitulo_93():
+    return f"""
+<p>Hoy cambiamos la costa por la montaña. La carretera sube y sube por el centro de Bali, entre selva y campos, y al llegar arriba el aire es otro: fresco, húmedo, con nubes bajas enganchadas en las laderas. Después de un año y medio de calor, casi echo de menos una sudadera.</p>
+
+{trayecto(["Brisbane", "Bali", "Sudeste asiático", "España"], 1, estoy=True)}
+
+<h2>El templo del lago</h2>
+<p>Ulun Danu Bratan está en la orilla del lago Bratan, dentro del cráter de un antiguo volcán. Y la imagen es de postal: una pagoda altísima, con once tejados de paja negra apilados uno sobre otro, levantándose sobre una isleta en el agua. Alrededor, flores, sombrillas amarillas, estatuas de colores y hasta ranas gigantes de piedra.</p>
+{foto("2019-05-15-bratan-pagoda", "La pagoda de once tejados de Ulun Danu Bratan sobre el agua del lago, con jardines, sombrillas y estatuas", "Once tejados sobre el agua", ancha=True)}
+{pareja(("2019-05-15-bratan-sentado", "Sentado en un muro bajo delante de la pagoda y el lago, con nubes bajas", "Con el templo a la espalda"), ("2019-05-15-bratan-mirando", "Sentado mirando de reojo la pagoda, con una barca a lo lejos en el lago", "Una barca cruza el lago"))}
+<p>Desde la otra orilla se ve el conjunto entero: dos templos sobre el agua, uno a cada lado, y detrás la montaña cubierta de bosque, perdiéndose entre la bruma.</p>
+{foto("2019-05-15-bratan-lago", "De pie junto al lago con dos pagodas sobre el agua a ambos lados y una montaña de bosque detrás", "Entre dos templos", ancha=True)}
+
+<h2>Jardines, barcas y un arco de roca</h2>
+<p>El recinto es un parque enorme: césped cortado al milímetro, parterres de flores naranjas, pabellones con tejados de paja y, en la orilla, una fila de barcas de madera pintadas de todos los colores esperando a alguien que quiera remar.</p>
+{foto("2019-05-15-bratan-barcas", "Barcas de madera de colores amarradas en la orilla del lago, junto a jardines y pabellones balineses", "Barcas esperando", ancha=True)}
+{foto("2019-05-15-bratan-jardin", "Sentado entre parterres de flores naranjas en un jardín, con un pabellón de paja y árboles altos detrás", "Escondido entre flores", ancha=True)}
+<p>Y junto al lago, un arco de roca enorme cubierto de plantas, con el agua al otro lado. Imposible no meterse debajo.</p>
+{pareja(("2019-05-15-bratan-arco", "De pie bajo un gran arco de roca con plantas, con el lago detrás", "Bajo el arco"), ("2019-05-15-bratan-arco-cerca", "Con una mano en la roca del arco, con el lago y el césped detrás", "Sujetando la montaña"))}
+<p class="remate">Bali no es solo playa. Aquí arriba, entre nubes, los templos flotan.</p>
+"""
+
+def cuerpo_capitulo_94():
+    return f"""
+<p>Si Bali tiene un corazón espiritual, está aquí. Besakih, al que llaman el templo madre, se extiende por la ladera del monte Agung, el volcán más alto y más sagrado de la isla. No es un templo: son decenas, escalonados uno encima de otro.</p>
+
+{trayecto(["Brisbane", "Bali", "Sudeste asiático", "España"], 1, estoy=True)}
+
+<h2>Sarong verde</h2>
+<p>Como en todos los templos, toca cubrirse las piernas. Esta vez nos toca a Héctor y a mí un sarong verde fosforito, el mismo para los dos. Parecemos uniformados. Nos reímos y nos hacemos la foto.</p>
+{foto("2019-05-16-besakih-hector", "Con Héctor abrazados en el césped, los dos con sarongs verdes y gafas de sol, con el templo y sus pagodas detrás", "Uniformados", ancha=True)}
+
+<h2>La escalinata</h2>
+<p>La entrada principal es una escalera interminable que sube entre estatuas de piedra y plantas rojas hasta una puerta partida en dos, como si alguien hubiera cortado una torre por la mitad. Me siento en los escalones, junto las manos y me quedo un momento en silencio.</p>
+{foto("2019-05-16-besakih-escalera", "Sentado en la escalinata de piedra con las manos juntas, con una puerta partida, estatuas y plantas rojas detrás", "Un momento de calma", ancha=True)}
+{foto("2019-05-16-besakih-templo", "El complejo de Besakih con escalinatas, pagodas negras, sombrillas blancas y estatuas envueltas en tela amarilla y de cuadros", "El templo madre", ancha=True)}
+{pareja(("2019-05-16-besakih-puerta", "De pie con sarong verde en una puerta partida de piedra negra con estatuas envueltas en tela roja", "En la puerta", None), ("2019-05-16-besakih-fieles", "Fieles vestidos de blanco y amarillo bajando entre muros de piedra con musgo", "Los que vienen a rezar", None))}
+
+<h2>Un bosque de pagodas</h2>
+<p>Desde arriba, el templo es un mar de tejados: pagodas negras de paja, unas de cinco pisos, otras de nueve, otras de once, todas apuntando al cielo. Al fondo, el valle y, a lo lejos, el mar.</p>
+{pareja(("2019-05-16-besakih-pagodas", "Agachado con sarong verde delante de una torre de piedra tallada y varias pagodas negras", "Rodeado de pagodas"), ("2019-05-16-besakih-pagodas-2", "Agachado junto a un camino, con cuatro pagodas altas y tejados de teja detrás", "Contando tejados"))}
+{foto("2019-05-16-besakih-silueta", "De espaldas con las manos atrás mirando las siluetas de las pagodas contra el cielo nublado", "Mirando hacia arriba", ancha=True)}
+
+<h2>Las ofrendas</h2>
+<p>Y lo que más me impresiona: la gente. Hoy hay ceremonia, y por los caminos suben procesiones de fieles vestidos de blanco, con fajas amarillas y sarongs estampados. Las mujeres llevan en la cabeza torres de ofrendas: frutas, flores naranjas, figuras de hoja de palma. En equilibrio perfecto, cuesta arriba, sin despeinarse.</p>
+{foto("2019-05-16-besakih-ofrendas", "Mujeres vestidas de blanco con sarongs estampados subiendo por un camino con torres de ofrendas de frutas y flores en la cabeza", "Ofrendas cuesta arriba", ancha=True)}
+<p class="remate">Aquí la fe se lleva en la cabeza, sube escaleras y huele a flores.</p>
+"""
+
+def cuerpo_capitulo_95():
+    return f"""
+<p>Hoy el despertador ha sonado muy temprano. Queríamos llegar a las terrazas de arroz de Tegallalang, cerca de Ubud, antes de que llegaran los autobuses. Y ha merecido la pena.</p>
+
+{trayecto(["Brisbane", "Bali", "Sudeste asiático", "España"], 1, estoy=True)}
+
+<h2>Al amanecer</h2>
+<p>A esta hora, el valle todavía está dormido. Una niebla fina flota entre las palmeras y las terrazas de arroz bajan por la ladera como escalones gigantes, unos verdes, otros dorados, ya listos para cosechar. Solo se oyen pájaros.</p>
+{foto("2019-05-17-tegallalang-sendero", "Caminando por un sendero entre arrozales dorados, con terrazas, palmeras y niebla al fondo", "Bajando entre el arroz", ancha=True)}
+<p>Me siento en una piedra, en lo alto, y me quedo mirando. Hay sitios que te piden silencio.</p>
+{foto("2019-05-17-tegallalang-sentado", "De espaldas sentado en lo alto de las terrazas de arroz, con palmeras altas, una cabaña y niebla al fondo", "Mirando el valle", ancha=True)}
+{foto("2019-05-17-tegallalang-cabanas", "Terrazas de arroz verdes subiendo por la ladera, con cabañas de paja y palmeras en la bruma", "Escalones de arroz", ancha=True)}
+<p>Por todo el valle hay columpios colgados de las palmeras, para volar sobre las terrazas. A esta hora, todavía vacíos.</p>
+{pareja(("2019-05-17-tegallalang-columpio", "Un columpio de cuerdas blancas colgado sobre las terrazas de arroz, con palmeras detrás", "El columpio, esperando", None), ("2019-05-17-tegallalang-agua", "Un arrozal inundado con restos de la cosecha y agua reflejando el cielo", "Después de la cosecha", None))}
+{foto("2019-05-17-tegallalang-anochecer", "Las terrazas de arroz en penumbra con palmeras y una cabaña de paja", "Todavía en penumbra", ancha=True)}
+
+<h2>A pleno sol</h2>
+<p>Unas horas después, el mismo valle parece otro. El sol lo enciende todo de verde, las terrazas se dibujan como curvas de nivel y los caminos se llenan de turistas haciéndose fotos.</p>
+{foto("2019-05-17-tegallalang-sol", "Las terrazas de arroz de Tegallalang a pleno sol, verdes y escalonadas entre palmeras y cabañas", "El valle, despierto", ancha=True)}
+{foto("2019-05-17-tegallalang-curvas", "Arrozales recién cosechados en curvas, separados por bordes de hierba verde", "Curvas de arroz", ancha=True)}
+<p>Y entre todos ellos, alguien que no ha venido a hacer fotos. Un campesino con sombrero cónico de bambú, sentado junto a sus dos cestas, descansando un momento antes de seguir trabajando. Para él, esto no es una postal. Es su oficina.</p>
+{foto("2019-05-17-tegallalang-campesino", "Un campesino de espaldas con sombrero cónico de bambú sentado junto a dos cestas, con turistas en las terrazas al fondo", "Su oficina", ancha=True)}
+<p class="remate">Los turistas venimos a mirar el arroz. Él lleva toda la vida haciéndolo crecer.</p>
+"""
+
+def cuerpo_capitulo_96():
+    return f"""
+<p>En Bali hay una regla no escrita: o vas en moto, o no vas. Así que alquilamos una y nos lanzamos al tráfico.</p>
+
+{trayecto(["Brisbane", "Bali", "Sudeste asiático", "España"], 1, estoy=True)}
+
+<h2>Casco y a la jungla</h2>
+<p>Casco negro, gafas de sol, mochila a la espalda y a sumarse a la marea. Porque el tráfico de Bali es eso, una marea: cientos de motos que se cuelan por cualquier hueco, familias enteras en un solo asiento, pitidos constantes y un orden que no entiendes pero que funciona.</p>
+{pareja(("2019-05-18-moto-casco", "Selfie con casco negro y gafas de sol en medio del tráfico, con un coche rojo y un cartel verde detrás", "Listo para la marea", None), ("2019-05-18-moto-trafico", "Decenas de motos esperando en una calle llena de tráfico bajo los árboles", "Hora punta, versión Bali", None))}
+
+<h2>Arrozales al atardecer</h2>
+<p>Pero la moto también es libertad. Te sales de la carretera principal y, de repente, estás entre arrozales infinitos, con la luz del atardecer pintándolo todo de dorado. Paro la moto en el arcén, abro los brazos y no hace falta decir nada más.</p>
+{foto("2019-05-18-moto-arrozal", "Subido a una moto con el casco delante y los brazos abiertos frente a un arrozal verde al atardecer", "Libertad sobre dos ruedas", ancha=True)}
+
+<h2>Un coco y una tabla</h2>
+<p>Paramos en un restaurante junto a un estanque, con pabellones de madera flotando sobre el agua. Yo con un refresco, Héctor con un coco entero. Gafas de sol, calor y ninguna prisa.</p>
+{foto("2019-05-18-moto-coco", "Selfie con Héctor en una mesa junto a un estanque, yo con un refresco y él con un coco", "Coco con vistas", ancha=True)}
+<p>Y para terminar, lo que me estaba esperando desde Bondi: surf. Una tabla larguísima, más alta que nosotros, olas balinesas y Héctor a mi lado. No sé si cogimos muchas olas. Pero la foto la cogimos seguro.</p>
+{foto("2019-05-18-moto-surf", "Con Héctor a los lados de una tabla de surf larga verde menta, con palmeras y un bar de playa detrás", "Más alta que nosotros", vertical=True)}
+<p class="remate">En Bali, la moto te lleva a todas partes. Y casi siempre a algún sitio mejor del que buscabas.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96}
 
 
 def pagina_articulo(a, prev=None):
