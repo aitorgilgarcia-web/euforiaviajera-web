@@ -5350,7 +5350,7 @@ def cuerpo_capitulo_113():
 {trayecto(["Saigón", "Cu Chi", "Delta del Mekong", "Saigón"], 2, estoy=True)}
 
 <h2>En barco por el río</h2>
-<p>Subimos a un barco que parece un salón flotante: sillones de madera tallados y barnizados, una mesita con cafés helados y tumbonas azules. El río es enorme, marrón, ancho como un lago, lleno de barcazas que van y vienen. Las cuatro, ya como si nos conociéramos de toda la vida.</p>
+<p>Subimos a un barco que parece un salón flotante: sillones de madera tallados y barnizados, una mesita con cafés helados y tumbonas azules. El río es enorme, marrón, ancho como un lago, lleno de barcazas que van y vienen. Los cuatro, ya como si nos conociéramos de toda la vida.</p>
 {foto("2019-06-05-mekong-barco", "Con mis tres compañeras sentados en sillones de madera tallada alrededor de una mesa con cafés helados, en un barco por el río", "Café helado en el Mekong", ancha=True)}
 
 <h2>Abejas, frutas y un carro con poni</h2>
@@ -5366,7 +5366,7 @@ def cuerpo_capitulo_113():
 <h2>Canoa entre palmeras</h2>
 <p>Y lo mejor para el final. Nos ponemos el sombrero cónico, subimos a una canoa larga y estrecha, de madera azul, y una señora, también con sombrero y con la cara tapada del sol, rema por canales cada vez más estrechos. A los lados, palmeras de agua que casi se tocan sobre nuestras cabezas. Agua color chocolate, silencio y risas.</p>
 {foto("2019-06-05-mekong-canoa", "Selfie en una canoa estrecha por un canal entre palmeras, todos con sombreros cónicos, saludando", "Sombreros cónicos en la canoa", vertical=True)}
-{foto("2019-06-05-mekong-canoa-2", "Selfie en la canoa con mis compañeras y el guía, con la remera y el canal entre palmeras detrás", "Por los canales", vertical=True)}
+{foto("2019-06-05-mekong-canoa-2", "Selfie en la canoa con mis compañeras y el guía, con la barquera y el canal entre palmeras detrás", "Por los canales", vertical=True)}
 <p class="remate">Empezamos la mañana bajo tierra y la terminamos sobre el agua. Y lo mejor del día no estaba en ningún mapa: eran las tres personas sentadas a mi lado.</p>
 """
 
