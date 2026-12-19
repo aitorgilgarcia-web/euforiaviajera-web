@@ -1854,6 +1854,19 @@ VIAJES = [
         "pie_hero": ("Venta del Moro", "Valencia"),
         "card": ("2023-06-12-loalto-cata", "Los seis amigos sonriendo alrededor de una mesa de cata con copas y tres botellas, delante de un ventanal con vistas al campo"),
     },
+    {
+        "slug": "javea-un-cumpleanos-en-el-mar",
+        "viaje": "Jávea, 2023",
+        "fecha": "2023-07-15", "fecha_txt": "Julio de 2023",
+        "titulo": "Jávea: un cumpleaños en el mar",
+        "lead": "Pleno julio, un barco fondeado en una cala de agua turquesa, gafas de bucear y acantilados cubiertos de pinos. Así celebramos el cumpleaños de Alberto: con Blanca, Pablo, Romana y el Mediterráneo entero para nosotros.",
+        "desc": "Julio de 2023: día en barco por la costa de Jávea para celebrar el cumpleaños de Alberto, con Blanca, Pablo y Romana. Calas de agua turquesa, snorkel y acantilados.",
+        "resumen": "Un barco, una cala turquesa y snorkel para celebrar el cumpleaños de Alberto.",
+        "desde": "Escrito en Valencia, todavía con sal en la piel",
+        "hero": ("2023-07-15-javea-barco", "Los cinco amigos en bañador en la proa de un barco, con un acantilado cubierto de pinos y el mar turquesa detrás", "50% 45%"),
+        "pie_hero": ("Jávea", "Alicante"),
+        "card": ("2023-07-15-javea-barco-2", "Los cinco amigos mojados y sonriendo en la cubierta de un barco, con aletas y gafas de bucear, en una cala con barcos y acantilados"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -6262,6 +6275,25 @@ def cuerpo_loalto_2023():
 
 
 CUERPOS_VIAJES["loalto-un-cumpleanos-entre-vinedos"] = cuerpo_loalto_2023
+
+
+def cuerpo_javea_2023():
+    return f"""
+<p>Un mes después de brindar por Iñigo <a href="/experiencias/loalto-un-cumpleanos-entre-vinedos/">entre viñedos</a>, toca otro cumpleaños: el de Alberto. Y si aquel fue de tierra roja y vino, este es de mar. Volvemos a Jávea, donde estuve con mi familia el septiembre pasado, pero esta vez para verla desde el agua.</p>
+<p>Somos cinco: Alberto, Blanca, Pablo, Romana y yo. Un barco, una nevera, gafas de bucear y todo el día por delante.</p>
+
+{trayecto(["Valencia", "Jávea"], 1, estoy=True)}
+
+<h2>Fondeados en una cala</h2>
+<p>Salimos del puerto y bordeamos la costa hasta encontrar una cala. Acantilados de roca clara cubiertos de pinos, alguna casa blanca asomada arriba del todo, una cueva abierta en la pared y un agua de un azul turquesa que parece de otro mar. No somos los únicos: hay lanchas fondeadas por todas partes, alguien remando en una tabla de pádel. Es julio y medio Mediterráneo ha tenido la misma idea.</p>
+<p>Echamos el ancla y al agua. Gafas, tubo, aletas y a mirar peces entre las rocas. Volvemos a subir al barco mojados, salados y sonriendo, que es exactamente como tiene que acabar un baño así.</p>
+{foto("2023-07-15-javea-barco", "Los cinco amigos en bañador en la proa del barco, con un acantilado cubierto de pinos y el mar turquesa detrás", "En la proa, después del baño", ancha=True)}
+{foto("2023-07-15-javea-barco-2", "Los cinco amigos mojados y sonriendo en la cubierta, con aletas y gafas de bucear, en una cala con barcos fondeados y acantilados", "Aletas, gafas y sal", ancha=True)}
+<p class="remate">Feliz cumpleaños, Alberto. No se me ocurre mejor forma de celebrarlo que con los amigos, el mar y un día entero sin prisa.</p>
+"""
+
+
+CUERPOS_VIAJES["javea-un-cumpleanos-en-el-mar"] = cuerpo_javea_2023
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
