@@ -3476,7 +3476,7 @@ def cuerpo_capitulo_68():
 <h2>Bienvenidos a casa</h2>
 <p>Amanecemos en un camping lleno de palmeras, con césped verde y sol de verdad. Y yo no puedo con la emoción: me subo al estribo de la furgoneta y abro los brazos como si acabara de comprarme una mansión.</p>
 {foto("2019-03-14-mission-furgoneta", "Subido al estribo de la furgoneta Mercedes blanca con los brazos abiertos, en un camping entre palmeras", "Nuestra mansión", ancha=True)}
-<p>Porque eso es lo que es. Una Mercedes blanca con todo lo necesario para vivir: asientos que se convierten en cama, una cocina en el maletero con fregadero y grifo, cajones con platos, tazas y vasos, y una nevera. Así que, como buen propietario orgulloso, grabé la visita guiada. Héctor de anfitrión.</p>
+<p>Porque eso es lo que es. Una Mercedes blanca con todo lo necesario para vivir: una caja en el techo, una cocina en el maletero con fregadero y grifo, un hornillo y cajones con platos, tazas y vasos. Así que, como buen propietario orgulloso, grabé la visita guiada. Héctor de anfitrión.</p>
 {video_diario("/assets/video/2019-03-14-furgoneta.mp4", "/assets/video/2019-03-14-furgoneta-poster.jpg", "Visita guiada a la furgoneta", vertical=True)}
 
 <h2>Una playa para nosotros</h2>
