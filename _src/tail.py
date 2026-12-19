@@ -965,6 +965,20 @@ ARTICULOS = [
         "card": ("2019-03-15-townsville-roca", "Sentado descalzo en la roca rosa de Castle Hill mirando la bahía y Magnetic Island"),
         "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
     },
+    {
+        "slug": "whitsundays-arena-blanca-y-reencuentros",
+        "cap": 70,
+        "fecha": "2019-03-16", "fecha_txt": "16 de marzo de 2019",
+        "titulo": "Whitsundays: arena blanca y reencuentros",
+        "lead": "Llegamos a Airlie Beach, la puerta de las Whitsundays, y allí nos espera Erica, mi amiga canadiense del resort. Un barco, unas islas verdes en mitad de un mar turquesa y una playa de arena tan blanca que parece nieve. Y saltos. Muchos saltos.",
+        "desc": "16 de marzo de 2019: Airlie Beach y las islas Whitsundays con Héctor y Erica, amiga canadiense del resort de Tangalooma. Barco, snorkel, islas verdes y una playa de arena blanca. Capítulo 70 del diario.",
+        "resumen": "Reencuentro con Erica en Airlie Beach y un día en barco por las islas Whitsundays.",
+        "desde": "Escrito en Airlie Beach",
+        "hero": ("2019-03-16-whitsundays-salto-erica", "Con Héctor y Erica saltando en una playa de arena blanca, con el mar turquesa, islas y nubes enormes detrás", "50% 45%"),
+        "pie_hero": ("Whitsundays", "Queensland"),
+        "card": ("2019-03-16-whitsundays-salto", "Saltando con los brazos abiertos en una playa de arena blanca bajo nubes enormes"),
+        "teaser": ("Próximo capítulo", "Seguimos bajando por la costa."),
+    },
 ]
 
 
@@ -3527,7 +3541,33 @@ def cuerpo_capitulo_69():
 <p class="remate">Hay sitios a los que subes por las vistas. Y otros en los que, una vez arriba, te das cuenta de lo lejos que has llegado.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69}
+
+def cuerpo_capitulo_70():
+    return f"""
+<p>Seguimos hacia el sur y paramos en Airlie Beach, el pueblo desde el que salen los barcos hacia las Whitsundays, un puñado de islas en mitad del mar. Nos quedamos un par de noches. Y aquí me espera una sorpresa de las buenas.</p>
+
+{trayecto(["Townsville", "Airlie Beach", "Whitsundays", "Costa este"], 2, estoy=True)}
+
+<h2>Erica</h2>
+<p>Erica, mi amiga canadiense, con la que trabajé en el resort de Tangalooma, también anda por aquí. Hace apenas unos días nos despedíamos en la isla y ahora nos reencontramos al otro lado de Queensland. Así funciona esto: la gente que conoces viajando va apareciendo por el camino.</p>
+<p>Así que nos apuntamos los tres a pasar el día en barco por las islas. Traje de neopreno, gafas y tubo, y a ver qué hay debajo del agua.</p>
+{foto("2019-03-16-whitsundays-barco", "Selfie en el barco con Héctor y Erica, los tres con trajes de neopreno y gafas de buceo", "Los tres, listos para el agua", ancha=True)}
+{foto("2019-03-16-whitsundays-isla", "Islas verdes con rocas en la orilla sobre un mar turquesa transparente, bajo un cielo azul", "El color del agua", ancha=True)}
+
+<h2>Arena blanca</h2>
+<p>Y luego, la playa. Una playa de arena tan blanca y tan fina que, descalzo, parece que pisas harina. El agua turquesa, barcos fondeados en la orilla, islas verdes alrededor y unas nubes enormes, de esas que parecen dibujadas.</p>
+{foto("2019-03-16-whitsundays-playa", "Una playa de arena muy blanca con el mar turquesa, barcos fondeados, gente en el agua e islas al fondo bajo nubes grandes", "Arena como harina", ancha=True)}
+<p>En un sitio así no se puede estar quieto. Así que nos pusimos a saltar. Una vez, otra, otra más, hasta que salió la foto buena.</p>
+{foto("2019-03-16-whitsundays-salto", "Saltando con los brazos abiertos en una playa de arena blanca bajo nubes enormes", "Despegando", ancha=True)}
+{pareja(("2019-03-16-whitsundays-salto-hector", "Héctor haciendo como que lanza un poder mientras yo salto en el aire", "Héctor y sus poderes"), ("2019-03-16-whitsundays-salto-erica", "Héctor, Erica y yo saltando en la arena blanca", "Ahora, los tres"))}
+
+<h2>Un rato a solas con el mar</h2>
+<p>Y después del escándalo, la calma. Sentarse en la orilla, dejar que el agua te llegue a los pies y mirar las islas a lo lejos sin pensar en nada.</p>
+{pareja(("2019-03-16-whitsundays-orilla", "Sentado en la orilla mirando el mar y las islas, con nubes encima", "Sin pensar en nada"), ("2019-03-16-whitsundays-rodillas", "De rodillas en la arena blanca con gafas de sol, con el mar turquesa y barcos detrás", "Aquí me quedo"))}
+<p class="remate">Un amigo de casa, una amiga del resort y una playa blanca en mitad del mar. Así sabe Australia en ruta.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70}
 
 
 def pagina_articulo(a, prev=None):
