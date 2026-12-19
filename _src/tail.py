@@ -1203,6 +1203,20 @@ ARTICULOS = [
         "card": ("2019-04-10-alice-clamidosaurio", "Un lagarto de gorguera mirando de frente, con la gorguera de escamas colgando bajo la cabeza"),
         "teaser": ("Próximo capítulo", "Más desierto, rumbo a Darwin."),
     },
+    {
+        "slug": "tennant-creek-y-las-canicas-del-diablo",
+        "cap": 87,
+        "fecha": "2019-04-11", "fecha_txt": "11 de abril de 2019",
+        "titulo": "Tennant Creek y las canicas del diablo",
+        "lead": "Otro día entero de carretera hacia el norte, y al caer la tarde, en mitad de la llanura, un montón de piedras gigantes redondas, apiladas unas sobre otras como si alguien las hubiera dejado ahí en equilibrio. Con el sol bajo, se encienden de naranja.",
+        "desc": "11 de abril de 2019: de Alice Springs hacia Tennant Creek, en el Territorio del Norte. Atardecer entre las rocas redondas de Karlu Karlu, las Devils Marbles, con la furgoneta. Capítulo 87 del diario.",
+        "resumen": "Atardecer entre las rocas gigantes y redondas de Karlu Karlu, camino de Tennant Creek.",
+        "desde": "Escrito en la furgoneta, cerca de Tennant Creek",
+        "hero": ("2019-04-11-tennant-rocas", "Rocas gigantes redondas y anaranjadas apiladas unas sobre otras al atardecer, bajo un cielo azul intenso", "50% 70%"),
+        "pie_hero": ("Tennant Creek", "Territorio del Norte"),
+        "card": ("2019-04-11-tennant-yo", "Con gorra y gafas de sol apoyado en la furgoneta, con el puño en alto delante de las rocas redondas"),
+        "teaser": ("Próximo capítulo", "Rumbo a Darwin."),
+    },
 ]
 
 
@@ -4225,7 +4239,25 @@ def cuerpo_capitulo_86():
 <p class="remate">En el centro exacto de Australia, rodeado de desierto. Y todavía me quedan más de mil kilómetros hasta Darwin.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86}
+
+def cuerpo_capitulo_87():
+    return f"""
+<p>Hoy, más carretera. Desde Alice Springs, la Stuart Highway sigue hacia el norte sin una curva, atravesando un paisaje que poco a poco va cambiando: la tierra sigue siendo roja, pero aparecen más hierba, más árboles de tronco blanco y algún termitero del tamaño de una persona.</p>
+
+{trayecto(["Alice Springs", "Tennant Creek", "Darwin"], 1, estoy=True)}
+
+<h2>Las canicas del diablo</h2>
+<p>Y entonces, a un lado de la carretera, aparecen. Cientos de rocas enormes y redondas, unas sobre otras, algunas en equilibrio imposible, como si un gigante hubiera estado jugando a las canicas y se le hubieran olvidado aquí. Los aborígenes las llaman Karlu Karlu. En los mapas aparecen como Devils Marbles, las canicas del diablo.</p>
+<p>Llego al atardecer, justo cuando el sol bajo les da de lado y las pone de un naranja que parece de mentira contra el cielo azul.</p>
+{foto("2019-04-11-tennant-rocas", "Rocas gigantes redondas y anaranjadas apiladas unas sobre otras al atardecer, junto a un arbusto verde, bajo un cielo azul intenso", "Canicas de gigante", ancha=True)}
+{foto("2019-04-11-tennant-campo", "Un campo de hierba con un eucalipto de tronco blanco y, al fondo, un montón de rocas redondas iluminadas de naranja", "Rocas en mitad de la llanura", ancha=True)}
+<p>Aparco la furgoneta justo al lado. Ella ya lleva miles de kilómetros conmigo, así que se merece una foto con el paisaje. Y yo, que ya llevo unos cuantos días solo en esta carretera, no puedo evitar celebrarlo: puño en alto, gafas de sol y la otra mano en el capó.</p>
+{foto("2019-04-11-tennant-yo", "Con gorra granate y gafas de sol, una mano apoyada en la furgoneta Mercedes y el puño en alto, delante de las rocas redondas", "Yo, la furgoneta y las canicas", ancha=True)}
+<p>Cae el sol y las rocas pasan del naranja al rojo, y del rojo a la sombra. Silencio total. Solo el viento en la hierba y algún pájaro. Mañana, más norte.</p>
+<p class="remate">Hay sitios que parecen puestos ahí solo para que el que pasa por la carretera se pare a mirar.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87}
 
 
 def pagina_articulo(a, prev=None):
