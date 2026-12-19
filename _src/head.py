@@ -50,7 +50,7 @@ def page(path, title, desc, hero, body):
   <link rel="preload" href="/assets/fonts/noto-serif-display-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/noto-serif-display.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261219">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261219b">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -135,9 +135,9 @@ STORIES = [
      "2019-06-10", "10 de junio de 2019"),
 ]
 
-RUTA = [("2017", "Inicio de la aventura", "Preparativos, llegada y primeros pasos en Nueva Zelanda."),
-        ("2018", "Vida, trabajo y viajes", "Rutas, aprendizajes y consolidación de la experiencia."),
-        ("2019", "Australia y cierre de etapa", "Una segunda fase para mirar la experiencia con perspectiva.")]
+RUTA = [("2017", "Nueva Zelanda", "La llegada a Auckland, las primeras cocinas y los primeros amigos."),
+        ("2018", "Isla Sur y Australia", "La ruta por la isla Sur, Brisbane y casi seis meses en una isla."),
+        ("2019", "Costa este, Asia y vuelta", "La furgoneta, el desierto, el sudeste asiático y el regreso a España.")]
 
 
 def ruta_html(cls):
