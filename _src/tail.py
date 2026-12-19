@@ -1371,6 +1371,20 @@ ARTICULOS = [
         "card": ("2019-05-23-singapur-merlion-brazos", "De espaldas con los brazos abiertos frente al Merlion escupiendo agua, con rascacielos detrás"),
         "teaser": ("Próximo capítulo", "Seguimos en Singapur."),
     },
+    {
+        "slug": "singapur-jardines-bajo-cristal-y-noches-de-luz",
+        "cap": 99,
+        "fecha": "2019-05-24", "fecha_txt": "Mayo de 2019",
+        "titulo": "Singapur: jardines bajo cristal y noches de luz",
+        "lead": "Plantas carnívoras gigantes, un molino holandés y vacas entre tulipanes, todo dentro de una cúpula de cristal en pleno trópico. Después, murales de colores en el barrio árabe. Y cuando cae el sol, Singapur se enciende.",
+        "desc": "Mayo de 2019: Gardens by the Bay en Singapur, con sus cúpulas de cristal, plantas carnívoras y un jardín holandés de tulipanes. El barrio de Kampong Glam, sus murales y la mezquita del Sultán de noche, y Marina Bay iluminada. Capítulo 99 del diario.",
+        "resumen": "Jardines bajo cúpulas de cristal, murales en Kampong Glam y Marina Bay iluminada de noche.",
+        "desde": "Escrito en Singapur, en mi última noche",
+        "hero": ("2019-05-24-singapur-noche-loto", "El museo con forma de flor de loto iluminado en violeta al anochecer, con los rascacielos encendidos reflejados en la bahía", "50% 55%"),
+        "pie_hero": ("Singapur", "Sudeste asiático"),
+        "card": ("2019-05-24-singapur-molino", "Un molino holandés de piedra rodeado de rosas bajo una cúpula de cristal"),
+        "teaser": ("Próximo capítulo", "Seguimos por el sudeste asiático."),
+    },
 ]
 
 
@@ -4724,7 +4738,39 @@ def cuerpo_capitulo_98():
 <p class="remate">En Singapur, hasta los leones tienen cola de pez y los barcos viven en lo alto de los rascacielos.</p>
 """
 
-CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98}
+
+def cuerpo_capitulo_99():
+    return f"""
+<p>Último día completo en Singapur. Y lo dedico a lo que me faltaba: los jardines del futuro, el barrio árabe con calma y la ciudad de noche.</p>
+
+{trayecto(["Bali", "Singapur", "Sudeste asiático", "España"], 1, estoy=True)}
+
+<h2>Una selva bajo cristal</h2>
+<p>Junto a la bahía están los Gardens by the Bay, unos jardines enormes con dos cúpulas de cristal gigantes. Dentro de una de ellas hay una selva de montaña: niebla, helechos, musgo y una exposición que me deja con la boca abierta. Entre plantas carnívoras de verdad, alguien ha colocado flores y plantas carnívoras gigantes hechas con piezas de construcción de colores. Flores rojas del tamaño de una mesa, trampas con dientes blancos y jarras amarillas que parecen sacadas de un cuento.</p>
+{foto("2019-05-24-singapur-carnivoras", "Un jardín de plantas carnívoras reales mezcladas con flores y plantas gigantes hechas de piezas de construcción rojas, verdes y amarillas", "Carnívoras de verdad y de mentira", ancha=True)}
+{foto("2019-05-24-singapur-canoas", "Dos canoas de madera tallada con figuras de monos flotando en un estanque oscuro, entre flores rojas gigantes de piezas de construcción", "Canoas entre flores gigantes", ancha=True)}
+
+<h2>Holanda en el trópico</h2>
+<p>La otra cúpula es todavía más surrealista. Bajo un techo de cristal infinito, con palmeras altísimas y los rascacielos asomando al otro lado, han montado un pueblo holandés: un molino de piedra rodeado de rosas, una camioneta roja cargada de zuecos y bulbos de tulipán, y vacas de madera pastando entre miles de tulipanes amarillos y rosas. A treinta y tantos grados fuera, y aquí dentro, primavera en Ámsterdam.</p>
+{foto("2019-05-24-singapur-cupula", "El interior de una cúpula de cristal gigante con palmeras altas, un molino, jardines de flores y gente paseando", "Una cúpula de cristal", ancha=True)}
+{foto("2019-05-24-singapur-molino", "Un molino holandés de piedra con aspas verdes rodeado de rosas, bajo el techo de cristal", "Un molino en el trópico", vertical=True)}
+{pareja(("2019-05-24-singapur-camioneta", "Una camioneta roja antigua cargada de zuecos de colores y bulbos, entre tulipanes amarillos", "Zuecos en la camioneta", None), ("2019-05-24-singapur-vacas", "Dos vacas de madera blancas y negras entre tulipanes amarillos y rosas", "Vacas entre tulipanes", None))}
+
+<h2>Kampong Glam</h2>
+<p>Por la tarde vuelvo al barrio árabe, a Kampong Glam, ahora con calma. La mezquita del Sultán, con su cúpula dorada asomando entre palmeras. Y en las calles de alrededor, casas bajas cubiertas de murales de colores, cafés y tiendas pequeñas.</p>
+{pareja(("2019-05-24-singapur-mezquita-palmeras", "La mezquita del Sultán con su cúpula dorada entre palmeras altas y el cartel del bazar de Ramadán", "La cúpula entre palmeras", None), ("2019-05-24-singapur-mural", "La fachada de una casa cubierta por un mural de colores con figuras de estilo maya", "Paredes que hablan", None))}
+<p>Y cuando cae la noche, el barrio cambia por completo. Las farolas se encienden, las terrazas se llenan, huele a especias y a carne a la brasa, y al fondo de la calle la cúpula dorada se ilumina. En pleno Ramadán, la gente rompe el ayuno y la calle se convierte en una fiesta tranquila.</p>
+{pareja(("2019-05-24-singapur-noche-calle", "Una calle peatonal de noche con terrazas, palmeras con luces y la mezquita iluminada al fondo", "La calle se enciende", None), ("2019-05-24-singapur-noche-bussorah", "Terrazas iluminadas con farolillos y cortinas de luces, con la cúpula de la mezquita al fondo de la calle", "Noche de Ramadán", None))}
+
+<h2>Marina Bay de noche</h2>
+<p>Y para despedirme, vuelvo a la bahía. Cruzo el puente de la Hélice, una estructura de acero en espiral iluminada con puntos rojos, como una cadena de ADN sobre el agua. Detrás, el Marina Bay Sands, con las ventanas encendidas.</p>
+{foto("2019-05-24-singapur-noche-helix", "El puente de la Hélice iluminado con luces rojas y el Marina Bay Sands detrás al anochecer", "El puente de ADN", vertical=True)}
+<p>Y desde el puente, la última foto: el museo con forma de flor de loto, iluminado en violeta, y detrás todos los rascacielos encendidos reflejándose en la bahía. Una ciudad que de día impresiona y de noche, directamente, parece otro planeta.</p>
+{foto("2019-05-24-singapur-noche-loto", "El museo con forma de flor de loto iluminado en violeta al anochecer, con los rascacielos encendidos y sus reflejos en la bahía", "La flor de loto, encendida", ancha=True)}
+<p class="remate">Tulipanes bajo cristal, una mezquita dorada y una flor de luz sobre el agua. Singapur se despide a lo grande.</p>
+"""
+
+CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99}
 
 
 def pagina_articulo(a, prev=None):
