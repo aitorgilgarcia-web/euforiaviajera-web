@@ -10086,6 +10086,80 @@ write("index.html", page("/", "Euforia Viajera | Blog de viajes desde 2017",
 print("home ok")
 
 
+# ================= Contacto =================
+CORREO = "aitor@agilgrowth.com"
+MOTIVOS = [
+    (ICONOS["brujula"], "Working Holiday", "Dudas sobre la Working Holiday en Nueva Zelanda o Australia.", "Working Holiday"),
+    (ICONOS["mochila"], "Un destino", "Si vas a ir a algún sitio del blog y quieres preguntarme algo.", "Pregunta sobre un destino"),
+    (ICONOS["camara"], "Colaborar", "Propuestas, colaboraciones o proyectos con historias viajeras.", "Colaboración"),
+]
+motivos_html = "\n".join(
+    f'          <a class="motivo" href="mailto:{CORREO}?subject={asunto.replace(" ", "%20")}%20%7C%20Euforia%20Viajera">'
+    f'<div class="icono">{ico}</div><div><h3>{tit}</h3><p>{txt}</p></div></a>'
+    for ico, tit, txt, asunto in MOTIVOS)
+atajos = [("/working-holiday-visa/#que-es", "2018-04-03-roys-cumbre-yo", "La guía", "Cómo conseguir la Working Holiday", "Paso a paso, en Nueva Zelanda y en Australia."),
+          ("/destinos/", "2018-03-29-bluff-letrero-yo", "Destinos", "Los 14 países del blog", "Con todos sus artículos, país por país."),
+          ("/sobre-mi/", "sintra-mouros-yo", "Sobre mí", "Quién está detrás", "Mi versión con mochila.")]
+atajos_html = "\n".join(
+    f'        <a class="tarjeta" href="{h}">{dimg(f, t, sizes="(max-width:980px) 100vw, 33vw")}<span class="chip">{c}</span>'
+    f'<div class="tarjeta-texto"><h3>{t}</h3><p>{x}</p></div></a>' for h, f, c, t, x in atajos)
+
+contacto_body = f"""  <section class="seccion seccion-contacto">
+    <div class="wrap contacto-grid">
+      <div class="contacto-texto aparece">
+        <span class="mano etiqueta-mano">Cuéntame</span>
+        <h2>¿Hablamos de viajes?</h2>
+        <p class="lead">Si estás pensando en una Working Holiday, tienes una duda sobre algún destino del blog o simplemente quieres saludar, escríbeme. Me encanta leer otras historias viajeras.</p>
+        <div class="motivos">
+{motivos_html}
+        </div>
+        <p class="correo-directo">O directamente a <a href="mailto:{CORREO}">{CORREO}</a></p>
+      </div>
+      <div class="panel contacto-form aparece">
+        <h2>Déjame un mensaje</h2>
+        <form class="formulario" id="form-contacto" action="mailto:{CORREO}" method="post" enctype="text/plain">
+          <div class="campo"><label for="f-nombre">Nombre</label><input id="f-nombre" type="text" name="nombre" autocomplete="name" required></div>
+          <div class="campo"><label for="f-email">Tu email</label><input id="f-email" type="email" name="email" autocomplete="email" required></div>
+          <div class="campo"><label for="f-motivo">Sobre qué</label>
+            <select id="f-motivo" name="motivo">
+              <option>Working Holiday Visa</option>
+              <option>Un destino del blog</option>
+              <option>Colaboración</option>
+              <option>Solo saludar</option>
+            </select></div>
+          <div class="campo"><label for="f-mensaje">Mensaje</label><textarea id="f-mensaje" name="mensaje" required></textarea></div>
+          <button class="btn btn-lago" type="submit">Preparar el correo</button>
+          <p class="nota">Al pulsar, se abrirá tu programa de correo con el mensaje listo para enviar.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion-niebla">
+    <div class="wrap">
+      <div class="cabecera-seccion">
+        <div><span class="mano etiqueta-mano">Antes de escribirme</span><h2>Quizá ya esté por aquí</h2></div>
+      </div>
+      <div class="etapas-home atajos aparece">
+{atajos_html}
+      </div>
+    </div>
+  </section>
+  <script>
+  (function () {{
+    var f = document.getElementById('form-contacto');
+    if (!f) return;
+    f.addEventListener('submit', function (e) {{
+      e.preventDefault();
+      var v = function (id) {{ return document.getElementById(id).value; }};
+      var asunto = v('f-motivo') + ' | Euforia Viajera';
+      var cuerpo = v('f-mensaje') + '\\n\\n' + v('f-nombre') + ' (' + v('f-email') + ')';
+      window.location.href = 'mailto:{CORREO}?subject=' + encodeURIComponent(asunto) + '&body=' + encodeURIComponent(cuerpo);
+    }});
+  }})();
+  </script>"""
+
+
 for f_ in DIFERIDAS:
     f_()
 

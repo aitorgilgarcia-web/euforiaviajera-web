@@ -9,7 +9,7 @@
   <link rel="preload" href="/assets/fonts/noto-serif-display-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/noto-serif-display.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261220h">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261220i">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -41,37 +41,64 @@
       <p class="pie-foto"><span class="mano">Bahía de Ha Long</span><small>Vietnam</small></p>
     </div>
   </section>
-  <div class="hoja">
-    <div class="wrap hoja-contenido">
-      <div class="cuerpo">
-      <div class="texto aparece">
-        <h2>Escríbeme</h2>
-        <form class="formulario" action="mailto:aitor@agilgrowth.com" method="post" enctype="text/plain">
+  <section class="seccion seccion-contacto">
+    <div class="wrap contacto-grid">
+      <div class="contacto-texto aparece">
+        <span class="mano etiqueta-mano">Cuéntame</span>
+        <h2>¿Hablamos de viajes?</h2>
+        <p class="lead">Si estás pensando en una Working Holiday, tienes una duda sobre algún destino del blog o simplemente quieres saludar, escríbeme. Me encanta leer otras historias viajeras.</p>
+        <div class="motivos">
+          <a class="motivo" href="mailto:aitor@agilgrowth.com?subject=Working%20Holiday%20%7C%20Euforia%20Viajera"><div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></div><div><h3>Working Holiday</h3><p>Dudas sobre la Working Holiday en Nueva Zelanda o Australia.</p></div></a>
+          <a class="motivo" href="mailto:aitor@agilgrowth.com?subject=Pregunta%20sobre%20un%20destino%20%7C%20Euforia%20Viajera"><div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6V5a4 4 0 0 1 8 0v1"/><rect x="4" y="6" width="16" height="15" rx="4"/><path d="M8 13h8v4H8z"/></svg></div><div><h3>Un destino</h3><p>Si vas a ir a algún sitio del blog y quieres preguntarme algo.</p></div></a>
+          <a class="motivo" href="mailto:aitor@agilgrowth.com?subject=Colaboración%20%7C%20Euforia%20Viajera"><div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div><div><h3>Colaborar</h3><p>Propuestas, colaboraciones o proyectos con historias viajeras.</p></div></a>
+        </div>
+        <p class="correo-directo">O directamente a <a href="mailto:aitor@agilgrowth.com">aitor@agilgrowth.com</a></p>
+      </div>
+      <div class="panel contacto-form aparece">
+        <h2>Déjame un mensaje</h2>
+        <form class="formulario" id="form-contacto" action="mailto:aitor@agilgrowth.com" method="post" enctype="text/plain">
           <div class="campo"><label for="f-nombre">Nombre</label><input id="f-nombre" type="text" name="nombre" autocomplete="name" required></div>
-          <div class="campo"><label for="f-email">Email</label><input id="f-email" type="email" name="email" autocomplete="email" required></div>
-          <div class="campo"><label for="f-motivo">Motivo del mensaje</label>
+          <div class="campo"><label for="f-email">Tu email</label><input id="f-email" type="email" name="email" autocomplete="email" required></div>
+          <div class="campo"><label for="f-motivo">Sobre qué</label>
             <select id="f-motivo" name="motivo">
-              <option>Consulta sobre viajes</option>
               <option>Working Holiday Visa</option>
+              <option>Un destino del blog</option>
               <option>Colaboración</option>
-              <option>Otro</option>
+              <option>Solo saludar</option>
             </select></div>
           <div class="campo"><label for="f-mensaje">Mensaje</label><textarea id="f-mensaje" name="mensaje" required></textarea></div>
-          <button class="btn btn-lago" type="submit">Enviar mensaje</button>
+          <button class="btn btn-lago" type="submit">Preparar el correo</button>
+          <p class="nota">Al pulsar, se abrirá tu programa de correo con el mensaje listo para enviar.</p>
         </form>
-        <p class="nota">También puedes escribirme directamente a <a href="mailto:aitor@agilgrowth.com">aitor@agilgrowth.com</a>.</p>
-      </div>
-      <aside class="lateral">
-        <h2>También puedes ir a</h2>
-        <ul>
-          <li><a href="/experiencias/">Experiencias</a></li>
-          <li><a href="/working-holiday-visa/">Working Holiday Visa</a></li>
-          <li><a href="/destinos/">Destinos</a></li>
-        </ul>
-      </aside>
       </div>
     </div>
-  </div>
+  </section>
+
+  <section class="seccion seccion-niebla">
+    <div class="wrap">
+      <div class="cabecera-seccion">
+        <div><span class="mano etiqueta-mano">Antes de escribirme</span><h2>Quizá ya esté por aquí</h2></div>
+      </div>
+      <div class="etapas-home atajos aparece">
+        <a class="tarjeta" href="/working-holiday-visa/#que-es"><img src="/assets/img/diario/2018-04-03-roys-cumbre-yo-1600.webp" srcset="/assets/img/diario/2018-04-03-roys-cumbre-yo-800.webp 800w, /assets/img/diario/2018-04-03-roys-cumbre-yo-1600.webp 1600w" sizes="(max-width:980px) 100vw, 33vw" width="1600" height="1066" alt="Cómo conseguir la Working Holiday" loading="lazy" decoding="async"><span class="chip">La guía</span><div class="tarjeta-texto"><h3>Cómo conseguir la Working Holiday</h3><p>Paso a paso, en Nueva Zelanda y en Australia.</p></div></a>
+        <a class="tarjeta" href="/destinos/"><img src="/assets/img/diario/2018-03-29-bluff-letrero-yo-1600.webp" srcset="/assets/img/diario/2018-03-29-bluff-letrero-yo-800.webp 800w, /assets/img/diario/2018-03-29-bluff-letrero-yo-1600.webp 1600w" sizes="(max-width:980px) 100vw, 33vw" width="1600" height="1160" alt="Los 14 países del blog" loading="lazy" decoding="async"><span class="chip">Destinos</span><div class="tarjeta-texto"><h3>Los 14 países del blog</h3><p>Con todos sus artículos, país por país.</p></div></a>
+        <a class="tarjeta" href="/sobre-mi/"><img src="/assets/img/diario/sintra-mouros-yo-1600.webp" srcset="/assets/img/diario/sintra-mouros-yo-800.webp 800w, /assets/img/diario/sintra-mouros-yo-1600.webp 1600w" sizes="(max-width:980px) 100vw, 33vw" width="1600" height="1066" alt="Quién está detrás" loading="lazy" decoding="async"><span class="chip">Sobre mí</span><div class="tarjeta-texto"><h3>Quién está detrás</h3><p>Mi versión con mochila.</p></div></a>
+      </div>
+    </div>
+  </section>
+  <script>
+  (function () {
+    var f = document.getElementById('form-contacto');
+    if (!f) return;
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = function (id) { return document.getElementById(id).value; };
+      var asunto = v('f-motivo') + ' | Euforia Viajera';
+      var cuerpo = v('f-mensaje') + '\n\n' + v('f-nombre') + ' (' + v('f-email') + ')';
+      window.location.href = 'mailto:aitor@agilgrowth.com?subject=' + encodeURIComponent(asunto) + '&body=' + encodeURIComponent(cuerpo);
+    });
+  })();
+  </script>
 </main>
 
 <footer class="footer">
