@@ -2626,13 +2626,26 @@ VIAJES = [
         "viaje": "Verona, 2025",
         "fecha": "2025-12-08", "fecha_txt": "8 de diciembre de 2025",
         "titulo": "Verona: un día con amigos",
-        "lead": "Rebeca, Adrián y Alejandra vienen desde Milán a pasar el día. Free tour por la Piazza delle Erbe y la de los Signori, Dante y las dos lobas, el Adigio con la colina de San Pietro, Castelvecchio y una Verona llena de luces de Navidad.",
-        "desc": "Diciembre de 2025: un día en Verona con amigos de Milán. Free tour por la Piazza delle Erbe, la Piazza dei Signori, el Adigio, Castelvecchio y la Arena al anochecer.",
-        "resumen": "Free tour con amigos: Erbe, Dante, el Adigio, Castelvecchio y luces de Navidad.",
+        "lead": "Rebeca, Adrián y Alejandra vienen desde Milán a pasar el día. Free tour por la Piazza delle Erbe y la de los Signori, Dante y las dos lobas, el Adigio con la colina de San Pietro, una comida juntos y una Verona llena de luces de Navidad.",
+        "desc": "Diciembre de 2025: un día en Verona con amigos de Milán. Free tour por la Piazza delle Erbe, la Piazza dei Signori, el Adigio y la Arena al anochecer.",
+        "resumen": "Free tour con amigos: Erbe, Dante, el Adigio y luces de Navidad.",
         "desde": "Escrito en Verona",
         "hero": ("2025-12-08-verona-san-pietro", "La colina de San Pietro sobre el Adigio en Verona", "50% 50%"),
         "pie_hero": ("Verona", "Italia"),
         "card": ("2025-12-08-verona-grupo-rio", "Aitor con amigos junto al Adigio"),
+    },
+    {
+        "slug": "verona-despedida-desde-lo-alto",
+        "viaje": "Verona, 2025",
+        "fecha": "2025-12-09", "fecha_txt": "9 de diciembre de 2025",
+        "titulo": "Verona: despedida desde lo alto",
+        "lead": "Unas horas a solas antes del tren: Castelvecchio y su puente, el Ponte Pietra reflejado en el Adigio, la ciudad entera desde la colina de San Pietro, la catedral y una última vuelta por la Piazza delle Erbe hasta que se encienden los arcos de la Arena.",
+        "desc": "Diciembre de 2025: último día en Verona. Castelvecchio, el Ponte Pietra, las vistas desde la colina de San Pietro, la catedral, la Piazza delle Erbe y la Arena al anochecer.",
+        "resumen": "Castelvecchio, el Ponte Pietra y Verona entera desde la colina de San Pietro.",
+        "desde": "Escrito en Verona",
+        "hero": ("2025-12-09-verona-panoramica", "Panorámica de Verona desde la colina de San Pietro", "50% 50%"),
+        "pie_hero": ("Verona", "Italia"),
+        "card": ("2025-12-09-verona-puente-pietra", "El Ponte Pietra a contraluz"),
     },
 ]
 CUERPOS_VIAJES = {}
@@ -9052,20 +9065,56 @@ def cuerpo_verona_2_2025():
 {foto("2025-12-08-verona-san-pietro", "La colina de San Pietro de Verona al otro lado del Adigio, con casas, las ruinas del teatro romano y el castillo entre cipreses", "La colina de San Pietro", ancha=True)}
 {pareja(("2025-12-08-verona-grupo-rio", "Aitor con tres amigos apoyados en el muro junto al Adigio, con la colina de San Pietro detrás", "Los cuatro", None), ("2025-12-08-verona-aitor-rio", "Aitor sonriendo apoyado en el muro junto al río con la colina de San Pietro y su castillo detrás", "Con la colina detrás", None))}
 
-<h2>Castelvecchio</h2>
-<p>Después de comer, cruzamos hacia Castelvecchio, el castillo de los Scaligeri, los señores medievales de Verona. Es todo de ladrillo rojo: torres almenadas, muros con almenas en forma de cola de golondrina y el puente sobre el Adigio que sale del propio castillo. Desde el puente, el río verde y ancho, con su playa de piedras, otro puente blanco a lo lejos y los campanarios de la ciudad recortados contra las colinas.</p>
-{pareja(("2025-12-08-verona-castelvecchio", "Aitor caminando con mochila junto a la torre de ladrillo almenada de Castelvecchio", "Castelvecchio", None), ("2025-12-08-verona-adigio", "El río Adigio verde desde el puente de Castelvecchio, con una playa de piedras, un puente blanco y campanarios al fondo", "El Adigio desde el puente", None))}
+<p>Comemos juntos en el centro, entre risas y planes para las últimas semanas en Milán, y la tarde se nos echa encima sin darnos cuenta.</p>
+
 
 <h2>Navidad en Verona</h2>
 <p>Por la tarde la ciudad se llena de gente y de luces. Nos hacemos fotos delante de un palacio salmón con guirnaldas y bolas de Navidad en las ventanas, y luego junto a un árbol enorme de luces, al lado de un pandoro gigante de neón rosa. Verona es la ciudad del pandoro, y aquí no se les olvida.</p>
 {pareja(("2025-12-08-verona-grupo-plaza", "Aitor con tres amigos delante de un palacio salmón con adornos de Navidad y sombrillas", "Delante del palacio", None), ("2025-12-08-verona-grupo-arbol", "Aitor con tres amigos delante de un gran árbol de Navidad iluminado y un pandoro de neón rosa", "Con el árbol y el pandoro", None))}
 <p>Y para despedir el día, la Arena por fuera, ya con el cielo azul oscuro: los arcos iluminados en dorado y la plaza llena hasta arriba de gente. Arriba, en el borde, se ven las siluetas de los que, como yo anoche, han subido a lo más alto.</p>
 {foto("2025-12-08-verona-arena-fuera", "La Arena de Verona por fuera al anochecer, con los arcos iluminados y la plaza llena de gente", "La Arena, por fuera", ancha=True)}
-<p class="remate">Un día estupendo, de esos que no salen en ninguna guía: una ciudad bonita y gente con la que reírse. Mañana vuelvo a Milán. Se acaba la Italia de los fines de semana.</p>
+<p class="remate">Un día estupendo, de esos que no salen en ninguna guía: una ciudad bonita y gente con la que reírse. Mañana, antes del tren de vuelta a Milán, me queda una última mañana para mí solo.</p>
 """
 
 
 CUERPOS_VIAJES["verona-con-amigos"] = cuerpo_verona_2_2025
+
+
+def cuerpo_verona_3_2025():
+    return f"""
+<p>Último día en Verona. Mis amigos volvieron ayer a Milán y yo tengo el tren por la tarde, así que me quedan unas horas para despedirme de la ciudad a mi ritmo, sin plan fijo y con la mochila a cuestas.</p>
+
+<h2>Castelvecchio</h2>
+<p>Empiezo por Castelvecchio, el castillo de los Scaligeri, los señores que gobernaron Verona en la Edad Media. Todo es ladrillo rojo: la torre del homenaje almenada, los muros con almenas en cola de golondrina y, saliendo del propio castillo, un puente fortificado que cruza el Adigio. Paseo por dentro del recinto y, después, bajo a la orilla de piedras del río para verlo entero, con el sol de frente atravesando el aire.</p>
+{pareja(("2025-12-09-verona-castel-torre", "La torre almenada de ladrillo de Castelvecchio a contraluz, con el sol asomando por un lado", "La torre del castillo", None), ("2025-12-09-verona-castel-paseo", "Aitor caminando con mochila junto a la torre y los muros almenados de Castelvecchio", "Por dentro del recinto", None))}
+{foto("2025-12-09-verona-castel-rio", "Aitor con mochila en la orilla del Adigio mirando el puente fortificado de Castelvecchio y su torre a contraluz", "El puente del castillo", ancha=True)}
+<p>Desde el puente, el Adigio baja ancho y verde, con una playa de piedras en la curva, otro puente blanco más allá y, al fondo, los campanarios de la ciudad recortados contra las colinas.</p>
+{foto("2025-12-09-verona-adigio", "El río Adigio desde el puente de Castelvecchio, con una playa de piedras, un puente blanco y campanarios al fondo", "El Adigio", ancha=True)}
+
+<h2>Ponte Pietra</h2>
+<p>Sigo la orilla hasta el Ponte Pietra, el puente más antiguo de Verona. Los arcos de la izquierda son de piedra blanca, romanos; los de la derecha, de ladrillo, porque el puente se ha roto y reconstruido varias veces a lo largo de los siglos. Con el sol bajo, los arcos se reflejan en el agua y dibujan círculos perfectos. Me siento un rato en un banco entre los juncos secos, sin hacer nada más que mirar.</p>
+{foto("2025-12-09-verona-puente-pietra", "El Ponte Pietra a contraluz con sus arcos de piedra y ladrillo reflejados en el Adigio, con juncos secos en primer plano", "Ponte Pietra", ancha=True)}
+{pareja(("2025-12-09-verona-pietra-sentado", "Aitor sentado en un banco junto a los juncos mirando el Ponte Pietra a contraluz", "Un rato sin prisa", None), ("2025-12-09-verona-pietra-2", "El Ponte Pietra reflejado en el río, con un campanario y una torre medieval al otro lado", "Los arcos en el agua", None))}
+
+<h2>Verona desde arriba</h2>
+<p>Cruzo el puente y subo a la colina de San Pietro, la que ayer veíamos desde abajo con sus cipreses. Arriba está la mejor vista de la ciudad: el Adigio haciendo una curva enorme alrededor del casco antiguo, el Ponte Pietra justo debajo con sus rápidos blancos, el campanario de la catedral asomando entre los tejados y, al fondo, la llanura que se pierde en la bruma.</p>
+{foto("2025-12-09-verona-vista-duomo", "Vista de Verona desde la colina de San Pietro con el Ponte Pietra, el Adigio y el campanario de la catedral", "El Ponte Pietra desde arriba", vertical=True)}
+{foto("2025-12-09-verona-panoramica", "Panorámica de Verona desde lo alto con la curva del Adigio, el Ponte Pietra, los campanarios y un claustro en primer plano", "La curva del Adigio", ancha=True)}
+{foto("2025-12-09-verona-vista-rio", "El Adigio brillando al sol hacia el sur, con puentes, el campanario de Santa Anastasia y los tejados de Verona", "Río abajo", ancha=True)}
+
+<h2>La catedral y la última vuelta</h2>
+<p>Bajo hasta la catedral, que tiene una fachada románica de piedra clara con un pórtico de dos pisos, un reloj en el arco de arriba y, delante de la puerta, un ángel de bronce con las alas abiertas.</p>
+{foto("2025-12-09-verona-duomo", "La fachada románica de la catedral de Verona con su pórtico de dos pisos, un reloj y un ángel de bronce delante de la puerta", "La catedral", vertical=True)}
+<p>Y antes del tren, una última vuelta por la Piazza delle Erbe, otra vez llena de puestos y de gente, con la Torre dei Lamberti encendida por el sol de la tarde. Me quedo mirando hacia arriba un buen rato, como si quisiera llevármela.</p>
+{pareja(("2025-12-09-verona-lamberti", "Aitor mirando hacia arriba en la Piazza delle Erbe con la Torre dei Lamberti y su reloj detrás", "La Torre dei Lamberti", None), ("2025-12-09-verona-lamberti-2", "Aitor de pie entre la gente de la Piazza delle Erbe con la Torre dei Lamberti y el mercado", "Entre los puestos", None))}
+{foto("2025-12-09-verona-erbe", "Aitor mirando hacia arriba en la Piazza delle Erbe con fachadas de balcones y el Palazzo Maffei al fondo", "Mirando arriba", vertical=True)}
+<p>La despedida, en la Arena, cuando el cielo ya se vuelve azul oscuro y se encienden las luces de los arcos.</p>
+{foto("2025-12-09-verona-arena", "Aitor junto a los arcos iluminados de la Arena de Verona al anochecer, con rejas rojas y doradas", "Hasta pronto, Arena", vertical=True)}
+<p class="remate">Cojo el tren de vuelta a Milán con la sensación de que Verona me ha dado de todo en tres días: museos a un euro, amigos y una mañana para mí. Ahora quedan las últimas semanas en la Bocconi.</p>
+"""
+
+
+CUERPOS_VIAJES["verona-despedida-desde-lo-alto"] = cuerpo_verona_3_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
