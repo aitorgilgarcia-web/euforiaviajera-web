@@ -2275,8 +2275,8 @@ VIAJES = [
         "viaje": "Costa Azul, 2025",
         "fecha": "2025-08-30", "fecha_txt": "30 de agosto de 2025",
         "titulo": "Mónaco: la Roca y el palacio",
-        "lead": "La otra cara de Mónaco. Primero, los coches del Café de París y del puerto; después, la subida a la Roca, el Palacio del Príncipe con su salón del trono, la catedral donde está enterrada Grace Kelly y el príncipe navegante al timón.",
-        "desc": "Agosto de 2025: segunda parte del día en Mónaco. Los coches del puerto, la subida a la Roca, el Palacio del Príncipe por dentro, la catedral y la estatua de Alberto I.",
+        "lead": "La otra cara de Mónaco. Primero, los coches: los del Café de París, los del puerto y la colección privada del príncipe; después, la subida a la Roca, el Palacio del Príncipe con su salón del trono, la catedral donde está enterrada Grace Kelly y el príncipe navegante al timón.",
+        "desc": "Agosto de 2025: segunda parte del día en Mónaco. Los coches del puerto, la colección privada del príncipe, la subida a la Roca, el Palacio del Príncipe por dentro, la catedral y la estatua de Alberto I.",
         "resumen": "Coches de lujo, la subida a la Roca y el Palacio del Príncipe por dentro.",
         "desde": "Escrito en Mónaco, por la noche",
         "hero": ("2025-08-30-monaco-palacio-cola", "La fachada del Palacio del Príncipe de Mónaco con su torre almenada", "50% 45%"),
@@ -7807,6 +7807,17 @@ def cuerpo_monaco_roca_2025():
 <h2>El puerto desde el agua</h2>
 <p>Bajo hasta el borde del agua y me siento en el muro del espigón. Desde aquí se ve cómo está hecho Mónaco: barcos amarrados en filas, y detrás edificios que se van apilando ladera arriba, unos encima de otros, con grúas trabajando en las torres nuevas. No queda sitio y siguen construyendo.</p>
 {pareja(("2025-08-30-monaco-yo-muelle", "Sentado en el muro del puerto con gafas de sol, con barcos amarrados y edificios subiendo por la montaña detrás", "En el espigón", None), ("2025-08-30-monaco-puerto-condamine", "El puerto lleno de barcas y yates, con los edificios de Montecarlo escalonados detrás bajo un cielo azul con nubes", "Montecarlo, en capas", None))}
+
+<h2>La colección del príncipe</h2>
+<p>Y si fuera los coches son de quien los tiene, hay un sitio en Mónaco donde los coches son del príncipe. La colección privada de Su Alteza Serenísima, la que empezó a reunir Rainiero III, se puede visitar, y es como recorrer la historia del automóvil en una tarde. Hice fotos a todos. Aquí van unos pocos.</p>
+<p>Hay rarezas de los primeros tiempos: dos Renault de principios de siglo, uno azul con el morro en pico y otro amarillo descapotable con ruedas de madera, y un cacharro increíble de madera y chapa azul que en vez de motor de coche lleva una hélice delante, como una avioneta sin alas.</p>
+{pareja(("2025-08-30-monaco-coleccion-renaults", "Dos Renault antiguos, uno azul cerrado y otro amarillo descapotable con ruedas de madera", "Los primeros Renault", None), ("2025-08-30-monaco-coleccion-helica", "Un coche antiguo de madera azul y amarilla con una gran hélice delante, junto a un surtidor de Esso", "Un coche con hélice", None))}
+<p>Hay carreras: un Bugatti azul de los años veinte con ruedas de radios rojos, un Porsche blanco de resistencia con el morro rojo y, en otra sala, el McLaren plateado de Kimi Räikkönen, con su nombre pintado en el costado.</p>
+{pareja(("2025-08-30-monaco-coleccion-bugatti", "Un Bugatti de carreras azul antiguo con faros redondos y ruedas de radios rojos", "Bugatti azul", None), ("2025-08-30-monaco-coleccion-porsche-907", "Un Porsche de carreras blanco con el morro rojo, bajo un cuadro pop de un piloto bebiendo champán", "Blanco y rojo", None))}
+{foto("2025-08-30-monaco-coleccion-mclaren", "El McLaren-Mercedes plateado y negro de Kimi Räikkönen, de perfil, con su nombre en el costado", "El McLaren de Kimi", ancha=True)}
+<p>Y hay coches de soñar despierto: un Ferrari descapotable rojo de los cincuenta, un Alpine azul y un Porsche 911 verde, uno al lado del otro, y un Ferrari moderno, gris mate con franjas amarillas, sin techo ni parabrisas. Al final, una limusina Chrysler negra con techo plateado y matrícula de la casa principesca.</p>
+{pareja(("2025-08-30-monaco-coleccion-ferrari-250", "Un Ferrari descapotable rojo de los años cincuenta con llantas de radios", "Rojo Ferrari, versión clásica", None), ("2025-08-30-monaco-coleccion-alpine-911", "Un Alpine azul y un Porsche 911 verde aparcados juntos en la exposición", "Alpine y 911", None))}
+{pareja(("2025-08-30-monaco-coleccion-monza", "Un Ferrari moderno sin techo ni parabrisas, gris mate con franjas amarillas", "Sin techo", None), ("2025-08-30-monaco-coleccion-chrysler", "Una limusina Chrysler negra de los años cincuenta con techo plateado y ruedas de banda blanca", "La limusina del príncipe", None))}
 
 <h2>Subir a la Roca</h2>
 <p>Subo a pie por la rampa que lleva a la Roca, y a medio camino me paro a mirar atrás. Las nubes se han echado encima de la montaña y abajo, entre el puerto y los edificios, se ven las curvas del circuito con sus bordillos rojos y blancos.</p>
