@@ -1919,6 +1919,19 @@ VIAJES = [
         "pie_hero": ("Chelva", "Valencia"),
         "card": ("2024-02-04-chelva-yo-calle", "Sonriendo en una calle de casas blancas y azules, con balcones de hierro y el monte al fondo"),
     },
+    {
+        "slug": "anna-cascadas-entre-el-verde",
+        "viaje": "Anna, 2024",
+        "fecha": "2024-03-24", "fecha_txt": "Marzo de 2024",
+        "titulo": "Anna: cascadas entre el verde",
+        "lead": "Un domingo gris de marzo, un sendero que baja entre pinos y ruinas cubiertas de hiedra y, al fondo, el ruido del agua. En Anna, a una hora de Valencia, el río cae en cascadas entre paredes verdes como si estuviéramos en otro país.",
+        "desc": "Marzo de 2024: escapada de un día a Anna (Valencia). Un sendero entre pinos y ruinas, cascadas que caen sobre pozas turquesa, barranquistas bajando en rápel y una foto de grupo con bastones improvisados.",
+        "resumen": "Un sendero entre ruinas y pinos y unas cascadas que caen sobre pozas turquesa, a una hora de Valencia.",
+        "desde": "Escrito en Valencia, de vuelta",
+        "hero": ("2024-03-24-anna-cascada", "Una cascada doble cayendo por una pared cubierta de musgo y helechos sobre una poza turquesa, conmigo de espaldas sobre una roca", "50% 45%"),
+        "pie_hero": ("Anna", "Valencia"),
+        "card": ("2024-03-24-anna-grupo", "Tres amigos sonriendo con bastones de caña delante de una cascada y una poza"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -6484,6 +6497,35 @@ def cuerpo_chelva_2024():
 
 
 CUERPOS_VIAJES["chelva-azul-blanco-y-agua"] = cuerpo_chelva_2024
+
+
+def cuerpo_anna_2024():
+    return f"""
+<p>Un mes y medio después de <a href="/experiencias/chelva-azul-blanco-y-agua/">Chelva</a>, otro domingo de agua. Esta vez, Anna: un pueblo pequeño de la Canal de Navarrés, a una hora de Valencia, famoso por algo que no esperas encontrar tan cerca de casa. Cascadas.</p>
+
+{trayecto(["Valencia", "Anna"], 1, estoy=True)}
+
+<h2>Bajando hacia el agua</h2>
+<p>El cielo amanece gris, de los que amenazan pero no cumplen. Empezamos a bajar por un sendero de tierra clara, con la mochila en la mano, entre pinos y matorral. A un lado, las ruinas de una vieja construcción de piedra, sin tejado y cubierta de hiedra, como si el monte se la estuviera comiendo poco a poco. Y desde abajo, cada vez más fuerte, el ruido del agua.</p>
+{foto("2024-03-24-anna-camino", "De espaldas con sudadera verde agua bajando por un sendero de tierra entre vegetación, con unas ruinas cubiertas de hiedra a un lado y un monte de pinos al fondo bajo un cielo gris", "El sendero", vertical=True)}
+
+<h2>La primera cascada</h2>
+<p>Y de repente, ahí está. Una cortina de agua que cae desde lo alto de una pared de roca y tierra roja, cubierta de musgo, hiedra y cañas. Abajo, una poza que hierve de espuma y piedras redondeadas por el agua. Me acerco hasta donde me deja la roca, apoyo un pie y me quedo mirando hacia arriba. El agua salpica hasta aquí.</p>
+{pareja(("2024-03-24-anna-cascada-cerca", "De espaldas frente a una cascada que cae sobre una poza, entre rocas y vegetación", "Frente al agua", None), ("2024-03-24-anna-cascada-roca", "Con un pie apoyado en una roca, mirando hacia arriba una cascada alta junto a una pared cubierta de vegetación", "Mirando hacia arriba", None))}
+<p>Para verla desde otro ángulo hay que meterse entre ramas y troncos caídos, pisando roca mojada. Desde ahí, la cascada se ve enmarcada por el bosque, como si estuvieras espiándola.</p>
+{foto("2024-03-24-anna-ramas", "De pie sobre una roca mojada mirando la cascada, enmarcado por ramas y un tronco caído", "Entre las ramas", vertical=True)}
+
+<h2>Agua turquesa y gente colgando</h2>
+<p>Un poco más allá, la imagen del día. Una pared enorme tapizada de helechos y musgo, con dos chorros de agua cayendo a la vez sobre una poza de un turquesa que parece imposible. Y arriba del todo, en el borde, un grupo de barranquistas con casco y neopreno preparando las cuerdas para bajar en rápel por la cascada. Yo, desde la roca de abajo, prefiero mirar.</p>
+{foto("2024-03-24-anna-cascada", "Una cascada doble cayendo por una pared cubierta de musgo y helechos sobre una poza turquesa, conmigo de espaldas sobre una roca", "La cascada doble", vertical=True)}
+{foto("2024-03-24-anna-barranquistas", "Barranquistas con casco preparando las cuerdas en lo alto de una cascada, mientras la miro desde una roca abajo", "Rápel en la cascada", vertical=True)}
+<p>Antes de irnos, la foto de grupo: tres amigos, cada uno con un bastón de caña recogido por el camino, delante del agua. Parecemos peregrinos.</p>
+{foto("2024-03-24-anna-grupo", "Tres amigos sonriendo con bastones de caña delante de una cascada y una poza clara", "Con bastón y todo", vertical=True)}
+<p class="remate">Nueva Zelanda me enseñó a buscar cascadas en la otra punta del mundo. Anna me recordó que a veces las tienes a una hora de casa.</p>
+"""
+
+
+CUERPOS_VIAJES["anna-cascadas-entre-el-verde"] = cuerpo_anna_2024
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
