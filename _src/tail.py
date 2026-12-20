@@ -2465,6 +2465,19 @@ VIAJES = [
         "pie_hero": ("Palazzo Vecchio", "Florencia"),
         "card": ("2025-11-02-florencia-globo", "El globo de la sala de los mapas del Palazzo Vecchio"),
     },
+    {
+        "slug": "florencia-pitti-y-boboli",
+        "viaje": "Florencia, 2025",
+        "fecha": "2025-11-02", "fecha_txt": "2 de noviembre de 2025",
+        "titulo": "Florencia: Pitti y Boboli hasta la noche",
+        "lead": "El último cartucho del domingo gratis: los Jardines de Boboli con la ciudad a los pies, la Gruta Grande de Buontalenti y, dentro del Palazzo Pitti, la Galería Palatina y una Sala Blanca de lámparas encendidas cuando ya es de noche.",
+        "desc": "Noviembre de 2025: el Palazzo Pitti y los Jardines de Boboli en Florencia, la Gruta Grande, la Galería Palatina y la Sala Blanca.",
+        "resumen": "Boboli, la Gruta Grande y la Sala Blanca del Palazzo Pitti para cerrar el domingo.",
+        "desde": "Escrito en Florencia",
+        "hero": ("2025-11-02-florencia-sala-bianca", "La Sala Blanca del Palazzo Pitti con lámparas encendidas", "50% 40%"),
+        "pie_hero": ("Palazzo Pitti", "Florencia"),
+        "card": ("2025-11-02-florencia-grotta", "La Gruta Grande de Boboli"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -8473,16 +8486,49 @@ def cuerpo_florencia_4_2025():
 <p>La sala que más me sorprende es otra, pequeña y en penumbra: la de los mapas. Las paredes son armarios de madera cuyas puertas están pintadas con mapas de todo el mundo conocido en el siglo XVI, y en el centro hay un globo terráqueo gigante, más alto que una persona. Era el lugar donde los Médici guardaban sus tesoros, y lo decoraron como un atlas: había que tener el mundo bajo control, aunque fuera en pintura.</p>
 {foto("2025-11-02-florencia-globo", "Un gran globo terráqueo antiguo en el centro de la sala de los mapas, rodeado de armarios con mapas pintados", "La sala de los mapas", vertical=True)}
 
+<h2>Arriba de la torre</h2>
+<p>Y luego, la subida a la torre. Escalones estrechos, pasadizos entre almenas y, arriba, la mejor vista que he tenido de Florencia. Hacia el norte, la cúpula de Brunelleschi y el campanario de Giotto sobresalen de un mar de tejados rojos, con las montañas detrás y nubes de tormenta encima. Justo abajo, la Signoria, con las sombrillas de las terrazas y la estatua ecuestre de Cosme I. Y hacia el río, el patio de los Uffizi visto desde el tejado, por donde esta mañana estaba yo haciendo cola.</p>
+{foto("2025-11-02-florencia-torre-duomo-2", "Vista desde la torre del Palazzo Vecchio de la Piazza della Signoria, los tejados rojos y la catedral con su cúpula", "Florencia desde la torre", vertical=True)}
+{pareja(("2025-11-02-florencia-torre-duomo", "La cúpula del Duomo y el campanario de Giotto sobre los tejados, vistos desde la torre del Palazzo Vecchio", "La cúpula, de frente", None), ("2025-11-02-florencia-torre-uffizi", "El patio alargado de los Uffizi visto desde lo alto de la torre del Palazzo Vecchio, entre tejados de teja roja", "Los Uffizi desde arriba", None))}
+
 <h2>La Loggia y Neptuno</h2>
 <p>Al salir, la Loggia dei Lanzi, al lado del palacio, es un museo al aire libre gratis siempre. Me quedo con el Hércules de Giambologna: el héroe con la maza levantada a punto de golpear al centauro Neso, al que tiene inmovilizado con la rodilla. Desde abajo, con la gente sentada en los bancos de piedra, parece que va a caer encima de alguien.</p>
 <p>Y para terminar, Neptuno otra vez, rodeado de turistas. Detrás asoman dos torres: el campanario puntiagudo de la Badia Fiorentina y la torre almenada del Bargello. Esta mañana la plaza era mía; ahora es de todo el mundo.</p>
 {pareja(("2025-11-02-florencia-hercules-neso", "Escultura de mármol de Hércules golpeando al centauro Neso en la Loggia dei Lanzi", "Hércules y Neso", None), ("2025-11-02-florencia-neptuno-torres", "La fuente de Neptuno en la Piazza della Signoria llena de gente, con dos torres medievales detrás", "Neptuno y las torres", None))}
-<p class="remate">Uffizi, Academia y Palazzo Vecchio en un solo día, y sin pagar una entrada. Las piernas no pueden más, pero ha merecido cada minuto de cola.</p>
+<p class="remate">Uffizi, Academia y Palazzo Vecchio, y sin pagar una entrada. Las piernas empiezan a protestar, pero al otro lado del río queda un palacio más. Y hoy también es gratis.</p>
 """
 
 
 CUERPOS_VIAJES["florencia-frente-al-david"] = cuerpo_florencia_3_2025
 CUERPOS_VIAJES["florencia-el-palazzo-vecchio-por-dentro"] = cuerpo_florencia_4_2025
+
+
+def cuerpo_florencia_5_2025():
+    return f"""
+<p>Cruzo el Ponte Vecchio y subo hasta el Palazzo Pitti, el último cartucho del domingo gratis. El palacio lo empezó a construir un banquero, Luca Pitti, para superar a los Médici, y acabaron comprándolo los propios Médici. Detrás tiene los Jardines de Boboli, que trepan por la colina.</p>
+
+<h2>Boboli</h2>
+<p>Empiezo por el jardín. Desde una de las terrazas, apoyado en el muro de piedra, se ve la ciudad entera al otro lado del río: la cúpula del Duomo, el campanario de Giotto y la torre del Palazzo Vecchio, a la que hace un rato estaba subido. Abajo, setos recortados y, para romper la postal, un aparcamiento lleno de coches.</p>
+{pareja(("2025-11-02-florencia-boboli-mirador", "Aitor apoyado en un muro de piedra mirando Florencia desde los Jardines de Boboli, con la cúpula del Duomo al fondo", "Mirando la ciudad", None), ("2025-11-02-florencia-boboli-mirador-2", "Aitor sonriendo apoyado en el muro de Boboli con la cúpula del Duomo y la torre del Palazzo Vecchio detrás", "Desde Boboli", None))}
+<p>Lo más raro del jardín es la Gruta Grande, de Buontalenti. Es como entrar en una cueva fingida: paredes que parecen estalactitas, pastores y animales que salen de la roca, frescos en la bóveda y, en las esquinas, figuras que parecen luchar por salir de la piedra, como los esclavos de Miguel Ángel que acababa de ver en la Academia. Al fondo, en otra sala, un grupo de mármol se adivina en la penumbra.</p>
+{foto("2025-11-02-florencia-grotta", "El interior de la Gruta Grande de Buontalenti en Boboli, con paredes de falsas estalactitas, figuras y una fuente", "La Gruta Grande", ancha=True)}
+
+<h2>Dentro del palacio</h2>
+<p>Dentro, la Galería Palatina es otro mundo: salas con techos dorados y pintados, las paredes forradas de cuadros de arriba abajo y esculturas en medio. En la sala de la Ilíada, una de mármol me para en seco: una mujer con un bebé dormido en el hombro mientras enseña a leer a un niño que sostiene un pergamino. La mirada de ella, cansada y tierna a la vez, está tallada en piedra.</p>
+{foto("2025-11-02-florencia-pitti-estatua", "Escultura de mármol de una mujer con un bebé dormido en brazos y un niño leyendo un pergamino, en una sala dorada del Palazzo Pitti", "En la sala de la Ilíada", vertical=True)}
+<p>Desde una ventana se ve el patio del palacio, todo de piedra almohadillada, y detrás, el anfiteatro de Boboli subiendo por la colina. En el cristal se refleja una de las lámparas de la sala, y la foto sale como si la lámpara flotara sobre el jardín.</p>
+{foto("2025-11-02-florencia-pitti-patio", "El patio del Palazzo Pitti visto desde una ventana, con el anfiteatro de Boboli al fondo y el reflejo de una lámpara en el cristal", "La lámpara que flota", vertical=True)}
+<p>Y para acabar, la Sala Blanca: un salón de baile enorme, todo estuco blanco, con lámparas de cristal encendidas una detrás de otra y el suelo tan pulido que las refleja. Fuera ya es de noche. Me quedo un rato solo en medio, imaginando el ruido de un baile de corte.</p>
+{foto("2025-11-02-florencia-sala-bianca", "La Sala Blanca del Palazzo Pitti, salón de estuco blanco con grandes lámparas de cristal encendidas y suelo brillante", "La Sala Blanca", vertical=True)}
+
+<h2>De vuelta, de noche</h2>
+<p>Vuelvo andando con las piernas destrozadas. En una fachada oscura, un foco ilumina una escultura pequeña: dos figuras de pie sobre una barca, una dorada y otra negra, como sombra una de la otra. No sé de quién es ni qué significa, pero es la última imagen de un día que no olvidaré.</p>
+{foto("2025-11-02-florencia-noche-barca", "Escultura de dos figuras sobre una barca colgada en una fachada, iluminada por un foco en la noche", "La última imagen del día", vertical=True)}
+<p class="remate">Cinco museos en un domingo, y ni un euro en entradas. Florencia me ha regalado el día.</p>
+"""
+
+
+CUERPOS_VIAJES["florencia-pitti-y-boboli"] = cuerpo_florencia_5_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
