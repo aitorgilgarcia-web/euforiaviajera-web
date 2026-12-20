@@ -2530,6 +2530,32 @@ VIAJES = [
         "pie_hero": ("Roma", "Italia"),
         "card": ("2025-11-21-roma-cripta-calaveras", "Muro de calaveras en la cripta de los Capuchinos"),
     },
+    {
+        "slug": "roma-un-dia-en-el-vaticano",
+        "viaje": "Roma, 2025",
+        "fecha": "2025-11-22", "fecha_txt": "22 de noviembre de 2025",
+        "titulo": "Roma: de Trevi a los Museos Vaticanos",
+        "lead": "Un día de turismo todos juntos: Trevi de día, la escalinata de la plaza de España y, al otro lado del Tíber, los Museos Vaticanos. La Galería de los Mapas, la sala de Constantino, la Pinacoteca, una gaviota que posa y la escalera en espiral.",
+        "desc": "Noviembre de 2025: Fontana di Trevi, plaza de España y los Museos Vaticanos: Galería de los Mapas, Estancias de Rafael, Pinacoteca y la escalera de caracol.",
+        "resumen": "Trevi, la plaza de España y los Museos Vaticanos en grupo.",
+        "desde": "Escrito en Roma",
+        "hero": ("2025-11-22-roma-mapas", "La Galería de los Mapas de los Museos Vaticanos", "50% 40%"),
+        "pie_hero": ("Museos Vaticanos", "Ciudad del Vaticano"),
+        "card": ("2025-11-22-roma-escalera", "La escalera de caracol de los Museos Vaticanos"),
+    },
+    {
+        "slug": "roma-san-pedro-y-sant-angelo-de-noche",
+        "viaje": "Roma, 2025",
+        "fecha": "2025-11-22", "fecha_txt": "22 de noviembre de 2025",
+        "titulo": "Roma: San Pedro y Sant'Angelo de noche",
+        "lead": "Al salir de los museos ya es de noche: la plaza de San Pedro casi vacía y brillante, la cúpula encendida, la via della Conciliazione y, al final, el Castel Sant'Angelo en naranja con su puente de ángeles.",
+        "desc": "Noviembre de 2025: la plaza de San Pedro, la columnata de Bernini, la via della Conciliazione y el Castel Sant'Angelo iluminados de noche.",
+        "resumen": "San Pedro, la Conciliazione y el Castel Sant'Angelo de noche.",
+        "desde": "Escrito en Roma",
+        "hero": ("2025-11-22-roma-san-pedro", "La basílica de San Pedro iluminada de noche", "50% 50%"),
+        "pie_hero": ("Ciudad del Vaticano", "Roma"),
+        "card": ("2025-11-22-roma-santangelo", "El Castel Sant'Angelo iluminado de noche"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -8707,6 +8733,59 @@ def cuerpo_roma_2_2025():
 
 
 CUERPOS_VIAJES["roma-la-cripta-de-los-capuchinos"] = cuerpo_roma_2_2025
+
+
+def cuerpo_roma_3_2025():
+    return f"""
+<p>Sábado, y hoy toca hacer turismo todos juntos. Somos un grupo grande y Roma se pone de nuestra parte: nubes que van y vienen, pero sin una gota de lluvia.</p>
+
+<h2>Trevi y la plaza de España</h2>
+<p>Volvemos a la Fontana di Trevi, ahora de día. Sin los focos de la otra noche el travertino parece más blanco y el agua, todavía más turquesa. Entre bromas y risas, la foto de rigor apoyados en la barandilla, con Océano detrás.</p>
+{pareja(("2025-11-22-roma-trevi", "Aitor de perfil junto a la Fontana di Trevi de día, con el agua turquesa y la fachada del palacio", "Trevi, de día", None), ("2025-11-22-roma-trevi-risas", "Aitor riéndose con una amiga apoyados en la barandilla de la Fontana di Trevi", "Risas en Trevi", None))}
+<p>De ahí, a la escalinata de la plaza de España, coronada por la iglesia de Trinità dei Monti, con sus dos torres, el obelisco delante y una palmera a un lado. Está prohibido sentarse en los escalones (te multan), así que la foto sentado dura lo justo para hacerla.</p>
+{foto("2025-11-22-roma-espana-sentado", "Aitor sentado en la escalinata de la plaza de España con la iglesia de Trinità dei Monti y el obelisco detrás", "La escalinata", vertical=True)}
+{pareja(("2025-11-22-roma-espana-bajando", "Aitor bajando la escalinata de la plaza de España bajo un cielo con nubes", "Bajando", None), ("2025-11-22-roma-espana-pie", "Aitor sonriendo de pie en la escalinata de la plaza de España", "A mitad de camino", None))}
+<p>Cruzando el Tíber hacia el Vaticano, el río baja tranquilo y quieto como un espejo, con un puente de piedra y, al fondo, la cúpula de San Pedro asomando entre los edificios.</p>
+{foto("2025-11-22-roma-tiber", "El río Tíber con un puente de piedra reflejado en el agua y la cúpula de San Pedro al fondo", "El Tíber", vertical=True)}
+
+<h2>Los Museos Vaticanos</h2>
+<p>Los Museos Vaticanos son kilómetros de salas, y lo mejor es dejarse llevar. La Galería de los Mapas es un pasillo larguísimo con el techo entero dorado y pintado y, en las paredes, mapas gigantes de las regiones de Italia del siglo XVI, en verdes y azules. Uno se queda mirando hacia arriba y casi se choca con el de delante. La selfie de grupo, aquí, era obligada.</p>
+{foto("2025-11-22-roma-mapas", "Aitor caminando por la Galería de los Mapas de los Museos Vaticanos, con el techo dorado y mapas en las paredes", "La Galería de los Mapas", vertical=True)}
+{pareja(("2025-11-22-roma-mapas-aitor", "Aitor de pie en la Galería de los Mapas, con el suelo de mármol geométrico y el techo dorado", "Mirando atrás", None), ("2025-11-22-roma-mapas-grupo", "Selfie de Aitor con tres amigas en la Galería de los Mapas", "La selfie de grupo", None))}
+<p>Después, las Estancias de Rafael. En la sala de Constantino, una pared entera es una batalla: la del puente Milvio, caballos, soldados y cadáveres en el río. Y en el techo, un trampantojo que engaña al ojo: parece que mires hacia arriba a otra sala con columnas, y en el centro un crucifijo sobre un pedestal con una estatua pagana rota a sus pies.</p>
+{pareja(("2025-11-22-roma-constantino", "La sala de Constantino en las Estancias de Rafael, con el fresco de una gran batalla y el techo pintado", "La sala de Constantino", None), ("2025-11-22-roma-techo", "Techo de la sala de Constantino con un trampantojo de arquitectura y un crucifijo en el centro", "El techo que engaña", None))}
+
+<h2>La Pinacoteca</h2>
+<p>En la Pinacoteca me paro delante de una Natividad renacentista: la Virgen y san José arrodillados ante el Niño, ángeles con alas de colores y, al fondo, la comitiva de los Reyes Magos acercándose por un paisaje azulado. En otra sala, un ángel de barro sin terminar, con las alas a medio hacer, entre dos cuadros enormes. Y una Piedad de Miguel Ángel iluminada desde un lado, la Virgen joven con su hijo muerto sobre las rodillas.</p>
+{pareja(("2025-11-22-roma-natividad", "Aitor mirando una gran pintura renacentista de la Natividad con ángeles y los Reyes Magos al fondo", "Una Natividad", None), ("2025-11-22-roma-angel", "Aitor junto a un ángel de barro arrodillado entre dos grandes cuadros barrocos", "El ángel de barro", None))}
+{foto("2025-11-22-roma-piedad", "Una Piedad de mármol blanco iluminada de lado, la Virgen con Cristo muerto sobre las rodillas", "La Piedad", vertical=True)}
+<p>Fuera, en la terraza, cae la tarde sobre los jardines del patio de la Pinacoteca. Una gaviota se planta en el muro, muy digna, con la cúpula de San Pedro detrás, como si posara.</p>
+{foto("2025-11-22-roma-gaviota", "Una gaviota en un muro con los jardines vaticanos y la cúpula de San Pedro al atardecer", "La gaviota que posa", vertical=True)}
+{pareja(("2025-11-22-roma-patio-aitor", "Aitor apoyado en un muro sobre el jardín con una fuente y el edificio de la Pinacoteca", "Sobre el jardín", None), ("2025-11-22-roma-pinacoteca", "Aitor de espaldas mirando el edificio de la Pinacoteca y su jardín al atardecer", "La Pinacoteca por fuera", None))}
+<p>Y para salir, la escalera de caracol: una doble espiral que gira y gira hacia abajo, con la barandilla de bronce labrado. Desde arriba parece una concha.</p>
+{foto("2025-11-22-roma-escalera", "La escalera de caracol de los Museos Vaticanos vista desde arriba, con gente bajando en espiral", "La espiral", vertical=True)}
+<p class="remate">Salimos con los pies destrozados y la tarde ya caída. Pero nos queda lo mejor: Roma de noche.</p>
+"""
+
+
+def cuerpo_roma_4_2025():
+    return f"""
+<p>Al salir de los museos ya es de noche, y damos la vuelta para ver San Pedro por fuera. La plaza está casi vacía y el empedrado brilla de lo mojado. La basílica, toda iluminada, con la cúpula de Miguel Ángel encendida como un farol y el obelisco en medio. Y alrededor, la columnata de Bernini, esos dos brazos que, según dicen, quieren abrazar a quien llega.</p>
+{foto("2025-11-22-roma-san-pedro", "La basílica de San Pedro iluminada de noche con la cúpula, el obelisco y la plaza con vallas", "San Pedro de noche", ancha=True)}
+{foto("2025-11-22-roma-columnata", "La columnata de Bernini iluminada de noche con la basílica de San Pedro a la derecha", "La columnata", ancha=True)}
+<p>Bajando por la via della Conciliazione, la avenida que va en línea recta de la plaza hasta el río, me giro para la última foto con la cúpula detrás.</p>
+{foto("2025-11-22-roma-conciliazione", "Aitor sonriendo en la via della Conciliazione de noche con la basílica de San Pedro iluminada al fondo", "La cúpula, al fondo", vertical=True)}
+
+<h2>Castel Sant'Angelo</h2>
+<p>Y al final de la avenida, el Castel Sant'Angelo, encendido en naranja contra el cielo negro. Empezó siendo el mausoleo del emperador Adriano, luego fue fortaleza y refugio de los papas, y arriba del todo lo corona un ángel de bronce con la espada. Se llega por el puente de Sant'Angelo, flanqueado de ángeles de mármol, cada uno con un instrumento de la Pasión en las manos.</p>
+{foto("2025-11-22-roma-santangelo", "Aitor sonriendo en el puente de Sant'Angelo con el castillo iluminado en naranja detrás", "Castel Sant'Angelo", vertical=True)}
+{pareja(("2025-11-22-roma-santangelo-espaldas", "Aitor de espaldas en el puente mirando el Castel Sant'Angelo iluminado y los ángeles de mármol", "Mirando el castillo", None), ("2025-11-22-roma-santangelo-2", "Aitor en el puente de Sant'Angelo de noche con el castillo y dos ángeles detrás", "Entre ángeles", None))}
+<p class="remate">Un día entero de turismo, de Trevi al Vaticano y del Vaticano al castillo, y todos juntos. Roma de noche tiene algo que no tiene de día: parece que es solo tuya.</p>
+"""
+
+
+CUERPOS_VIAJES["roma-un-dia-en-el-vaticano"] = cuerpo_roma_3_2025
+CUERPOS_VIAJES["roma-san-pedro-y-sant-angelo-de-noche"] = cuerpo_roma_4_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
