@@ -10199,7 +10199,7 @@ home_hero = f"""  <section class="hero">
     <div class="hero-foto">{img("wanaka-roys-peak", "Vista panorámica desde Roys Peak, Wanaka", eager=True, pos="55% 40%")}</div>
     <div class="wrap hero-inner">
       <div>
-        <h1 class="titulo-logo"><span class="titulo-logo-estrella">{ISOTIPO_USE}</span>Euforia<br>Viajera</h1>
+        <h1 class="titulo-logo">Euforia<br>Viajera</h1>
         <p>El diario de mis viajes desde 2017: una Working Holiday al otro lado del mundo, seis años de escapadas desde Valencia, cuatro meses en Italia y, ahora, una nueva etapa desde Madrid que empezó en Miami. Contados en el momento en que pasaban.</p>
         <div class="acciones">
           <a class="btn btn-claro" href="#que-es">Empezar a explorar</a>
