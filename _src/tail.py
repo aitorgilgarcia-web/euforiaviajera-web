@@ -217,7 +217,7 @@ ARTICULOS = [
     {
         "slug": "tres-noches-en-new-plymouth",
         "cap": 15,
-        "fecha": "2018-02-24", "fecha_txt": "febrero de 2018",
+        "fecha": "2018-02-24", "fecha_txt": "Febrero de 2018",
         "titulo": "Tres noches en New Plymouth",
         "lead": "Cinco amigos, tres noches y la costa de Taranaki por delante. Barbacoa, olas que rompen sobre piedras negras, tortitas para desayunar y un curry para despedirnos.",
         "desc": "Febrero de 2018: tres noches en New Plymouth con Iñigo, Chignas, Aroa y María, entre barbacoas, olas de surf, desayunos largos y cenas con amigos. Capítulo 15 del diario.",
@@ -1740,7 +1740,7 @@ VIAJES = [
     {
         "slug": "mallorca-un-reencuentro-de-nueva-zelanda",
         "viaje": "Mallorca, 2020",
-        "fecha": "2020-01-24", "fecha_txt": "Enero de 2020",
+        "fecha": "2020-01-24", "fecha_txt": "24 de enero de 2020",
         "titulo": "Mallorca: un reencuentro de Nueva Zelanda",
         "lead": "Siete meses en Valencia, un trabajo nuevo y la vida otra vez con horarios. Y de repente, un mensaje de Isa, mi amiga de Nueva Zelanda: ven a Mallorca. Así que voy. Un castillo redondo, Palma a mis pies, una cena entre toneles gigantes y alguien nuevo a quien conocer: Xisco.",
         "desc": "Enero de 2020: escapada a Mallorca para ver a Isa, mi amiga de Nueva Zelanda, y conocer a su pareja, Xisco. El castillo de Bellver, Palma desde arriba y una cena entre toneles. Primer viaje después de la Working Holiday.",
@@ -1792,7 +1792,7 @@ VIAJES = [
     {
         "slug": "xativa-un-castillo-para-levantar-cabeza",
         "viaje": "Xàtiva, 2021",
-        "fecha": "2021-12-05", "fecha_txt": "Diciembre de 2021",
+        "fecha": "2021-12-05", "fecha_txt": "5 de diciembre de 2021",
         "titulo": "Xàtiva: un castillo para levantar cabeza",
         "lead": "Un trabajo nuevo en Lanzadera, amigos del mundo emprendedor y un domingo de diciembre con el cielo limpio. Subimos al castillo de Xàtiva, que se extiende por toda una sierra, y desde arriba, por primera vez en mucho tiempo, todo parecía otra vez en su sitio.",
         "desc": "Diciembre de 2021: escapada desde Valencia al castillo de Xàtiva con Alberto, Blanca y Amaia, amigos del mundo emprendedor. Murallas sobre la sierra, cañones, un jardín con un canal de agua y la ciudad a los pies, en el año en que empecé a levantar cabeza.",
@@ -1805,7 +1805,7 @@ VIAJES = [
     {
         "slug": "javea-una-semana-en-familia",
         "viaje": "Jávea, 2022",
-        "fecha": "2022-09-24", "fecha_txt": "Septiembre de 2022",
+        "fecha": "2022-09-24", "fecha_txt": "Última semana de septiembre de 2022",
         "titulo": "Jávea: una semana en familia",
         "lead": "Dos apartamentos, tres generaciones y una semana entera junto al mar a finales de septiembre. Mis padres con mi abuela en uno, mi hermano y yo en el otro. Azoteas al atardecer, cenas frente al puerto y la sensación de tener tiempo, por fin, para estar juntos.",
         "desc": "Septiembre de 2022: una semana en Jávea con mi familia. Mis padres, mi abuela, mi hermano y yo, en dos apartamentos. Atardeceres desde la azotea, cenas frente al puerto y paseos por la playa.",
@@ -1818,7 +1818,7 @@ VIAJES = [
     {
         "slug": "peniscola-un-dia-entre-la-niebla",
         "viaje": "Peníscola, 2022",
-        "fecha": "2022-12-06", "fecha_txt": "Diciembre de 2022",
+        "fecha": "2022-12-06", "fecha_txt": "6 de diciembre de 2022",
         "titulo": "Peníscola: un día entre la niebla",
         "lead": "Un día de puente, Amaia y un pueblo blanco encaramado a una roca sobre el mar. La niebla se lo tragaba todo y, aun así, o quizá por eso, Peníscola estaba más bonita que nunca.",
         "desc": "Diciembre de 2022: escapada de un día a Peníscola con mi amiga Amaia. Calles blancas con balcones de hierro, la muralla sobre el acantilado, el puerto desde arriba y un paseo por la playa entre la niebla.",
@@ -1831,7 +1831,7 @@ VIAJES = [
     {
         "slug": "altea-un-barranco-bajo-tres-puentes",
         "viaje": "Altea, 2023",
-        "fecha": "2023-04-02", "fecha_txt": "Abril de 2023",
+        "fecha": "2023-04-02", "fecha_txt": "2 de abril de 2023",
         "titulo": "Altea: un barranco bajo tres puentes",
         "lead": "Un domingo de abril con Alberto y Blanca, un barranco tan estrecho que casi se tocan las paredes y tres puentes cruzando el cielo, uno encima de otro. Un día para respirar en una época en la que ya me rondaba la cabeza cambiar de rumbo.",
         "desc": "Abril de 2023: escapada de un día a Altea con Alberto y Blanca. Un paseo por el fondo del barranco del Mascarat, entre paredes de roca y bajo tres puentes superpuestos, en pleno primer curso del doctorado.",
@@ -1844,7 +1844,7 @@ VIAJES = [
     {
         "slug": "loalto-un-cumpleanos-entre-vinedos",
         "viaje": "Venta del Moro, 2023",
-        "fecha": "2023-06-12", "fecha_txt": "Junio de 2023",
+        "fecha": "2023-06-12", "fecha_txt": "12 de junio de 2023",
         "titulo": "LoAlto: un cumpleaños entre viñedos",
         "lead": "Para celebrar el cumpleaños de Iñigo, seis amigos, una finca a 750 metros de altitud en el interior de Valencia y cepas viejas retorcidas sobre tierra roja. Paseo entre viñas, visita a la bodega y una cata con vistas.",
         "desc": "Junio de 2023: visita a la bodega LoAlto, en la finca Casa Lo Alto de Venta del Moro (D. O. Utiel-Requena), para celebrar el cumpleaños de Iñigo con Pablo, Alberto, Blanca y Lucho. Viñedos entre pinos, depósitos y una cata con vistas.",
@@ -1857,7 +1857,7 @@ VIAJES = [
     {
         "slug": "javea-un-cumpleanos-en-el-mar",
         "viaje": "Jávea, 2023",
-        "fecha": "2023-07-15", "fecha_txt": "Julio de 2023",
+        "fecha": "2023-07-15", "fecha_txt": "15 de julio de 2023",
         "titulo": "Jávea: un cumpleaños en el mar",
         "lead": "Pleno julio, un barco fondeado en una cala de agua turquesa, gafas de bucear y acantilados cubiertos de pinos. Así celebramos el cumpleaños de Alberto: con Blanca, Pablo, Romana y el Mediterráneo entero para nosotros.",
         "desc": "Julio de 2023: día en barco por la costa de Jávea para celebrar el cumpleaños de Alberto, con Blanca, Pablo y Romana. Calas de agua turquesa, snorkel y acantilados.",
@@ -1883,7 +1883,7 @@ VIAJES = [
     {
         "slug": "benidorm-la-decision-frente-al-mar",
         "viaje": "Benidorm, 2023",
-        "fecha": "2023-09-25", "fecha_txt": "Septiembre de 2023",
+        "fecha": "2023-09-25", "fecha_txt": "Finales de septiembre de 2023",
         "titulo": "Benidorm: la decisión frente al mar",
         "lead": "Unos días con mis padres y mi abuela a finales de septiembre. Atardeceres desde el Balcón del Mediterráneo, rascacielos que se encienden sobre la playa y, entre paseo y paseo, la decisión que llevaba meses rondándome: empezar algo mío.",
         "desc": "Septiembre de 2023: unos días en Benidorm con mis padres y mi abuela. El Balcón del Mediterráneo al atardecer, las playas de Levante y Poniente y una escapada a la fábrica de chocolates Valor. Aquí decidí hacerme autónomo y arrancar AGIL Growth.",
@@ -1896,7 +1896,7 @@ VIAJES = [
     {
         "slug": "albarracin-cuando-las-cosas-empiezan-a-salir",
         "viaje": "Albarracín, 2023",
-        "fecha": "2023-12-08", "fecha_txt": "Diciembre de 2023",
+        "fecha": "2023-12-08", "fecha_txt": "8 de diciembre de 2023",
         "titulo": "Albarracín: cuando las cosas empiezan a salir",
         "lead": "Puente de diciembre, cuatro amigos y un pueblo rosa colgado sobre un río, con murallas que trepan por el monte. Y en el bolsillo, una noticia que todavía me cuesta creer: un contrato predoctoral de tres años en la UCJC.",
         "desc": "Diciembre de 2023: escapada a Albarracín (Teruel) con Pablo, Romana y Alberto. Calles empinadas, casas de color rosa, la catedral, las murallas sobre el monte y un atardecer desde lo alto, justo después de conseguir el contrato predoctoral en la UCJC.",
@@ -1909,7 +1909,7 @@ VIAJES = [
     {
         "slug": "chelva-azul-blanco-y-agua",
         "viaje": "Chelva, 2024",
-        "fecha": "2024-02-04", "fecha_txt": "Febrero de 2024",
+        "fecha": "2024-02-04", "fecha_txt": "4 de febrero de 2024",
         "titulo": "Chelva: azul, blanco y agua",
         "lead": "Un domingo de febrero en el interior de Valencia. Calles pintadas de azul y blanco, fuentes en cada esquina, una iglesia barroca enorme para un pueblo tan pequeño y, a las afueras, el río abriéndose paso entre la roca.",
         "desc": "Febrero de 2024: escapada de un día a Chelva, en la comarca de Los Serranos (Valencia). Sus barrios de casas azules y blancas, la iglesia de los Ángeles, fuentes y lavaderos, una poza turquesa, un túnel excavado en la roca y el río entre chopos.",
@@ -1922,7 +1922,7 @@ VIAJES = [
     {
         "slug": "anna-cascadas-entre-el-verde",
         "viaje": "Anna, 2024",
-        "fecha": "2024-03-24", "fecha_txt": "Marzo de 2024",
+        "fecha": "2024-03-24", "fecha_txt": "24 de marzo de 2024",
         "titulo": "Anna: cascadas entre el verde",
         "lead": "Un domingo gris de marzo, un sendero que baja entre pinos y ruinas cubiertas de hiedra y, al fondo, el ruido del agua. En Anna, a una hora de Valencia, el río cae en cascadas entre paredes verdes como si estuviéramos en otro país.",
         "desc": "Marzo de 2024: escapada de un día a Anna (Valencia). Un sendero entre pinos y ruinas, cascadas que caen sobre pozas turquesa, barranquistas bajando en rápel y una foto de grupo con bastones improvisados.",
@@ -1935,7 +1935,7 @@ VIAJES = [
     {
         "slug": "marruecos-tamraght-olas-y-un-hostel-junto-al-mar",
         "viaje": "Marruecos, 2024",
-        "fecha": "2024-04-05", "fecha_txt": "Abril de 2024",
+        "fecha": "2024-04-05", "fecha_txt": "5 de abril de 2024",
         "titulo": "Marruecos: Tamraght, olas y un hostel junto al mar",
         "lead": "Cinco años sin salir de España. Y por fin, un avión. Una semana en Marruecos que empieza en Tamraght, un pueblo de surfistas en la costa atlántica: un hostel con desayuno, una playa inmensa y atardeceres que tiñen todo de naranja.",
         "desc": "Abril de 2024: primer viaje fuera de España en años. Llegada a Marruecos y primeros días en Tamraght, en la costa atlántica, en un hostel con desayuno cerca de la playa y con la idea de hacer surf. Playas enormes, olas y atardeceres.",
@@ -1948,7 +1948,7 @@ VIAJES = [
     {
         "slug": "marruecos-agadir-desde-la-kasbah",
         "viaje": "Marruecos, 2024",
-        "fecha": "2024-04-06", "fecha_txt": "Abril de 2024",
+        "fecha": "2024-04-06", "fecha_txt": "6 de abril de 2024",
         "titulo": "Marruecos: Agadir desde la kasbah",
         "lead": "Una muralla blanca en lo alto de un monte, camellos esperando turistas y, a los pies, una bahía inmensa de arena dorada. Agadir se ve mejor desde arriba. Y después, abajo: mezquitas, un zoco lleno de vida y la playa vacía al final del día.",
         "desc": "Abril de 2024: día en Agadir. La kasbah de Agadir Oufella con la bahía y el puerto a los pies, las mezquitas, el zoco y la playa al caer la tarde. Segundo capítulo del viaje a Marruecos.",
@@ -1961,7 +1961,7 @@ VIAJES = [
     {
         "slug": "marruecos-marrakech-la-ciudad-roja",
         "viaje": "Marruecos, 2024",
-        "fecha": "2024-04-09", "fecha_txt": "Abril de 2024",
+        "fecha": "2024-04-09", "fecha_txt": "9 de abril de 2024",
         "titulo": "Marruecos: Marrakech, la ciudad roja",
         "lead": "Un autobús de madrugada desde Agadir, cabras subidas a los árboles en mitad del camino y, al llegar, la ciudad roja: el minarete de la Koutoubia, zocos que no se acaban, un cuscús y la plaza Jemaa el-Fna empezando a despertar.",
         "desc": "Abril de 2024: excursión en autobús de Agadir a Marrakech. Las cabras en los arganes, la mezquita Koutoubia, los zocos de la medina, un cuscús y la plaza Jemaa el-Fna. Cuarto capítulo del viaje a Marruecos.",
@@ -1974,7 +1974,7 @@ VIAJES = [
     {
         "slug": "marruecos-tamraght-surf-y-despedida",
         "viaje": "Marruecos, 2024",
-        "fecha": "2024-04-10", "fecha_txt": "Abril de 2024",
+        "fecha": "2024-04-10", "fecha_txt": "10 de abril de 2024",
         "titulo": "Marruecos: surf, té y despedida en Tamraght",
         "lead": "Una tabla verde más alta que yo, un acantilado desde el que mirar a los surfistas, un paseo entre adelfas y una tetera de plata en el salón del hostel. Último día en Tamraght antes de volver a casa.",
         "desc": "Abril de 2024: el día de surf en Tamraght y el último día del viaje a Marruecos. Las olas desde el acantilado, un paseo hacia el pueblo y té a la menta en el salón del hostel. Último capítulo del viaje a Marruecos.",
@@ -1987,7 +1987,7 @@ VIAJES = [
     {
         "slug": "sagunto-un-castillo-de-un-kilometro",
         "viaje": "Sagunto, 2024",
-        "fecha": "2024-04-20", "fecha_txt": "Abril de 2024",
+        "fecha": "2024-04-20", "fecha_txt": "20 de abril de 2024",
         "titulo": "Sagunto: un castillo de un kilómetro",
         "lead": "Diez días después de volver de Marruecos, un sábado con Alberto a media hora de Valencia. Un castillo que recorre toda la cresta de un monte, un teatro romano con tejado de madera y, desde arriba, el pueblo, los naranjos y el mar.",
         "desc": "Abril de 2024: escapada de un día a Sagunto con Alberto. El castillo que recorre la cresta del monte, el teatro romano restaurado y las vistas sobre el pueblo, la huerta y el Mediterráneo.",
@@ -2000,7 +2000,7 @@ VIAJES = [
     {
         "slug": "portaventura-un-fin-de-semana-de-atracciones",
         "viaje": "PortAventura, 2024",
-        "fecha": "2024-07-27", "fecha_txt": "Julio de 2024",
+        "fecha": "2024-07-27", "fecha_txt": "Último fin de semana de julio de 2024",
         "titulo": "PortAventura: un fin de semana de atracciones",
         "lead": "Último fin de semana de julio, calor de verdad y un plan para volver a tener quince años: PortAventura con Héctor y Manuela. Rápidos que te dejan empapado, la montaña rusa más alta de Europa al fondo y un Coliseo en mitad de la Costa Dorada.",
         "desc": "Julio de 2024: fin de semana en PortAventura (Salou) con Héctor y Manuela. Los rápidos del Far West, Ferrari Land con su montaña rusa gigante y la Italia en miniatura del parque.",
@@ -2015,11 +2015,11 @@ CUERPOS_VIAJES = {}
 
 
 def viajes_ordenados():
-    """Viajes del más reciente al más antiguo; dentro de cada viaje, los artículos en orden."""
+    """Todos los artículos de viajes en orden cronológico estricto (por fecha)."""
     inicio = {}
     for v in VIAJES:
         inicio[v["viaje"]] = min(inicio.get(v["viaje"], v["fecha"]), v["fecha"])
-    return sorted(VIAJES, key=lambda v: (-int(inicio[v["viaje"]].replace("-", "")), v["fecha"]))
+    return sorted(VIAJES, key=lambda v: v["fecha"])
 
 
 def tarjeta_diario(a, sizes="(max-width:640px) 80vw, 25vw"):
@@ -2069,7 +2069,7 @@ if VIAJES:
         <a class="enlace" href="/experiencias/">Ver todos los viajes</a>
       </div>
       <div class="carrusel aparece">
-""" + "\n".join("        " + tarjeta_viaje(v) for v in viajes_ordenados()[:8]) + """
+""" + "\n".join("        " + tarjeta_viaje(v) for v in viajes_ordenados()[::-1][:8]) + """
       </div>
     </div>
   </section>
@@ -6830,12 +6830,7 @@ def pagina_articulo(a, prev=None, coleccion=None):
     i = lista.index(a)
     prev = lista[i - 1] if i > 0 else None
     nxt = lista[i + 1] if i + 1 < len(lista) else None
-    if es_whv:
-        # en la Working Holiday solo se encadena dentro de la etapa
-        pass
-    else:
-        prev = prev if prev and prev["viaje"] == a["viaje"] else None
-        nxt = nxt if nxt and nxt["viaje"] == a["viaje"] else None
+    # los viajes se encadenan todos en orden cronológico
     sig_html = ""
     if nxt:
         meta_sig = f"Leer el capítulo {nxt['cap']}" if es_whv else "Seguir leyendo"
