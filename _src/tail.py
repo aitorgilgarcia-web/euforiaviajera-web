@@ -2504,6 +2504,19 @@ VIAJES = [
         "pie_hero": ("Torre de Pisa", "Italia"),
         "card": ("2025-11-03-pisa-campana-1890", "Aitor junto a una campana en lo alto de la torre de Pisa"),
     },
+    {
+        "slug": "roma-del-coliseo-a-la-fontana-di-trevi",
+        "viaje": "Roma, 2025",
+        "fecha": "2025-11-20", "fecha_txt": "20 de noviembre de 2025",
+        "titulo": "Roma: del Coliseo a la Fontana di Trevi",
+        "lead": "Héctor y Manuela vienen a verme y nos vemos en Roma. Primer día: el Coliseo, el Foro, las vistas desde el Vittoriano, la mano en la Bocca della Verità, el Panteón de día y de noche, la moneda en la Fontana di Trevi y pasta romana para cerrar.",
+        "desc": "Noviembre de 2025: primer día en Roma con Héctor y Manuela. El Coliseo, el Foro Romano, el Vittoriano, la Bocca della Verità, el Panteón y la Fontana di Trevi.",
+        "resumen": "Coliseo, Foro, Panteón y Trevi con Héctor y Manuela.",
+        "desde": "Escrito en Roma",
+        "hero": ("2025-11-20-roma-vista-coliseo", "El Coliseo al fondo de la avenida de los Foros Imperiales vista desde el Vittoriano", "50% 55%"),
+        "pie_hero": ("Roma", "Italia"),
+        "card": ("2025-11-20-roma-trevi", "La Fontana di Trevi de noche"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -8575,6 +8588,13 @@ def cuerpo_pisa_1_2025():
 {pareja(("2025-11-03-pisa-duomo-capilla", "Capilla del Santísimo en la catedral de Pisa con arcos de rayas, mármoles y una urna de plata en el altar", "La capilla del Santísimo", None), ("2025-11-03-pisa-duomo-velas", "Velas eléctricas frente a un altar de la Virgen y el ábside con mosaico dorado en la catedral de Pisa", "Velas y oro", None))}
 {foto("2025-11-03-pisa-ranieri", "Urna de cristal y mármol con los restos de san Ranieri sobre un altar entre estatuas y ángeles dorados", "San Ranieri", vertical=True)}
 
+<h2>El baptisterio y el Camposanto</h2>
+<p>Dentro del baptisterio, el espacio es enorme y casi vacío. En el centro, la pila bautismal octogonal, de mármol con incrustaciones y rosetones tallados, y encima un san Juan Bautista de bronce. A un lado, el púlpito de Nicola Pisano, lleno de figuras talladas en mármol, que el panel de al lado presenta como una de las joyas del lugar.</p>
+{foto("2025-11-03-pisa-baptisterio-pila", "La pila bautismal octogonal de mármol del baptisterio de Pisa, con un san Juan Bautista de bronce encima y el púlpito tallado al fondo", "La pila del baptisterio", vertical=True)}
+<p>Y luego, el Camposanto, el edificio largo y blanco que cierra la plaza por el norte y que casi todo el mundo pasa de largo. Es el antiguo cementerio monumental: un claustro gigantesco con arcos góticos calados que rodean un patio de césped, con cipreses asomando por detrás. Dentro de las galerías, el suelo está hecho de lápidas, y a los lados hay sarcófagos romanos, monumentos funerarios con estatuas de mármol y restos de frescos en las paredes. Cuentan que la tierra del patio la trajeron de Tierra Santa los cruzados. Es el rincón más silencioso de toda la plaza.</p>
+{foto("2025-11-03-pisa-camposanto", "El patio de césped del Camposanto de Pisa, rodeado de galerías de arcos góticos de mármol blanco bajo un cielo azul", "El Camposanto", vertical=True)}
+{pareja(("2025-11-03-pisa-camposanto-aitor", "Aitor de pie con gafas de sol en el patio del Camposanto, con las galerías góticas y una cúpula detrás", "En el claustro", None), ("2025-11-03-pisa-camposanto-galeria", "Galería del Camposanto con el suelo de lápidas, sarcófagos y monumentos funerarios con estatuas de mármol", "Un suelo de lápidas", None))}
+
 <h2>La plaza de los Caballeros</h2>
 <p>Antes de la torre, me escapo unos minutos al centro, a la Piazza dei Cavalieri. Es mucho más tranquila: el Palazzo dell'Orologio con su reloj y su campanita, la fachada llena de esgrafiados del Palazzo della Carovana y, en medio, la estatua de Cosme I de Médici, el que fundó la orden de caballeros que da nombre a la plaza. Hoy esos palacios son de la Scuola Normale, una de las universidades más exigentes de Italia. Pisa también es ciudad de estudiantes.</p>
 {foto("2025-11-03-pisa-cavalieri", "La Piazza dei Cavalieri de Pisa con el Palazzo dell'Orologio, la estatua de Cosme I y el palacio con esgrafiados", "Piazza dei Cavalieri", ancha=True)}
@@ -8588,8 +8608,9 @@ def cuerpo_pisa_2_2025():
 {foto("2025-11-03-pisa-torre", "La torre inclinada de Pisa, de mármol blanco con sus pisos de arcos, bajo un cielo azul", "La torre", vertical=True)}
 
 <h2>Las fotos de rigor</h2>
-<p>Alrededor, cientos de personas haciendo la misma pose: empujando la torre, sujetándola, apoyándose en ella. Yo me resisto a la clásica, pero no del todo: acabo posando, sentándome en el suelo y probando ángulos hasta que la torre sale bien torcida detrás.</p>
+<p>Alrededor, cientos de personas haciendo la misma pose: empujando la torre, sujetándola, apoyándose en ella. Juré que yo no la haría. Duré poco: acabo con las dos manos en el aire, empujándola como todo el mundo, y después posando, agachándome y sentándome en el suelo hasta que la torre sale bien torcida detrás.</p>
 {pareja(("2025-11-03-pisa-torre-pose", "Aitor posando divertido delante de la torre inclinada de Pisa", "La pose", None), ("2025-11-03-pisa-torre-gafas", "Aitor con gafas de sol y jersey granate sobre los hombros delante de la torre de Pisa", "Con gafas", None))}
+{pareja(("2025-11-03-pisa-torre-empujar", "Aitor empujando la torre de Pisa con las dos manos en la típica foto de perspectiva", "La foto que juré no hacer", None), ("2025-11-03-pisa-torre-sombra", "Aitor agachado mirando la torre inclinada de Pisa a contraluz", "Mirándola", None))}
 {foto("2025-11-03-pisa-torre-sentado", "Aitor sentado en el suelo con la torre de Pisa inclinada detrás y la catedral con andamios a la derecha", "Sentado bajo la torre", vertical=True)}
 
 <h2>Dentro de la torre</h2>
@@ -8601,12 +8622,53 @@ def cuerpo_pisa_2_2025():
 <h2>Las campanas</h2>
 <p>Arriba del todo, en el campanario, están las campanas de bronce verdoso. Una lleva inscripciones en latín, y en el yugo de madera de otra está grabado el año 1890. Desde aquí se ve todo Pisa: los tejados rojos, el río, la llanura hasta el mar. Y abajo, en la plaza, la gente sigue empujando la torre para la foto, ahora del tamaño de hormigas.</p>
 {pareja(("2025-11-03-pisa-campana", "Aitor sonriendo y tocando una gran campana de bronce con inscripciones en lo alto de la torre de Pisa", "La campana grande", None), ("2025-11-03-pisa-campana-1890", "Aitor junto a una campana de bronce bajo un arco de piedra, con el año 1890 grabado en el yugo de madera", "1890", None))}
+<p>Al bajar, todavía me queda un último vistazo desde lo alto de un muro, con la torre entre los árboles, la catedral detrás y la cúpula del Camposanto al fondo. Y antes de despedirme de Pisa, ya de noche, un paseo por las calles del centro, con soportales, fachadas amarillas y contraventanas verdes, donde la ciudad vuelve a ser de sus estudiantes.</p>
+{pareja(("2025-11-03-pisa-torre-jardin", "La torre inclinada de Pisa vista desde lo alto de un muro entre árboles, con la catedral y una cúpula al fondo", "El último vistazo", None), ("2025-11-03-pisa-noche", "Una calle del centro de Pisa de noche con soportales iluminados, fachadas amarillas y contraventanas verdes", "Pisa de noche", None))}
 <p class="remate">Tres días en la Toscana: Florencia de pie y Pisa torcida. Bajo los escalones con una sonrisa tonta. Hay sitios que son exactamente como te los imaginabas, y aun así te ganan.</p>
 """
 
 
 CUERPOS_VIAJES["pisa-la-plaza-de-los-milagros"] = cuerpo_pisa_1_2025
 CUERPOS_VIAJES["pisa-subir-a-la-torre"] = cuerpo_pisa_2_2025
+
+
+def cuerpo_roma_1_2025():
+    return f"""
+<p>Héctor y Manuela vienen a verme a Italia, y el punto de encuentro no podía ser otro: Roma. Cinco días por delante, del 20 al 24 de noviembre, en la ciudad que lleva casi tres mil años acumulando historia. Después de dos meses y medio viendo Italia casi siempre solo, se agradece tener con quién comentar cada piedra.</p>
+
+<h2>El Coliseo</h2>
+<p>Empezamos por donde empieza todo el mundo. El Coliseo aparece al final de la calle, entre pinos y farolas, más grande de lo que uno se imagina por mucho que lo haya visto en fotos. Los arcos del primer piso tienen ahora figuras blancas, como fantasmas de las estatuas que debieron de tener. Llevaba casi dos mil años esperando y aquí sigue, con el tráfico de Roma pasándole por delante como si nada.</p>
+{foto("2025-11-20-roma-coliseo", "El Coliseo de Roma visto desde una calle con coches aparcados, farolas y pinos bajo un cielo nublado", "El Coliseo", ancha=True)}
+
+<h2>El Foro y el Vittoriano</h2>
+<p>Al lado, el Foro Romano: lo que fue el centro de la vida pública de Roma, hoy un campo de ruinas con columnas sueltas, piedras numeradas y templos a medio caer. Entre las columnas de granito rosa asoma, al fondo, una mole blanquísima que no pega nada con lo demás: el Vittoriano, el monumento a Víctor Manuel II, el primer rey de la Italia unificada. Los romanos lo llaman, con cariño o sin él, «la máquina de escribir».</p>
+{foto("2025-11-20-roma-foro", "Columnas de granito rosa en el Foro Romano con una iglesia con cúpula y el Vittoriano blanco al fondo bajo un cielo de tormenta", "El Foro, con el Vittoriano al fondo", vertical=True)}
+<p>Subimos sus escalinatas, con las banderas italianas ondeando a los lados, para la foto de los tres. Y desde arriba, la recompensa: el Coliseo al fondo de la avenida de los Foros Imperiales, los pinos piñoneros en primer plano y las ruinas del Foro a la derecha. Un cielo de tormenta encima que, por suerte, aguanta.</p>
+{pareja(("2025-11-20-roma-vittoriano", "Tres amigos sonriendo en las escaleras del Vittoriano con banderas italianas a los lados", "Los tres, en el Vittoriano", None), ("2025-11-20-roma-vista-coliseo", "Vista desde el Vittoriano de la avenida de los Foros Imperiales, los pinos, las ruinas del Foro y el Coliseo al fondo", "El Coliseo desde arriba", None))}
+
+<h2>La Bocca della Verità</h2>
+<p>Bajando hacia el río, en el pórtico de Santa Maria in Cosmedin, está la Bocca della Verità: un disco de mármol enorme con la cara de un dios barbudo y la boca abierta. Dice la leyenda que, si metes la mano y mientes, te la muerde. Hay cola para comprobarlo. La mano sale entera, así que de momento sigo siendo una persona sincera.</p>
+{foto("2025-11-20-roma-bocca", "Metiendo la mano en la Bocca della Verità, un gran disco de mármol con un rostro barbudo, junto a una pared rosada", "La prueba de la verdad", vertical=True)}
+
+<h2>El Panteón</h2>
+<p>El Panteón impresiona a cualquier hora. En el frontón, la inscripción famosa: M·AGRIPPA·L·F·COS·TERTIVM·FECIT, «lo hizo Marco Agripa, hijo de Lucio, cónsul por tercera vez». La gracia es que el edificio que vemos no es el de Agripa, sino el que reconstruyó el emperador Adriano un siglo después, que tuvo la elegancia de dejar el nombre del original. Dieciséis columnas de granito sostienen el pórtico, y dentro espera la cúpula de hormigón más grande de la Antigüedad, con su agujero abierto al cielo.</p>
+{foto("2025-11-20-roma-panteon", "Frente al Panteón de Roma con sus columnas e inscripción de Agripa, con mucha gente en la plaza", "El Panteón", vertical=True)}
+<p>De noche vuelve a ser otro. La plaza se llena de gente sentada en los escalones de la fuente, bajo un obelisco egipcio iluminado, y el pórtico se enciende como un decorado.</p>
+{pareja(("2025-11-20-roma-panteon-noche", "El pórtico del Panteón iluminado de noche con sus columnas y la inscripción de Agripa", "El Panteón de noche", None), ("2025-11-20-roma-obelisco", "La fuente de la plaza del Panteón con su obelisco egipcio iluminada de noche y gente sentada en los escalones", "La fuente del obelisco", None))}
+
+<h2>La Fontana di Trevi</h2>
+<p>Y para acabar, la Fontana di Trevi. Aparece de golpe al salir de una calle estrecha, enorme, encajada contra la fachada de un palacio: Océano en el centro, sobre un carro en forma de concha tirado por caballos marinos y tritones, y el agua cayendo entre rocas talladas a una piscina turquesa. Hay que tirar la moneda de espaldas, con la mano derecha por encima del hombro izquierdo, para asegurarse de volver a Roma. Por si acaso, la tiramos.</p>
+{foto("2025-11-20-roma-trevi", "La Fontana di Trevi iluminada de noche con la estatua de Océano, los caballos marinos y el agua turquesa", "La Fontana di Trevi", vertical=True)}
+{foto("2025-11-20-roma-trevi-detalle", "Detalle de la Fontana di Trevi con Océano, un tritón con un caballo marino y las rocas talladas", "Océano y sus caballos", vertical=True)}
+
+<h2>Pasta</h2>
+<p>Y, por supuesto, cenamos pasta romana: cacio e pepe, solo queso pecorino y pimienta negra, y rigatoni con guanciale servidos en la misma sartén. Manuela hace la foto mientras Héctor levanta el pulgar. Primera noche en Roma y ya tenemos clara la prioridad del viaje.</p>
+{foto("2025-11-20-roma-cena", "Tres amigos en una cena en un restaurante de Roma con un plato de cacio e pepe y dos sartenes de pasta", "Cena romana", ancha=True)}
+<p class="remate">Coliseo, Foro, Panteón y Trevi en un mismo día. En Roma se camina sin parar, y cada esquina tiene dos mil años.</p>
+"""
+
+
+CUERPOS_VIAJES["roma-del-coliseo-a-la-fontana-di-trevi"] = cuerpo_roma_1_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
