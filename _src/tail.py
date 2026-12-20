@@ -2140,6 +2140,19 @@ VIAJES = [
         "pie_hero": ("Podgórze", "Cracovia"),
         "card": ("2025-04-09-cracovia-sillas-padre", "Mi padre y yo junto a una silla de bronce en la plaza de los Héroes del Gueto"),
     },
+    {
+        "slug": "auschwitz-birkenau-con-mi-padre",
+        "viaje": "Cracovia, 2025",
+        "fecha": "2025-04-10", "fecha_txt": "10 de abril de 2025",
+        "titulo": "Auschwitz-Birkenau: el día que mi padre esperaba",
+        "lead": "El día que daba sentido al viaje. En coche hasta Oświęcim: la puerta de Arbeit macht frei, los bloques de ladrillo, las maletas con nombre, el muro de la muerte, las alambradas y, al final, las vías de Birkenau. Un día para caminar en silencio.",
+        "desc": "Abril de 2025: visita a Auschwitz-Birkenau con mi padre. La puerta, los bloques y sus vitrinas, el muro de la muerte, las alambradas, el crematorio I y las vías de Birkenau.",
+        "resumen": "Auschwitz y Birkenau con mi padre: el día más duro del viaje y el que le daba sentido.",
+        "desde": "Escrito en Cracovia, por la noche",
+        "hero": ("2025-04-10-auschwitz-pasillo", "Un pasillo de adoquines entre bloques de Auschwitz, con la doble alambrada y una torre de vigilancia al fondo", "50% 50%"),
+        "pie_hero": ("Auschwitz", "Polonia"),
+        "card": ("2025-04-10-auschwitz-birkenau-padre", "Mi padre en las vías de Birkenau, con la puerta al fondo"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -7242,11 +7255,75 @@ def cuerpo_cracovia2_2025():
 {foto("2025-04-09-cracovia-sillas", "Sillas de bronce vacías repartidas por la plaza de los Héroes del Gueto", "Plaza de los Héroes del Gueto", ancha=True)}
 <p>Nos hacemos una foto los dos, uno a cada lado de una silla. Sobre el asiento, alguien ha dejado piedras y unas flores.</p>
 {foto("2025-04-09-cracovia-sillas-padre", "Mi padre y yo, uno a cada lado de una silla de bronce con piedras y flores sobre el asiento", "Mi padre y yo", vertical=True)}
-<p class="remate">Mi padre llevaba años leyendo sobre todo esto. Hoy lo hemos caminado juntos, calle a calle. Hay cosas que se entienden de otra manera cuando las pisas.</p>
+<p class="remate">Mi padre llevaba años leyendo sobre todo esto. Hoy lo hemos caminado juntos, calle a calle. Hay cosas que se entienden de otra manera cuando las pisas. Mañana, Auschwitz.</p>
 """
 
 
 CUERPOS_VIAJES["cracovia-kazimierz-y-el-gueto"] = cuerpo_cracovia2_2025
+
+
+def cuerpo_auschwitz_2025():
+    return f"""
+<p>Hoy es el día que mi padre llevaba años esperando. No es un día para disfrutar, y los dos lo sabemos. Pero es el que le da sentido a todo el viaje.</p>
+<p>Salimos temprano en el coche de alquiler que recogimos en el aeropuerto al llegar, y en algo más de una hora estamos en Oświęcim, el pueblo al que los alemanes le cambiaron el nombre por otro que hoy conoce todo el mundo: Auschwitz. Entramos con un grupo y un guía, cada uno con su auricular colgado del cuello.</p>
+
+{trayecto(["Cracovia", "Auschwitz", "Birkenau", "Cracovia"], 1, estoy=True)}
+
+<h2>Arbeit macht frei</h2>
+<p>La entrada es la que has visto mil veces en fotos y documentales: una verja de hierro y, encima, las letras curvadas que dicen <em>Arbeit macht frei</em>, «el trabajo os hará libres». Pasar por debajo no se parece a nada. Hay sol, hay árboles, hay gente. Y aun así se te encoge algo dentro.</p>
+{foto("2025-04-10-auschwitz-arbeit", "La puerta de Auschwitz con el letrero de hierro Arbeit macht frei, un árbol sin hojas y gente entrando", "Arbeit macht frei", vertical=True)}
+
+<h2>Bloques de ladrillo</h2>
+<p>Lo primero que sorprende es lo normal que parece. Calles rectas, árboles, edificios de ladrillo de dos plantas con su número junto a la puerta. Eran cuarteles del ejército polaco antes de la guerra. En 1940 los alemanes los convirtieron en campo de concentración, y hoy muchos de esos bloques son el museo.</p>
+{pareja(("2025-04-10-auschwitz-bloque-14", "El bloque 14 de Auschwitz, de ladrillo rojo, entre árboles sin hojas", "El bloque 14", None), ("2025-04-10-auschwitz-padre-bloque", "Mi padre de espaldas, con auricular, delante de un bloque de ladrillo con un panel informativo", "Mi padre, escuchando", None))}
+
+<h2>Lo que dejaron</h2>
+<p>Dentro de los bloques está lo más difícil. Una foto enorme de 1944: mujeres y niños con la estrella amarilla, recién bajados del tren, esperando la selección. Y una maqueta blanca de uno de los crematorios de Birkenau, con cientos de figuritas que bajan a una sala de la que no salieron.</p>
+{foto("2025-04-10-auschwitz-foto-seleccion", "Visitantes delante de una gran fotografía en blanco y negro de mujeres y niños con la estrella amarilla, esperando la selección en 1944", "Preparados para la selección, 1944", ancha=True)}
+{foto("2025-04-10-auschwitz-maqueta", "Maqueta blanca de un crematorio de Birkenau, cortada para ver las salas interiores", "La maqueta del crematorio", ancha=True)}
+<p>Después vienen las vitrinas. Latas vacías de Zyklon B, el gas que usaban en las cámaras. Montañas de maletas, muchas con el nombre y la dirección escritos a mano por sus dueños, que creían que las iban a recuperar. Prótesis, muletas, aparatos ortopédicos. Ollas, tazas y cacerolas de esmalte azul y blanco: la gente se llevó lo necesario para empezar una vida en otro sitio.</p>
+{pareja(("2025-04-10-auschwitz-latas", "Una vitrina llena de latas vacías y oxidadas de Zyklon B", "Zyklon B", None), ("2025-04-10-auschwitz-maletas", "Una montaña de maletas de cuero y cestas de mimbre, algunas con nombres escritos a mano", "Las maletas", None))}
+{pareja(("2025-04-10-auschwitz-protesis", "Una vitrina llena de prótesis, muletas y aparatos ortopédicos", "Prótesis y muletas", None), ("2025-04-10-auschwitz-cacharros", "Una sala llena de ollas, tazas y cacerolas de esmalte de colores", "Ollas y tazas", None))}
+
+<h2>Caras</h2>
+<p>En los pasillos de otro bloque, las paredes están llenas de fotos de prisioneros, de frente, con el uniforme de rayas. Debajo de cada una, un nombre, un número, la fecha en que llegaron y la fecha en que murieron. Muchas veces entre una y otra no hay ni dos meses. Mi padre camina despacio, mirándolas una a una.</p>
+{foto("2025-04-10-auschwitz-pasillo-padre", "Mi padre de espaldas en un pasillo con las paredes llenas de fotografías de prisioneros", "El pasillo de las fotos", vertical=True)}
+{foto("2025-04-10-auschwitz-retratos", "Fotografías de mujeres prisioneras con el uniforme de rayas, con su nombre, número y fechas debajo", "Nombres y números", ancha=True)}
+
+<h2>Cómo vivían</h2>
+<p>Hay salas que enseñan cómo dormían: primero en jergones de paja tirados en el suelo, uno pegado a otro; después en literas de madera de tres pisos. Y los lavabos, unas pilas alargadas con la pintura cayéndose de las paredes.</p>
+{foto("2025-04-10-auschwitz-literas", "Literas de madera de tres pisos con mantas grises, junto a una ventana", "Las literas", ancha=True)}
+{pareja(("2025-04-10-auschwitz-jergones", "Jergones de paja en el suelo, bajo un dibujo de un guardia golpeando a prisioneros", "Jergones de paja", None), ("2025-04-10-auschwitz-lavabos", "Una sala de lavabos con pilas alargadas y las paredes desconchadas", "Los lavabos", None))}
+
+<h2>El muro de la muerte</h2>
+<p>Entre los bloques 10 y 11 hay un patio cerrado. En el bloque 10 hacían experimentos médicos con prisioneros, sobre todo con mujeres. El bloque 11 era la cárcel del campo. Dentro hay una sala con una mesa larga y unas sillas: ahí se reunía el tribunal de la Gestapo, que en unos minutos dictaba sentencia. Casi siempre, la misma.</p>
+{pareja(("2025-04-10-auschwitz-bloque-10", "La puerta de hierro oxidada del bloque 10, con escalones de ladrillo", "El bloque 10", None), ("2025-04-10-auschwitz-tribunal", "La sala del tribunal de la Gestapo, con una mesa larga cubierta con un mantel y sillas de madera", "El tribunal", None))}
+<p>La sentencia se cumplía en el patio, contra el muro del fondo. Hoy hay una pared de bloques grises con coronas de flores, velas y lazos con los colores de Polonia. Mi padre se queda a un lado, con las manos a la espalda, en silencio.</p>
+{foto("2025-04-10-auschwitz-muro-padre", "El muro de la muerte con flores y velas al pie y mi padre de pie a un lado, con las manos a la espalda", "El muro de la muerte", ancha=True)}
+
+<h2>Las alambradas</h2>
+<p>El campo está rodeado por una doble alambrada de espino sobre postes de hormigón curvados, que entonces estaba electrificada, y por torres de vigilancia de madera. Hay un cartel con una calavera: <em>Halt! Stój!</em> En la plaza de recuento, una caseta de madera donde el SS que pasaba lista se resguardaba de la lluvia mientras los prisioneros esperaban horas fuera.</p>
+{pareja(("2025-04-10-auschwitz-muro-halt", "Un muro de hormigón con alambradas y un cartel con una calavera que dice Halt Stój", "Halt!", None), ("2025-04-10-auschwitz-caseta", "La caseta de madera del SS encargado del recuento, delante de un bloque de ladrillo", "La caseta del recuento", None))}
+{foto("2025-04-10-auschwitz-pasillo", "Un pasillo de adoquines entre bloques, con la doble alambrada y una torre de vigilancia al fondo", "Entre alambradas", ancha=True)}
+<p>Caminamos por el pasillo de piedras entre las dos alambradas, primero yo y luego él, hacia la torre del fondo. No hace falta decir nada.</p>
+{pareja(("2025-04-10-auschwitz-yo-espaldas", "De espaldas con mochila, caminando por el pasillo de piedras entre alambradas hacia una torre", "Hacia la torre", None), ("2025-04-10-auschwitz-padre-espaldas", "Mi padre de espaldas, caminando por el mismo pasillo de alambradas", "Mi padre, detrás", None))}
+{pareja(("2025-04-10-auschwitz-yo-frente", "De frente con las manos en los bolsillos, en el pasillo de alambradas", "Yo", None), ("2025-04-10-auschwitz-padre-frente", "Mi padre caminando de frente por el pasillo de alambradas", "Mi padre", None))}
+{pareja(("2025-04-10-auschwitz-torre-yo", "De pie junto a un árbol, con una torre de vigilancia y el muro detrás", "La torre", None), ("2025-04-10-auschwitz-torre-padre", "Mi padre junto al mismo árbol, con la torre de vigilancia detrás", "Mi padre, en el mismo sitio", None))}
+
+<h2>La cámara de gas</h2>
+<p>Al final de la visita, un edificio bajo, medio enterrado bajo un montículo de hierba, con una chimenea de ladrillo. Es el crematorio I, el único que queda en pie en el campo principal. Dentro, una sala de techo bajo con las paredes manchadas. Era la cámara de gas. El grupo entero entra sin decir una palabra. Después, los hornos, con las puertas de hierro abiertas, y una vagoneta sobre raíles.</p>
+{pareja(("2025-04-10-auschwitz-chimenea", "La chimenea de ladrillo del crematorio I entre las ramas de un árbol, sobre un montículo de hierba", "La chimenea", None), ("2025-04-10-auschwitz-camara", "La cámara de gas del crematorio I, con el techo bajo y las paredes manchadas, y visitantes en silencio", "La cámara de gas", None))}
+{pareja(("2025-04-10-auschwitz-hornos", "Dos hornos crematorios de hierro con las puertas abiertas en una pared de ladrillo", "Los hornos", None), ("2025-04-10-auschwitz-carro", "Una vagoneta de hierro sobre raíles en la sala de los hornos", "La vagoneta", None))}
+
+<h2>Birkenau</h2>
+<p>Después, en coche, a Birkenau, a unos tres kilómetros. Si Auschwitz impresiona por lo concreto, Birkenau impresiona por el tamaño: una llanura enorme llena de chimeneas y postes de alambrada hasta donde alcanza la vista. Y en el centro, la puerta: un edificio de ladrillo con una torre, por donde entraban los trenes directamente al campo. De la mayoría de los más de un millón de personas que murieron en Auschwitz, casi todas judías, el último viaje terminó aquí.</p>
+<p>Mi padre se pone en medio de las vías, con la puerta detrás. Le hago la foto y me quedo un rato mirándolo.</p>
+{foto("2025-04-10-auschwitz-birkenau-padre", "Mi padre de pie en medio de las vías del tren de Birkenau, con el edificio de la puerta y su torre al fondo", "Las vías de Birkenau", ancha=True)}
+<p class="remate">Volvemos al coche casi sin hablar. Mi padre llevaba media vida leyendo sobre este lugar. Hoy lo hemos recorrido juntos. Creo que ninguno de los dos lo va a olvidar.</p>
+"""
+
+
+CUERPOS_VIAJES["auschwitz-birkenau-con-mi-padre"] = cuerpo_auschwitz_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
