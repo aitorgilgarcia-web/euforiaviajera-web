@@ -1997,6 +1997,19 @@ VIAJES = [
         "pie_hero": ("Sagunto", "Valencia"),
         "card": ("2024-04-20-sagunto-teatro-yo", "Sonriendo con gorra apoyado en una barandilla del teatro romano de Sagunto, con la escena de ladrillo y el tejado de madera detrás"),
     },
+    {
+        "slug": "portaventura-un-fin-de-semana-de-atracciones",
+        "viaje": "PortAventura, 2024",
+        "fecha": "2024-07-27", "fecha_txt": "Julio de 2024",
+        "titulo": "PortAventura: un fin de semana de atracciones",
+        "lead": "Último fin de semana de julio, calor de verdad y un plan para volver a tener quince años: PortAventura con Héctor y Manuela. Rápidos que te dejan empapado, la montaña rusa más alta de Europa al fondo y un Coliseo en mitad de la Costa Dorada.",
+        "desc": "Julio de 2024: fin de semana en PortAventura (Salou) con Héctor y Manuela. Los rápidos del Far West, Ferrari Land con su montaña rusa gigante y la Italia en miniatura del parque.",
+        "resumen": "Rápidos, Ferrari Land y un Coliseo en Salou: un fin de semana de atracciones con Héctor y Manuela.",
+        "desde": "Escrito en Salou",
+        "hero": ("2024-07-27-portaventura-rapidos", "Tres amigos sonriendo con gafas de sol en una barca redonda de los rápidos, bajo una pasarela de madera y con rocas rojas detrás", "50% 45%"),
+        "pie_hero": ("Salou", "Tarragona"),
+        "card": ("2024-07-27-portaventura-selfie", "Selfie de tres amigos con gafas de sol en una atracción de agua, uno con el pulgar hacia arriba"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -6767,6 +6780,30 @@ def cuerpo_sagunto_2024():
 
 
 CUERPOS_VIAJES["sagunto-un-castillo-de-un-kilometro"] = cuerpo_sagunto_2024
+
+
+def cuerpo_portaventura_2024():
+    return f"""
+<p>Hay planes que no necesitan justificación. El último fin de semana de julio, con el calor apretando en serio, Héctor, Manuela y yo nos vamos a PortAventura, en Salou. Dos días para hacer cola, gritar, mojarse y volver a tener quince años.</p>
+
+{trayecto(["Valencia", "Salou"], 1, estoy=True)}
+
+<h2>Empapados en el Far West</h2>
+<p>Empezamos por lo más sensato con este calor: el agua. En la zona del Far West, entre rocas rojas que imitan un cañón del Oeste, nos subimos a una barca redonda de los rápidos. Al principio, todo sonrisas y gafas de sol. Diez minutos después, ni una parte del cuerpo seca. Y nadie se queja.</p>
+{foto("2024-07-27-portaventura-rapidos", "Tres amigos sonriendo con gafas de sol en una barca redonda de los rápidos, bajo una pasarela de madera y con rocas rojas detrás", "Antes de mojarnos", vertical=True)}
+<p>Repetimos con otra atracción de agua, esta vez entre paredes de bambú, y el selfie lo dice todo: Héctor con el pulgar arriba, Manuela riéndose y yo con cara de no querer bajarme.</p>
+{foto("2024-07-27-portaventura-selfie", "Selfie de tres amigos con gafas de sol en una atracción de agua, uno con el pulgar hacia arriba", "Pulgar arriba", vertical=True)}
+
+<h2>Ferrari Land</h2>
+<p>Al lado del parque está Ferrari Land, y desde lejos ya se ve por qué: una torre roja y blanca altísima, con una montaña rusa que sube en vertical hasta el cielo. Es la Red Force, de las más altas y rápidas de Europa. Me hago la foto bajo el arco de la entrada, con las manos a la espalda y la cara de quien todavía no ha decidido si va a subirse.</p>
+{foto("2024-07-27-portaventura-ferrari-land", "De pie bajo el arco rojo de la entrada de Ferrari Land, con la montaña rusa roja y blanca y una torre al fondo", "La entrada de Ferrari Land", vertical=True)}
+<p>Dentro, una Italia en miniatura: calles con fachadas de pueblo italiano, un deportivo rojo reluciente dentro de una urna de cristal y, detrás, una réplica del Coliseo de Roma, con sus arcos de piedra blanca y una parte de ladrillo rojo a la vista. Ver un Coliseo a media hora de Tarragona tiene su gracia.</p>
+{pareja(("2024-07-27-portaventura-ferrari-coche", "Un deportivo Ferrari rojo dentro de una urna de cristal, con arcos de piedra al fondo", "Rojo Ferrari", None), ("2024-07-27-portaventura-coliseo", "La réplica del Coliseo vista desde abajo, con arcos de piedra blanca y una parte de ladrillo rojo bajo el cielo azul", "Un Coliseo en Salou", None))}
+<p class="remate">Después de tantos meses de tesis, clientes y madrugones, un fin de semana de atracciones con amigos es la mejor terapia que conozco.</p>
+"""
+
+
+CUERPOS_VIAJES["portaventura-un-fin-de-semana-de-atracciones"] = cuerpo_portaventura_2024
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
