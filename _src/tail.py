@@ -2257,6 +2257,19 @@ VIAJES = [
         "pie_hero": ("Niza", "Francia"),
         "card": ("2025-08-29-niza-promenade", "La Bahía de los Ángeles vista desde la colina del Castillo"),
     },
+    {
+        "slug": "monaco-el-casino-y-el-puerto",
+        "viaje": "Costa Azul, 2025",
+        "fecha": "2025-08-30", "fecha_txt": "30 de agosto de 2025",
+        "titulo": "Mónaco: el casino y el puerto",
+        "lead": "Sexta etapa camino de Milán. Media hora desde Niza y otro país sin frontera: el Casino de Montecarlo, una Fortuna con los ojos vendados, la ópera de Garnier mirando al mar y el puerto lleno de yates bajo la Roca.",
+        "desc": "Agosto de 2025: sexta etapa de la ruta en coche hacia Milán. Mónaco: el Casino de Montecarlo, la estatua de la Fortuna, la Salle Garnier y el puerto Hércules.",
+        "resumen": "El Casino de Montecarlo, la ópera mirando al mar y el puerto de los yates.",
+        "desde": "Escrito en Mónaco",
+        "hero": ("2025-08-30-monaco-puerto", "El puerto Hércules de Mónaco lleno de yates, con la montaña y la Roca al fondo", "50% 50%"),
+        "pie_hero": ("Montecarlo", "Mónaco"),
+        "card": ("2025-08-30-monaco-yo-sentado-2", "Sentado frente al Casino de Montecarlo con gafas de sol"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -7734,6 +7747,37 @@ def cuerpo_niza_2025():
 
 
 CUERPOS_VIAJES["niza-la-bahia-de-los-angeles"] = cuerpo_niza_2025
+
+
+def cuerpo_monaco_2025():
+    return f"""
+<p>Sexta etapa, y la más corta: de Niza a Mónaco hay menos de media hora por la carretera de la costa. Sin aduana, sin cartel que te avise. Un túnel, una curva y, de repente, estás en otro país: el segundo más pequeño del mundo, metido entre la montaña y el mar.</p>
+
+{trayecto(["Navarra", "Barcelona", "Montpellier", "Marsella", "Saint-Tropez", "Niza", "Mónaco", "Génova", "Milán"], 6, estoy=True)}
+
+<h2>El casino</h2>
+<p>Voy directo a Montecarlo, al sitio que todo el mundo asocia con Mónaco: el casino. Una fachada de la Belle Époque con dos torres rematadas por cúpulas de cerámica, un reloj sujetado por dos ángeles de bronce y una marquesina de hierro forjado con el nombre en letras doradas. En la puerta, porteros de chaleco y pajarita.</p>
+{foto("2025-08-30-monaco-casino", "La fachada del Casino de Montecarlo con dos torres, un reloj con ángeles de bronce y la marquesina de hierro sobre la entrada", "El Casino de Montecarlo", vertical=True)}
+<p>Me siento en el suelo de la plaza, con las palmeras a un lado y el sol justo encima de una de las torres, y me quedo un rato mirando el ir y venir: gente haciéndose fotos, coches que no había visto nunca en persona y porteros que suben y bajan la escalinata.</p>
+{pareja(("2025-08-30-monaco-yo-sentado-2", "Sentado en el suelo de la plaza con gafas de sol y polo verde, con la fachada del casino y el sol detrás", "Frente al casino", None), ("2025-08-30-monaco-yo-sentado", "Sentado en la plaza del casino sonriendo, con turistas haciéndose fotos y el sol sobre una torre", "Un rato al sol", None))}
+<p>Entro al vestíbulo, que se puede visitar: columnas de mármol, techos dorados, lámparas de bronce y, en medio, sobre una rosa de los vientos de mármol, una estatua de bronce de la Fortuna. Tiene los ojos vendados y lleva un cuerno lleno de monedas que se le van cayendo. No se me ocurre mejor símbolo para la puerta de un casino.</p>
+{foto("2025-08-30-monaco-fortuna", "Una estatua de bronce de una mujer con los ojos vendados que carga un cuerno lleno de monedas, en el vestíbulo de mármol del casino", "La Fortuna, con los ojos vendados", vertical=True)}
+
+<h2>La cara que mira al mar</h2>
+<p>Por detrás, el edificio cambia de cara. Es la ópera, la Salle Garnier, del mismo arquitecto que la Ópera de París: dos torres con balcones, una cúpula verde de cobre, ventanales enormes y una fachada cubierta de mosaicos de colores. Una escalinata blanca baja desde allí hacia el mar.</p>
+{foto("2025-08-30-monaco-opera", "La fachada trasera de la ópera de Montecarlo, con dos torres, cúpula verde, ventanales en arco y una escalinata blanca", "La Salle Garnier", ancha=True)}
+{pareja(("2025-08-30-monaco-yo-opera", "De pie con las manos en los bolsillos delante de la escalinata y la fachada de la ópera", "Delante de la ópera", None), ("2025-08-30-monaco-yo-bailarina", "Sonriendo delante de una escultura transparente de una bailarina en un jardín, con la ópera detrás", "La bailarina", None))}
+
+<h2>El puerto</h2>
+<p>Desde la terraza, el puerto Hércules: yates gigantes amarrados en fila, un crucero enorme en la bocana y, al otro lado, la Roca, con el Palacio del Príncipe en lo alto. Detrás de mí, rascacielos trepando por la montaña hasta donde se puede. Aquí cada metro cuadrado está aprovechado.</p>
+{foto("2025-08-30-monaco-yo-puerto", "Apoyado en un muro de piedra con gafas de sol, mirando el puerto de Mónaco con un crucero, yates y la Roca al fondo", "Mirando el puerto", ancha=True)}
+<p>Abajo se ve parte del trazado del Gran Premio de Fórmula 1, una carretera normal por la que una vez al año los coches pasan a casi trescientos por hora entre los guardarraíles. Hoy solo circulan furgonetas de reparto.</p>
+{foto("2025-08-30-monaco-puerto", "El puerto Hércules lleno de yates, el club náutico con terrazas blancas, edificios subiendo por la montaña y el palacio en la Roca", "El puerto Hércules", ancha=True)}
+<p class="remate">Mónaco es un decorado, y lo sabe. Pero hay que verlo una vez. Mañana dejo Francia atrás: Génova.</p>
+"""
+
+
+CUERPOS_VIAJES["monaco-el-casino-y-el-puerto"] = cuerpo_monaco_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
