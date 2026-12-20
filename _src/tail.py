@@ -2608,6 +2608,19 @@ VIAJES = [
         "pie_hero": ("Venecia", "Italia"),
         "card": ("2025-12-07-venecia-gondola", "Aitor en góndola por el Gran Canal"),
     },
+    {
+        "slug": "verona-un-domingo-a-un-euro",
+        "viaje": "Verona, 2025",
+        "fecha": "2025-12-07", "fecha_txt": "7 de diciembre de 2025",
+        "titulo": "Verona: un domingo a un euro",
+        "lead": "De Venecia a Verona en tren, y llego en primer domingo de mes: museos a un euro. La tumba de Julieta, el museo de los frescos, el teatro romano al anochecer y, ya de noche, la Arena con el mercado de Navidad de la piazza Bra a los pies.",
+        "desc": "Diciembre de 2025: llegada a Verona. La tumba de Julieta, el museo de los frescos, el teatro romano y el museo arqueológico, la Arena de noche y el mercado de Navidad de la piazza Bra.",
+        "resumen": "La tumba de Julieta, el teatro romano y la Arena de noche, todo a un euro.",
+        "desde": "Escrito en Verona",
+        "hero": ("2025-12-07-verona-teatro-romano", "El teatro romano de Verona al anochecer", "50% 50%"),
+        "pie_hero": ("Verona", "Italia"),
+        "card": ("2025-12-07-verona-arena", "La Arena de Verona de noche"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -8496,7 +8509,7 @@ CUERPOS_VIAJES["lago-di-como-un-domingo-de-trekking"] = cuerpo_como_2025
 
 def cuerpo_florencia_1_2025():
     return f"""
-<p>Primer fin de semana largo desde que estoy en Milán, y me escapo tres días a Florencia. Es la ciudad del Renacimiento, de los Médici, de Miguel Ángel y Brunelleschi, y la tenía en la lista desde hace años. Para empezar con buen pie, me apunto a un free tour de mañana: nada como alguien que te cuente la ciudad para entender lo que estás viendo.</p>
+<p>Primer fin de semana largo desde que estoy en Milán, y me escapo tres días a Florencia en tren. Es la ciudad del Renacimiento, de los Médici, de Miguel Ángel y Brunelleschi, y la tenía en la lista desde hace años. Para empezar con buen pie, me apunto a un free tour de mañana: nada como alguien que te cuente la ciudad para entender lo que estás viendo.</p>
 
 <h2>Un arco para borrar el pasado</h2>
 <p>El tour arranca en la Piazza della Repubblica, presidida por un arco triunfal enorme, color mostaza, con la fecha en números romanos: MDCCCXCV, 1895. La inscripción de arriba presume de que el antiguo centro de la ciudad fue rescatado de siglos de miseria y devuelto a una vida nueva. Lo que no dice es lo que hubo que derribar para conseguirlo: el viejo mercado y el antiguo gueto, arrasados cuando Florencia quiso parecer una capital moderna.</p>
@@ -8725,7 +8738,7 @@ CUERPOS_VIAJES["pisa-subir-a-la-torre"] = cuerpo_pisa_2_2025
 
 def cuerpo_roma_1_2025():
     return f"""
-<p>Héctor y Manuela vienen a verme a Italia, y el punto de encuentro no podía ser otro: Roma. Cinco días por delante, del 20 al 24 de noviembre, en la ciudad que lleva casi tres mil años acumulando historia. Después de dos meses y medio viendo Italia casi siempre solo, se agradece tener con quién comentar cada piedra.</p>
+<p>Héctor y Manuela vienen a verme a Italia, y el punto de encuentro no podía ser otro: Roma. Yo bajo en tren desde Milán. Cinco días por delante, del 20 al 24 de noviembre, en la ciudad que lleva casi tres mil años acumulando historia. Después de dos meses y medio viendo Italia casi siempre solo, se agradece tener con quién comentar cada piedra.</p>
 
 <h2>El Coliseo</h2>
 <p>Empezamos por donde empieza todo el mundo. El Coliseo aparece al final de la calle, entre pinos y farolas, más grande de lo que uno se imagina por mucho que lo haya visto en fotos. Los arcos del primer piso tienen ahora figuras blancas, como fantasmas de las estatuas que debieron de tener. Llevaba casi dos mil años esperando y aquí sigue, con el tráfico de Roma pasándole por delante como si nada.</p>
@@ -8972,11 +8985,41 @@ def cuerpo_venecia_3_2025():
 {foto("2025-12-07-venecia-tommaseo", "Aitor de pie delante de la estatua de Niccolò Tommaseo en el Campo Santo Stefano, con palacios alrededor", "Otra vez con Tommaseo", vertical=True)}
 <p>Y, como prometí ayer, me subo a una góndola. El gondolero rema de pie detrás de mí, con un solo remo apoyado en esa horquilla de madera tallada que tienen todas, y la barca avanza por el Gran Canal casi sin ruido, entre palacios naranjas y blancos. Desde abajo, a ras de agua, Venecia se ve distinta: los palacios parecen más altos y las lanchas, más grandes. Es un rato corto, pero es justo lo que faltaba.</p>
 {foto("2025-12-07-venecia-gondola", "Selfie de Aitor sentado en una góndola en el Gran Canal, con el gondolero remando de pie detrás y palacios al fondo", "En góndola", vertical=True)}
-<p class="remate">Tres días en Venecia y me voy con la sensación de haberla visto con todas sus luces: el oro del Palacio Ducal, la plata de la laguna, el azul de la noche y el agua subiendo hasta las góndolas. Vuelvo a Milán. Me quedan dos semanas en Italia.</p>
+<p class="remate">Tres días en Venecia y me voy con la sensación de haberla visto con todas sus luces: el oro del Palacio Ducal, la plata de la laguna, el azul de la noche y el agua subiendo hasta las góndolas. Pero no vuelvo a Milán todavía: el tren de esta tarde va a Verona.</p>
 """
 
 
 CUERPOS_VIAJES["venecia-ultimo-dia-y-una-gondola"] = cuerpo_venecia_3_2025
+
+
+def cuerpo_verona_1_2025():
+    return f"""
+<p>Salgo de Venecia en tren y, en poco más de una hora, estoy en Verona. Dos noches aquí antes de volver a Milán. Y llego con suerte: es domingo, primer domingo de mes, y los museos municipales cuestan un euro. Así que dejo la mochila y me pongo a correr: quiero ver todo lo que dé tiempo antes de que cierren.</p>
+
+<h2>La tumba de Julieta</h2>
+<p>Empiezo por la parada más romántica de la ciudad, aunque no la más famosa. En un antiguo convento, al bajar a una cripta de bóveda de ladrillo y muros de canto rodado, hay un sarcófago de piedra rojiza, vacío, bajo una ventana gótica. La tradición dice que es la tumba de Julieta. Que Julieta nunca existiera da igual: alguien ha dejado una rosa roja en el borde.</p>
+{foto("2025-12-07-verona-tumba-julieta", "Un sarcófago de piedra vacío en una cripta de ladrillo con una ventana gótica y una rosa roja en el borde", "La tumba de Julieta", vertical=True)}
+<p>En el mismo edificio está el museo de los frescos: pinturas arrancadas de los muros de iglesias y palacios de Verona para salvarlas y traídas aquí. Me quedo delante de un bautismo de Cristo enorme, con ángeles de alas de colores a un lado, Dios Padre arriba rodeado de querubines y, alrededor, los cuatro evangelistas en medallones.</p>
+{foto("2025-12-07-verona-frescos", "Un gran fresco del bautismo de Cristo con ángeles y Dios Padre, rodeado de medallones con los evangelistas", "El museo de los frescos", vertical=True)}
+
+<h2>El teatro romano al anochecer</h2>
+<p>Cruzo el río Adigio hacia el otro lado y subo al Museo Arqueológico, construido sobre el teatro romano. Llego justo cuando se va la luz, y es el mejor momento posible: las gradas de piedra curvándose colina abajo, las ruinas del escenario iluminadas, y al otro lado del río, el campanario de la catedral encendido contra un cielo azul oscuro con una franja naranja en el horizonte.</p>
+{foto("2025-12-07-verona-museo-cartel", "El cartel iluminado del Museo Archeologico al Teatro Romano de Verona de noche, junto a un muro de piedra", "Museo Archeologico", ancha=True)}
+{foto("2025-12-07-verona-teatro-romano", "Las gradas del teatro romano de Verona al anochecer, con las ruinas iluminadas y el campanario de la catedral al fondo", "El teatro romano", ancha=True)}
+<p>Más arriba, el museo ocupa un antiguo convento, y su claustro, ya de noche, es un rincón de paz: arcos sobre columnitas, un pozo en el centro, hierba y, bajo los soportales, lápidas y relieves romanos apoyados contra la pared.</p>
+{foto("2025-12-07-verona-claustro", "El claustro del museo arqueológico de noche, con arcos, un pozo de piedra en el centro, césped y lápidas romanas bajo los soportales", "El claustro", vertical=True)}
+
+<h2>La Arena</h2>
+<p>Y para terminar, la joya: la Arena. Un anfiteatro romano del siglo I que sigue en pie y en uso, porque cada verano se llena para el festival de ópera. Subo hasta lo más alto de las gradas, ya de noche. Abajo, la pista de arena vacía, los focos encendidos y las sillas de los conciertos apiladas en las primeras filas. Arriba, junto a los arcos que quedan del anillo exterior, se ven las calles de alrededor con sus casas naranjas y sus contraventanas verdes.</p>
+{foto("2025-12-07-verona-arena", "El interior de la Arena de Verona de noche, con las gradas iluminadas por focos y la pista vacía", "Dentro de la Arena", vertical=True)}
+{foto("2025-12-07-verona-arena-calle", "Los arcos de piedra del anillo exterior de la Arena iluminados de noche, junto a casas naranjas con contraventanas verdes", "El anillo exterior", ancha=True)}
+<p>Y desde el borde de la Arena, la piazza Bra a mis pies: el mercado de Navidad lleno de casetas iluminadas, una marea de gente, un árbol envuelto en luces y los palacios de colores de la plaza encendidos en rosa, amarillo y lila.</p>
+{foto("2025-12-07-verona-piazza-bra", "La piazza Bra de Verona de noche vista desde la Arena, con el mercado de Navidad, mucha gente y palacios de colores iluminados", "La piazza Bra, de Navidad", ancha=True)}
+<p class="remate">Esta mañana estaba en una góndola en Venecia; esta noche, en lo alto de un anfiteatro romano. Y por un euro cada museo. Mañana, la Verona de Romeo y Julieta.</p>
+"""
+
+
+CUERPOS_VIAJES["verona-un-domingo-a-un-euro"] = cuerpo_verona_1_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
