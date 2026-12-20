@@ -1906,6 +1906,19 @@ VIAJES = [
         "pie_hero": ("Albarracín", "Teruel"),
         "card": ("2023-12-08-albarracin-grupo", "Los cuatro amigos sonriendo en lo alto del pueblo, con una torre de ladrillo, la catedral y el monte detrás"),
     },
+    {
+        "slug": "chelva-azul-blanco-y-agua",
+        "viaje": "Chelva, 2024",
+        "fecha": "2024-02-04", "fecha_txt": "Febrero de 2024",
+        "titulo": "Chelva: azul, blanco y agua",
+        "lead": "Un domingo de febrero en el interior de Valencia. Calles pintadas de azul y blanco, fuentes en cada esquina, una iglesia barroca enorme para un pueblo tan pequeño y, a las afueras, el río abriéndose paso entre la roca.",
+        "desc": "Febrero de 2024: escapada de un día a Chelva, en la comarca de Los Serranos (Valencia). Sus barrios de casas azules y blancas, la iglesia de los Ángeles, fuentes y lavaderos, una poza turquesa, un túnel excavado en la roca y el río entre chopos.",
+        "resumen": "Calles azules, fuentes en cada esquina y el río entre la roca: un domingo en Chelva.",
+        "desde": "Escrito en Valencia, de vuelta",
+        "hero": ("2024-02-04-chelva-calle-azul", "Una calle estrecha en cuesta con casas blancas de zócalos y ventanas azules, balcones de hierro y el monte al fondo", "50% 60%"),
+        "pie_hero": ("Chelva", "Valencia"),
+        "card": ("2024-02-04-chelva-yo-calle", "Sonriendo en una calle de casas blancas y azules, con balcones de hierro y el monte al fondo"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -6429,6 +6442,48 @@ def cuerpo_albarracin_2023():
 
 
 CUERPOS_VIAJES["albarracin-cuando-las-cosas-empiezan-a-salir"] = cuerpo_albarracin_2023
+
+
+def cuerpo_chelva_2024():
+    return f"""
+<p>Primer domingo de febrero. El año ha empezado con mucho trabajo por delante: la tesis, AGIL Growth, mil cosas a la vez. Así que, para coger aire, un plan sencillo: coche, una hora y poco hacia el interior y un pueblo que tenía apuntado desde hacía tiempo. Chelva.</p>
+
+{trayecto(["Valencia", "Chelva"], 1, estoy=True)}
+
+<h2>Una iglesia que no cabe en la plaza</h2>
+<p>Lo primero que te encuentras es la iglesia. Una fachada de piedra dorada llena de columnas y hornacinas, una torre de campanario de colores con un reloj enorme y, delante, una fuente de piedra con tres pisos que no para de echar agua. Para un pueblo de este tamaño, parece una catedral.</p>
+{foto("2024-02-04-chelva-iglesia", "La fachada barroca de piedra de la iglesia de Chelva, con su torre de colores y un reloj, y una fuente de piedra de varios pisos delante bajo el cielo azul", "La iglesia y su fuente", vertical=True)}
+<p>Dentro, la sorpresa: un retablo de madera clara tallado hasta el último centímetro, con columnas retorcidas, santos y angelitos, bajo una bóveda pintada de rosa y gris. Me quedo un rato mirando hacia arriba, con el cuello torcido.</p>
+{foto("2024-02-04-chelva-retablo", "Un gran retablo de madera clara tallada con columnas salomónicas, santos y una virgen iluminada, bajo una bóveda decorada", "El retablo", vertical=True)}
+
+<h2>Calles azules</h2>
+<p>Y luego, perderse. Chelva tiene varios barrios antiguos, cada uno con su historia, y lo que más se recuerda de todos es el color. Casas blancas con los zócalos, las puertas y las ventanas pintadas de azul intenso, balcones de hierro, cuestas que suben y bajan y, al fondo de cada calle, el monte.</p>
+{foto("2024-02-04-chelva-calle-azul", "Una calle estrecha en cuesta con casas blancas de zócalos y ventanas azules, balcones de hierro y el monte al fondo", "Azul y blanco", vertical=True)}
+{pareja(("2024-02-04-chelva-yo-calle", "Sonriendo en una calle de casas blancas y azules, con balcones de hierro y el monte al fondo", "Pillado sonriendo", None), ("2024-02-04-chelva-yo-mirando", "Mirando hacia arriba junto a una fachada blanca con puerta y ventanas azules y balcones de hierro", "Mirando hacia arriba", None))}
+<p>Hay fachadas que son pequeños museos: macetas colgadas, azulejos con santos, una herradura, un farol de hierro, cestos de esparto, contraventanas de madera vieja. Cada vecino decora su trozo de calle a su manera.</p>
+{foto("2024-02-04-chelva-fachada", "Una fachada blanca decorada con macetas colgadas, azulejos, un farol, contraventanas de madera y cestos de esparto", "Cada casa, un museo", vertical=True)}
+{pareja(("2024-02-04-chelva-ermita", "Una pequeña ermita de color azul con espadaña y campana, un porche de tejas sobre columnas de piedra y una puerta en arco", "La ermita azul", None), ("2024-02-04-chelva-plaza", "Una placita de suelo de ladrillo con una estrella dibujada, entre casas blancas y muros de adobe", "Rincones", None))}
+{foto("2024-02-04-chelva-ganchillo", "Un pasadizo cubierto con vigas de madera vieja y una guirnalda de banderines de ganchillo de colores", "Banderines de ganchillo", ancha=True)}
+{foto("2024-02-04-chelva-calle-amarilla", "Una calle en cuesta con casas de zócalos amarillos y blancos, una rampa con barandilla y faroles", "Más cuestas", ancha=True)}
+
+<h2>El pueblo del agua</h2>
+<p>Si algo tiene Chelva, es agua. Por las calles van apareciendo carteles de la Ruta del Agua, y en cada esquina hay una fuente: una encalada de blanco y azul con su caño corriendo, otra metida en un hueco de la roca con su pozo de piedra, un lavadero con la fecha pintada en rojo, «Año 1947».</p>
+{pareja(("2024-02-04-chelva-fuente", "Una fuente encalada de blanco con el borde azul y un caño del que cae agua, junto a una fachada ocre con plantas", "Agua en cada esquina", None), ("2024-02-04-chelva-pozo", "Un pozo de piedra con un arco de hierro dentro de un hueco excavado en la roca", "El pozo en la roca", None))}
+{foto("2024-02-04-chelva-lavadero", "Un lavadero blanco con una pila de agua verde, un caño y la inscripción Año 1947 pintada en rojo, junto a un muro de piedra", "El lavadero de 1947", ancha=True)}
+<p>En un rincón, un banco de madera entre dos naranjos cargados de fruta, apoyado contra la roca viva. Me siento, estiro los brazos y me quedo un rato al sol, sin hacer nada.</p>
+{foto("2024-02-04-chelva-banco", "Sentado en un banco de madera con los brazos estirados, entre dos naranjos con naranjas y una pared de roca detrás", "Entre naranjos")}
+
+<h2>Fuera del pueblo</h2>
+<p>Por la tarde, hacia el río. El paisaje cambia de golpe: laderas de tierra roja y amarilla con pinos agarrados al borde, y abajo, entre paredes de roca, una poza de agua verde turquesa tan quieta que parece un espejo.</p>
+{foto("2024-02-04-chelva-barranco", "Laderas de tierra roja y amarilla con estratos de roca y pinos, bajo un cielo azul", "Tierra roja", ancha=True)}
+{foto("2024-02-04-chelva-poza", "Una poza de agua verde turquesa entre grandes paredes de roca, con un pequeño salto de agua al fondo y cañas en la orilla", "La poza", ancha=True)}
+<p>En la roca, un túnel excavado a mano, estrecho y alargado, que se pierde en la oscuridad. Y siguiendo la orilla, una fila de chopos desnudos inclinados sobre el agua, con la última luz del día volviéndolo todo azul.</p>
+{pareja(("2024-02-04-chelva-tunel", "La boca de un túnel estrecho excavado en roca clara que se adentra en la oscuridad", "Un túnel en la roca", None), ("2024-02-04-chelva-rio", "El río junto a una fila de chopos desnudos e inclinados al atardecer, con el monte detrás", "El río al caer la tarde", None))}
+<p class="remate">A una hora de Valencia, un pueblo azul, mil fuentes y un río entre la roca. Hay domingos que recargan las pilas para todo un mes.</p>
+"""
+
+
+CUERPOS_VIAJES["chelva-azul-blanco-y-agua"] = cuerpo_chelva_2024
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
