@@ -2244,6 +2244,19 @@ VIAJES = [
         "pie_hero": ("Saint-Tropez", "Francia"),
         "card": ("2025-08-28-sttropez-yo-yate", "De pie con camiseta blanca delante de un yate en el puerto de Saint-Tropez"),
     },
+    {
+        "slug": "niza-la-bahia-de-los-angeles",
+        "viaje": "Costa Azul, 2025",
+        "fecha": "2025-08-29", "fecha_txt": "29 de agosto de 2025",
+        "titulo": "Niza: la Bahía de los Ángeles",
+        "lead": "Quinta etapa camino de Milán, y por fin un día azul. Una Juana de Arco dorada, un mercado en una estación de tren, la plaza Masséna a cuadros, la catedral del casco viejo y la Bahía de los Ángeles desde la colina del Castillo. Al final, un atardecer de tormenta en Villeneuve-Loubet.",
+        "desc": "Agosto de 2025: quinta etapa de la ruta en coche hacia Milán. Niza: la Gare du Sud, la plaza Masséna, la fuente del Sol, Santa Reparata, la colina del Castillo y el Paseo de los Ingleses, y el atardecer en Villeneuve-Loubet.",
+        "resumen": "La plaza Masséna, el casco viejo y la Bahía de los Ángeles desde la colina del Castillo.",
+        "desde": "Escrito en Villeneuve-Loubet",
+        "hero": ("2025-08-29-niza-promenade-2", "La Bahía de los Ángeles y el Paseo de los Ingleses vistos desde la colina del Castillo", "50% 55%"),
+        "pie_hero": ("Niza", "Francia"),
+        "card": ("2025-08-29-niza-promenade", "La Bahía de los Ángeles vista desde la colina del Castillo"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -7679,6 +7692,48 @@ def cuerpo_sttropez_2025():
 
 
 CUERPOS_VIAJES["saint-tropez-yates-y-contraventanas"] = cuerpo_sttropez_2025
+
+
+def cuerpo_niza_2025():
+    return f"""
+<p>Quinta etapa. Después de dos días de cielo gris, hoy amanece azul de verdad, ese azul que le da nombre a esta costa. Y llego a la ciudad que mejor lo representa: Niza.</p>
+
+{trayecto(["Navarra", "Barcelona", "Montpellier", "Marsella", "Saint-Tropez", "Niza", "Mónaco", "Génova", "Milán"], 5, estoy=True)}
+
+<h2>Una santa dorada y un mercado</h2>
+<p>Empiezo por un barrio que no sale en las postales. En una plaza, una Juana de Arco a caballo, dorada entera, con la espada en alto, y detrás una iglesia de hormigón blanco con cúpulas que parecen huevos apilados. Una mezcla tan rara que funciona.</p>
+{foto("2025-08-29-niza-juana", "Una estatua dorada de Juana de Arco a caballo con la espada en alto, delante de una iglesia blanca con cúpulas ovaladas de hormigón", "Juana de Arco, en oro", vertical=True)}
+<p>Muy cerca, la antigua estación de los Ferrocarriles del Sur, de 1892, con un arco enorme de cristal y ladrillo. Hoy ya no llegan trenes: es un mercado de comida. Y delante, el mercado de la Libération, con toldos blancos, cajas de fruta y gente del barrio haciendo la compra con su carrito.</p>
+{pareja(("2025-08-29-niza-gare-du-sud", "La fachada de la antigua estación Gare du Sud, con un gran arco de cristal, ladrillo y piedra, y puestos de mercado delante", "La Gare du Sud", None), ("2025-08-29-niza-mercado", "Un mercado callejero con toldos blancos, puestos de fruta y gente paseando, con un edificio señorial detrás", "El mercado", None))}
+<p>Entro un momento en una iglesia del camino a refugiarme del sol. Columnas grises, bóvedas claras y la luz de las vidrieras pintando el suelo de colores.</p>
+{foto("2025-08-29-niza-iglesia-dentro", "El interior de una iglesia neogótica con columnas grises, bóvedas claras y vidrieras que proyectan colores en el suelo", "Un rato a la sombra", vertical=True)}
+
+<h2>La plaza Masséna</h2>
+<p>Bajo hacia el centro y llego a la plaza Masséna: un suelo enorme a cuadros blancos y negros, edificios rojos con contraventanas verdes y soportales, y en lo alto de unos postes, hombrecillos sentados con las piernas cruzadas, como si meditaran por encima de la gente. Por la noche se iluminan y cambian de color.</p>
+{foto("2025-08-29-niza-massena", "La plaza Masséna con el suelo a cuadros blancos y negros, edificios rojos con contraventanas verdes y figuras sentadas sobre postes", "La plaza Masséna", vertical=True)}
+<p>En un extremo, la fuente del Sol: un Apolo de mármol blanco de siete metros rodeado de figuras de bronce que representan los planetas, cada uno con su animal.</p>
+{foto("2025-08-29-niza-fuente-sol", "La fuente del Sol con un Apolo de mármol blanco y figuras de bronce alrededor, delante de edificios rojos", "La fuente del Sol", vertical=True)}
+
+<h2>El casco viejo</h2>
+<p>Al otro lado empieza el Vieux Nice, calles estrechas de colores ocre y rosa. En la plaza Rossetti está la catedral de Santa Reparata, barroca, con su fachada amarilla, su campanario blanco y las terrazas llenas de gente tomando algo debajo.</p>
+{foto("2025-08-29-niza-reparata", "La catedral de Santa Reparata, con fachada barroca amarilla y campanario blanco, y terrazas con sombrillas delante", "Santa Reparata", vertical=True)}
+
+<h2>Desde la colina del Castillo</h2>
+<p>Y para terminar, lo mejor: subir a la colina del Castillo. Del castillo ya casi no queda nada, pero las vistas lo compensan todo. A un lado, los tejados naranjas del casco viejo, con la cúpula de azulejos de la catedral asomando entre ellos.</p>
+{foto("2025-08-29-niza-tejados-2", "Los tejados naranjas del casco viejo de Niza vistos desde la colina, con la cúpula de la catedral y el mar al fondo", "Los tejados de Niza", ancha=True)}
+<p>Y al otro, la imagen que vine a buscar: la Bahía de los Ángeles. Una curva perfecta de playa de cantos rodados, el Paseo de los Ingleses con sus palmeras y un mar que pasa del turquesa al azul marino en una sola línea. Siete kilómetros de costa hasta el aeropuerto, donde se ve un avión despegando.</p>
+{foto("2025-08-29-niza-promenade", "La Bahía de los Ángeles vista desde la colina del Castillo, con la playa, el Paseo de los Ingleses con palmeras y el mar turquesa", "La Bahía de los Ángeles", vertical=True)}
+{foto("2025-08-29-niza-promenade-2", "Panorámica de la Bahía de los Ángeles y el Paseo de los Ingleses con el mar azul intenso", "Azul de verdad", ancha=True)}
+
+<h2>Atardecer en Villeneuve-Loubet</h2>
+<p>Por la tarde me alejo un poco hacia el oeste, a la playa de Villeneuve-Loubet. Al fondo, los edificios de Marina Baie des Anges, con forma de olas gigantes. El cielo se va cerrando, las olas rompen fuertes sobre los cantos, y por un hueco entre las nubes aparece una mancha rosa. Me quedo sentado sobre las piedras hasta que se hace de noche.</p>
+{foto("2025-08-29-niza-vl-atardecer", "Una playa de cantos rodados al atardecer, con rocas, olas rompiendo, nubes grises y un trozo de cielo rosa, y unos edificios curvos al fondo", "El atardecer", vertical=True)}
+{pareja(("2025-08-29-niza-vl-playa", "La playa de cantos al anochecer, con el cielo rosa entre nubes y los edificios en forma de ola de Marina Baie des Anges", "Marina Baie des Anges", None), ("2025-08-29-niza-vl-tormenta", "La playa con nubes de tormenta muy oscuras sobre el mar y las luces de la costa encendidas a lo lejos", "Se acerca la tormenta", None))}
+<p class="remate">Niza ha sido, de momento, la parada más azul del viaje. Mañana cruzo a otro país sin pasar ninguna frontera: Mónaco.</p>
+"""
+
+
+CUERPOS_VIAJES["niza-la-bahia-de-los-angeles"] = cuerpo_niza_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
