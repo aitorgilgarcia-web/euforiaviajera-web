@@ -2283,6 +2283,19 @@ VIAJES = [
         "pie_hero": ("Mónaco-Ville", "Mónaco"),
         "card": ("2025-08-30-monaco-yo-palacio", "De pie delante del Palacio del Príncipe de Mónaco"),
     },
+    {
+        "slug": "genova-colon-palacios-y-rayas",
+        "viaje": "Costa Azul, 2025",
+        "fecha": "2025-08-31", "fecha_txt": "31 de agosto de 2025",
+        "titulo": "Génova: Colón, palacios y rayas",
+        "lead": "Última etapa antes de Milán. El monumento a Colón, una iglesia forrada de oro, el patio del Palacio Tursi, la fuente de la Piazza De Ferrari y una catedral a rayas blancas y negras. Mañana empieza la Bocconi.",
+        "desc": "Agosto de 2025: última etapa de la ruta en coche hacia Milán. Génova: el monumento a Colón, la via Balbi, la Annunziata, el Palacio Tursi, la Piazza De Ferrari, el Palacio Ducal y la catedral de San Lorenzo.",
+        "resumen": "Colón, la Annunziata, la Piazza De Ferrari y la catedral a rayas: última parada antes de Milán.",
+        "desde": "Escrito en Génova, la última noche del viaje",
+        "hero": ("2025-08-31-genova-ferrari-panoramica", "Panorámica de la Piazza De Ferrari de Génova con la fuente en el centro", "50% 55%"),
+        "pie_hero": ("Génova", "Italia"),
+        "card": ("2025-08-31-genova-san-lorenzo-yo", "Delante de la catedral a rayas de San Lorenzo en Génova"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -7846,6 +7859,54 @@ def cuerpo_monaco_roca_2025():
 
 
 CUERPOS_VIAJES["monaco-la-roca-y-el-palacio"] = cuerpo_monaco_roca_2025
+
+
+def cuerpo_genova_2025():
+    return f"""
+<p>Última etapa. Cruzo la frontera de Italia casi sin darme cuenta, sigo la costa entre túneles y viaductos y, a media mañana, aparco en Génova. Mañana empieza la Bocconi. Hoy todavía soy un viajero.</p>
+
+{trayecto(["Navarra", "Barcelona", "Montpellier", "Marsella", "Saint-Tropez", "Niza", "Mónaco", "Génova", "Milán"], 7, estoy=True)}
+
+<h2>La ciudad de Colón</h2>
+<p>Lo primero que me encuentro, junto a la estación de Principe, es a Cristóbal Colón. Un monumento de mármol blanco, con él en lo alto apoyado en un ancla y una figura de América arrodillada a sus pies, y abajo una frase que no deja dudas: «A Cristoforo Colombo, la patria». Génova presume de él como de nadie.</p>
+{foto("2025-08-31-genova-colon", "El monumento de mármol blanco a Cristóbal Colón, con estatuas alegóricas y la inscripción A Cristoforo Colombo la patria", "A Cristoforo Colombo", vertical=True)}
+<p>Desde allí bajo por la via Balbi, una calle estrecha de palacios altísimos. Uno de ellos, con las contraventanas verdes y pancartas azules, es la sede de la Universidad de Génova. Me paro un momento delante. Dentro de unas horas voy a estar entrando en otra universidad italiana, y me hace ilusión pensarlo.</p>
+{foto("2025-08-31-genova-universidad", "Un palacio de la via Balbi con contraventanas verdes y pancartas azules de la Università di Genova", "La Università di Genova", vertical=True)}
+
+<h2>Una iglesia de oro</h2>
+<p>Al final de la calle, la basílica de la Santissima Annunziata del Vastato. Por fuera, un pórtico de columnas blancas, sobrio, casi de templo griego. Por dentro, todo lo contrario: columnas de mármol rojo y blanco y un techo cubierto de oro y frescos de arriba abajo. No hay un centímetro sin decorar.</p>
+{pareja(("2025-08-31-genova-annunziata", "La fachada neoclásica de la basílica de la Annunziata, con un pórtico de columnas y dos campanarios", "La Annunziata", None), ("2025-08-31-genova-annunziata-techo", "El techo de la Annunziata cubierto de frescos y dorados sobre columnas de mármol rojo y blanco", "Mirar hacia arriba", None))}
+{foto("2025-08-31-genova-annunziata-dentro", "El interior de la Annunziata con columnas estriadas de mármol rojo y blanco y bóvedas doradas con frescos", "Oro y mármol", ancha=True)}
+
+<h2>Mariposas y palacios</h2>
+<p>Sigo por la via Cairoli, adornada con mariposas de colores colgadas de lado a lado de la calle. En la cruz verde de una farmacia, el letrero marca la fecha: 31/08. Último día de agosto, último día del viaje.</p>
+{foto("2025-08-31-genova-cairoli", "La via Cairoli con mariposas de colores colgadas entre las fachadas y una cruz de farmacia que marca 31/08", "31 de agosto", vertical=True)}
+<p>La calle desemboca en la via Garibaldi, la de los palacios de los banqueros genoveses del siglo XVI. Entro en el Palacio Tursi, hoy el ayuntamiento, y su patio me deja con la boca abierta: dos pisos de arcos sobre columnas blancas, paredes rosadas con los nombres de los barrios de la ciudad grabados en mármol y, arriba, una torre con un reloj.</p>
+{pareja(("2025-08-31-genova-tursi-yo", "De pie con polo blanco en el patio del Palacio Tursi, mirando hacia arriba, con arcos y la torre del reloj", "El patio de Tursi", None), ("2025-08-31-genova-tursi-sentado", "Sentado en el patio del Palacio Tursi con gafas de sol, con los arcos y la torre del reloj detrás", "Un rato a la sombra", None))}
+{foto("2025-08-31-genova-tursi-loggia", "Apoyado en la balaustrada de mármol de la galería superior del Palacio Tursi, junto a bustos de genoveses ilustres", "Desde la galería", ancha=True)}
+
+<h2>Piazza De Ferrari</h2>
+<p>Y llego al corazón de la ciudad: la Piazza De Ferrari. En el centro, una fuente enorme de bronce que lanza el agua en abanico; alrededor, el palacio de la antigua Bolsa, el de la región de Liguria, el Palacio Ducal y el teatro. Con el calor que hace, me siento en el borde de la fuente y no me levanto en un buen rato.</p>
+{foto("2025-08-31-genova-ferrari-panoramica", "Panorámica de la Piazza De Ferrari con la fuente en el centro, el teatro, la antigua Bolsa y el palacio de la región", "Piazza De Ferrari", ancha=True)}
+{pareja(("2025-08-31-genova-ferrari-fuente", "Sentado en el borde de la fuente de la Piazza De Ferrari, con el agua cayendo en abanico detrás", "En la fuente", None), ("2025-08-31-genova-ferrari-yo", "De pie en la plaza con polo blanco, delante de la fuente y de los palacios", "De pie en la plaza", None))}
+{pareja(("2025-08-31-genova-ferrari-sentado", "Sentado junto al estanque de la fuente con el palacio de la Bolsa detrás", "Con la Bolsa detrás", None), ("2025-08-31-genova-ferrari-borsa", "La fuente de la Piazza De Ferrari con el palacio curvo de la antigua Bolsa", "La antigua Bolsa", None))}
+<p>En una esquina, el Teatro Carlo Felice, con su pórtico de columnas y una inscripción en latín de 1827, y delante Garibaldi a caballo. Detrás asoma la torre moderna del escenario, que no pega nada y que, aun así, ya forma parte del paisaje.</p>
+{foto("2025-08-31-genova-carlo-felice", "El pórtico del Teatro Carlo Felice con inscripción en latín, la estatua ecuestre de Garibaldi y la torre del escenario detrás", "El Carlo Felice y Garibaldi", ancha=True)}
+
+<h2>El Palacio de los Dogos</h2>
+<p>Pegado a la plaza, el Palacio Ducal, desde donde gobernaron los dogos de la República de Génova. Una fachada blanca de columnas y estatuas, hoy con pancartas de exposiciones y conciertos de verano.</p>
+{foto("2025-08-31-genova-ducale", "La fachada del Palacio Ducal de Génova con columnas, estatuas en lo alto y pancartas de exposiciones", "El Palacio Ducal", ancha=True)}
+<p>En la fachada de un edificio cercano, un muro lleno de muñecas de trapo, cuadros y cintas rosas con frases: «Silence is violence», «Stop violence». Es el Wall of Dolls, una instalación contra la violencia hacia las mujeres. Me quedo un rato leyéndolo.</p>
+{pareja(("2025-08-31-genova-calle-ducale", "Una calle entre palacios con fachadas pintadas, que baja desde el Palacio Ducal hacia una plaza", "Entre palacios", None), ("2025-08-31-genova-wall-of-dolls", "Un muro con muñecas de trapo, cuadros y cintas rosas con frases contra la violencia hacia las mujeres", "Wall of Dolls", None))}
+
+<h2>La catedral a rayas</h2>
+<p>Y para terminar, la catedral de San Lorenzo. Imposible confundirla: entera a rayas de mármol blanco y negro, con tres portadas que parecen tableros de ajedrez, un rosetón enorme y dos leones de piedra vigilando las escaleras.</p>
+{pareja(("2025-08-31-genova-san-lorenzo", "La catedral de San Lorenzo con su fachada a rayas blancas y negras, rosetón y tres portadas", "San Lorenzo", None), ("2025-08-31-genova-san-lorenzo-yo", "De pie con polo blanco delante de la fachada a rayas de la catedral de San Lorenzo", "Delante de la catedral", None))}
+<p class="remate">Siete días, siete ciudades y una costa entera recorrida en coche desde Navarra. Mañana, Milán. Empieza la Bocconi.</p>
+"""
+
+
+CUERPOS_VIAJES["genova-colon-palacios-y-rayas"] = cuerpo_genova_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
