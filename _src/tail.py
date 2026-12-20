@@ -2686,6 +2686,32 @@ VIAJES = [
         "pie_hero": ("Palacio Real", "Nápoles"),
         "card": ("2025-12-13-napoles-ventana", "La piazza del Plebiscito desde una ventana del Palacio Real"),
     },
+    {
+        "slug": "herculano-la-ciudad-que-no-tuvo-tiempo",
+        "viaje": "Nápoles, 2025",
+        "fecha": "2025-12-14", "fecha_txt": "14 de diciembre de 2025",
+        "titulo": "Herculano: la ciudad que no tuvo tiempo",
+        "lead": "La hermana pequeña de Pompeya, enterrada por la misma erupción pero de otra manera. Madera carbonizada, casas con sus frescos, el mosaico de Neptuno y Anfitrite, unas termas casi intactas y, en la antigua playa, los esqueletos de los que esperaban un barco.",
+        "desc": "Diciembre de 2025: visita a Herculano desde Nápoles. Las casas y sus frescos, el mosaico de Neptuno y Anfitrite, las termas y los esqueletos de la antigua playa.",
+        "resumen": "Casas, mosaicos, termas y la antigua playa de Herculano.",
+        "desde": "Escrito en Nápoles",
+        "hero": ("2025-12-14-herculano-neptuno", "El mosaico de Neptuno y Anfitrite en Herculano", "50% 50%"),
+        "pie_hero": ("Herculano", "Italia"),
+        "card": ("2025-12-14-herculano-termas", "El mosaico del tritón en las termas de Herculano"),
+    },
+    {
+        "slug": "vuelta-a-casa-noche-en-barcelona",
+        "viaje": "Milán, 2025",
+        "fecha": "2025-12-17", "fecha_txt": "17 de diciembre de 2025",
+        "titulo": "Vuelta a casa: una noche inesperada en Barcelona",
+        "lead": "Fin de la estancia en la Bocconi y vuelta en coche desde Milán. Una avería, un coche de sustitución en Sants, una noche en Barcelona y las luces de Navidad de la plaza de Cataluña con Guillem.",
+        "desc": "Diciembre de 2025: vuelta en coche de Milán, avería, coche de sustitución en Sants y una noche en Barcelona.",
+        "resumen": "Una avería, un coche de sustitución y la plaza de Cataluña con Guillem.",
+        "desde": "Escrito en Barcelona",
+        "hero": ("2025-12-17-barcelona-guillem", "Aitor con Guillem en la plaza de Cataluña de noche", "50% 40%"),
+        "pie_hero": ("Barcelona", "España"),
+        "card": ("2025-12-17-barcelona-guillem", "Aitor con Guillem en la plaza de Cataluña"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -9268,6 +9294,56 @@ def cuerpo_napoles_2_2025():
 
 CUERPOS_VIAJES["napoles-el-caos-y-la-ciudad-de-abajo"] = cuerpo_napoles_1_2025
 CUERPOS_VIAJES["napoles-el-palacio-real-y-el-plebiscito"] = cuerpo_napoles_2_2025
+
+
+def cuerpo_herculano_2025():
+    return f"""
+<p>Anteayer Pompeya me dejó sin palabras. Hoy toca su hermana pequeña, la que casi nadie visita: Herculano. Está a pocas paradas de tren desde Nápoles y la misma erupción del año 79 la enterró a la vez. Pero de otra manera. Y eso, como voy a descubrir, lo cambia todo.</p>
+<p>La entrada es un pórtico blanco y ladrillo con el nombre en latín, HERCVLANEVM, y al fondo una avenida de cipreses. El cielo, azul limpio. En la fachada, el cartel de una exposición sobre la comida y los placeres de la mesa en la Herculano romana.</p>
+{foto("2025-12-14-herculano-entrada", "La entrada al parque arqueológico de Herculano, un pórtico blanco y de ladrillo con la inscripción HERCVLANEVM y cipreses al fondo", "HERCVLANEVM", vertical=True)}
+
+<h2>Una ciudad que se conservó entera</h2>
+<p>A Pompeya le cayó encima ceniza y piedra pómez. A Herculano le llegaron flujos de lodo y gas ardiente que la sepultaron bajo muchos metros de material que luego se endureció como roca. Por eso aquí se conservan cosas que en Pompeya desaparecieron: pisos superiores, vigas, puertas, madera. Junto a una de las salas hay una columna negra que parece de carbón. Es madera de verdad, carbonizada, de hace dos mil años.</p>
+{pareja(("2025-12-14-herculano-aitor", "Aitor con gafas de sol junto a una sala con frescos rojos y azules y un suelo de mosaico con greca, al lado de una viga de madera carbonizada", "Junto a la madera quemada", None), ("2025-12-14-herculano-greca", "Una sala de Herculano con techo de vigas, frescos rojos y azules y un suelo de mosaico blanco con una greca negra", "La greca", None))}
+<p>Las casas se recorren como si sus dueños acabaran de salir. Un atrio con su estanque para la lluvia y una mesa de mármol al lado. Habitaciones con el suelo en damero blanco y negro y, al fondo, una pared pintada en rojo y ocre. Frescos con columnas fingidas, guirnaldas y una figurita en el centro, todavía con sus azules y rojos.</p>
+{foto("2025-12-14-herculano-atrio", "El atrio de una casa de Herculano con un estanque cuadrado, una pequeña columna de mármol y una sala con frescos al fondo", "El atrio", vertical=True)}
+{pareja(("2025-12-14-herculano-damero", "Una habitación de Herculano con suelo de mármol en damero blanco y negro y un fresco ocre y rojo al fondo", "Damero", None), ("2025-12-14-herculano-fresco", "Un fresco con arquitecturas fingidas, guirnaldas y una figurita, con franjas rojas y azules, bajo un techo de madera", "Columnas pintadas", None))}
+{pareja(("2025-12-14-herculano-habitacion", "Una habitación de Herculano con frescos rojos y ocres a media altura y el muro desnudo abajo", "A media altura", None), ("2025-12-14-herculano-larario", "Un pequeño altar doméstico decorado con mosaico y conchas frente a un fresco de plantas, en un patio de Herculano", "El altar de la casa", None))}
+
+<h2>Neptuno y Anfitrite</h2>
+<p>Y entonces, la casa que más me impresiona. En un pequeño patio, una pared entera cubierta de mosaico de teselas de vidrio azul, verde y oro: un nicho con ciervos corriendo y perros persiguiéndolos y, a su lado, un panel con dos dioses de pie bajo una venera, él desnudo y ella envuelta en un manto. Son Neptuno y su esposa Anfitrite. Los colores brillan como si los hubieran pegado esta mañana. Encima, máscaras de teatro de piedra vigilan el patio.</p>
+{foto("2025-12-14-herculano-neptuno", "Un patio con un ninfeo de mosaico azul con ciervos y perros y un panel de mosaico con Neptuno y Anfitrite bajo una venera", "Neptuno y Anfitrite", ancha=True)}
+<p>En otro jardín, una fuente con su rampa de mármol para que bajara el agua, un nicho al fondo y, sobre el muro, pequeños cuadros de mosaico con criaturas marinas y un dios del mar recostado.</p>
+{foto("2025-12-14-herculano-ninfeo", "Un jardín de Herculano con una fuente de mármol en rampa, un nicho al fondo y cuadros de mosaico con criaturas marinas en lo alto del muro", "La fuente del jardín", vertical=True)}
+
+<h2>Las termas</h2>
+<p>Las termas están tan enteras que impresionan. Bóvedas acanaladas, bancos de piedra, estanterías para dejar la ropa y, en el suelo, mosaicos en blanco y negro: un tritón con un remo rodeado de delfines, un pulpo, un calamar. En la sala de al lado, un banco de mármol sigue pegado a la pared, esperando a alguien que se siente.</p>
+{pareja(("2025-12-14-herculano-termas", "Una sala de las termas de Herculano con bóveda, estanterías para la ropa y un mosaico de un tritón, delfines y un pulpo en el suelo", "El tritón y los delfines", None), ("2025-12-14-herculano-triton", "Mosaico blanco y negro de un tritón rodeado de delfines en el suelo de una sala de las termas", "Otro tritón", None))}
+{foto("2025-12-14-herculano-termas-2", "Una sala de las termas de Herculano con bóveda acanalada, un banco de mármol y un suelo de mosaico, iluminada por una ventana", "El banco", vertical=True)}
+<p>Fuera, en un patio, tres columnas de ladrillo pintadas de rojo delante de una pared naranja, y en otra sala, bajo una cubierta de cristal, paredes enteras de frescos con Hércules y otros dioses en rojo, azul y blanco.</p>
+{pareja(("2025-12-14-herculano-columnas", "Un pórtico de Herculano con tres columnas estriadas pintadas de rojo delante de una pared naranja y pinos detrás", "Columnas rojas", None), ("2025-12-14-herculano-augustales", "Una sala de Herculano bajo una cubierta de cristal con grandes frescos de dioses en rojo, azul y blanco", "Frescos de dioses", None))}
+
+<h2>La antigua playa</h2>
+<p>En la parte baja, sobre una terraza, una estatua de mármol de un hombre con armadura y el brazo levantado: un benefactor de la ciudad. Y debajo, lo que fue la orilla del mar. Hoy el agua está lejos, pero en el año 79 aquí había una playa y unos almacenes abovedados donde se guardaban las barcas.</p>
+{foto("2025-12-14-herculano-balbo", "Estatua de mármol de un hombre con armadura y el brazo extendido sobre un pedestal, junto al muro de la antigua orilla de Herculano", "Sobre la antigua orilla", vertical=True)}
+<p>Durante mucho tiempo se pensó que los habitantes de Herculano habían conseguido escapar, porque casi no se encontraron cuerpos en la ciudad. Hasta que se excavó la playa. En esos almacenes se habían refugiado cientos de personas esperando que los rescataran por mar. Allí siguen sus esqueletos, amontonados, unos sobre otros, tal como los encontró la nube ardiente. En Pompeya vi sus moldes de yeso; aquí son huesos de verdad.</p>
+{foto("2025-12-14-herculano-esqueletos", "Esqueletos amontonados en el suelo de uno de los almacenes abovedados de la antigua playa de Herculano", "Esperaban un barco", vertical=True)}
+<p class="remate">Pompeya te enseña cómo era una ciudad romana. Herculano te deja entrar en sus casas. Y en la orilla, te recuerda que nadie tuvo tiempo de salir. Es mi última visita en Italia, y no se me ocurre una despedida más honda.</p>
+"""
+
+
+def cuerpo_vuelta_2025():
+    return f"""
+<p>Se acabó. Después de casi cuatro meses de estancia en la Bocconi, hoy cargo el coche en Milán y pongo rumbo a casa. Toca deshacer la carretera que hice en agosto por la Costa Azul, esta vez sin paradas para hacer turismo.</p>
+<p>Pero el viaje tiene una última sorpresa: el coche se me avería. Acabo en Barcelona, donde me dan un coche de sustitución en la estación de Sants, y no me queda otra que pasar la noche aquí.</p>
+<p>Y como no hay mal que por bien no venga, la noche termina en la plaza de Cataluña con Guillem, debajo de las luces de Navidad, que cuelgan sobre la plaza como una lluvia de colores.</p>
+{foto("2025-12-17-barcelona-guillem", "Selfie de Aitor con Guillem de noche en la plaza de Cataluña de Barcelona, con luces de Navidad de colores colgando", "Con Guillem en la plaza de Cataluña", vertical=True)}
+<p class="remate">Empecé esta aventura en Barcelona, en agosto, viendo a Gaudí de noche. La termino también en Barcelona, de noche, con un coche que no es el mío. Italia, gracias por todo.</p>
+"""
+
+
+CUERPOS_VIAJES["herculano-la-ciudad-que-no-tuvo-tiempo"] = cuerpo_herculano_2025
+CUERPOS_VIAJES["vuelta-a-casa-noche-en-barcelona"] = cuerpo_vuelta_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
