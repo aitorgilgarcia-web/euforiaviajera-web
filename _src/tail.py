@@ -2917,7 +2917,8 @@ whv_body = hoja(f"""      <div class="cuerpo">
         <h2>Las etapas</h2>
         <ul>
 {etapas_nav}
-          <li><a href="/experiencias/">Otros viajes</a></li>
+          <li><a href="/los-anos-en-valencia/">Siguiente etapa: Valencia</a></li>
+          <li><a href="/experiencias/">Todas las etapas</a></li>
         </ul>
       </aside>
       </div>
@@ -2988,27 +2989,7 @@ else:
         <p>Aquí irán los viajes que vinieron después: cada uno con su historia y sus fotos. El primero está en camino.</p>
       </div>"""
 
-primera = ARTICULOS[0]
-exp_body = hoja(f"""      <a class="bloque-whv aparece" href="/working-holiday-visa/">
-        <div class="bloque-whv-foto">{img("wanaka-roys-peak", "Vista desde Roys Peak, Wanaka", sizes="(max-width:980px) 100vw, 45vw", pos="55% 40%")}</div>
-        <div class="bloque-whv-texto">
-          <span class="sello sello-claro">Etapa cerrada · 2017–2019</span>
-          <h2>El diario de la Working Holiday</h2>
-          <p>Nueva Zelanda, Australia y el sudeste asiático en {WHV_N} capítulos. Una etapa completa, con su principio y su final, que tiene su propia sección.</p>
-          <span class="enlace-claro">Ver el diario completo</span>
-        </div>
-      </a>
-
-      <div class="cabecera-seccion cabecera-viajes">
-        <div><span class="mano etiqueta-mano">Después de la Working Holiday</span><h2>Otros viajes</h2><p class="lead">Los viajes que vinieron después, contados uno a uno.</p></div>
-      </div>
-{viajes_html}""")
-write("experiencias/index.html", page("/experiencias/", "Experiencias | Euforia Viajera",
-      "Viajes contados sin prisa. El diario completo de la Working Holiday Visa (2017–2019) y los viajes que vinieron después.",
-      hero_pagina("vietnam-lago", "Paisaje de Vietnam con lago y montañas", "Experiencias",
-                  "Viajes contados sin prisa. La Working Holiday tiene su propio diario; aquí empiezan todos los demás.",
-                  kicker="Historias viajeras", pie=("Vietnam", ""), pos="50% 60%"),
-      exp_body))
+# La página /experiencias/ se genera al final (necesita dimg y las etapas).
 
 # ---------------- Sobre mí ----------------
 sobre_body = hoja("""      <div class="cuerpo">
@@ -9351,11 +9332,12 @@ CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: 
 def pagina_articulo(a, prev=None, coleccion=None):
     """Genera la página de un capítulo de la Working Holiday (coleccion=None) o de un viaje (coleccion=VIAJES)."""
     es_whv = coleccion is None
-    lista = ARTICULOS if es_whv else sorted(coleccion, key=lambda v: v["fecha"])
+    et = None if es_whv else etapa_de(a)
+    lista = ARTICULOS if es_whv else articulos_etapa(et)
     url = f"/experiencias/{a['slug']}/"
     hf, halt, hpos = a["hero"]
     kicker = (f"Diario de la Working Holiday · <time datetime=\"{a['fecha']}\">{a['fecha_txt']}</time>" if es_whv
-              else f"<time datetime=\"{a['fecha']}\">{a['fecha_txt']}</time>")
+              else f"{et['nombre']} · <time datetime=\"{a['fecha']}\">{a['fecha_txt']}</time>")
     hero = f"""  <section class="hero hero-pagina hero-articulo">
     <div class="hero-foto">{dimg(hf, halt, sizes="100vw", eager=True, pos=hpos)}</div>
     <div class="wrap hero-inner">
@@ -9386,10 +9368,25 @@ def pagina_articulo(a, prev=None, coleccion=None):
       <aside class="siguiente fin-etapa aparece" aria-label="Fin de la Working Holiday">
         <span class="mano">Fin de la Working Holiday</span>
         <h2>Aquí termina esta etapa</h2>
-        <p>{WHV_N} capítulos, de noviembre de 2017 a junio de 2019. Gracias por haberla leído hasta el final. Los viajes que vinieron después se cuentan aparte.</p>
+        <p>{WHV_N} capítulos, de noviembre de 2017 a junio de 2019. Gracias por haberla leído hasta el final. Lo que vino después se cuenta en su propia etapa.</p>
         <div class="acciones-fila">
           <a class="btn btn-claro" href="/working-holiday-visa/">Volver al índice del diario</a>
-          <a class="btn btn-linea" href="/experiencias/">Ver otros viajes</a>
+          <a class="btn btn-linea" href="/los-anos-en-valencia/">Siguiente etapa: los años en Valencia</a>
+        </div>
+      </aside>"""
+    else:
+        k = ETAPAS_VIAJES.index(et)
+        sig_et = ETAPAS_VIAJES[k + 1] if k + 1 < len(ETAPAS_VIAJES) else None
+        boton2 = (f'<a class="btn btn-linea" href="{sig_et["url"]}">Siguiente etapa: {sig_et["nombre"].lower() if sig_et["nombre"].startswith("Los") else sig_et["nombre"]}</a>'
+                  if sig_et else '<a class="btn btn-linea" href="/experiencias/">Ver todas las etapas</a>')
+        sig_html = f"""
+      <aside class="siguiente fin-etapa aparece" aria-label="Fin de la etapa">
+        <span class="mano">Fin de {et['nombre'][0].lower() + et['nombre'][1:]}</span>
+        <h2>Aquí termina esta etapa</h2>
+        <p>{len(lista)} artículos, {et['cuando_largo']}. {et['cierre']}</p>
+        <div class="acciones-fila">
+          <a class="btn btn-claro" href="{et['url']}">Volver al índice de la etapa</a>
+          {boton2}
         </div>
       </aside>"""
     prev_txt = "Capítulo anterior" if es_whv else "Anterior"
@@ -9397,12 +9394,13 @@ def pagina_articulo(a, prev=None, coleccion=None):
     if es_whv:
         chip = f'<span class="chip chip-lago">Capítulo {a["cap"]} de {WHV_N}</span>\n          <a class="sello" href="/working-holiday-visa/">Working Holiday · 2017–2019</a>'
         pie_links = ('\n          <a class="enlace" href="/working-holiday-visa/">Índice de la Working Holiday</a>'
-                     '\n          <a class="enlace" href="/experiencias/">Otros viajes</a>')
+                     '\n          <a class="enlace" href="/experiencias/">Todas las etapas</a>')
         cuerpo = CUERPOS[a['cap']]()
         actual = '<a href="/working-holiday-visa/">Working Holiday Visa</a>'
     else:
-        chip = f'<span class="chip chip-lago">{a["viaje"]}</span>'
-        pie_links = '\n          <a class="enlace" href="/experiencias/">Volver a experiencias</a>'
+        chip = f'<span class="chip chip-lago">{a["viaje"]}</span>\n          <a class="sello" href="{et["url"]}">{et["nombre"]} · {et["cuando"]}</a>'
+        pie_links = (f'\n          <a class="enlace" href="{et["url"]}">Índice de {et["nombre"][0].lower() + et["nombre"][1:]}</a>'
+                     '\n          <a class="enlace" href="/experiencias/">Todas las etapas</a>')
         cuerpo = CUERPOS_VIAJES[a['slug']]()
         actual = '<a href="/experiencias/">Experiencias</a>'
     body = f"""  <div class="hoja">
@@ -9422,7 +9420,8 @@ def pagina_articulo(a, prev=None, coleccion=None):
   </div>"""
     html = page(url, f"{a['titulo']} | Euforia Viajera", a["desc"], hero, body)
     og_img = f"https://euforiaviajera.es/assets/img/diario/{hf}-1600.webp"
-    serie = ',"isPartOf":{"@type":"CreativeWorkSeries","name":"Diario de la Working Holiday Visa (2017–2019)"}' if es_whv else ""
+    serie = (',"isPartOf":{"@type":"CreativeWorkSeries","name":"Diario de la Working Holiday Visa (2017–2019)"}' if es_whv
+             else ',"isPartOf":{"@type":"CreativeWorkSeries","name":"' + et["nombre"] + ' (' + et["cuando"] + ')"}')
     extra = f"""  <link rel="canonical" href="https://euforiaviajera.es{url}">
   <meta property="og:type" content="article">
   <meta property="og:title" content="{a['titulo']}">
@@ -9436,6 +9435,173 @@ def pagina_articulo(a, prev=None, coleccion=None):
     # marca en el menú la sección a la que pertenece
     html = html.replace(actual, actual.replace('<a ', '<a aria-current="page" ', 1), 1)
     write(f"experiencias/{a['slug']}/index.html", html)
+
+
+# ================= Etapas después de la Working Holiday =================
+# Cada artículo de VIAJES cae en una etapa por su fecha. Cada etapa tiene su índice propio,
+# como la Working Holiday, y sus artículos se encadenan solo dentro de la etapa.
+ETAPAS_VIAJES = [
+    {"id": "valencia", "url": "/los-anos-en-valencia/", "nombre": "Los años en Valencia", "cuando": "2019–2025",
+     "cuando_largo": "de enero de 2020 a abril de 2025",
+     "sello": "Etapa cerrada · junio de 2019 a julio de 2025",
+     "h2": "Seis años con base en Valencia",
+     "lead": "En junio de 2019 volví de la Working Holiday con un trabajo esperándome en Valencia, y allí viví hasta el 31 de julio de 2025.",
+     "texto": "Desde allí salían las escapadas de fin de semana y de un día por la Comunitat y alrededores y, más tarde, viajes más largos: Marruecos, Portugal, Castilla y León y Cracovia. Todo contado como un diario, en el momento en que pasaba.",
+     "cierre": "Después llegó Milán, y eso se cuenta en su propia etapa.",
+     "cifras": [("años", "6"), ("países", "4")],
+     "hero": ("2021-12-05-xativa-castillo", "El castillo de Xàtiva sobre una colina rocosa", "50% 45%"),
+     "pie": ("Xàtiva", "Valencia"), "kicker": "Etapa cerrada · 2019–2025",
+     "bloque": ("2022-12-06-peniscola-tejados", "Los tejados rojos y las casas blancas de Peníscola"),
+     "bloque_txt": "Escapadas por la Comunitat Valenciana y alrededores y, después, Marruecos, Portugal, Castilla y León y Cracovia.",
+     "desde": "2019-06-01", "hasta": "2025-07-31",
+     "sub": [("Escapadas cerca de casa", "Enero de 2020 a marzo de 2024", "2019-06-01", "2024-03-31",
+              "Fines de semana y días sueltos: la Comunitat Valenciana, Mallorca, Albarracín y la sierra de Madrid."),
+             ("Más lejos", "Abril de 2024 a abril de 2025", "2024-04-01", "2025-07-31",
+              "Marruecos, Portugal, Castilla y León y Cracovia, con alguna escapada cerca de casa entre medias.")]},
+    {"id": "milan", "url": "/estancia-en-milan/", "nombre": "Estancia en Milán", "cuando": "2025",
+     "cuando_largo": "de agosto a diciembre de 2025",
+     "sello": "Etapa cerrada · agosto a diciembre de 2025",
+     "h2": "Casi cuatro meses en Italia",
+     "lead": "El 1 de septiembre de 2025 empezaba mi estancia internacional del doctorado en la Universidad Bocconi, en Milán, hasta Navidad.",
+     "texto": "Llegué en coche desde Navarra recorriendo la Costa Azul y, desde Milán, fui en tren a Florencia, Roma, Venecia, Verona y Nápoles. Entre medias, seminarios, aperitivos en español y amigos nuevos.",
+     "cierre": "Gracias por haberla leído hasta el final.",
+     "cifras": [("meses", "4"), ("países", "4")],
+     "hero": ("2025-10-18-duomo-fachada", "El costado del Duomo de Milán con la luz dorada de la tarde", "50% 40%"),
+     "pie": ("Duomo", "Milán"), "kicker": "Etapa cerrada · agosto a diciembre de 2025",
+     "bloque": ("2025-12-06-venecia-accademia", "El Gran Canal de Venecia desde el puente de la Accademia"),
+     "bloque_txt": "La Costa Azul en coche, la Bocconi y, desde Milán, Florencia, Roma, Venecia, Verona y Nápoles.",
+     "desde": "2025-08-01", "hasta": "2025-12-31",
+     "sub": [("El camino: la Costa Azul", "Agosto de 2025", "2025-08-01", "2025-08-31",
+              "De Barcelona a Génova en coche, una ciudad por día, camino de Milán."),
+             ("Instalarme en Milán", "Septiembre y octubre de 2025", "2025-09-01", "2025-10-31",
+              "La Bocconi, los seminarios, Armani, Leonardo, el Duomo y el lago de Como."),
+             ("Florencia, Pisa y Roma", "Noviembre de 2025", "2025-11-01", "2025-11-30",
+              "Un puente en la Toscana y la visita de Héctor y Manuela a Roma."),
+             ("Las últimas semanas", "Diciembre de 2025", "2025-12-01", "2025-12-31",
+              "Un free tour por Milán, los aperitivos, Venecia, Verona, Nápoles y la vuelta a casa.")]},
+]
+
+
+def etapa_de(v):
+    for e in ETAPAS_VIAJES:
+        if e["desde"] <= v["fecha"] <= e["hasta"]:
+            return e
+    raise ValueError("Artículo sin etapa: " + v["slug"])
+
+
+def articulos_etapa(e):
+    return sorted([v for v in VIAJES if etapa_de(v) is e], key=lambda v: v["fecha"])
+
+
+def hero_diario(foto, alt, h1, p, kicker=None, pie=None, pos=None):
+    k = f'<p class="kicker">{kicker}</p>\n        ' if kicker else ""
+    pf = f'\n      <p class="pie-foto"><span class="mano">{pie[0]}</span><small>{pie[1]}</small></p>' if pie else ""
+    return f"""  <section class="hero hero-pagina">
+    <div class="hero-foto">{dimg(foto, alt, sizes="100vw", eager=True, pos=pos)}</div>
+    <div class="wrap hero-inner">
+      <div>
+        {k}<h1>{h1}</h1>
+        <p>{p}</p>
+      </div>{pf}
+    </div>
+  </section>"""
+
+
+def bloque_subetapa(nombre, cuando, ini, fin, texto, arts):
+    sid = "etapa-" + ini[:7]
+    return f"""      <section class="etapa" id="{sid}">
+        <div class="etapa-cabecera aparece">
+          <span class="meta">{len(arts)} artículos · {cuando}</span>
+          <h2>{nombre}</h2>
+          <p class="lead">{texto}</p>
+        </div>
+        <div class="rejilla-blog">
+""" + "\n".join(entrada_viaje(v) for v in arts) + """
+        </div>
+      </section>"""
+
+
+for e in ETAPAS_VIAJES:
+    arts = articulos_etapa(e)
+    subs = [(n, c, i, f, t, [v for v in arts if i <= v["fecha"] <= f]) for n, c, i, f, t in e["sub"]]
+    nav_sub = "\n".join(f'          <li><a href="#etapa-{i[:7]}">{n}</a></li>' for n, c, i, f, t, a_ in subs)
+    k = ETAPAS_VIAJES.index(e)
+    ant = ('<li><a href="/working-holiday-visa/">Etapa anterior: Working Holiday</a></li>' if k == 0
+           else f'<li><a href="{ETAPAS_VIAJES[k - 1]["url"]}">Etapa anterior: {ETAPAS_VIAJES[k - 1]["nombre"]}</a></li>')
+    sig = (f'\n          <li><a href="{ETAPAS_VIAJES[k + 1]["url"]}">Siguiente etapa: {ETAPAS_VIAJES[k + 1]["nombre"]}</a></li>'
+           if k + 1 < len(ETAPAS_VIAJES) else "")
+    viajes_n = len({v["viaje"] for v in arts})
+    cifras = f'            <li><strong>{len(arts)}</strong><span>artículos</span></li>\n' + "\n".join(
+        f'            <li><strong>{n}</strong><span>{t}</span></li>' for t, n in e["cifras"])
+    body = hoja(f"""      <div class="cuerpo">
+      <div class="texto">
+        <section class="aparece">
+          <span class="sello">{e['sello']}</span>
+          <h2>{e['h2']}</h2>
+          <p class="lead">{e['lead']}</p>
+          <p>{e['texto']}</p>
+          <ul class="cifras">
+{cifras}
+          </ul>
+          <div class="acciones-fila">
+            <a class="btn btn-lago" href="/experiencias/{arts[0]['slug']}/">Empezar por el principio</a>
+            <a class="btn btn-borde" href="/experiencias/{arts[-1]['slug']}/">Leer el final</a>
+          </div>
+        </section>
+      </div>
+      <aside class="lateral">
+        <h2>Las partes</h2>
+        <ul>
+{nav_sub}
+          {ant}{sig}
+          <li><a href="/experiencias/">Todas las etapas</a></li>
+        </ul>
+      </aside>
+      </div>
+      <div class="etapas">
+""" + "\n".join(bloque_subetapa(*s_) for s_ in subs) + """
+      </div>""")
+    hf, halt, hpos = e["hero"]
+    write(e["url"].strip("/") + "/index.html", page(e["url"], f"{e['nombre']} ({e['cuando']}) | Euforia Viajera",
+          f"{e['nombre']}: {e['lead']} {len(arts)} artículos, {viajes_n} viajes.",
+          hero_diario(hf, halt, e["nombre"], e["bloque_txt"], kicker=e["kicker"], pie=e["pie"], pos=hpos), body))
+
+
+# ---------------- Experiencias: índice de etapas ----------------
+def bloque_etapa_hub(href, foto_html, sello, h2, texto, enlace):
+    return f"""      <a class="bloque-whv aparece" href="{href}">
+        <div class="bloque-whv-foto">{foto_html}</div>
+        <div class="bloque-whv-texto">
+          <span class="sello sello-claro">{sello}</span>
+          <h2>{h2}</h2>
+          <p>{texto}</p>
+          <span class="enlace-claro">{enlace}</span>
+        </div>
+      </a>"""
+
+
+bloques = [bloque_etapa_hub("/working-holiday-visa/",
+                            img("wanaka-roys-peak", "Vista desde Roys Peak, Wanaka", sizes="(max-width:980px) 100vw, 45vw", pos="55% 40%"),
+                            "Etapa 1 · 2017–2019", "La Working Holiday",
+                            f"Nueva Zelanda, Australia y el sudeste asiático en {WHV_N} capítulos. Diecinueve meses al otro lado del mundo.",
+                            "Ver el diario completo")]
+for n_, e in enumerate(ETAPAS_VIAJES, start=2):
+    arts = articulos_etapa(e)
+    bf, balt = e["bloque"]
+    bloques.append(bloque_etapa_hub(e["url"], dimg(bf, balt, sizes="(max-width:980px) 100vw, 45vw"),
+                                    f"Etapa {n_} · {e['cuando']}", e["nombre"],
+                                    f"{e['bloque_txt']} {len(arts)} artículos.", "Ver la etapa"))
+exp_body = hoja("""      <div class="cabecera-seccion">
+        <div><span class="mano etiqueta-mano">Desde 2017</span><h2>Tres etapas</h2><p class="lead">Cada etapa de mi vida tiene sus propios viajes. Aquí están ordenadas, de la primera a la última; dentro de cada una, los artículos van en el orden en que pasaron.</p></div>
+      </div>
+""" + "\n\n".join(bloques))
+write("experiencias/index.html", page("/experiencias/", "Experiencias | Euforia Viajera",
+      "Viajes contados sin prisa, en tres etapas: la Working Holiday (2017–2019), los años en Valencia (2019–2025) y la estancia en Milán (2025).",
+      hero_pagina("vietnam-lago", "Paisaje de Vietnam con lago y montañas", "Experiencias",
+                  "Viajes contados sin prisa, ordenados por etapas: la Working Holiday, los años en Valencia y la estancia en Milán.",
+                  kicker="Historias viajeras", pie=("Vietnam", ""), pos="50% 60%"),
+      exp_body))
+print("etapas ok")
 
 
 for a in ARTICULOS:

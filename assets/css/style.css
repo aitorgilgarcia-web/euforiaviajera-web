@@ -489,7 +489,8 @@ a.sello:hover{background:var(--laguna-texto);color:var(--blanco)}
 .bloque-whv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-radius:var(--r-lg);overflow:hidden;background:var(--lago);color:var(--blanco);text-decoration:none;box-shadow:var(--sombra);margin-bottom:clamp(72px,9vw,120px)}
 .bloque-whv-foto img{width:100%;height:100%;min-height:320px;object-fit:cover;transition:transform .7s ease}
 .bloque-whv:hover .bloque-whv-foto img{transform:scale(1.04)}
-.bloque-whv-foto{overflow:hidden}
+.bloque-whv-foto{overflow:hidden;position:relative;min-height:320px}
+.bloque-whv-foto img{position:absolute;inset:0;min-height:0}
 .bloque-whv-texto{padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;justify-content:center}
 .bloque-whv-texto h2{color:var(--blanco);font-size:clamp(2rem,4vw,3rem);margin:0 0 14px}
 .bloque-whv-texto p{color:rgba(255,255,255,.85);margin:0 0 20px}
@@ -500,4 +501,4 @@ a.sello:hover{background:var(--laguna-texto);color:var(--blanco)}
 .vacio p:last-child{margin:0;color:var(--piedra)}
 .fin-etapa{transform:none}
 .fin-etapa .btn-linea{border-color:rgba(255,255,255,.6)}
-@media (max-width:760px){.bloque-whv{grid-template-columns:1fr}.bloque-whv-foto img{min-height:220px;aspect-ratio:16/10}}
+@media (max-width:760px){.bloque-whv{grid-template-columns:1fr}.bloque-whv-foto{min-height:0;aspect-ratio:16/10}}
