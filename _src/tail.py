@@ -2288,13 +2288,26 @@ VIAJES = [
         "viaje": "Costa Azul, 2025",
         "fecha": "2025-08-31", "fecha_txt": "31 de agosto de 2025",
         "titulo": "Génova: Colón, palacios y rayas",
-        "lead": "Última etapa antes de Milán. El monumento a Colón, una iglesia forrada de oro, el patio del Palacio Tursi, la fuente de la Piazza De Ferrari y una catedral a rayas blancas y negras. Mañana empieza la Bocconi.",
+        "lead": "Última etapa antes de Milán. El monumento a Colón, una iglesia forrada de oro, el patio del Palacio Tursi, la fuente de la Piazza De Ferrari y una catedral a rayas blancas y negras.",
         "desc": "Agosto de 2025: última etapa de la ruta en coche hacia Milán. Génova: el monumento a Colón, la via Balbi, la Annunziata, el Palacio Tursi, la Piazza De Ferrari, el Palacio Ducal y la catedral de San Lorenzo.",
         "resumen": "Colón, la Annunziata, la Piazza De Ferrari y la catedral a rayas: última parada antes de Milán.",
-        "desde": "Escrito en Génova, la última noche del viaje",
+        "desde": "Escrito en Génova",
         "hero": ("2025-08-31-genova-ferrari-panoramica", "Panorámica de la Piazza De Ferrari de Génova con la fuente en el centro", "50% 55%"),
         "pie_hero": ("Génova", "Italia"),
         "card": ("2025-08-31-genova-san-lorenzo-yo", "Delante de la catedral a rayas de San Lorenzo en Génova"),
+    },
+    {
+        "slug": "genova-la-casa-de-colon-y-el-puerto",
+        "viaje": "Costa Azul, 2025",
+        "fecha": "2025-08-31", "fecha_txt": "31 de agosto de 2025",
+        "titulo": "Génova: la casa de Colón y el puerto",
+        "lead": "La tarde del último día del viaje. Los palacios de la via Garibaldi, una iglesia construida encima de unas tiendas, la casa donde Colón pasó su infancia y el Porto Antico. Mañana empieza la Bocconi.",
+        "desc": "Agosto de 2025: segunda parte del día en Génova. Los Palazzi dei Rolli de la via Garibaldi, el Gesù, San Pietro in Banchi, la Casa di Colombo y el Porto Antico.",
+        "resumen": "Los palacios de la via Garibaldi, la casa de Colón y el puerto: última tarde antes de Milán.",
+        "desde": "Escrito en Génova, la última noche del viaje",
+        "hero": ("2025-08-31-genova-porto-antico", "El Porto Antico de Génova con veleros, grúas y la ciudad en las colinas", "50% 55%"),
+        "pie_hero": ("Génova", "Italia"),
+        "card": ("2025-08-31-genova-palazzo-rosso", "La fachada roja del Palazzo Rosso en la via Garibaldi de Génova"),
     },
 ]
 CUERPOS_VIAJES = {}
@@ -7902,11 +7915,47 @@ def cuerpo_genova_2025():
 <h2>La catedral a rayas</h2>
 <p>Y para terminar, la catedral de San Lorenzo. Imposible confundirla: entera a rayas de mármol blanco y negro, con tres portadas que parecen tableros de ajedrez, un rosetón enorme y dos leones de piedra vigilando las escaleras.</p>
 {pareja(("2025-08-31-genova-san-lorenzo", "La catedral de San Lorenzo con su fachada a rayas blancas y negras, rosetón y tres portadas", "San Lorenzo", None), ("2025-08-31-genova-san-lorenzo-yo", "De pie con polo blanco delante de la fachada a rayas de la catedral de San Lorenzo", "Delante de la catedral", None))}
-<p class="remate">Siete días, siete ciudades y una costa entera recorrida en coche desde Navarra. Mañana, Milán. Empieza la Bocconi.</p>
+<p class="remate">Una mañana de mármol, oro y rayas. Y la tarde todavía no ha terminado.</p>
 """
 
 
 CUERPOS_VIAJES["genova-colon-palacios-y-rayas"] = cuerpo_genova_2025
+
+
+def cuerpo_genova2_2025():
+    return f"""
+<p>La tarde todavía da para más. Antes de volver al coche, quiero ver la Génova de los palacios con calma, la casa donde creció Colón y el puerto.</p>
+
+<h2>La calle de los palacios</h2>
+<p>Vuelvo a la via Garibaldi, la antigua Strada Nuova. En el siglo XVI las grandes familias de banqueros genoveses levantaron aquí sus palacios, uno al lado del otro, y la República los usaba para alojar a reyes, papas y embajadores de paso. Hoy forman parte de los Palazzi dei Rolli, Patrimonio de la Humanidad.</p>
+{pareja(("2025-08-31-genova-palazzo-rosso", "La fachada roja del Palazzo Rosso con pancartas de los Musei di Strada Nuova y la bandera italiana", "El Palazzo Rosso", None), ("2025-08-31-genova-palazzo-bianco", "La portada del Palazzo Bianco con la inscripción Galleria Brignole-Sale De Ferrari y una pancarta del museo", "El Palazzo Bianco", None))}
+<p>El Palazzo Rosso y el Palazzo Bianco, rojo uno y crema el otro, son hoy museos. Enfrente, el Palacio Tursi, el del patio de esta mañana, con la palabra «Municipio» sobre la portada y el escudo de la cruz roja de Génova.</p>
+{foto("2025-08-31-genova-tursi-fachada", "La portada del Palacio Tursi con columnas de mármol, la palabra Municipio y el escudo de Génova, con banderas encima", "El Municipio", vertical=True)}
+<p>Cada fachada es distinta. Una verde clara con angelotes de mármol sobre la puerta; otra pintada al fresco, con figuras que el tiempo ha ido borrando; otra gris azulada cubierta de estucos y guirnaldas; otra amarilla con un balcón corrido sobre la calle.</p>
+{pareja(("2025-08-31-genova-garibaldi-12", "Un palacio de fachada verde clara con una portada de mármol y angelotes, en la via Garibaldi", "Via Garibaldi, 12", None), ("2025-08-31-genova-fachada-frescos", "Una fachada pintada al fresco con figuras desvaídas, rejas de hierro y banderas", "Frescos en la fachada", None))}
+{pareja(("2025-08-31-genova-fachada-estucos", "Un palacio con fachada gris azulada cubierta de estucos, guirnaldas y figuras aladas", "Estucos", None), ("2025-08-31-genova-fachada-amarilla", "Un palacio amarillo con un largo balcón de balaustrada sobre la calle estrecha", "Balcón corrido", None))}
+{foto("2025-08-31-genova-meridiana", "El Palazzo della Meridiana, de fachada clara con contraventanas verdes, con mariposas de colores colgadas delante", "El Palazzo della Meridiana", vertical=True)}
+
+<h2>Una iglesia encima de las tiendas</h2>
+<p>Bajando hacia el puerto, dos iglesias que no se parecen en nada. La del Gesù, de los jesuitas, en la plaza junto al Palacio Ducal, con una fachada de piedra rosada, una cúpula y un campanario con reloj. Y San Pietro in Banchi, en plena zona de comercio, que es una rareza: la iglesia está en alto y debajo hay tiendas, una ferretería y otra de menaje. Las construyeron así para pagar la iglesia con los alquileres. Muy genovés.</p>
+{pareja(("2025-08-31-genova-gesu", "La iglesia del Gesù con fachada de piedra rosada, cúpula y campanario con reloj, con gente paseando delante", "El Gesù", None), ("2025-08-31-genova-banchi", "La iglesia de San Pietro in Banchi en alto, con su escalinata y tiendas en la planta baja", "San Pietro in Banchi", None))}
+
+<h2>La casa de Colón</h2>
+<p>Junto a la Porta Soprana, entre las torres de la vieja muralla, hay una casita de piedra cubierta de hiedra. Es la casa de Colón. Por dentro es pequeña y sencilla: suelo de ladrillo en espiga, vigas de madera, paredes desconchadas, una ventana con reja. Según el panel, aquí pasó su infancia, en la casa de su padre, que era tejedor. Han preparado una mesa como la de entonces: mantel de lino, jarras de barro, fruta y unos vasos de cristal verde.</p>
+{foto("2025-08-31-genova-colombo-sala", "Una sala de la Casa di Colombo con suelo de ladrillo, vigas de madera, ventanas y un panel naranja que explica la casa", "La Casa di Colombo", vertical=True)}
+{pareja(("2025-08-31-genova-colombo-mesa", "Una mesa con mantel de lino, jarras de barro, vasos verdes y fruta, junto a una ventana abierta a un olivo", "La mesa", None), ("2025-08-31-genova-colombo-reja", "Un rincón de paredes desconchadas con una ventana con reja de hierro", "Paredes con historia", None))}
+<p>Por la mañana he visto a Colón convertido en estatua de mármol. Aquí es solo un niño en una casa humilde, a cuatro calles del puerto desde el que todo empezó.</p>
+
+<h2>El puerto</h2>
+<p>Y el puerto, claro. El Porto Antico, que se renovó para la Expo de 1992, quinientos años después del viaje de Colón: grúas antiguas convertidas en decorado, veleros, una piscina flotante y, al fondo, un crucero gigante. Detrás, la ciudad trepando por la montaña, casa sobre casa.</p>
+{foto("2025-08-31-genova-porto-antico", "El Porto Antico de Génova con veleros, lanchas, grúas antiguas y un crucero enorme, con la ciudad subiendo por las colinas detrás", "El Porto Antico", ancha=True)}
+<p>Termino donde empecé, en la estación de Principe, con su pórtico de columnas y los cables de los trolebuses cruzando el cielo. Vuelvo al coche. Es la última vez que lo arranco en este viaje antes de llegar a casa nueva.</p>
+{foto("2025-08-31-genova-principe", "La fachada de la estación Genova Piazza Principe con pórtico de columnas, un autobús y cables de trolebús", "Principe, de vuelta", ancha=True)}
+<p class="remate">Siete días, siete ciudades y una costa entera recorrida en coche desde Navarra. Mañana, Milán. Empieza la Bocconi.</p>
+"""
+
+
+CUERPOS_VIAJES["genova-la-casa-de-colon-y-el-puerto"] = cuerpo_genova2_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
