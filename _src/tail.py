@@ -1945,6 +1945,45 @@ VIAJES = [
         "pie_hero": ("Tamraght", "Marruecos"),
         "card": ("2024-04-05-tamraght-dunas", "Una playa enorme de arena dorada con una valla de madera sobre la duna, un tamarisco y una roca en la orilla"),
     },
+    {
+        "slug": "marruecos-agadir-desde-la-kasbah",
+        "viaje": "Marruecos, 2024",
+        "fecha": "2024-04-06", "fecha_txt": "Abril de 2024",
+        "titulo": "Marruecos: Agadir desde la kasbah",
+        "lead": "Una muralla blanca en lo alto de un monte, camellos esperando turistas y, a los pies, una bahía inmensa de arena dorada. Agadir se ve mejor desde arriba. Y después, abajo: mezquitas, un zoco lleno de vida y la playa vacía al final del día.",
+        "desc": "Abril de 2024: día en Agadir. La kasbah de Agadir Oufella con la bahía y el puerto a los pies, las mezquitas, el zoco y la playa al caer la tarde. Segundo capítulo del viaje a Marruecos.",
+        "resumen": "La bahía de Agadir desde la kasbah, mezquitas, un zoco lleno de vida y la playa al final del día.",
+        "desde": "Escrito en Tamraght",
+        "hero": ("2024-04-06-agadir-bahia", "La bahía de Agadir desde lo alto de la kasbah: una playa curva de arena dorada, la ciudad blanca y el puerto deportivo con casas de tejados rojos", "50% 60%"),
+        "pie_hero": ("Agadir", "Marruecos"),
+        "card": ("2024-04-06-agadir-yo-muro", "Sentado sonriendo en el muro de piedra del mirador de la kasbah, con la bahía de Agadir detrás"),
+    },
+    {
+        "slug": "marruecos-un-dia-de-surf",
+        "viaje": "Marruecos, 2024",
+        "fecha": "2024-04-08", "fecha_txt": "Abril de 2024",
+        "titulo": "Marruecos: un día de surf",
+        "lead": "Neopreno, una tabla verde más alta que yo y el Atlántico rompiendo en la orilla. El día que había venido a buscar a Marruecos.",
+        "desc": "Abril de 2024: día de surf en la costa de Tamraght, con neopreno y tabla, frente a las olas del Atlántico. Tercer capítulo del viaje a Marruecos.",
+        "resumen": "Neopreno, una tabla más alta que yo y las olas del Atlántico: el día de surf.",
+        "desde": "Escrito en Tamraght",
+        "hero": ("2024-04-08-surf-tabla", "Con neopreno negro y el pulgar hacia arriba junto a una tabla de surf verde clavada en la arena, con las olas detrás", "50% 35%"),
+        "pie_hero": ("Tamraght", "Marruecos"),
+        "card": ("2024-04-08-surf-tabla", "Con neopreno negro y el pulgar hacia arriba junto a una tabla de surf verde clavada en la arena"),
+    },
+    {
+        "slug": "marruecos-marrakech-la-ciudad-roja",
+        "viaje": "Marruecos, 2024",
+        "fecha": "2024-04-09", "fecha_txt": "Abril de 2024",
+        "titulo": "Marruecos: Marrakech, la ciudad roja",
+        "lead": "Un autobús de madrugada desde Agadir, cabras subidas a los árboles en mitad del camino y, al llegar, la ciudad roja: el minarete de la Koutoubia, zocos que no se acaban, un cuscús y la plaza Jemaa el-Fna empezando a despertar.",
+        "desc": "Abril de 2024: excursión en autobús de Agadir a Marrakech. Las cabras en los arganes, la mezquita Koutoubia, los zocos de la medina, un cuscús y la plaza Jemaa el-Fna. Cuarto capítulo del viaje a Marruecos.",
+        "resumen": "Cabras en los árboles, la Koutoubia, los zocos de la medina y la plaza Jemaa el-Fna.",
+        "desde": "Escrito en el autobús de vuelta a Agadir",
+        "hero": ("2024-04-09-marrakech-koutoubia", "El minarete de la Koutoubia, alto y de piedra rojiza, bajo un cielo azul intenso, con palmeras y una plaza delante", "50% 35%"),
+        "pie_hero": ("Marrakech", "Marruecos"),
+        "card": ("2024-04-09-marrakech-cabras-arbol", "Un argán a contraluz con una docena de cabras subidas a sus ramas"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -6566,11 +6605,103 @@ def cuerpo_tamraght_2024():
 <h2>El primer atardecer</h2>
 <p>Y para cerrar el primer día completo, el atardecer. El cielo se vuelve naranja, el sol baja redondo y perfecto hacia el horizonte y su reflejo se estira sobre la arena mojada. Alguien pasea por la orilla. Un niño corre hacia las olas. Yo me quedo mirando, con esa sensación que no tenía desde hacía años: la de estar lejos de casa y sentirme exactamente donde quiero estar.</p>
 {foto("2024-04-05-tamraght-atardecer", "El sol bajando sobre el Atlántico en un cielo naranja, con su reflejo en la arena mojada y una persona caminando por la playa", "El primer atardecer", vertical=True)}
-<p class="remate">Cinco años después, otra vez en la carretera. Y esto no ha hecho más que empezar.</p>
+<p class="remate">Cinco años después, otra vez en la carretera. Y mañana, Agadir.</p>
 """
 
 
 CUERPOS_VIAJES["marruecos-tamraght-olas-y-un-hostel-junto-al-mar"] = cuerpo_tamraght_2024
+
+
+def cuerpo_agadir_2024():
+    return f"""
+<p>Hoy cambio la playa de Tamraght por la ciudad. Agadir está a un paso, al sur, y tiene una forma muy clara de presentarse: desde arriba.</p>
+
+{trayecto(["Tamraght", "Agadir", "Tamraght"], 1, estoy=True)}
+
+<h2>La kasbah en lo alto</h2>
+<p>Sobre un monte que domina toda la ciudad está la kasbah de Agadir Oufella. Una muralla blanca, almenada, con contrafuertes enormes y una puerta en arco al fondo de una cuesta empedrada. En la explanada de delante, un par de camellos tumbados con mantas de colores esperan a que algún turista se anime a subir. El cielo, blanco de calima, lo vuelve todo un poco irreal.</p>
+{foto("2024-04-06-agadir-kasbah", "La muralla blanca almenada de la kasbah de Agadir Oufella sobre una explanada empedrada, con camellos tumbados y turistas paseando", "La muralla de la kasbah", ancha=True)}
+<p>Esta kasbah es casi todo lo que quedó de la ciudad vieja. En 1960 un terremoto destruyó Agadir en cuestión de segundos, y la ciudad se levantó de nuevo un poco más al sur. Por eso abajo todo es nuevo, ancho y blanco.</p>
+
+<h2>La bahía a los pies</h2>
+<p>Y desde el mirador, la recompensa. Una bahía enorme en forma de media luna, con una playa de arena dorada que se pierde en el horizonte, la ciudad blanca detrás y, justo debajo, el puerto deportivo con sus casas de tejados rojos y los veleros amarrados.</p>
+{foto("2024-04-06-agadir-bahia", "La bahía de Agadir desde lo alto de la kasbah: una playa curva de arena dorada, la ciudad blanca y el puerto deportivo con casas de tejados rojos", "La bahía de Agadir", ancha=True)}
+{pareja(("2024-04-06-agadir-yo-muro", "Sentado sonriendo en el muro de piedra del mirador, con la bahía de Agadir detrás", "En el mirador", None), ("2024-04-06-agadir-yo-mirando", "Sentado en el muro mirando hacia la bahía y la ciudad", "Mirando la bahía", None))}
+<p>Hacia el otro lado, el puerto pesquero. Cientos de barcos apretados unos contra otros, naves industriales, diques que se meten en el mar. Uno de los puertos de pesca más importantes del país, y desde aquí arriba parece una maqueta.</p>
+{foto("2024-04-06-agadir-puerto", "El puerto pesquero de Agadir desde arriba, con cientos de barcos amarrados, diques y naves bajo un cielo de calima", "El puerto pesquero", ancha=True)}
+
+<h2>Mezquitas y zoco</h2>
+<p>Ya abajo, en la ciudad, la gran mezquita. Un minarete alto y estrecho, con celosías talladas en piedra, y una puerta de herradura enmarcada en azulejos verdes. Me quedo en la escalinata mientras los fieles entran descalzos.</p>
+{pareja(("2024-04-06-agadir-minarete", "Un minarete alto con celosías de piedra tallada junto a la fachada decorada de una mezquita", "El minarete", None), ("2024-04-06-agadir-mezquita-yo", "De pie ante la escalinata de una mezquita con una gran puerta de herradura enmarcada en azulejos verdes, mientras dos hombres entran", "En la puerta de la mezquita", None))}
+<p>Y después, el zoco. Primero una plaza con palmeras, otra mezquita de minarete claro y puestos de ropa extendidos por el suelo, con gente regateando bajo el sol. Luego, bajo un techo azul de celosías, pasillos interminables de chilabas, camisetas de fútbol, telas brillantes y un río de gente que no para.</p>
+{foto("2024-04-06-agadir-mezquita-mercado", "Una plaza con palmeras y un minarete claro, con puestos de ropa en el suelo y mucha gente comprando", "La plaza del mercado", vertical=True)}
+{foto("2024-04-06-agadir-zoco", "Un pasillo cubierto del zoco con techo azul de celosías, tiendas de ropa y telas de colores a los lados y mucha gente caminando", "El zoco", ancha=True)}
+
+<h2>La playa al final del día</h2>
+<p>Para terminar, bajo a la playa. A esta hora está casi vacía: arena lisa, cientos de gaviotas descansando, las casas blancas del puerto deportivo encendidas de rosa con la última luz. Y en el monte, sobre la ladera, la kasbah que he visitado por la mañana, con las letras gigantes en árabe que se ven desde toda la ciudad.</p>
+{foto("2024-04-06-agadir-playa-monte", "La playa de Agadir casi vacía con gaviotas sobre la arena, edificios blancos y el monte de la kasbah con letras gigantes en la ladera", "La kasbah, desde la playa", ancha=True)}
+{foto("2024-04-06-agadir-playa-marina", "Gaviotas en la arena de la playa frente a los edificios blancos del puerto deportivo, iluminados de rosa al caer la tarde", "Gaviotas y luz rosa", ancha=True)}
+<p class="remate">Una ciudad que se levantó de cero después de perderlo todo. Algo sé yo de eso.</p>
+"""
+
+
+def cuerpo_surf_2024():
+    return f"""
+<p>He venido a Marruecos con una idea fija, y hoy le toca. Día de surf.</p>
+
+<h2>La revancha</h2>
+<p>Mi historia con el surf viene de lejos. Mi <a href="/experiencias/mi-primera-ola-en-piha/">primera ola en Piha</a>, en Nueva Zelanda. Otra tarde peleándome con el agua en <a href="/experiencias/surf-en-bondi-beach/">Bondi</a>. Y desde entonces, cinco años sin pisar una tabla. Esta costa, con olas largas y constantes, es de las mejores del mundo para volver a intentarlo.</p>
+<p>Así que neopreno negro, una tabla verde de espuma bastante más alta que yo, y a la playa. Las olas rompen blancas en la orilla, hay gente en el agua por todas partes y, a la derecha, unas rocas oscuras cierran la cala.</p>
+{foto("2024-04-08-surf-tabla", "Con neopreno negro y el pulgar hacia arriba junto a una tabla de surf verde clavada en la arena, con las olas y unas rocas detrás", "Listo para el agua", vertical=True)}
+<p>No voy a contar cuántas veces me caí ni cuánta agua salada tragué. Esa foto, con el pulgar hacia arriba, lo dice todo.</p>
+<p class="remate">Cinco años después, otra vez en el agua. A veces lo importante no es ponerse de pie a la primera. Es volver a meterse.</p>
+"""
+
+
+CUERPOS_VIAJES["marruecos-agadir-desde-la-kasbah"] = cuerpo_agadir_2024
+CUERPOS_VIAJES["marruecos-un-dia-de-surf"] = cuerpo_surf_2024
+
+
+def cuerpo_marrakech_2024():
+    return f"""
+<p>No podía irme de Marruecos sin ver Marrakech. Está a unas cuatro horas de Agadir, así que contraté una excursión de un día en autobús. Salida temprano, mucho paisaje seco por la ventanilla y una parada en el camino que no esperaba.</p>
+
+{trayecto(["Agadir", "Marrakech", "Agadir"], 1, estoy=True)}
+
+<h2>Cabras en los árboles</h2>
+<p>En mitad de la nada, el autobús se detiene junto a un campo de tierra roja salpicado de arganes. Y en uno de ellos, lo que parece un montaje: una docena de cabras subidas a las ramas, en equilibrio, como si fueran frutos. Unas comen hojas, otras miran al horizonte, otras simplemente están ahí, a tres metros del suelo, tan tranquilas.</p>
+{foto("2024-04-09-marrakech-cabras-arbol", "Un argán a contraluz con una docena de cabras subidas a sus ramas", "Cabras en un argán", ancha=True)}
+<p>Las cabras trepan a los arganes para comerse sus frutos, y de esos frutos sale el aceite de argán, uno de los grandes tesoros de esta región. Aunque, siendo sinceros, en esta parada también hay algo de espectáculo para turistas. Abajo, el resto del rebaño descansa a la sombra.</p>
+{pareja(("2024-04-09-marrakech-cabras-rama", "Tres cabras a contraluz de pie sobre una rama larga de argán", "En equilibrio", None), ("2024-04-09-marrakech-cabras-suelo", "Un rebaño de cabras a la sombra de un argán en un campo de tierra roja", "El resto del rebaño", None))}
+
+<h2>La Koutoubia</h2>
+<p>Llegamos a Marrakech con un cielo azul intenso, sin una nube. Y lo primero que aparece es la Koutoubia: un minarete de piedra rojiza de casi setenta metros, con ventanas de arcos tallados y una franja de azulejos verdes arriba del todo. Lleva más de ocho siglos siendo el punto más alto de la ciudad, y ningún edificio de la medina puede superarlo.</p>
+{pareja(("2024-04-09-marrakech-koutoubia", "El minarete de la Koutoubia, alto y de piedra rojiza, bajo un cielo azul intenso, con palmeras y una plaza delante", "La Koutoubia", None), ("2024-04-09-marrakech-koutoubia-sol", "El minarete de la Koutoubia con el sol justo encima y el muro de la mezquita a un lado", "A contraluz", None))}
+<p>Al lado, una explanada llena de bases de columnas de ladrillo, cortadas a ras de suelo. Son los restos de una primera mezquita que se levantó aquí y se derribó porque estaba mal orientada hacia La Meca. Encima, alfombras verdes enrolladas a medio quitar.</p>
+{foto("2024-04-09-marrakech-koutoubia-ruinas", "Bases de columnas de ladrillo en una explanada junto al muro de la mezquita, con alfombras verdes sobre el suelo", "Lo que queda de la primera mezquita", ancha=True)}
+
+<h2>Perderse en la medina</h2>
+<p>Y luego, la medina. Calles estrechas de paredes rosas y ocres, cables por todas partes, gente, motos, puestos de frutos secos y especias, telas colgando de cada toldo. Es imposible ir en línea recta: el grupo avanza en fila y el guía va señalando cosas que se pierden entre el ruido.</p>
+{foto("2024-04-09-marrakech-zoco-calle", "Una calle de la medina llena de gente, con puestos de ropa y frutos secos y edificios rosas", "La medina", ancha=True)}
+<p>Hay rincones que te paran en seco. Una pequeña zawiya de color salmón, con su cúpula y una puerta verde bajo un tejadillo de tejas verdes, mientras un hombre escribe con tiza en árabe sobre la pared. Una puerta de herradura con un alero de madera tallada y un zócalo de azulejos verdes y blancos. Un callejón donde solo se ven paredes naranjas, una ventana de madera y la sombra de los cables.</p>
+{foto("2024-04-09-marrakech-zawiya", "Una pequeña zawiya de color salmón con cúpula y puerta verde bajo un tejadillo de tejas verdes, y un hombre escribiendo en árabe con tiza en la pared", "Escribir en la pared", ancha=True)}
+{pareja(("2024-04-09-marrakech-puerta", "Una puerta en arco de herradura con un alero de madera tallada, tejas verdes y un zócalo de azulejos verdes y blancos", "Una puerta de la medina", None), ("2024-04-09-marrakech-callejon", "Un callejón de paredes naranjas y ocres con una ventana de madera y la sombra de los cables", "Paredes naranjas", None))}
+
+<h2>Los zocos</h2>
+<p>Los zocos son otro mundo. Pasillos cubiertos con celosías de madera por donde la luz entra a rayas, alfombras colgadas, pufs de cuero apilados hasta el techo, lámparas, cerámica y cuadros de colores con la Koutoubia, camellos y jinetes. Un vendedor espera sentado en su silla, sin prisa, mirando el móvil. Aquí todo se regatea.</p>
+{pareja(("2024-04-09-marrakech-zoco-cubierto", "Un pasillo del zoco cubierto por una celosía de madera, con alfombras, cuadros y pufs de cuero apilados y mucha gente", "Bajo la celosía", None), ("2024-04-09-marrakech-zoco-cuadros", "Un puesto de cuadros de colores en una calle del zoco, con turistas caminando hacia un arco", "Cuadros para turistas", None))}
+
+<h2>Un cuscús y la gran plaza</h2>
+<p>Para comer, lo que tocaba: un cuscús en plato de barro, con calabaza, zanahoria, calabacín, garbanzos y cebolla caramelizada por encima. De esos platos que te reconcilian con cualquier caminata.</p>
+{foto("2024-04-09-marrakech-cuscus", "Un plato de barro de cuscús con calabaza, zanahoria, calabacín, garbanzos y cebolla caramelizada", "Cuscús", ancha=True)}
+<p>Y antes de volver al autobús, la plaza Jemaa el-Fna. Por la tarde todavía está a medio montar: toldos verdes de los puestos de zumo de naranja, montañas de cestos de esparto, un aguador con su sombrero de colores. Dicen que por la noche se llena de humo, música y puestos de comida. Me quedo con las ganas de verlo.</p>
+{foto("2024-04-09-marrakech-jemaa", "La plaza Jemaa el-Fna por la tarde, con toldos verdes de los puestos, cestos de esparto y gente paseando", "Jemaa el-Fna", ancha=True)}
+{foto("2024-04-09-marrakech-koutoubia-tarde", "La Koutoubia al final de la tarde, con la muralla rosa, palmeras y un autobús en primer plano", "Despedida de la Koutoubia", ancha=True)}
+<p class="remate">Un solo día en Marrakech no da para nada. Pero da para saber que tengo que volver.</p>
+"""
+
+
+CUERPOS_VIAJES["marruecos-marrakech-la-ciudad-roja"] = cuerpo_marrakech_2024
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
