@@ -2192,6 +2192,19 @@ VIAJES = [
         "pie_hero": ("Cracovia", "Polonia"),
         "card": ("2025-04-11-schindler-padre-oficina", "Mi padre junto a un escritorio con una máquina de escribir antigua en la fábrica de Schindler"),
     },
+    {
+        "slug": "barcelona-gaudi-de-noche",
+        "viaje": "Costa Azul, 2025",
+        "fecha": "2025-08-25", "fecha_txt": "25 de agosto de 2025",
+        "titulo": "Barcelona: Gaudí de noche",
+        "lead": "Primera parada de una ruta por la Costa Azul con un destino final: Milán, donde empieza mi estancia doctoral en la Bocconi. Un brunch para empezar y, de noche, la Casa Batlló y las dos caras de la Sagrada Família.",
+        "desc": "Agosto de 2025: primera etapa de la ruta por la Costa Azul hacia Milán. Barcelona de noche: la Casa Batlló y las fachadas de la Pasión y el Nacimiento de la Sagrada Família.",
+        "resumen": "Primera parada camino de Milán: la Casa Batlló y la Sagrada Família de noche.",
+        "desde": "Escrito en Barcelona, la primera noche",
+        "hero": ("2025-08-25-barcelona-pasion", "La fachada de la Pasión de la Sagrada Família iluminada de noche", "50% 40%"),
+        "pie_hero": ("Barcelona", "España"),
+        "card": ("2025-08-25-barcelona-batllo", "La fachada de la Casa Batlló iluminada de noche"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -7476,6 +7489,35 @@ CUERPOS_VIAJES.update({
     "plaszow-la-colina-del-campo": cuerpo_plaszow_2025,
     "cracovia-la-fabrica-de-schindler": cuerpo_schindler_2025,
 })
+
+
+def cuerpo_barcelona_2025():
+    return f"""
+<p>Dentro de una semana empieza uno de los capítulos más importantes del doctorado: una estancia internacional en la Universidad Bocconi, en Milán, hasta Navidad. Casi cuatro meses fuera. Y en lugar de llegar directamente, he decidido hacerlo despacio, bordeando el Mediterráneo: siete días, siete paradas y la Costa Azul por medio.</p>
+
+{trayecto(["Barcelona", "Montpellier", "Marsella", "Saint-Tropez", "Niza", "Mónaco", "Génova", "Milán"], 0, estoy=True)}
+
+<p>Primera parada, Barcelona.</p>
+
+<h2>Antes de nada, comer</h2>
+<p>Empiezo por lo importante: un brunch de los que se fotografían antes de tocarlos. Pan tostado de masa madre, jamón, queso fundido, dos huevos escalfados, una salsa anaranjada con cilantro y, alrededor, un círculo de salsa roja con cacahuetes tostados. Una mezcla rara que funciona.</p>
+{foto("2025-08-25-barcelona-brunch", "Un plato con pan tostado, jamón, queso fundido, dos huevos escalfados, salsa con cilantro y un círculo de salsa roja con cacahuetes", "Para coger fuerzas", vertical=True)}
+
+<h2>La casa de los huesos</h2>
+<p>Al caer la noche, paseo de Gràcia arriba, me planto delante de la Casa Batlló. De noche es todavía más rara que de día: la fachada brilla como escamas, los balcones parecen calaveras o máscaras de carnaval, las columnas de la planta noble tienen forma de hueso y el tejado se curva como el lomo de un dragón. Gaudí la reformó a principios del siglo XX y dicen que cuenta la leyenda de Sant Jordi. Detrás de las vidrieras de colores se ve a gente dentro, de visita nocturna.</p>
+{foto("2025-08-25-barcelona-batllo", "La fachada de la Casa Batlló iluminada de noche, con balcones en forma de máscara, mosaicos brillantes y vidrieras de colores", "La Casa Batlló, de noche", vertical=True)}
+
+<h2>Una obra que no se acaba</h2>
+<p>Y para terminar, la Sagrada Família. Llevo años viéndola en fotos y nunca deja de sorprender lo grande que es en persona. De noche, iluminada, con las grúas todavía encima, porque más de cien años después sigue en obras.</p>
+<p>Primero, la fachada de la Pasión: líneas rectas, figuras angulosas casi esculpidas a hachazos, el Cristo en la cruz en el centro y, arriba, un frontón de columnas inclinadas como huesos con la inscripción en latín.</p>
+{foto("2025-08-25-barcelona-pasion", "La fachada de la Pasión de la Sagrada Família iluminada de noche, con sus esculturas angulosas y cuatro torres detrás", "La fachada de la Pasión", vertical=True)}
+<p>Doy la vuelta y aparece la otra, la del Nacimiento, la que Gaudí llegó a ver terminada. Es justo lo contrario: piedra que parece derretida, llena de figuras, plantas y animales, como una cueva al revés. Una de sus torres está envuelta en una red, y en lo alto brilla una estrella azul.</p>
+{foto("2025-08-25-barcelona-nacimiento", "La fachada del Nacimiento de la Sagrada Família de noche, con la piedra llena de esculturas y una torre cubierta con una red", "La fachada del Nacimiento", vertical=True)}
+<p class="remate">Primera noche del viaje y ya me cuesta irme. Pero el plan es el plan: mañana cruzo la frontera. Montpellier.</p>
+"""
+
+
+CUERPOS_VIAJES["barcelona-gaudi-de-noche"] = cuerpo_barcelona_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
