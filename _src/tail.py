@@ -2374,6 +2374,32 @@ VIAJES = [
         "pie_hero": ("Leonardo3", "Milán"),
         "card": ("2025-10-17-leonardo-leon", "El león mecánico de Leonardo con un ramo de lirios"),
     },
+    {
+        "slug": "milan-dentro-del-duomo",
+        "viaje": "Milán, 2025",
+        "fecha": "2025-10-18", "fecha_txt": "18 de octubre de 2025",
+        "titulo": "Milán: dentro del Duomo",
+        "lead": "Mes y medio pasando por delante y por fin la visita completa. El mármol color miel al atardecer, las vidrieras como cómics de cristal, el beato Ferrari en su urna y, debajo de todo, el baptisterio donde la tradición dice que san Ambrosio bautizó a san Agustín.",
+        "desc": "Octubre de 2025: visita al Duomo de Milán. El exterior al atardecer, el presbiterio, las vidrieras, la urna del beato Andrea Carlo Ferrari y la zona arqueológica con el baptisterio de San Giovanni alle Fonti.",
+        "resumen": "El Duomo por dentro: vidrieras, el beato Ferrari y el baptisterio bajo la catedral.",
+        "desde": "Escrito en Milán",
+        "hero": ("2025-10-18-duomo-fachada", "El costado del Duomo de Milán iluminado por la luz dorada de la tarde", "50% 40%"),
+        "pie_hero": ("Duomo", "Milán"),
+        "card": ("2025-10-18-duomo-vidriera", "Una vidriera del Duomo de Milán"),
+    },
+    {
+        "slug": "milan-el-museo-del-duomo",
+        "viaje": "Milán, 2025",
+        "fecha": "2025-10-18", "fecha_txt": "18 de octubre de 2025",
+        "titulo": "Milán: el museo del Duomo",
+        "lead": "La otra mitad de la visita: el museo donde acaba lo que la catedral se ha ido quitando de encima. Una maqueta de madera de varios metros, gárgolas del tamaño de una persona y, en los patios, la Madonnina a escala real.",
+        "desc": "Octubre de 2025: el Museo del Duomo en el Palazzo Reale de Milán. La maqueta de madera de la catedral, las gárgolas, las estatuas originales y la réplica de la Madonnina.",
+        "resumen": "La maqueta de madera, las gárgolas y la Madonnina de cerca.",
+        "desde": "Escrito en Milán",
+        "hero": ("2025-10-18-duomo-maqueta", "La maqueta de madera del Duomo de Milán en una sala oscura", "50% 50%"),
+        "pie_hero": ("Museo del Duomo", "Milán"),
+        "card": ("2025-10-18-duomo-madonnina", "La réplica dorada de la Madonnina"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -8178,6 +8204,54 @@ def cuerpo_leonardo_2025():
 
 
 CUERPOS_VIAJES["milan-las-maquinas-de-leonardo"] = cuerpo_leonardo_2025
+
+
+def cuerpo_duomo_2025():
+    return f"""
+<p>Llevo mes y medio en Milán y he pasado por delante del Duomo decenas de veces: de noche el primer día, camino de la Galleria, de vuelta de los aperitivos. Pero nunca había entrado de verdad. Hoy, sábado, toca la visita completa: catedral, zona arqueológica y museo.</p>
+<p>La tarde cae dorada sobre el costado de la catedral. El mármol, que de día parece blanco, se vuelve color miel, y el bosque de agujas y estatuas se recorta contra un cielo azul limpísimo. Hay andamios en varias partes: el Duomo lleva en obras desde que se empezó, en 1386, y aquí se dice que nunca se terminará del todo.</p>
+{foto("2025-10-18-duomo-fachada", "El costado del Duomo de Milán con sus agujas y estatuas iluminado por la luz dorada de la tarde, con andamios y gente en la plaza", "El Duomo, color miel", ancha=True)}
+<p>En la plaza, junto al Palazzo Reale, hay una gran vitrina con el logo de los Juegos Olímpicos de invierno de Milán-Cortina 2026. Dentro de unos meses la ciudad será olímpica.</p>
+{foto("2025-10-18-duomo-palazzo", "El Palazzo Reale junto al Duomo, con una vitrina de cristal con el logo rojo de Milán-Cortina 2026 en la plaza", "Rumbo a 2026", vertical=True)}
+
+<h2>Dentro</h2>
+<p>Entrar impresiona. Las columnas son enormes, coronadas por estatuas como si fueran capiteles, y la nave se pierde en la penumbra hacia arriba. Al fondo, el presbiterio, con el baldaquino y unos lienzos gigantes colgados de las columnas, y detrás, la vidriera del ábside encendida de colores.</p>
+{foto("2025-10-18-duomo-presbiterio", "El presbiterio del Duomo de Milán con el altar, el baldaquino, grandes lienzos colgados de las columnas y la vidriera del ábside al fondo", "El presbiterio", vertical=True)}
+<p>Las vidrieras merecen un rato largo. Cada ventanal es un cómic gigante: decenas de escenas pequeñas, una encima de otra, contando historias de la Biblia en azules, rojos y morados intensos. Con el sol de la tarde detrás, brillan.</p>
+{pareja(("2025-10-18-duomo-vidriera", "Una enorme vidriera gótica del Duomo de Milán con decenas de escenas bíblicas en colores intensos", "Un cómic de cristal", None), ("2025-10-18-duomo-vidrieras", "Dos vidrieras del Duomo vistas desde abajo, separadas por una columna de piedra", "Dos más", None))}
+<p>En un lateral, una urna de cristal con el cuerpo de un cardenal vestido de pontifical, con mitra y báculo. Es el beato Andrea Carlo Ferrari, arzobispo de Milán, que murió en 1921 y fue beatificado por Juan Pablo II. En la urna se lee que amó a su pueblo.</p>
+{foto("2025-10-18-duomo-ferrari", "Urna de cristal con el cuerpo del beato cardenal Andrea Carlo Ferrari vestido con mitra y casulla dorada y roja", "El beato Ferrari", ancha=True)}
+
+<h2>Debajo del Duomo</h2>
+<p>Lo que no sabía es que bajo la catedral hay otra Milán. Una escalera baja a la zona arqueológica, donde están los restos del baptisterio de San Giovanni alle Fonti, del siglo IV: muros de ladrillo, suelos de mármol en damero y, en el centro, la pila bautismal octogonal. Según la tradición, aquí san Ambrosio bautizó a san Agustín. Estar de pie sobre un suelo de hace mil seiscientos años, con la catedral entera encima, da un poco de vértigo.</p>
+{pareja(("2025-10-18-duomo-baptisterio", "La zona arqueológica bajo el Duomo, con muros de ladrillo, suelos de mármol y restos del baptisterio", "La otra Milán", None), ("2025-10-18-duomo-pila", "La pila bautismal octogonal del baptisterio de San Giovanni alle Fonti, rodeada de suelos de mármol", "La pila octogonal", None))}
+<p class="remate">Salgo a la plaza con la tarde casi acabada. Queda la otra mitad de la visita: el museo, donde guardan lo que la catedral ha ido quitándose de encima en seis siglos.</p>
+"""
+
+
+def cuerpo_museo_duomo_2025():
+    return f"""
+<p>El Museo del Duomo está justo al lado de la catedral, dentro del Palazzo Reale. Aquí acaba todo lo que se ha ido retirando del templo a lo largo de los siglos para protegerlo: estatuas originales, gárgolas, vidrieras, tapices, y las piezas que se sustituyen por copias cuando la contaminación y la lluvia las desgastan.</p>
+
+<h2>La catedral en pequeño</h2>
+<p>La pieza que más me sorprende es una maqueta enorme de madera de la catedral, de varios metros, abierta por dentro para ver las naves. Se fue construyendo durante siglos, a la vez que el propio Duomo, para ir probando cómo quedaría. En la sala oscura, con sus agujas iluminadas, parece una catedral de verdad vista desde un avión.</p>
+{foto("2025-10-18-duomo-maqueta", "Una gran maqueta de madera del Duomo de Milán con sus agujas, iluminada en una sala oscura", "La maqueta de madera", ancha=True)}
+
+<h2>Gárgolas y santos</h2>
+<p>Ver de cerca lo que normalmente está a cuarenta metros de altura cambia la escala de todo. Las gárgolas, que desde la plaza parecen detalles diminutos, son bestias de mármol del tamaño de una persona: un león que muerde el canalón, un monstruo con la boca abierta por donde salía el agua de lluvia.</p>
+{foto("2025-10-18-duomo-garolas", "Dos gárgolas de mármol del Duomo: una cabeza de león que muerde un canalón y una bestia con las fauces abiertas", "Las gárgolas", ancha=True)}
+<p>Y entre las estatuas, una que se queda conmigo: un hombre colgado boca abajo, atado de los tobillos, con unos troncos a sus pies. El mármol está trabajado con tanto detalle que se le ven los músculos tensos y los rizos del pelo.</p>
+{foto("2025-10-18-duomo-estatua", "Una estatua de mármol de un hombre colgado boca abajo, atado de los tobillos, con troncos a sus pies, en una sala oscura", "Boca abajo", vertical=True)}
+
+<h2>Los patios</h2>
+<p>Al salir, los patios del Palazzo Reale. En uno, una cabeza gigante de una niña mirando al cielo ocupa casi todo el espacio, y detrás asoma el campanario octogonal de ladrillo de San Gottardo in Corte. En otro, a escala real, una réplica de la Madonnina, la virgen dorada que corona la aguja más alta del Duomo desde 1774. Desde la plaza se ve como un puntito de oro; aquí mide más que yo.</p>
+{pareja(("2025-10-18-duomo-cabeza", "Una escultura gigante de una cabeza de niña mirando al cielo en un patio, con un campanario de ladrillo detrás", "Mirando arriba", None), ("2025-10-18-duomo-madonnina", "Una réplica dorada de la Madonnina del Duomo en un patio, con un campanario de ladrillo detrás", "La Madonnina, de cerca", None))}
+<p class="remate">Mes y medio pasando por delante, y hasta hoy no sabía ni la mitad de lo que había dentro. Ni debajo.</p>
+"""
+
+
+CUERPOS_VIAJES["milan-dentro-del-duomo"] = cuerpo_duomo_2025
+CUERPOS_VIAJES["milan-el-museo-del-duomo"] = cuerpo_museo_duomo_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
