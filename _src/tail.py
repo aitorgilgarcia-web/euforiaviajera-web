@@ -2335,6 +2335,19 @@ VIAJES = [
         "pie_hero": ("Bocconi", "Milán"),
         "card": ("2025-10-02-bocconi-cena", "Cena con los profesores del departamento en un restaurante de Milán"),
     },
+    {
+        "slug": "milan-los-miercoles-de-aperitivo",
+        "viaje": "Milán, 2025",
+        "fecha": "2025-12-04", "fecha_txt": "Septiembre a diciembre de 2025",
+        "titulo": "Milán: los miércoles de aperitivo",
+        "lead": "Llegar solo a una ciudad nueva tiene una cura: encontrar a tu gente. En Milán la encontré en hablame.mucho, un grupo que quedaba cada miércoles a las siete para el aperitivo y una sola regla: hablar en español.",
+        "desc": "De septiembre a diciembre de 2025: las quedadas de los miércoles del grupo hablame.mucho en Milán, aperitivo y conversación en español durante la estancia en la Bocconi.",
+        "resumen": "Aperitivo los miércoles con hablame.mucho: la forma de hacer amigos en Milán.",
+        "desde": "Escrito en Milán, antes de volver",
+        "hero": ("2025-milan-aperitivo-septiembre", "Un grupo sonriendo en la terraza de un bar de Milán con una banderita de España", "50% 50%"),
+        "pie_hero": ("Milán", "Italia"),
+        "card": ("2025-milan-aperitivo-octubre-3", "Un grupo en el aperitivo de los miércoles con tapas y una banderita de España"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -8030,6 +8043,31 @@ CUERPOS_VIAJES.update({
     "milan-llegada-a-la-bocconi": cuerpo_milan_2025,
     "milan-seminarios-y-una-cena-en-la-bocconi": cuerpo_bocconi_2025,
 })
+
+
+def cuerpo_aperitivo_2025():
+    return f"""
+<p>Cuando llegas solo a una ciudad nueva, el trabajo llena los días, pero las tardes se hacen largas. En Milán encontré la solución casi por casualidad, en Instagram: un grupo que se llama <em>hablame.mucho</em>.</p>
+
+<h2>Miércoles, siete de la tarde</h2>
+<p>La idea es sencilla. Todos los miércoles, a partir de las siete, quedan en un bar para el <em>aperitivo</em>, ese ritual milanés de tomar algo con picoteo al salir del trabajo. Y la regla es una sola: se habla en español. Van españoles y latinoamericanos que viven en Milán, e italianos que están aprendiendo el idioma o que simplemente lo echan de menos. En la mesa, siempre, una banderita de España.</p>
+<p>La primera vez fui un poco a ciegas. Me senté en un sofá de la terraza, entre bambúes, y en media hora ya estaba hablando con gente de Madrid, de Colombia, de Sicilia y de no sé cuántos sitios más. Salí de allí con nombres, teléfonos y ganas de volver el miércoles siguiente.</p>
+{foto("2025-milan-aperitivo-septiembre", "Un grupo de una docena de personas sonriendo alrededor de unas mesas bajas en la terraza de un bar, con bambúes detrás y una banderita de España", "Septiembre: la primera", ancha=True)}
+
+<h2>Cada semana, más</h2>
+<p>Y volví. Cada semana el grupo era un poco distinto: caras nuevas, gente que se despedía porque volvía a casa, los fijos de siempre. En octubre llegamos a ser más de veinte, sentados en fila a los dos lados de una mesa larga, con cañas, spritz y platitos de queso y embutido.</p>
+{foto("2025-milan-aperitivo-octubre", "Más de veinte personas sentadas a ambos lados de una mesa larga en un bar con estanterías de libros, con bebidas y picoteo", "Octubre: más de veinte", vertical=True)}
+{pareja(("2025-milan-aperitivo-octubre-2", "Un grupo sentado en sofás alrededor de una mesa baja con bebidas, delante de una cortina oscura", "Otro miércoles", None), ("2025-milan-aperitivo-octubre-3", "Un grupo sonriendo alrededor de una mesa baja con tapas, cañas y una banderita de España, junto a una lámpara cálida", "Tapas y banderita", None))}
+<p>Lo mejor no era el idioma, sino lo que pasaba alrededor. Recomendaciones de dónde comer, de qué barrio evitar, de cómo sobrevivir a la burocracia italiana. Y, sobre todo, la sensación de que, aunque estuviera lejos, cada miércoles tenía un sitio donde me esperaban.</p>
+
+<h2>Hasta diciembre</h2>
+<p>Seguí yendo hasta casi el final de la estancia. Ya en diciembre, con el abrigo puesto y la maleta casi hecha, la última quedada: los mismos sofás, la misma banderita y bastantes caras que en septiembre no conocía y que ahora ya son amigos.</p>
+{foto("2025-milan-aperitivo-diciembre", "Un grupo de once personas en sofás alrededor de una mesa baja con cañas y tapas, delante de una cortina oscura", "Diciembre: la última", ancha=True)}
+<p class="remate">En la Working Holiday aprendí que en un sitio nuevo lo primero es encontrar a tu gente. En Milán la encontré un miércoles a las siete, hablando español.</p>
+"""
+
+
+CUERPOS_VIAJES["milan-los-miercoles-de-aperitivo"] = cuerpo_aperitivo_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
