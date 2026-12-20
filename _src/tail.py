@@ -2114,6 +2114,32 @@ VIAJES = [
         "pie_hero": ("León", "España"),
         "card": ("2024-12-leon-hermano", "Con mi hermano delante del rosetón de la catedral de León, en el claustro"),
     },
+    {
+        "slug": "cracovia-la-ciudad-de-los-reyes",
+        "viaje": "Cracovia, 2025",
+        "fecha": "2025-04-09", "fecha_txt": "9 de abril de 2025",
+        "titulo": "Cracovia: la ciudad de los reyes",
+        "lead": "Un viaje que era la ilusión de mi padre: Cracovia, los dos juntos. Primera mañana con free tour: la plaza del mercado, una leyenda con cuchillo, la universidad de Copérnico y el castillo del Wawel, donde vivieron los reyes y, durante la guerra, el gobernador nazi.",
+        "desc": "Abril de 2025: viaje a Cracovia con mi padre. Free tour por la ciudad vieja: la plaza del mercado, Santa María, la lonja de los paños, el Collegium Maius y el Wawel.",
+        "resumen": "Con mi padre en Cracovia: la plaza del mercado, sus leyendas y el castillo del Wawel.",
+        "desde": "Escrito en Cracovia",
+        "hero": ("2025-04-09-cracovia-wawel-catedral", "La catedral del Wawel con torres de ladrillo, cúpulas y la cúpula dorada de la capilla de Segismundo", "50% 50%"),
+        "pie_hero": ("Cracovia", "Polonia"),
+        "card": ("2025-04-09-cracovia-florianska", "La calle Floriańska con la torre de la basílica de Santa María al fondo"),
+    },
+    {
+        "slug": "cracovia-kazimierz-y-el-gueto",
+        "viaje": "Cracovia, 2025",
+        "fecha": "2025-04-09", "fecha_txt": "9 de abril de 2025",
+        "titulo": "Cracovia: Kazimierz y el gueto",
+        "lead": "La tarde que mi padre estaba esperando. Una cruz por Katyn, el antiguo barrio judío de Kazimierz, un patio donde se rodó La lista de Schindler y, al otro lado del río, la plaza de las sillas vacías del gueto.",
+        "desc": "Abril de 2025: segundo free tour en Cracovia con mi padre. Katyn, el barrio judío de Kazimierz, la sinagoga Remuh, el patio de La lista de Schindler, Podgórze y la plaza de los Héroes del Gueto.",
+        "resumen": "Kazimierz, el patio de La lista de Schindler y las sillas vacías del gueto, con mi padre.",
+        "desde": "Escrito en Cracovia, por la noche",
+        "hero": ("2025-04-09-cracovia-sillas", "Sillas de bronce vacías repartidas por la plaza de los Héroes del Gueto", "50% 60%"),
+        "pie_hero": ("Podgórze", "Cracovia"),
+        "card": ("2025-04-09-cracovia-sillas-padre", "Mi padre y yo junto a una silla de bronce en la plaza de los Héroes del Gueto"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -7123,6 +7149,104 @@ CUERPOS_VIAJES.update({
     "salamanca-piedra-dorada": cuerpo_salamanca_2024,
     "leon-la-catedral-de-luz": cuerpo_leon_2024,
 })
+
+
+def cuerpo_cracovia1_2025():
+    return f"""
+<p>Hay viajes que son míos y viajes que son de otro. Este es de mi padre. Lleva años diciéndome que quería ver Cracovia, y no es casualidad: los dos somos muy fans de la Segunda Guerra Mundial, de los libros, los documentales y las conversaciones que se alargan en la sobremesa. Así que aquí estamos, los dos, en Polonia.</p>
+<p>Hoy toca día completo y lo hemos repartido en dos free tours: por la mañana, la ciudad vieja y el Wawel; por la tarde, el barrio judío y el gueto.</p>
+
+<h2>Una torre al final de la calle</h2>
+<p>Empezamos por la calle Floriańska, la que entraba a la ciudad desde la antigua puerta de la muralla. Al fondo, cerrando la calle, la torre de ladrillo de la basílica de Santa María, con su aguja verde y dorada.</p>
+{foto("2025-04-09-cracovia-florianska", "La calle Floriańska llena de gente, con la torre de ladrillo de la basílica de Santa María al fondo", "La calle Floriańska", vertical=True)}
+
+<h2>La plaza del mercado</h2>
+<p>La calle desemboca en la Rynek Główny, la plaza del mercado, una de las plazas medievales más grandes de Europa. Terrazas con sombrillas blancas, edificios de colores y un sol de primavera que todavía no calienta mucho. Mi padre saca el móvil y se pone a hacer fotos como un turista más.</p>
+{foto("2025-04-09-cracovia-plaza-padre", "Mi padre haciendo fotos en la plaza del mercado de Cracovia, con terrazas y un edificio rosa detrás", "Mi padre, fotógrafo", ancha=True)}
+<p>En un lado de la plaza, la basílica de Santa María. Sus dos torres son distintas, y una de ellas estaba cubierta de andamios. La guía nos cuenta la leyenda: dos hermanos construyeron una torre cada uno, y el de la más baja, por envidia, mató al otro. Y nos cuenta también lo del trompetista: cada hora, desde la torre más alta, suena una melodía que se corta de golpe a la mitad, en recuerdo de un vigía al que una flecha alcanzó mientras tocaba la alarma.</p>
+{foto("2025-04-09-cracovia-mariacki", "La basílica de Santa María, con una torre de ladrillo con aguja y la otra cubierta de andamios", "Santa María", vertical=True)}
+
+<h2>El mercado de los paños</h2>
+<p>En el centro de la plaza, la Sukiennice, la lonja de los paños: un edificio largo con soportales, donde hace siglos se vendían telas y hoy se venden ámbar, recuerdos y figuritas de madera. Fuera, un pintor enseña sus dibujos de la ciudad.</p>
+{pareja(("2025-04-09-cracovia-sukiennice", "Los soportales de la lonja de los paños, con un puesto de dibujos de Cracovia delante", "Los soportales", None), ("2025-04-09-cracovia-sukiennice-dentro", "El pasillo interior de la lonja, lleno de puestos y lámparas de globo", "Dentro de la lonja", None))}
+<p>Y en uno de los arcos, si sabes dónde mirar, cuelga un cuchillo oxidado. Dicen que es el que usó el hermano envidioso de las torres. Al lado, pintado en la bóveda, el escudo de la ciudad.</p>
+{pareja(("2025-04-09-cracovia-cuchillo", "Un cuchillo oxidado colgado de una cadena en un arco de la lonja", "El cuchillo de la leyenda", None), ("2025-04-09-cracovia-escudo", "El escudo de Cracovia pintado en una bóveda, sobre un farol de hierro", "Kraków", None))}
+<p>En la plaza hay más cosas: la estatua del poeta Adam Mickiewicz, punto de encuentro de media ciudad, y una enorme cabeza de bronce tumbada en el suelo, con los ojos vendados, del escultor Igor Mitoraj.</p>
+{pareja(("2025-04-09-cracovia-mickiewicz", "El monumento a Adam Mickiewicz en la plaza del mercado", "Mickiewicz", None), ("2025-04-09-cracovia-cabeza", "Una gran cabeza de bronce tumbada sobre un pedestal, con la lonja de los paños detrás", "La cabeza de Mitoraj", None))}
+
+<h2>La universidad de Copérnico</h2>
+<p>Unas calles más allá, el Collegium Maius, el edificio más antiguo de la Universidad Jagellónica, que se fundó en el siglo XIV. Por aquí estudió Copérnico. El patio es de ladrillo rojo, con arcos góticos, un balcón de piedra y un reloj en la pared. Como profesor, me quedo un rato más de la cuenta.</p>
+{foto("2025-04-09-cracovia-collegium", "El patio del Collegium Maius, de ladrillo rojo, con arcos góticos y un balcón de piedra", "El Collegium Maius", ancha=True)}
+<p>Mi padre, mientras, aprovecha para descansar un rato en una de las mesitas de los soportales.</p>
+{foto("2025-04-09-cracovia-padre", "Mi padre sentado con gafas de sol y gorro junto a una puerta antigua de hierro verde", "Un descanso", vertical=True)}
+
+<h2>Camino del Wawel</h2>
+<p>Bajamos hacia la colina del Wawel por los Planty, el parque que rodea la ciudad vieja donde antes estaba la muralla. Por el camino, un edificio de ladrillo rojo con torreta que parece un castillo, y un banco con dos señores de bronce charlando: son Banach y Nikodym, dos matemáticos que se conocieron, según cuentan, discutiendo de números en un banco de este parque.</p>
+{pareja(("2025-04-09-cracovia-seminario", "Un edificio neogótico de ladrillo rojo con una torreta de cobre verde", "Ladrillo rojo", None), ("2025-04-09-cracovia-banco", "Dos estatuas de bronce de hombres sentados en un banco, conversando", "Los matemáticos", None))}
+
+<h2>El Wawel</h2>
+<p>Y arriba, el Wawel: el castillo y la catedral donde se coronaron y se enterraron los reyes de Polonia durante siglos. Desde abajo ya impone, con las torres verdes asomando por encima de la muralla de ladrillo.</p>
+{foto("2025-04-09-cracovia-wawel-abajo", "La catedral del Wawel vista desde abajo, sobre la colina y la muralla de ladrillo", "La colina del Wawel", vertical=True)}
+<p>La catedral es una mezcla de todo: torres de ladrillo, cúpulas negras, campanarios verdes y una capilla con la cúpula dorada, la de Segismundo, que brilla con el sol.</p>
+{foto("2025-04-09-cracovia-wawel-catedral", "La catedral del Wawel con torres de ladrillo, cúpulas y la cúpula dorada de la capilla de Segismundo", "La catedral del Wawel", ancha=True)}
+<p>Dentro del castillo, un patio renacentista de tres pisos de arcos y columnas. Y aquí la guía cuenta la parte que mi padre estaba esperando: durante la ocupación alemana, el Wawel fue la residencia de Hans Frank, el gobernador nazi de esta parte de Polonia. Los reyes en un piso, la guerra en otro. Mi padre escucha sin perder palabra.</p>
+{pareja(("2025-04-09-cracovia-wawel-patio", "El patio renacentista del castillo del Wawel, con tres pisos de arcos", "El patio del castillo", None), ("2025-04-09-cracovia-wawel-edificio", "Un edificio de ladrillo con torre redonda en el recinto del Wawel, con césped delante", "El recinto", None))}
+<p>Desde la muralla, el río Vístula, con barcos amarrados, un puente, una noria y un globo blanco al otro lado.</p>
+{foto("2025-04-09-cracovia-vistula", "El río Vístula desde el Wawel, con un puente, barcos amarrados, una noria y un globo blanco", "El Vístula", ancha=True)}
+<p class="remate">Una mañana de reyes, leyendas y una guerra que asoma en cada rincón. Y lo más duro está por llegar: por la tarde, el barrio judío y el gueto.</p>
+"""
+
+
+CUERPOS_VIAJES["cracovia-la-ciudad-de-los-reyes"] = cuerpo_cracovia1_2025
+
+
+def cuerpo_cracovia2_2025():
+    return f"""
+<p>Después del Wawel bajamos hacia el sur. El cielo se ha cerrado de golpe, y el castillo, que por la mañana brillaba al sol, ahora se ve gris encima de su muralla de ladrillo.</p>
+{foto("2025-04-09-cracovia-wawel-nubes", "El castillo del Wawel bajo un cielo nublado, sobre la muralla almenada de ladrillo rojo", "El Wawel, ya nublado", ancha=True)}
+
+<h2>Una cruz con una palabra</h2>
+<p>Al pie de la colina, junto a una iglesia pequeña de tejado rojo, hay una cruz de madera con una palabra que mi padre reconoce antes de que nadie diga nada: Katyn. En la primavera de 1940, la policía secreta soviética asesinó a unos veintidós mil polacos, la mayoría oficiales, en el bosque de Katyn y en otros lugares. Durante décadas, Moscú culpó a los alemanes, y hasta 1990 no reconoció la verdad. Por eso la cruz lleva esas dos fechas.</p>
+{pareja(("2025-04-09-cracovia-katyn", "Una cruz de madera con la inscripción Katyn 1940-1990 junto a una iglesia de tejado rojo", "Katyn, 1940-1990", None), ("2025-04-09-cracovia-katyn-yo", "De pie en la plaza con abrigo oscuro, con la cruz de Katyn a un lado", "Un momento de pausa", None))}
+
+<h2>Comida en Kazimierz</h2>
+<p>Para comer cruzamos a Kazimierz, el antiguo barrio judío, y entramos en Starka, un restaurante con contraventanas rojas y una pizarra que anuncia los pierogi de la casa. Yo me pido una pechuga de pollo rellena con patata asada, puré de remolacha y zanahorias. Necesitábamos sentarnos un rato.</p>
+{pareja(("2025-04-09-cracovia-starka", "La fachada del restaurante Starka, con contraventanas rojas y una pizarra con pierogi", "Starka", None), ("2025-04-09-cracovia-comida", "Un plato de pechuga de pollo rellena con patata asada, puré de remolacha y verduras", "La comida", None))}
+
+<h2>El barrio judío</h2>
+<p>Por la tarde, segundo free tour. Antes de la guerra vivían en Cracovia unos sesenta y cinco mil judíos, y Kazimierz era el corazón de esa vida: sinagogas, escuelas, tiendas y talleres. Hoy el barrio está lleno de bares y galerías, pero si te fijas, la historia sigue en cada fachada.</p>
+{foto("2025-04-09-cracovia-joselewicza", "Una calle de Kazimierz con fachadas antiguas oscurecidas y un árbol en flor rosa", "Calles de Kazimierz", ancha=True)}
+<p>La calle Szeroka es más una plaza alargada que una calle. En un lado, carteles de tiendas antiguas pintados sobre contraventanas de madera azul: una mercería, un ultramarinos, un carpintero, una sastrería. Al lado, terrazas y restaurantes de cocina judía.</p>
+{pareja(("2025-04-09-cracovia-szeroka", "Carteles de tiendas antiguas sobre contraventanas de madera azul en la calle Szeroka", "Carteles de otra época", None), ("2025-04-09-cracovia-hamsa", "Un edificio de ladrillo y piedra con terrazas de sombrillas blancas en Szeroka", "La calle Szeroka", None))}
+<p>En medio, un memorial: una roca bajo una cúpula de hierro con la estrella de David, en recuerdo de los sesenta y cinco mil judíos de Cracovia y alrededores asesinados por los nazis. Encima, montones de piedrecitas. La guía nos explica la tradición: en las tumbas judías no se dejan flores, se dejan piedras.</p>
+{foto("2025-04-09-cracovia-nissenbaum", "Una roca con una placa en memoria de los judíos de Cracovia, bajo una cúpula de hierro con la estrella de David, con piedras encima", "Piedras en lugar de flores", vertical=True)}
+<p>Mi padre se pone en la puerta de la sinagoga Remuh, una de las más antiguas de la ciudad. Detrás está su cementerio, con lápidas blancas entre la hierba y un árbol en flor.</p>
+{pareja(("2025-04-09-cracovia-padre-remuh", "Mi padre con gafas de sol y gorro en la entrada de la sinagoga Remuh", "Mi padre, en la Remuh", None), ("2025-04-09-cracovia-cementerio", "El viejo cementerio judío con lápidas blancas entre la hierba y un árbol en flor", "El cementerio", None))}
+<p>Junto al muro, en un banco de bronce, está sentado Jan Karski, con la mano en la barbilla. Fue un correo de la resistencia polaca que entró a escondidas en el gueto de Varsovia y viajó a Londres y Washington para contar a los aliados lo que estaba pasando con los judíos. Le escucharon, pero casi nadie le creyó.</p>
+{foto("2025-04-09-cracovia-karski", "La estatua de bronce de Jan Karski sentado en un banco, pensativo, junto a un muro", "Jan Karski", ancha=True)}
+
+<h2>Un patio de película</h2>
+<p>Luego, un patio escondido entre dos calles, con balcones corridos, guirnaldas de bombillas y una escalera de cemento. Según nos cuenta la guía, aquí rodó Spielberg escenas de <em>La lista de Schindler</em>. Para mi padre y para mí, que la hemos visto no sé cuántas veces, esto es como pisar un plató. Foto obligatoria en la escalera, primero yo y luego él.</p>
+{foto("2025-04-09-cracovia-patio", "Un pasaje de Kazimierz con balcones corridos y un arco, lleno de turistas y galerías", "El patio", ancha=True)}
+{pareja(("2025-04-09-cracovia-escalera-yo", "De pie junto a una escalera de cemento con barandilla de hierro en el patio", "Yo, en la escalera", None), ("2025-04-09-cracovia-escalera-padre", "Mi padre apoyado en la barandilla de la misma escalera", "Mi padre, en la escalera", None))}
+{foto("2025-04-09-cracovia-corpus-christi", "La basílica gótica del Corpus Christi, de ladrillo rojo, en Kazimierz", "Corpus Christi", vertical=True)}
+
+<h2>Al otro lado del río</h2>
+<p>Para llegar al gueto hay que cruzar el Vístula. Lo hacemos por una pasarela con figuras de acróbatas de bronce colgadas de los cables, como si hicieran equilibrios sobre el agua. Al otro lado está Podgórze. En marzo de 1941, los nazis encerraron aquí a los judíos de Cracovia, en unas pocas manzanas rodeadas por un muro.</p>
+{pareja(("2025-04-09-cracovia-pasarela", "Figuras de acróbatas de bronce colgadas de los cables de una pasarela sobre el Vístula", "Los acróbatas", None), ("2025-04-09-cracovia-vistula-nubes", "El Vístula desde la pasarela, con barcos amarrados y un puente al fondo bajo el cielo gris", "El Vístula", None))}
+<p>Las calles del gueto siguen ahí, con fachadas desconchadas y ladrillo a la vista.</p>
+{foto("2025-04-09-cracovia-jozefinska", "Un edificio antiguo con la fachada desconchada en la esquina de las calles Józefińska y Krakusa, junto a un mural", "Calles del gueto", ancha=True)}
+
+<h2>Las sillas vacías</h2>
+<p>Y el final del tour: la plaza de los Héroes del Gueto. Una plaza abierta y gris, llena de sillas de bronce vacías, separadas unas de otras. Aquí reunían a la gente antes de deportarla, y cuando liquidaron el gueto, en marzo de 1943, la plaza se quedó llena de muebles y maletas que nadie volvió a recoger. Las sillas son eso: los que no volvieron.</p>
+{foto("2025-04-09-cracovia-sillas", "Sillas de bronce vacías repartidas por la plaza de los Héroes del Gueto", "Plaza de los Héroes del Gueto", ancha=True)}
+<p>Nos hacemos una foto los dos, uno a cada lado de una silla. Sobre el asiento, alguien ha dejado piedras y unas flores.</p>
+{foto("2025-04-09-cracovia-sillas-padre", "Mi padre y yo, uno a cada lado de una silla de bronce con piedras y flores sobre el asiento", "Mi padre y yo", vertical=True)}
+<p class="remate">Mi padre llevaba años leyendo sobre todo esto. Hoy lo hemos caminado juntos, calle a calle. Hay cosas que se entienden de otra manera cuando las pisas.</p>
+"""
+
+
+CUERPOS_VIAJES["cracovia-kazimierz-y-el-gueto"] = cuerpo_cracovia2_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
