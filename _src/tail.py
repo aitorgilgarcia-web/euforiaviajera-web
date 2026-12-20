@@ -2231,6 +2231,19 @@ VIAJES = [
         "pie_hero": ("Marsella", "Francia"),
         "card": ("2025-08-27-marsella-puerto-garde", "El puerto de Marsella con Notre-Dame de la Garde en lo alto de la colina"),
     },
+    {
+        "slug": "saint-tropez-yates-y-contraventanas",
+        "viaje": "Costa Azul, 2025",
+        "fecha": "2025-08-28", "fecha_txt": "28 de agosto de 2025",
+        "titulo": "Saint-Tropez: yates y contraventanas",
+        "lead": "Cuarta etapa camino de Milán. Un desayuno de treinta y cinco euros en el café más famoso del puerto, yates que parecen edificios y, dos calles más allá, el pueblo de pescadores de siempre, con sus fachadas color salmón y sus contraventanas verdes.",
+        "desc": "Agosto de 2025: cuarta etapa de la ruta en coche hacia Milán. Saint-Tropez: desayuno en el Sénéquier, el puerto de los yates, las calles del pueblo y las vistas desde la ciudadela.",
+        "resumen": "Desayuno en el Sénéquier, el puerto de los yates y el pueblo visto desde la ciudadela.",
+        "desde": "Escrito en Saint-Tropez",
+        "hero": ("2025-08-28-sttropez-vista", "Saint-Tropez visto desde la ciudadela, con tejados de teja y el golfo al fondo", "50% 45%"),
+        "pie_hero": ("Saint-Tropez", "Francia"),
+        "card": ("2025-08-28-sttropez-yo-yate", "De pie con camiseta blanca delante de un yate en el puerto de Saint-Tropez"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -7638,6 +7651,34 @@ def cuerpo_marsella_2025():
 
 
 CUERPOS_VIAJES["marsella-la-bonne-mere-y-el-puerto-viejo"] = cuerpo_marsella_2025
+
+
+def cuerpo_sttropez_2025():
+    return f"""
+<p>Cuarta etapa, y esta es de las que dan un poco de vértigo solo por el nombre. De Marsella salgo hacia el este por la costa y, entre pinos y viñedos, la carretera acaba en la punta de una península: Saint-Tropez.</p>
+
+{trayecto(["Navarra", "Barcelona", "Montpellier", "Marsella", "Saint-Tropez", "Niza", "Mónaco", "Génova", "Milán"], 4, estoy=True)}
+
+<h2>Desayuno en primera fila</h2>
+<p>Lo primero es lo primero: desayunar en el Sénéquier, el café del puerto con sus sillas rojas de director de cine, donde lleva décadas sentándose a mirar el que quiere ser visto. La carta no engaña sobre dónde estoy: un desayuno «healthy» cuesta treinta y cinco euros. Me lo pido igual. Granola con fromage blanc y fresas, un smoothie de frutas de temporada, un capuchino y una cesta de pan. Delante, a tres metros, los yates.</p>
+{pareja(("2025-08-28-sttropez-desayuno", "Un cuenco de granola con fresas, un smoothie rosa, un capuchino y una cesta de pan en una mesa, con la terraza de sillas rojas y yates detrás", "Desayuno en el Sénéquier", None), ("2025-08-28-sttropez-carta", "La carta de desayunos del Sénéquier con los precios", "La carta, por si acaso", None))}
+
+<h2>El puerto de los yates</h2>
+<p>El puerto es un escaparate flotante. Lanchas clásicas de madera con nombres como «Coco Chérie», yates de varias cubiertas con antenas y tripulación de uniforme, y detrás, las casas de colores del muelle con el campanario asomando. El cielo amenaza lluvia todo el día, pero aquí nadie parece darse cuenta.</p>
+{foto("2025-08-28-sttropez-puerto", "Panorámica del puerto de Saint-Tropez con lanchas clásicas y grandes yates amarrados junto a un pantalán de madera, con las casas de colores al fondo", "El puerto", ancha=True)}
+<p>Me hago la foto obligatoria delante de uno de ellos, con un cartel que deja muy claro que es privado y que no se sube a bordo. Tampoco era el plan.</p>
+{foto("2025-08-28-sttropez-yo-yate", "De pie con camiseta blanca delante de la popa de un yate grande, con otro yate al lado", "Mirar y no tocar", vertical=True)}
+
+<h2>El pueblo detrás del puerto</h2>
+<p>Basta meterse dos calles hacia dentro para que Saint-Tropez vuelva a ser un pueblo de pescadores de Provenza. Fachadas color salmón, contraventanas verde agua, jazmines trepando por las paredes y un limonero en una maceta.</p>
+{foto("2025-08-28-sttropez-fachada", "Una fachada color salmón con contraventanas verde agua, una enredadera trepando por la pared y un limonero en una maceta", "Colores de Provenza", vertical=True)}
+<p>Subo hacia la ciudadela, en lo alto, y desde allí se entiende todo: los tejados de teja apiñados en la punta, casas amarillas, rosas y anaranjadas, la torre redonda de la vieja muralla junto al agua y, al otro lado del golfo, las montañas del Macizo de los Moros con la lluvia cayendo encima. En medio del mar, un yate enorme, solo.</p>
+{foto("2025-08-28-sttropez-vista", "Saint-Tropez visto desde arriba, con tejados de teja, casas de colores, una torre junto al mar y el golfo con montañas al fondo bajo un cielo gris", "Desde la ciudadela", vertical=True)}
+<p class="remate">Saint-Tropez tiene dos caras: la del puerto, que se mira, y la del pueblo, que se vive. Me quedo con la segunda. Mañana, Niza.</p>
+"""
+
+
+CUERPOS_VIAJES["saint-tropez-yates-y-contraventanas"] = cuerpo_sttropez_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
