@@ -2556,6 +2556,19 @@ VIAJES = [
         "pie_hero": ("Ciudad del Vaticano", "Roma"),
         "card": ("2025-11-22-roma-santangelo", "El Castel Sant'Angelo iluminado de noche"),
     },
+    {
+        "slug": "milan-free-tour-con-rebeca",
+        "viaje": "Milán, 2025",
+        "fecha": "2025-12-02", "fecha_txt": "2 de diciembre de 2025",
+        "titulo": "Milán por capas: free tour con Rebeca",
+        "lead": "Tres meses en Milán y por fin un free tour para entenderla. Con Rebeca: el dedo de Cattelan frente a la Bolsa, las ruinas del palacio imperial romano, Sant'Ambrogio, Constantino con publicidad detrás y la Darsena en la niebla.",
+        "desc": "Diciembre de 2025: free tour por Milán. Piazza Affari y L.O.V.E. de Cattelan, el palacio imperial romano, la torre de los Gorani, Sant'Ambrogio, San Lorenzo, Sant'Eustorgio y la Darsena.",
+        "resumen": "La Milán romana, Sant'Ambrogio y la Darsena en un día gris.",
+        "desde": "Escrito en Milán",
+        "hero": ("2025-12-02-milan-santambrogio", "El atrio de la basílica de Sant'Ambrogio de Milán", "50% 45%"),
+        "pie_hero": ("Milán", "Italia"),
+        "card": ("2025-12-02-milan-borsa", "La escultura L.O.V.E. frente a la Bolsa de Milán"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -8786,6 +8799,37 @@ def cuerpo_roma_4_2025():
 
 CUERPOS_VIAJES["roma-un-dia-en-el-vaticano"] = cuerpo_roma_3_2025
 CUERPOS_VIAJES["roma-san-pedro-y-sant-angelo-de-noche"] = cuerpo_roma_4_2025
+
+
+def cuerpo_milan_freetour_2025():
+    return f"""
+<p>Llevo tres meses en Milán y me doy cuenta de que la conozco a trozos: la Bocconi, el Duomo, los Navigli de los aperitivos. Así que hoy, martes, me apunto a un free tour con Rebeca, una amiga que he conocido aquí. El día amanece gris y húmedo, de ese invierno milanés que se pega a los huesos, pero ir con alguien lo hace mucho más llevadero.</p>
+
+<h2>Un dedo frente a la Bolsa</h2>
+<p>Empezamos en la Piazza Affari, delante de la Bolsa de Milán, un edificio enorme de piedra con columnas y estatuas. Y justo delante, sobre un pedestal, una mano gigante de mármol blanco con todos los dedos cortados menos uno: el del medio. Es una obra de Maurizio Cattelan, y su título oficial es «L.O.V.E.». Cada uno la interpreta como quiere, pero que esté mirando fijamente a la Bolsa no parece casualidad. El guía nos cuenta que la ciudad la aceptó como algo temporal y que ahí sigue.</p>
+{pareja(("2025-12-02-milan-borsa", "La fachada de la Bolsa de Milán con columnas, pancartas y la escultura de mármol de una mano con el dedo corazón levantado delante", "La Bolsa", None), ("2025-12-02-milan-dedo", "La escultura de mármol L.O.V.E. de Cattelan, una mano con el dedo corazón levantado, frente a la Bolsa", "L.O.V.E.", None))}
+
+<h2>La Milán romana</h2>
+<p>Lo que más me sorprende del tour es descubrir que bajo esta ciudad moderna hay una capital imperial. En una esquina, entre edificios de oficinas, aparece de golpe un solar con ruinas de ladrillo y piedra de río, muros curvos y suelos de canto rodado: los restos del palacio imperial. Milán fue durante un tiempo una de las capitales del Imperio romano. Al fondo, una torre medieval de ladrillo, la de los Gorani, que sobrevivió a todo, incluidos los bombardeos de la Segunda Guerra Mundial.</p>
+{pareja(("2025-12-02-milan-ruinas", "Ruinas romanas de ladrillo y canto rodado con muros curvos entre edificios modernos de Milán", "El palacio imperial", None), ("2025-12-02-milan-ruinas-2", "Las ruinas del palacio imperial romano con una torre medieval de ladrillo al fondo", "Entre oficinas", None))}
+{foto("2025-12-02-milan-gorani", "La torre medieval de ladrillo de los Gorani con su tejado saliente, en una plaza moderna", "La torre de los Gorani", vertical=True)}
+
+<h2>Sant'Ambrogio</h2>
+<p>Seguimos hacia el templo de la Victoria, un monumento de mármol blanco dedicado a los milaneses caídos en la guerra, con un patio de lápidas alrededor y macetas de crisantemos amarillos en el camino mojado. Al lado, la Universidad Católica del Sagrado Corazón, por donde entran y salen estudiantes con paraguas.</p>
+{pareja(("2025-12-02-milan-vittoria", "El templo de la Victoria de Milán, monumento de mármol a los caídos con una estatua en el centro y macetas de crisantemos amarillos", "A los caídos", None), ("2025-12-02-milan-cattolica", "La fachada de ladrillo de la Universidad Católica del Sagrado Corazón con su torre del reloj y estudiantes en la plaza", "La Cattolica", None))}
+<p>Y justo detrás, la basílica de Sant'Ambrogio, la que más me gusta de todo Milán. Se entra por un atrio de ladrillo rojo con arcos y columnas, y el suelo de canto rodado dibuja estrellas. La fundó san Ambrosio, el patrón de la ciudad, en el siglo IV, el mismo que según la tradición bautizó a san Agustín en el baptisterio que vi bajo el Duomo. Todo encaja.</p>
+{foto("2025-12-02-milan-santambrogio", "El atrio de ladrillo con arcos de la basílica de Sant'Ambrogio, con su campanario y el suelo de canto rodado", "Sant'Ambrogio", vertical=True)}
+
+<h2>San Lorenzo, Sant'Eustorgio y la Darsena</h2>
+<p>En San Lorenzo, la basílica está cubierta de andamios y de una lona con un anuncio gigante de relojes, una imagen muy de Milán: hasta la historia lleva publicidad. Delante, la estatua de bronce del emperador Constantino, con una paloma posada en la cabeza. Desde aquí, Constantino promulgó el edicto que permitió a los cristianos practicar su fe en libertad.</p>
+{foto("2025-12-02-milan-sanlorenzo", "La basílica de San Lorenzo cubierta de andamios y una lona con publicidad, con la estatua de bronce del emperador Constantino delante", "Constantino y los relojes", ancha=True)}
+<p>Un poco más abajo, Sant'Eustorgio, otra iglesia de ladrillo con un campanario puntiagudo, donde dicen que estuvieron guardadas las reliquias de los Reyes Magos. Y para terminar, la Darsena, el antiguo puerto de Milán, donde se juntan los canales. Hoy, con la niebla, el agua está quieta como un espejo, con patos en la orilla y los edificios amarillos reflejados. Sin el bullicio del aperitivo, parece otro sitio.</p>
+{pareja(("2025-12-02-milan-eustorgio", "La fachada de ladrillo de la basílica de Sant'Eustorgio con su campanario puntiagudo en un día gris", "Sant'Eustorgio", None), ("2025-12-02-milan-darsena", "La Darsena de Milán en un día de niebla, con el agua quieta, patos en la orilla y edificios amarillos", "La Darsena con niebla", None))}
+<p class="remate">Tres meses aquí y hoy, por fin, he entendido Milán por capas: la romana, la de san Ambrosio, la medieval y la que vende relojes. Y en buena compañía, que es como mejor se entiende una ciudad.</p>
+"""
+
+
+CUERPOS_VIAJES["milan-free-tour-con-rebeca"] = cuerpo_milan_freetour_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
