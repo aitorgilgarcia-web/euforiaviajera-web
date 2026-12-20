@@ -2270,6 +2270,19 @@ VIAJES = [
         "pie_hero": ("Montecarlo", "Mónaco"),
         "card": ("2025-08-30-monaco-yo-sentado-2", "Sentado frente al Casino de Montecarlo con gafas de sol"),
     },
+    {
+        "slug": "monaco-la-roca-y-el-palacio",
+        "viaje": "Costa Azul, 2025",
+        "fecha": "2025-08-30", "fecha_txt": "30 de agosto de 2025",
+        "titulo": "Mónaco: la Roca y el palacio",
+        "lead": "La otra cara de Mónaco. Primero, los coches del Café de París y del puerto; después, la subida a la Roca, el Palacio del Príncipe con su salón del trono, la catedral donde está enterrada Grace Kelly y el príncipe navegante al timón.",
+        "desc": "Agosto de 2025: segunda parte del día en Mónaco. Los coches del puerto, la subida a la Roca, el Palacio del Príncipe por dentro, la catedral y la estatua de Alberto I.",
+        "resumen": "Coches de lujo, la subida a la Roca y el Palacio del Príncipe por dentro.",
+        "desde": "Escrito en Mónaco, por la noche",
+        "hero": ("2025-08-30-monaco-palacio-cola", "La fachada del Palacio del Príncipe de Mónaco con su torre almenada", "50% 45%"),
+        "pie_hero": ("Mónaco-Ville", "Mónaco"),
+        "card": ("2025-08-30-monaco-yo-palacio", "De pie delante del Palacio del Príncipe de Mónaco"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -7773,11 +7786,55 @@ def cuerpo_monaco_2025():
 {foto("2025-08-30-monaco-yo-puerto", "Apoyado en un muro de piedra con gafas de sol, mirando el puerto de Mónaco con un crucero, yates y la Roca al fondo", "Mirando el puerto", ancha=True)}
 <p>Abajo se ve parte del trazado del Gran Premio de Fórmula 1, una carretera normal por la que una vez al año los coches pasan a casi trescientos por hora entre los guardarraíles. Hoy solo circulan furgonetas de reparto.</p>
 {foto("2025-08-30-monaco-puerto", "El puerto Hércules lleno de yates, el club náutico con terrazas blancas, edificios subiendo por la montaña y el palacio en la Roca", "El puerto Hércules", ancha=True)}
-<p class="remate">Mónaco es un decorado, y lo sabe. Pero hay que verlo una vez. Mañana dejo Francia atrás: Génova.</p>
+<p class="remate">Mónaco es un decorado, y lo sabe. Pero hay que verlo una vez. Y todavía me queda la otra mitad: la Roca.</p>
 """
 
 
 CUERPOS_VIAJES["monaco-el-casino-y-el-puerto"] = cuerpo_monaco_2025
+
+
+def cuerpo_monaco_roca_2025():
+    return f"""
+<p>Mónaco tiene dos caras. Abajo, Montecarlo: el casino, los yates, los coches. Arriba, en una roca que se mete en el mar, la ciudad vieja, donde vive el príncipe desde hace siglos. Por la mañana he visto la primera. Ahora toca la segunda, pero antes no me resisto a dar una vuelta por los coches.</p>
+
+<h2>Un museo al aire libre</h2>
+<p>Delante del Café de París, junto al casino, los coches aparcan como si fueran parte de la decoración: Ferraris rojos, un Porsche, un Maserati azul marino y, detrás, las sombrillas blancas de la terraza y el escaparate de Tiffany. Aquí lo raro es ver un utilitario.</p>
+{foto("2025-08-30-monaco-cafe-de-paris", "Ferraris rojos, un Porsche y un Maserati azul aparcados delante de la terraza del Café de París, con sombrillas blancas y el escaparate de Tiffany", "Delante del Café de París", ancha=True)}
+<p>En el muelle del puerto es todavía más exagerado. Un hiperdeportivo dorado con alerón de carbono, un Ferrari azul, un Rolls-Royce y, detrás, yates de varias cubiertas con antenas por todas partes. Hay un corrillo de gente haciendo fotos, y yo soy uno más. Me pongo al lado de los dos primeros, con cara de que son míos.</p>
+{pareja(("2025-08-30-monaco-koenigsegg", "De pie junto a un hiperdeportivo dorado con alerón de carbono, con un Rolls-Royce a un lado y yates detrás", "Mirar y no tocar", None), ("2025-08-30-monaco-ferrari-azul", "Apoyado en un Ferrari azul en el muelle, con el deportivo dorado al lado y yates de fondo", "Con el Ferrari azul", None))}
+{foto("2025-08-30-monaco-urus", "Un Lamborghini Urus naranja mate con llantas negras aparcado en el muelle del puerto", "Naranja, por si no llamaba bastante la atención", ancha=True)}
+
+<h2>El puerto desde el agua</h2>
+<p>Bajo hasta el borde del agua y me siento en el muro del espigón. Desde aquí se ve cómo está hecho Mónaco: barcos amarrados en filas, y detrás edificios que se van apilando ladera arriba, unos encima de otros, con grúas trabajando en las torres nuevas. No queda sitio y siguen construyendo.</p>
+{pareja(("2025-08-30-monaco-yo-muelle", "Sentado en el muro del puerto con gafas de sol, con barcos amarrados y edificios subiendo por la montaña detrás", "En el espigón", None), ("2025-08-30-monaco-puerto-condamine", "El puerto lleno de barcas y yates, con los edificios de Montecarlo escalonados detrás bajo un cielo azul con nubes", "Montecarlo, en capas", None))}
+
+<h2>Subir a la Roca</h2>
+<p>Subo a pie por la rampa que lleva a la Roca, y a medio camino me paro a mirar atrás. Las nubes se han echado encima de la montaña y abajo, entre el puerto y los edificios, se ven las curvas del circuito con sus bordillos rojos y blancos.</p>
+{foto("2025-08-30-monaco-vista-roca", "Vista del puerto de Mónaco desde la Roca, con la carretera del circuito, los yates y los edificios bajo la montaña cubierta de nubes", "Desde la subida", ancha=True)}
+<p>Arriba, murallas de piedra, garitas y faroles de hierro. La Roca fue fortaleza mucho antes que palacio: en 1297, un Grimaldi entró aquí disfrazado de monje y se quedó con ella. Su familia sigue mandando hoy.</p>
+{foto("2025-08-30-monaco-murallas", "Murallas de piedra con una garita en lo alto y un farol de hierro en primer plano, bajo un cielo azul", "La fortaleza", ancha=True)}
+
+<h2>El Palacio del Príncipe</h2>
+<p>La plaza del palacio es amplia y luminosa. La fachada es color crema, con arcos y balcones, y a un lado una torre almenada de piedra blanca con la bandera ondeando. Hay una fila de gente esperando junto a las cadenas y, en las garitas, guardias vestidos de blanco.</p>
+{foto("2025-08-30-monaco-palacio-cola", "La fachada del Palacio del Príncipe de Mónaco, con arcos, una torre almenada y una fila de gente delante", "El Palacio del Príncipe", ancha=True)}
+{pareja(("2025-08-30-monaco-yo-palacio", "De pie delante del palacio con gafas de sol, con la portada del escudo y una nube enorme detrás", "Delante del palacio", None), ("2025-08-30-monaco-palacio-torre", "La torre almenada de piedra del palacio con la bandera y un reloj, junto a una garita con el escudo de rombos", "La torre", None))}
+<p>Entro a ver los salones. Damasco rojo en las paredes, techos pintados con dioses y alegorías, lámparas de cristal y retratos de príncipes y princesas en marcos dorados. En una sala, un retrato de familia enorme preside la mesa. En otra, una chimenea de mármol con figuras y, delante, una pantalla con imágenes en blanco y negro: la boda civil del príncipe Rainiero III y Grace Kelly, en 1956, que se celebró en estas salas.</p>
+{pareja(("2025-08-30-monaco-salon-retrato", "Un salón con paredes de damasco rojo, techo pintado, lámparas de cristal y un gran retrato de familia sobre una mesa dorada", "Retrato de familia", None), ("2025-08-30-monaco-salon-lampara", "Un salón rojo con una lámpara de cristal, un sofá dorado y el retrato de un príncipe con casaca roja", "Damasco y oro", None))}
+{foto("2025-08-30-monaco-chimenea", "Una chimenea de mármol esculpida en un salón rojo, con una pantalla que muestra la boda civil de Rainiero III y Grace Kelly en 1956", "La boda de 1956", vertical=True)}
+<p>Y luego, el salón del trono: un sillón dorado bajo un dosel de terciopelo morado, con el escudo de los Grimaldi y su lema, «Deo juvante», con la ayuda de Dios. Un salón azul con un reloj de bronce dorado sobre una consola de mármol. Y un dormitorio con una cama de dosel de terciopelo rojo detrás de una barandilla dorada.</p>
+{foto("2025-08-30-monaco-trono", "El trono de Mónaco, un sillón dorado bajo un dosel de terciopelo morado con el escudo de los Grimaldi, entre retratos y sofás rojos", "El salón del trono", ancha=True)}
+{pareja(("2025-08-30-monaco-salon-azul", "Un salón azul con retratos en marcos dorados y un reloj de bronce dorado sobre una consola de mármol", "El salón azul", None), ("2025-08-30-monaco-dormitorio", "Un dormitorio con cama de dosel de terciopelo rojo, retratos y un techo pintado, tras una barandilla dorada", "El dormitorio", None))}
+
+<h2>La catedral y el príncipe navegante</h2>
+<p>A unos pasos del palacio está la catedral, de piedra blanca y estilo románico, con el Palacio de Justicia al lado. Dentro están enterrados los príncipes de Mónaco, y también Grace Kelly.</p>
+{foto("2025-08-30-monaco-catedral", "La catedral de Mónaco de piedra blanca junto al Palacio de Justicia, con una palmera y flores delante", "La catedral", ancha=True)}
+<p>Termino en los jardines que asoman al mar, entre pinos. Allí está la estatua de bronce de Alberto I, el bisabuelo del príncipe actual, agarrado al timón de un barco con el chubasquero al viento. Más que príncipe fue marino y científico: dedicó media vida a estudiar el océano y fundó aquí el Museo Oceanográfico.</p>
+{foto("2025-08-30-monaco-alberto-i", "Estatua de bronce de Alberto I al timón de un barco, con chubasquero, entre pinos y arbustos de un jardín", "Alberto I, al timón", vertical=True)}
+<p class="remate">Abajo, el lujo; arriba, la historia. Me quedo con la Roca. Mañana dejo Francia atrás: Génova.</p>
+"""
+
+
+CUERPOS_VIAJES["monaco-la-roca-y-el-palacio"] = cuerpo_monaco_roca_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
