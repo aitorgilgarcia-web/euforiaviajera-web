@@ -2426,6 +2426,19 @@ VIAJES = [
         "pie_hero": ("Florencia", "Italia"),
         "card": ("2025-11-01-florencia-duomo", "La fachada de la catedral de Florencia"),
     },
+    {
+        "slug": "florencia-domingo-en-los-uffizi",
+        "viaje": "Florencia, 2025",
+        "fecha": "2025-11-02", "fecha_txt": "2 de noviembre de 2025",
+        "titulo": "Florencia: domingo gratis en los Uffizi",
+        "lead": "Primer domingo de mes: museos gratis en toda Italia. Madrugón para tener el Duomo para mí solo y, después, los Uffizi: Gentile da Fabriano, los duques de Urbino, la Tribuna y, sobre todo, Botticelli.",
+        "desc": "Noviembre de 2025: segundo día en Florencia. El Duomo vacío a primera hora y la Galería de los Uffizi gratis el primer domingo de mes: Botticelli, Piero della Francesca, la Tribuna y las vistas del Ponte Vecchio.",
+        "resumen": "El Duomo vacío al amanecer y los Uffizi gratis: Botticelli, la Tribuna y el Ponte Vecchio desde la ventana.",
+        "desde": "Escrito en Florencia",
+        "hero": ("2025-11-02-florencia-tribuna", "La Tribuna de los Uffizi con paredes rojas y cúpula dorada", "50% 45%"),
+        "pie_hero": ("Galería de los Uffizi", "Florencia"),
+        "card": ("2025-11-02-florencia-venus", "El nacimiento de Venus de Botticelli"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -8346,6 +8359,52 @@ def cuerpo_florencia_1_2025():
 
 
 CUERPOS_VIAJES["florencia-free-tour-de-manana"] = cuerpo_florencia_1_2025
+
+
+def cuerpo_florencia_2_2025():
+    return f"""
+<p>Hoy es primer domingo de mes, y en Italia eso significa una cosa: los museos estatales son gratis. Los Uffizi, la Galería de la Academia, el Palazzo Pitti... todo. Así que el plan está claro: madrugar mucho, sacar las fotos antes de que llegue nadie y ponerme a la cola temprano.</p>
+
+<h2>Florencia antes que nadie</h2>
+<p>A primera hora, la plaza del Duomo está casi vacía. Ayer no se podía dar un paso; hoy, unos pocos madrugadores, un quiosco de postales abriendo y el mármol blanco, verde y rosa para mí solo. Es la misma fachada, pero sin la marea de gente parece otra.</p>
+{pareja(("2025-11-02-florencia-duomo-sentado", "Aitor sentado en el suelo frente a la fachada del Duomo de Florencia y el campanario de Giotto a primera hora", "Primera hora", None), ("2025-11-02-florencia-duomo-pie", "Aitor de pie sonriendo frente a la fachada de mármol del Duomo de Florencia, con la plaza casi vacía", "La plaza para mí", None))}
+{foto("2025-11-02-florencia-duomo-paseo", "Aitor caminando frente a la fachada del Duomo y el campanario de Giotto, con pocas personas en la plaza", "Sin colas, sin prisas", vertical=True)}
+<p>Bajo hacia la Signoria, donde Neptuno sigue echando agua a primera hora frente al Palazzo Vecchio, y de ahí, a la cola de los Uffizi.</p>
+{foto("2025-11-02-florencia-neptuno", "Aitor junto a la fuente de Neptuno y la fachada de piedra del Palazzo Vecchio en un día nublado", "Neptuno, de buena mañana", ancha=True)}
+
+<h2>Los Uffizi</h2>
+<p>Los Uffizi nacieron como oficinas, de ahí el nombre: los Médici los mandaron construir para la administración de la ciudad. Con el tiempo, la familia fue llenando los pasillos de su colección, y hoy es uno de los museos de pintura más importantes del mundo.</p>
+<p>Los largos corredores están flanqueados de bustos y esculturas romanas. Un Augusto en mármol color miel, con la capa recogida en el hombro, me mira desde su pedestal. Más adelante, un grupo que no se olvida: Hércules agarrando del pelo a un centauro que grita con la boca abierta. Por encima, en el techo, decenas de retratos de personajes ilustres en fila.</p>
+{pareja(("2025-11-02-florencia-augusto", "Busto romano de mármol color miel del emperador Augusto, con la inscripción AVGVSTVS en el pedestal", "Augusto", None), ("2025-11-02-florencia-hercules", "Escultura de mármol de Hércules luchando con un centauro que grita, en un corredor de los Uffizi", "Hércules y el centauro", None))}
+
+<h2>Del oro al Renacimiento</h2>
+<p>El recorrido empieza por lo más antiguo, y se nota. Una gran cruz pintada, de estilo bizantino, con un Cristo dorado de cuerpo alargado y, a los lados, pequeñas escenas de la Pasión. Todo es plano, simbólico, sin profundidad.</p>
+<p>Unas salas después llega la «Adoración de los Magos» de Gentile da Fabriano, firmada abajo y fechada en mayo de 1423. Es un derroche de oro: coronas, brocados, espuelas y arneses de caballo en relieve. Y, sin embargo, ya hay paisaje al fondo, caballos, perros y una comitiva entera que serpentea por las colinas.</p>
+{pareja(("2025-11-02-florencia-crucifijo", "Cruz pintada de estilo bizantino con un Cristo dorado y escenas de la Pasión a los lados", "La cruz pintada", None), ("2025-11-02-florencia-magos", "La Adoración de los Magos de Gentile da Fabriano en un gran marco dorado gótico", "Gentile da Fabriano, 1423", None))}
+<p>Y entonces, el retrato que he visto mil veces en los libros: los duques de Urbino, de Piero della Francesca, frente a frente y de perfil sobre un paisaje infinito. Él, con su gorro rojo y esa nariz tan característica, siempre retratado por el mismo lado: según cuentan, perdió el ojo derecho en un torneo y por eso nunca se dejaba pintar por ese lado.</p>
+{foto("2025-11-02-florencia-urbino", "El díptico de los duques de Urbino de Piero della Francesca, dos retratos de perfil enfrentados en un marco dorado", "Los duques de Urbino", vertical=True)}
+
+<h2>Botticelli</h2>
+<p>La sala de Botticelli es la que todo el mundo busca, y se entiende. Primero, «La Primavera»: un bosque de naranjos oscuro y, delante, Venus en el centro, las tres Gracias bailando a la izquierda, Mercurio apartando las nubes y, a la derecha, Céfiro atrapando a una ninfa que se transforma en Flora, con el vestido cubierto de flores. De cerca, cada flor del suelo está pintada una a una.</p>
+{foto("2025-11-02-florencia-primavera", "La Primavera de Botticelli en su marco dorado, con figuras mitológicas en un bosque de naranjos", "La Primavera", ancha=True)}
+{foto("2025-11-02-florencia-primavera-venus", "Detalle de Venus en la Primavera de Botticelli, con vestido blanco y manto rojo entre hojas oscuras", "Venus, de cerca", vertical=True)}
+<p>Y al lado, «El nacimiento de Venus». La diosa de pie sobre la concha, con el pelo dorado al viento, los vientos soplando a la izquierda entre una lluvia de rosas y, a la derecha, una figura esperándola con un manto. Llevaba toda la vida viendo este cuadro en camisetas, imanes y anuncios. Tenerlo delante, a un par de metros, es otra cosa.</p>
+{foto("2025-11-02-florencia-venus", "El nacimiento de Venus de Botticelli, con Venus sobre una concha, los vientos a la izquierda y una figura con manto a la derecha", "El nacimiento de Venus", ancha=True)}
+{foto("2025-11-02-florencia-venus-detalle", "Detalle del nacimiento de Venus de Botticelli con la diosa sobre la concha y las rosas cayendo", "Sin cristal de por medio, casi", ancha=True)}
+
+<h2>La Tribuna</h2>
+<p>La Tribuna es una sala octogonal que parece un joyero: paredes de terciopelo rojo, una cúpula decorada con nácar y oro, un suelo de mármoles de colores y, en el centro de la escena, la Venus de Médici. Antiguamente era el corazón de la colección: aquí guardaban los Médici lo que más valoraban. No se puede entrar, solo asomarse, y quizá por eso impresiona más.</p>
+{foto("2025-11-02-florencia-tribuna", "La Tribuna de los Uffizi, sala octogonal con paredes rojas, cúpula dorada, suelo de mármol y la Venus de Médici al fondo", "La Tribuna", vertical=True)}
+
+<h2>Las ventanas</h2>
+<p>Lo que nadie me había dicho es que los Uffizi tienen algunas de las mejores vistas de Florencia. Desde una ventana se ve el patio alargado del museo, con la cola de gente que ya da la vuelta, y al fondo la torre del Palazzo Vecchio con la cúpula del Duomo asomando. Me alegro de haber madrugado.</p>
+<p>Desde otra, el Arno y el Ponte Vecchio, con sus casitas de colores colgadas sobre el agua y, por encima, el corredor que conectaba el Palazzo Vecchio con el Palazzo Pitti: el pasadizo por el que los Médici cruzaban la ciudad sin mezclarse con nadie.</p>
+{pareja(("2025-11-02-florencia-patio", "El patio de los Uffizi visto desde arriba con una larga cola, la torre del Palazzo Vecchio y la cúpula del Duomo al fondo", "La cola, desde arriba", None), ("2025-11-02-florencia-ponte-vecchio", "El Ponte Vecchio sobre el Arno visto desde una ventana de los Uffizi, con el corredor por encima", "El Ponte Vecchio", None))}
+<p class="remate">Salgo de los Uffizi con la cabeza llena y apenas es mediodía. Pero hoy los museos son gratis, y el día no ha hecho más que empezar.</p>
+"""
+
+
+CUERPOS_VIAJES["florencia-domingo-en-los-uffizi"] = cuerpo_florencia_2_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
