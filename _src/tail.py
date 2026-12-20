@@ -2439,6 +2439,32 @@ VIAJES = [
         "pie_hero": ("Galería de los Uffizi", "Florencia"),
         "card": ("2025-11-02-florencia-venus", "El nacimiento de Venus de Botticelli"),
     },
+    {
+        "slug": "florencia-frente-al-david",
+        "viaje": "Florencia, 2025",
+        "fecha": "2025-11-02", "fecha_txt": "2 de noviembre de 2025",
+        "titulo": "Florencia: frente al David",
+        "lead": "Después de los Uffizi, una rueda de queso con pasta dentro en la puerta de una osteria y la cola de la Galería de la Academia. Al fondo, bajo la cúpula, el David de Miguel Ángel: más de cinco metros de mármol a punto de enfrentarse a Goliat.",
+        "desc": "Noviembre de 2025: la Galería de la Academia de Florencia gratis el primer domingo de mes y el David de Miguel Ángel.",
+        "resumen": "La Galería de la Academia y el David de Miguel Ángel, por fin en persona.",
+        "desde": "Escrito en Florencia",
+        "hero": ("2025-11-02-florencia-david", "El David de Miguel Ángel en la Galería de la Academia", "50% 30%"),
+        "pie_hero": ("Galería de la Academia", "Florencia"),
+        "card": ("2025-11-02-florencia-david", "El David de Miguel Ángel"),
+    },
+    {
+        "slug": "florencia-el-palazzo-vecchio-por-dentro",
+        "viaje": "Florencia, 2025",
+        "fecha": "2025-11-02", "fecha_txt": "2 de noviembre de 2025",
+        "titulo": "Florencia: el Palazzo Vecchio por dentro",
+        "lead": "Cierro el domingo gratis en el Palazzo Vecchio: el salón de los Quinientos, la leyenda del Leonardo escondido bajo los frescos de Vasari y una sala con el mundo entero pintado en las paredes. Y al salir, Hércules y Neptuno.",
+        "desc": "Noviembre de 2025: el Palazzo Vecchio de Florencia, el Salone dei Cinquecento, la sala de los mapas, la Loggia dei Lanzi y la fuente de Neptuno.",
+        "resumen": "El salón de los Quinientos, la sala de los mapas y la Loggia dei Lanzi.",
+        "desde": "Escrito en Florencia",
+        "hero": ("2025-11-02-florencia-salone", "El Salone dei Cinquecento del Palazzo Vecchio desde arriba", "50% 40%"),
+        "pie_hero": ("Palazzo Vecchio", "Florencia"),
+        "card": ("2025-11-02-florencia-globo", "El globo de la sala de los mapas del Palazzo Vecchio"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -8396,15 +8422,67 @@ def cuerpo_florencia_2_2025():
 <p>La Tribuna es una sala octogonal que parece un joyero: paredes de terciopelo rojo, una cúpula decorada con nácar y oro, un suelo de mármoles de colores y, en el centro de la escena, la Venus de Médici. Antiguamente era el corazón de la colección: aquí guardaban los Médici lo que más valoraban. No se puede entrar, solo asomarse, y quizá por eso impresiona más.</p>
 {foto("2025-11-02-florencia-tribuna", "La Tribuna de los Uffizi, sala octogonal con paredes rojas, cúpula dorada, suelo de mármol y la Venus de Médici al fondo", "La Tribuna", vertical=True)}
 
+<h2>Mármoles que se mueven</h2>
+<p>Entre sala y sala, las esculturas vuelven a robar la atención. Un caballo encabritado de mármol, con las patas delanteras en el aire, junto a un ventanal. Al lado, una madre que levanta el manto al cielo mientras su hija pequeña se le agarra a las piernas: según la placa, es Níobe con su hija menor, a punto de perderlo todo por la venganza de los dioses. Y más allá, el Laocoonte, el sacerdote troyano y sus dos hijos estrangulados por serpientes. Es la copia que hizo Baccio Bandinelli del original que está en el Vaticano; su nombre aparece grabado en la base.</p>
+{pareja(("2025-11-02-florencia-caballo", "Escultura de mármol de un caballo encabritado junto a un gran ventanal en los Uffizi", "El caballo", None), ("2025-11-02-florencia-niobe", "Escultura de mármol de Níobe levantando el manto mientras su hija pequeña se abraza a ella", "Níobe y su hija", None))}
+{foto("2025-11-02-florencia-laocoonte", "El grupo escultórico del Laocoonte de Bandinelli, un hombre y dos jóvenes enredados por serpientes", "El Laocoonte de Bandinelli", vertical=True)}
+
 <h2>Las ventanas</h2>
 <p>Lo que nadie me había dicho es que los Uffizi tienen algunas de las mejores vistas de Florencia. Desde una ventana se ve el patio alargado del museo, con la cola de gente que ya da la vuelta, y al fondo la torre del Palazzo Vecchio con la cúpula del Duomo asomando. Me alegro de haber madrugado.</p>
 <p>Desde otra, el Arno y el Ponte Vecchio, con sus casitas de colores colgadas sobre el agua y, por encima, el corredor que conectaba el Palazzo Vecchio con el Palazzo Pitti: el pasadizo por el que los Médici cruzaban la ciudad sin mezclarse con nadie.</p>
 {pareja(("2025-11-02-florencia-patio", "El patio de los Uffizi visto desde arriba con una larga cola, la torre del Palazzo Vecchio y la cúpula del Duomo al fondo", "La cola, desde arriba", None), ("2025-11-02-florencia-ponte-vecchio", "El Ponte Vecchio sobre el Arno visto desde una ventana de los Uffizi, con el corredor por encima", "El Ponte Vecchio", None))}
+{foto("2025-11-02-florencia-tejados", "Los tejados de Florencia desde una ventana de los Uffizi, con la cúpula del Duomo, el campanario de Giotto y la torre del Palazzo Vecchio", "Tejados, cúpula y torre", vertical=True)}
+<p>Y casi al final, la terraza. Sale al aire libre justo encima de la Loggia dei Lanzi, rodeada de macetas con arbustos rojizos de otoño, y la torre del Palazzo Vecchio queda ahí mismo, a la altura de los ojos, con su reloj y los escudos pintados bajo las almenas.</p>
+{pareja(("2025-11-02-florencia-terraza-aitor", "Aitor en la terraza de los Uffizi con el Palazzo Vecchio, su reloj y los escudos pintados detrás", "En la terraza", None), ("2025-11-02-florencia-terraza-torre", "La torre del Palazzo Vecchio vista desde la terraza de los Uffizi entre arbustos rojizos", "La torre, a la altura de los ojos", None))}
 <p class="remate">Salgo de los Uffizi con la cabeza llena y apenas es mediodía. Pero hoy los museos son gratis, y el día no ha hecho más que empezar.</p>
 """
 
 
 CUERPOS_VIAJES["florencia-domingo-en-los-uffizi"] = cuerpo_florencia_2_2025
+
+
+def cuerpo_florencia_3_2025():
+    return f"""
+<p>Salgo de los Uffizi con hambre y con prisa: hoy los museos son gratis y no quiero desperdiciar la tarde. De camino, en una calle cerca del Duomo, me paro delante de una osteria que tiene en la puerta una rueda de queso enorme vaciada por dentro, con pasta enroscada en el fondo. El cartel anuncia la especialidad de la casa: pasta mezclada dentro de la rueda de pecorino con trufa fresca, 30 euros. Lo gracioso es que la rueda lleva grabado, bien grande, «Grana Padano». Al lado, unas garrafas gigantes de Chianti hacen de decoración.</p>
+{foto("2025-11-02-florencia-queso", "Una rueda de queso vaciada con pasta dentro en la puerta de una osteria, con un cartel de pasta con trufa y botellas grandes de Chianti", "Pasta dentro del queso", vertical=True)}
+
+<h2>La cola de la Academia</h2>
+<p>La Galería de la Academia es el museo que más gente atrae de Florencia después de los Uffizi, y hoy, gratis, todavía más. Pero la cola avanza y, después de un rato, estoy dentro. Se recorre un pasillo largo flanqueado por esculturas inacabadas de Miguel Ángel, figuras que parecen querer salir del bloque de piedra, y al fondo, bajo una cúpula iluminada por arriba, aparece él.</p>
+
+<h2>El David</h2>
+<p>Lo había visto mil veces en fotos, en postales, en la copia de la Piazza della Signoria. Nada te prepara para el original. Mide más de cinco metros y, con el pedestal, hay que echar la cabeza atrás para verle la cara. Miguel Ángel lo esculpió con veintitantos años a partir de un bloque de mármol que otros escultores habían dejado abandonado por defectuoso.</p>
+{foto("2025-11-02-florencia-david", "El David de Miguel Ángel bajo la cúpula de la Galería de la Academia, visto desde abajo", "El David", vertical=True)}
+<p>Doy vueltas alrededor. De frente parece tranquilo, pero el gesto está en los detalles: el ceño fruncido, la mirada fija a la izquierda, la honda colgando del hombro, las venas de la mano derecha. Es el momento justo antes de la pelea con Goliat, no la victoria. Y por eso impresiona: está concentrado, calculando.</p>
+{pareja(("2025-11-02-florencia-david-selfie", "Selfie de Aitor con el David de Miguel Ángel detrás", "Con él", None), ("2025-11-02-florencia-david-aitor", "Aitor de pie con jersey azul marino delante del David de Miguel Ángel", "Para dar escala", None))}
+{foto("2025-11-02-florencia-david-aitor-2", "Aitor apoyado en la barandilla junto al pedestal del David, con la estatua elevándose detrás", "A sus pies", vertical=True)}
+<p class="remate">Me cuesta irme. Pero la tarde sigue, el Palazzo Vecchio también es gratis hoy y queda a diez minutos andando.</p>
+"""
+
+
+def cuerpo_florencia_4_2025():
+    return f"""
+<p>Vuelvo a la Piazza della Signoria, que ahora, por la tarde, está llena hasta arriba. El sol se esconde detrás de la torre del Palazzo Vecchio y, delante, en la puerta, la copia del David hace guardia donde estuvo el original durante siglos. Después de ver el de verdad, este parece casi pequeño.</p>
+{foto("2025-11-02-florencia-signoria", "El Palazzo Vecchio con su torre a contraluz y la plaza de la Signoria llena de gente", "La Signoria por la tarde", vertical=True)}
+
+<h2>El salón de los Quinientos</h2>
+<p>El Palazzo Vecchio sigue siendo el ayuntamiento de Florencia, pero buena parte se visita como museo. La joya es el Salone dei Cinquecento, que se construyó para reunir al Consejo de los Quinientos de la república. Desde la galería de arriba se ve entero: un techo artesonado de madera dorada con decenas de paneles pintados, paredes cubiertas por frescos enormes de batallas y, alrededor, esculturas de mármol de luchas y hazañas.</p>
+<p>Los frescos son de Vasari. Y aquí viene la leyenda que más me gusta: debajo de uno de ellos podría estar escondida «La batalla de Anghiari», el mural que Leonardo empezó en esta misma sala y que nunca se ha encontrado. Vasari habría pintado encima, sin destruirlo. Nadie lo ha podido demostrar todavía.</p>
+{foto("2025-11-02-florencia-salone", "El Salone dei Cinquecento del Palazzo Vecchio visto desde arriba, con techo dorado, frescos de batallas y sillas preparadas para un acto", "El salón de los Quinientos", vertical=True)}
+
+<h2>El mundo entero en una sala</h2>
+<p>La sala que más me sorprende es otra, pequeña y en penumbra: la de los mapas. Las paredes son armarios de madera cuyas puertas están pintadas con mapas de todo el mundo conocido en el siglo XVI, y en el centro hay un globo terráqueo gigante, más alto que una persona. Era el lugar donde los Médici guardaban sus tesoros, y lo decoraron como un atlas: había que tener el mundo bajo control, aunque fuera en pintura.</p>
+{foto("2025-11-02-florencia-globo", "Un gran globo terráqueo antiguo en el centro de la sala de los mapas, rodeado de armarios con mapas pintados", "La sala de los mapas", vertical=True)}
+
+<h2>La Loggia y Neptuno</h2>
+<p>Al salir, la Loggia dei Lanzi, al lado del palacio, es un museo al aire libre gratis siempre. Me quedo con el Hércules de Giambologna: el héroe con la maza levantada a punto de golpear al centauro Neso, al que tiene inmovilizado con la rodilla. Desde abajo, con la gente sentada en los bancos de piedra, parece que va a caer encima de alguien.</p>
+<p>Y para terminar, Neptuno otra vez, rodeado de turistas. Detrás asoman dos torres: el campanario puntiagudo de la Badia Fiorentina y la torre almenada del Bargello. Esta mañana la plaza era mía; ahora es de todo el mundo.</p>
+{pareja(("2025-11-02-florencia-hercules-neso", "Escultura de mármol de Hércules golpeando al centauro Neso en la Loggia dei Lanzi", "Hércules y Neso", None), ("2025-11-02-florencia-neptuno-torres", "La fuente de Neptuno en la Piazza della Signoria llena de gente, con dos torres medievales detrás", "Neptuno y las torres", None))}
+<p class="remate">Uffizi, Academia y Palazzo Vecchio en un solo día, y sin pagar una entrada. Las piernas no pueden más, pero ha merecido cada minuto de cola.</p>
+"""
+
+
+CUERPOS_VIAJES["florencia-frente-al-david"] = cuerpo_florencia_3_2025
+CUERPOS_VIAJES["florencia-el-palazzo-vecchio-por-dentro"] = cuerpo_florencia_4_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
