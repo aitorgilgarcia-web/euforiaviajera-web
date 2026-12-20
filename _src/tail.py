@@ -2939,31 +2939,7 @@ write("working-holiday-visa/index.html", page("/working-holiday-visa/", "Working
                   kicker="Diario completo · 2017–2019", pie=("Sídney", "Australia"), pos="60% 45%"),
       whv_body))
 
-# ---------------- Destinos ----------------
-DEST = [("wanaka-roys-peak", "Nueva Zelanda", "Working Holiday Visa, montaña, lagos y rutas inolvidables."),
-        ("sydney-opera", "Australia", "Sídney, costa y una nueva forma de mirar el viaje."),
-        ("bali-puerta", "Indonesia", "Bali, templos, cultura y caos bonito."),
-        ("singapur-marina", "Singapur", "Arquitectura, modernidad y contraste asiático."),
-        ("vietnam-lago", "Vietnam", "Paisajes verdes, agua, montañas y calma."),
-        ("tailandia-ayutthaya", "Tailandia", "Templos, historia y rutas por el sudeste asiático.")]
-DEST_ENLACE = {"Nueva Zelanda": "/working-holiday-visa/#etapa-1", "Australia": "/working-holiday-visa/#etapa-44",
-               "Indonesia": "/working-holiday-visa/#etapa-91", "Singapur": "/working-holiday-visa/#etapa-91",
-               "Vietnam": "/working-holiday-visa/#etapa-100", "Tailandia": "/working-holiday-visa/#etapa-114"}
-dest_cards = "\n".join(
-    "        " + tarjeta(f, n, DEST_ENLACE.get(n, "/experiencias/"), n, f"<p>{t}</p>", sizes="(max-width:640px) 100vw, 50vw", destino=True)
-    for f, n, t in DEST)
-dest_body = hoja(f"""      <div class="cabecera-seccion">
-        <div><h2>Países y experiencias</h2><p class="lead">Una forma sencilla de ordenar las historias por lugares, sin perder el tono personal del blog.</p></div>
-      </div>
-      <div class="mosaico mosaico-6 aparece">
-{dest_cards}
-      </div>""")
-write("destinos/index.html", page("/destinos/", "Destinos | Euforia Viajera",
-      "Destinos y experiencias viajeras desde 2017: Nueva Zelanda, Australia, Indonesia, Singapur, Vietnam, Tailandia y más.",
-      hero_pagina("bali-templo-agua", "Templo sobre el agua en Bali", "Destinos",
-                  "Un archivo visual para ordenar recuerdos, rutas y experiencias por países.",
-                  kicker="Mapa emocional", pie=("Bali", "Indonesia")),
-      dest_body))
+# La página /destinos/ se genera al final (necesita dimg, VIAJES y las etapas).
 
 # ---------------- Experiencias: otros viajes ----------------
 def entrada_viaje(v):
@@ -9602,6 +9578,151 @@ write("experiencias/index.html", page("/experiencias/", "Experiencias | Euforia 
                   kicker="Historias viajeras", pie=("Vietnam", ""), pos="50% 60%"),
       exp_body))
 print("etapas ok")
+
+
+# ================= Destinos: todos los países =================
+def pais_whv(a):
+    c = a["cap"]
+    if c <= 43: return "nueva-zelanda"
+    if c <= 90: return "australia"
+    lugar = " ".join(a["pie_hero"])
+    if "Indonesia" in lugar or "Bali" in lugar: return "indonesia"
+    if "Singapur" in lugar: return "singapur"
+    if c <= 113: return "vietnam"
+    return "tailandia"
+
+
+PAIS_VIAJE = {"Marruecos, 2024": "marruecos", "Portugal, 2024": "portugal", "Cracovia, 2025": "polonia"}
+PAIS_SLUG = {"barcelona-gaudi-de-noche": "espana", "montpellier-el-rey-sol-y-los-lotos": "francia",
+             "marsella-la-bonne-mere-y-el-puerto-viejo": "francia", "saint-tropez-yates-y-contraventanas": "francia",
+             "niza-la-bahia-de-los-angeles": "francia", "monaco-el-casino-y-el-puerto": "monaco",
+             "monaco-la-roca-y-el-palacio": "monaco", "roma-un-dia-en-el-vaticano": "vaticano",
+             "roma-san-pedro-y-sant-angelo-de-noche": "vaticano", "vuelta-a-casa-noche-en-barcelona": "espana"}
+ITALIA_VIAJES = ("Milán, 2025", "Florencia, 2025", "Roma, 2025", "Venecia, 2025", "Verona, 2025", "Nápoles, 2025", "Costa Azul, 2025")
+
+
+def pais_viaje(v):
+    if v["slug"] in PAIS_SLUG: return PAIS_SLUG[v["slug"]]
+    if v["viaje"] in PAIS_VIAJE: return PAIS_VIAJE[v["viaje"]]
+    if v["viaje"] in ITALIA_VIAJES: return "italia"
+    return "espana"
+
+
+# (slug, nombre, continente, foto, alt, foto_del_diario, texto)
+PAISES = [
+    ("nueva-zelanda", "Nueva Zelanda", "Oceanía", "wanaka-roys-peak", "Vista desde Roys Peak, Wanaka", False,
+     "La primera parada de la Working Holiday: las cocinas de Auckland, la isla Sur en coche y montañas que no se olvidan."),
+    ("australia", "Australia", "Oceanía", "sydney-opera", "Ópera de Sídney junto al mar", False,
+     "Brisbane, casi seis meses de camarero en una isla de arena, la costa este en furgoneta y el desierto hasta Darwin."),
+    ("indonesia", "Indonesia", "Asia", "bali-puerta", "Templo balinés con puerta tradicional", False,
+     "Bali: templos, arrozales y una moto."),
+    ("singapur", "Singapur", "Asia", "singapur-marina", "Marina Bay, Singapur", False,
+     "Rascacielos y Marina Bay, entre Bali y Vietnam."),
+    ("vietnam", "Vietnam", "Asia", "vietnam-lago", "Paisaje de Vietnam con lago y montañas", False,
+     "De Hanói a Saigón, con amigos que fueron apareciendo por el camino."),
+    ("tailandia", "Tailandia", "Asia", "tailandia-ayutthaya", "Templos de Ayutthaya", False,
+     "Bangkok, Ayutthaya y Railay, y el vuelo de vuelta a casa."),
+    ("espana", "España", "Europa", "2023-12-08-albarracin-desde-arriba", "Albarracín visto desde lo alto al atardecer", True,
+     "Los años en Valencia: escapadas por la Comunitat, Mallorca, Albarracín, Castilla y León, PortAventura y una última noche en Barcelona."),
+    ("marruecos", "Marruecos", "África", "2024-04-09-marrakech-koutoubia", "El minarete de la Koutoubia en Marrakech", True,
+     "Olas en Tamraght, la kasbah de Agadir y la ciudad roja de Marrakech."),
+    ("portugal", "Portugal", "Europa", "lisboa-gloria-3", "El funicular amarillo de la Glória en Lisboa", True,
+     "Lisboa, Sintra y Cascais con Alberto: tranvías, palacios y atardeceres desde el castillo."),
+    ("polonia", "Polonia", "Europa", "2025-04-09-cracovia-wawel-catedral", "La catedral del Wawel en Cracovia", True,
+     "Cracovia con mi padre: el Wawel, Kazimierz, Auschwitz-Birkenau, Płaszów y la fábrica de Schindler."),
+    ("francia", "Francia", "Europa", "2025-08-29-niza-promenade-2", "La Bahía de los Ángeles en Niza", True,
+     "La Costa Azul en coche: Montpellier, Marsella, Saint-Tropez y Niza, camino de Milán."),
+    ("monaco", "Mónaco", "Europa", "2025-08-30-monaco-puerto", "El puerto Hércules de Mónaco lleno de yates", True,
+     "El casino, el puerto, la Roca y la colección de coches del príncipe."),
+    ("italia", "Italia", "Europa", "2025-11-01-florencia-panoramica", "Florencia desde el Piazzale Michelangelo", True,
+     "Génova, cuatro meses en Milán y escapadas en tren a Florencia, Pisa, Roma, Venecia, Verona, Nápoles, Pompeya y Herculano."),
+    ("vaticano", "Ciudad del Vaticano", "Europa", "2025-11-22-roma-san-pedro", "La basílica de San Pedro iluminada de noche", True,
+     "Los Museos Vaticanos, la Galería de los Mapas y San Pedro de noche."),
+]
+
+por_pais = {p[0]: [] for p in PAISES}
+for a in ARTICULOS:
+    por_pais[pais_whv(a)].append(("whv", a))
+for v in VIAJES:
+    por_pais[pais_viaje(v)].append(("viaje", v))
+for k in por_pais:
+    por_pais[k].sort(key=lambda t: t[1]["fecha"])
+
+
+def etiqueta_etapas(items):
+    n = []
+    for tipo, x in items:
+        e = "Working Holiday" if tipo == "whv" else etapa_de(x)["nombre"]
+        if e not in n: n.append(e)
+    return " y ".join(n)
+
+
+def anios(items):
+    a, b = items[0][1]["fecha"][:4], items[-1][1]["fecha"][:4]
+    return a if a == b else f"{a}–{b}"
+
+
+def tarjeta_pais(p):
+    slug, nombre, cont, foto, alt, diario, texto = p
+    items = por_pais[slug]
+    sizes = "(max-width:640px) 100vw, (max-width:980px) 50vw, 25vw"
+    im = dimg(foto, alt, sizes=sizes) if diario else img(foto, alt, sizes=sizes)
+    return (f'        <a class="tarjeta" href="#pais-{slug}">{im}<span class="chip">{cont}</span>'
+            f'<div class="tarjeta-texto"><h3 class="destino-nombre">{nombre}</h3>'
+            f'<p>{len(items)} {"artículo" if len(items) == 1 else "artículos"} · {anios(items)}</p></div></a>')
+
+
+def seccion_pais(p):
+    slug, nombre, cont, foto, alt, diario, texto = p
+    items = por_pais[slug]
+    tarjetas = "\n".join("        " + (tarjeta_diario(x) if t == "whv" else tarjeta_viaje(x)) for t, x in items)
+    return f"""      <section class="etapa pais" id="pais-{slug}">
+        <div class="etapa-cabecera aparece">
+          <span class="meta">{cont} · {len(items)} {"artículo" if len(items) == 1 else "artículos"} · {anios(items)} · {etiqueta_etapas(items)}</span>
+          <h2>{nombre}</h2>
+          <p class="lead">{texto}</p>
+        </div>
+        <div class="carrusel">
+{tarjetas}
+        </div>
+      </section>"""
+
+
+total_art = sum(len(x) for x in por_pais.values())
+continentes = len({p[2] for p in PAISES})
+dest_body = hoja(f"""      <div class="cuerpo">
+      <div class="texto">
+        <section class="aparece">
+          <span class="mano etiqueta-mano">Desde 2017</span>
+          <h2>Todos los países, en el orden en que llegué</h2>
+          <p class="lead">De Nueva Zelanda en 2017 a Nápoles y Herculano en 2025. Cada país tiene aquí todos sus artículos, de la Working Holiday, de los años en Valencia o de la estancia en Milán.</p>
+          <ul class="cifras">
+            <li><strong>{len(PAISES)}</strong><span>países</span></li>
+            <li><strong>{continentes}</strong><span>continentes</span></li>
+            <li><strong>{total_art}</strong><span>artículos</span></li>
+          </ul>
+        </section>
+      </div>
+      <aside class="lateral">
+        <h2>Ir a un país</h2>
+        <ul>
+""" + "\n".join(f'          <li><a href="#pais-{p[0]}">{p[1]}</a></li>' for p in PAISES) + """
+        </ul>
+      </aside>
+      </div>
+      <div class="rejilla-destinos aparece">
+""" + "\n".join(tarjeta_pais(p) for p in PAISES) + """
+      </div>
+      <div class="etapas">
+""" + "\n".join(seccion_pais(p) for p in PAISES) + """
+      </div>""")
+write("destinos/index.html", page("/destinos/", "Destinos | Euforia Viajera",
+      f"Los {len(PAISES)} países del blog desde 2017: " + ", ".join(p[1] for p in PAISES) + f". {total_art} artículos ordenados por país.",
+      hero_pagina("bali-templo-agua", "Templo sobre el agua en Bali", "Destinos",
+                  f"{len(PAISES)} países en {continentes} continentes. Todos los artículos del blog, ordenados por el país donde pasaron.",
+                  kicker="Mapa emocional", pie=("Bali", "Indonesia")),
+      dest_body))
+print("destinos ok")
 
 
 for a in ARTICULOS:
