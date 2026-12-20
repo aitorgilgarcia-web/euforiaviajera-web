@@ -2010,6 +2010,110 @@ VIAJES = [
         "pie_hero": ("Salou", "Tarragona"),
         "card": ("2024-07-27-portaventura-selfie", "Selfie de tres amigos con gafas de sol en una atracción de agua, uno con el pulgar hacia arriba"),
     },
+    {
+        "slug": "lisboa-tranvias-amarillos-y-cuestas",
+        "viaje": "Portugal, 2024",
+        "fecha": "2024-08-24", "fecha_txt": "24 de agosto de 2024",
+        "titulo": "Lisboa: tranvías amarillos y cuestas",
+        "lead": "Cinco días en Portugal con Alberto, empezando por Lisboa. Primera tarde: la Avenida da Liberdade, un funicular amarillo que sube la cuesta casi en vertical, las fuentes del Rossio y una ciudad que no se acaba nunca de subir y bajar.",
+        "desc": "Agosto de 2024: primer día en Lisboa con Alberto. Avenida da Liberdade, Restauradores, el Elevador da Glória, el Rossio, Santa Justa y el Carmo.",
+        "resumen": "Primer día en Lisboa: la Glória, el Rossio y una ciudad hecha de cuestas.",
+        "desde": "Escrito en Lisboa, la primera noche",
+        "hero": ("lisboa-gloria-3", "El funicular amarillo de la Glória subiendo una calle empinada entre fachadas con grafitis", "50% 50%"),
+        "pie_hero": ("Lisboa", "Portugal"),
+        "card": ("lisboa-rossio-fuente", "Sonriendo delante de una fuente de bronce en la plaza del Rossio"),
+    },
+    {
+        "slug": "lisboa-de-la-baixa-a-belem",
+        "viaje": "Portugal, 2024",
+        "fecha": "2024-08-25", "fecha_txt": "25 de agosto de 2024",
+        "titulo": "Lisboa: de la Baixa a Belém",
+        "lead": "Segundo día en Lisboa: el arco de la Rua Augusta, la Praça do Comércio abierta al Tajo, la Torre de Belém, la calle rosa y, de noche, la catedral iluminada.",
+        "desc": "Agosto de 2024: segundo día en Lisboa con Alberto. Rua Augusta, Praça do Comércio, el Tajo, la Torre de Belém, Pink Street y la Sé de noche.",
+        "resumen": "De la Rua Augusta al Tajo, de Belém a la calle rosa y la Sé de noche.",
+        "desde": "Escrito en Lisboa",
+        "hero": ("lisboa-belem-yo", "Sentado en un muro delante de la Torre de Belém, con camiseta blanca y gafas de sol", "50% 45%"),
+        "pie_hero": ("Lisboa", "Portugal"),
+        "card": ("lisboa-comercio-yo", "De pie en la Praça do Comércio, con la estatua ecuestre de José I detrás"),
+    },
+    {
+        "slug": "sintra-pozos-tuneles-y-palacios",
+        "viaje": "Portugal, 2024",
+        "fecha": "2024-08-26", "fecha_txt": "26 de agosto de 2024",
+        "titulo": "Sintra: pozos, túneles y palacios",
+        "lead": "Un pozo que baja nueve pisos en espiral, túneles de roca bajo una cascada, un palacio amarillo y rojo encima de una montaña y, de vuelta en Lisboa, el atardecer desde el Carmo.",
+        "desc": "Agosto de 2024: excursión a Sintra con Alberto. La Quinta da Regaleira y su pozo iniciático, el Palacio da Pena y, de vuelta en Lisboa, el atardecer desde el Carmo.",
+        "resumen": "La Quinta da Regaleira, el Palacio da Pena y un atardecer en el Carmo.",
+        "desde": "Escrito en Lisboa, de vuelta de Sintra",
+        "hero": ("sintra-pena-cupulas", "El Palacio da Pena, amarillo y rojo, con sus cúpulas bajo un cielo azul", "50% 50%"),
+        "pie_hero": ("Sintra", "Portugal"),
+        "card": ("sintra-arcos-sentado", "Sentado entre los arcos de una terraza del Palacio da Pena, con el valle verde detrás"),
+    },
+    {
+        "slug": "cascais-la-boca-del-infierno",
+        "viaje": "Portugal, 2024",
+        "fecha": "2024-08-27", "fecha_txt": "27 de agosto de 2024",
+        "titulo": "Cascais: la Boca do Inferno",
+        "lead": "Penúltimo día. Escapada a Cascais: acantilados que el mar ha ido abriendo en cuevas, un faro a rayas azules, una playa pequeña y un baño en agua tranquila antes de volver a Lisboa.",
+        "desc": "Agosto de 2024: día en Cascais con Alberto. La Boca do Inferno, el faro de Santa Marta, la playa y la plaza del centro.",
+        "resumen": "La Boca do Inferno, el faro de Santa Marta y un baño en Cascais.",
+        "desde": "Escrito en Lisboa",
+        "hero": ("cascais-cuevas", "Acantilados de roca con cuevas en la base y el mar turquesa rompiendo, en la Boca do Inferno", "50% 50%"),
+        "pie_hero": ("Cascais", "Portugal"),
+        "card": ("cascais-alberto", "Con Alberto sobre las rocas de la Boca do Inferno, los dos con gafas de sol"),
+    },
+    {
+        "slug": "lisboa-atardecer-en-el-castillo",
+        "viaje": "Portugal, 2024",
+        "fecha": "2024-08-27", "fecha_txt": "27 de agosto de 2024",
+        "titulo": "Lisboa: atardecer en el castillo",
+        "lead": "De vuelta de Cascais, la última tarde la guardamos para lo más alto: el Castelo de São Jorge. El Tajo, el puente rojo, toda Lisboa a los pies y el sol cayendo detrás de las colinas.",
+        "desc": "Agosto de 2024: última tarde en Lisboa con Alberto. La Sé, el Castelo de São Jorge, las vistas sobre el Tajo y el atardecer desde las murallas.",
+        "resumen": "La última tarde en Lisboa: el Castelo de São Jorge y el sol cayendo sobre la ciudad.",
+        "desde": "Escrito en Lisboa, la última noche",
+        "hero": ("castelo-sube", "Subiendo las escaleras de la muralla con mochila, el sol bajando sobre los tejados de Lisboa", "50% 50%"),
+        "pie_hero": ("Lisboa", "Portugal"),
+        "card": ("castelo-alberto", "Con Alberto en la muralla del castillo, el sol del atardecer detrás de los dos"),
+    },
+    {
+        "slug": "valladolid-luces-de-navidad",
+        "viaje": "Castilla y Le\u00f3n, 2024",
+        "fecha": "2024-12-06", "fecha_txt": "6 de diciembre de 2024",
+        "titulo": "Valladolid: luces de Navidad",
+        "lead": "Puente de diciembre en casa de mi hermano, que vive en Valladolid. Tres días, tres ciudades. Primera parada, la suya: la fachada de San Pablo, un patio de columnas retorcidas y la Plaza Mayor encendida para la Navidad.",
+        "desc": "Diciembre de 2024: puente en Valladolid con mi hermano. San Pablo, el patio de San Gregorio, la Plaza Mayor iluminada y una noche con amigos.",
+        "resumen": "Visita a mi hermano en Valladolid: San Pablo, la Plaza Mayor y las luces de Navidad.",
+        "desde": "Escrito en Valladolid",
+        "hero": ("2024-12-valladolid-san-pablo", "La fachada de piedra labrada de la iglesia de San Pablo, en Valladolid, con el cielo azul", "50% 40%"),
+        "pie_hero": ("Valladolid", "España"),
+        "card": ("2024-12-valladolid-plaza-noche", "De noche en la Plaza Mayor de Valladolid, con el árbol de luces y el ayuntamiento iluminado"),
+    },
+    {
+        "slug": "salamanca-piedra-dorada",
+        "viaje": "Castilla y Le\u00f3n, 2024",
+        "fecha": "2024-12-07", "fecha_txt": "7 de diciembre de 2024",
+        "titulo": "Salamanca: piedra dorada",
+        "lead": "Segundo día del puente. Salamanca, la ciudad que brilla de color miel: la Plaza Mayor con su árbol gigante, la Casa de las Conchas, las torres de la Clerecía y toda la ciudad vista desde arriba con mi hermano.",
+        "desc": "Diciembre de 2024: Salamanca con mi hermano. La Plaza Mayor, la Clerecía y la Casa de las Conchas, la Catedral Nueva y las vistas desde las torres.",
+        "resumen": "La Plaza Mayor, la Clerecía y Salamanca desde lo alto de sus torres.",
+        "desde": "Escrito en Valladolid, de vuelta de Salamanca",
+        "hero": ("2024-12-salamanca-catedral", "Las catedrales de Salamanca vistas desde lo alto de una torre, con los tejados a los pies", "50% 50%"),
+        "pie_hero": ("Salamanca", "España"),
+        "card": ("2024-12-salamanca-hermano", "Con mi hermano en lo alto de una torre, con la catedral de Salamanca detrás"),
+    },
+    {
+        "slug": "leon-la-catedral-de-luz",
+        "viaje": "Castilla y Le\u00f3n, 2024",
+        "fecha": "2024-12-08", "fecha_txt": "8 de diciembre de 2024",
+        "titulo": "León: la catedral de luz",
+        "lead": "Último día del puente. León y su catedral, que parece hecha más de vidrio que de piedra. Vidrieras de colores por todas partes, un claustro tranquilo y la Casa Botines de Gaudí.",
+        "desc": "Diciembre de 2024: León con mi hermano. La catedral y sus vidrieras, el retablo mayor, el claustro y la Casa Botines.",
+        "resumen": "La catedral de León, sus vidrieras y la Casa Botines con mi hermano.",
+        "desde": "Escrito de vuelta",
+        "hero": ("2024-12-leon-vidrieras", "El interior de la catedral de León, con las vidrieras de colores sobre el retablo mayor", "50% 40%"),
+        "pie_hero": ("León", "España"),
+        "card": ("2024-12-leon-hermano", "Con mi hermano delante del rosetón de la catedral de León, en el claustro"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -6752,7 +6856,7 @@ CUERPOS_VIAJES["marruecos-tamraght-surf-y-despedida"] = cuerpo_tamraght_despedid
 
 def cuerpo_sagunto_2024():
     return f"""
-<p>Hace diez días volvía de <a href="/experiencias/marruecos-tamraght-olas-y-un-hostel-junto-al-mar/">Marruecos</a> con ganas de seguir moviéndome. Así que este sábado, plan sencillo con Alberto, el de <a href="/experiencias/xativa-un-castillo-para-levantar-cabeza/">Xàtiva</a> y <a href="/experiencias/albarracin-cuando-las-cosas-empiezan-a-salir/">Albarracín</a>: media hora hacia el norte, hasta Sagunto.</p>
+<p>Hace diez días volvía de <a href="/experiencias/marruecos-tamraght-olas-y-un-hostel-junto-al-mar/">Marruecos</a> con ganas de seguir moviéndome. Así que este sábado, plan sencillo con mi amigo Alberto: media hora hacia el norte, hasta Sagunto.</p>
 
 {trayecto(["Valencia", "Sagunto"], 1, estoy=True)}
 
@@ -6805,6 +6909,220 @@ def cuerpo_portaventura_2024():
 
 
 CUERPOS_VIAJES["portaventura-un-fin-de-semana-de-atracciones"] = cuerpo_portaventura_2024
+
+
+def cuerpo_lisboa1_2024():
+    return f"""
+<p>Hay viajes que se organizan en un mes y otros que se organizan en una tarde. Este es de los segundos. Alberto y yo salimos de Madrid con cinco días por delante y un plan muy poco detallado: Lisboa, Sintra, Cascais y lo que vaya saliendo.</p>
+
+{trayecto(["Madrid", "Lisboa"], 1, estoy=True)}
+
+<h2>Avenida abajo</h2>
+<p>Empezamos por arriba, por la Avenida da Liberdade, y la bajamos sin prisa: aceras de piedra blanca y negra, hoteles con fachadas de otra época y, al final, la plaza de los Restauradores con su obelisco en medio.</p>
+{pareja(("lisboa-avenida-palace", "Sentado en un banco delante de la fachada clásica del hotel Avenida Palace", "Primera parada", None), ("lisboa-restauradores-yo", "Sentado con gafas de sol en la plaza de los Restauradores, con el obelisco detrás", "Restauradores", None))}
+
+<h2>La Glória</h2>
+<p>Al lado de la plaza arranca la primera cuesta de verdad, y para subirla Lisboa tiene truco: el Elevador da Glória, un funicular amarillo que funciona desde el siglo XIX. Sube la calle casi en vertical, entre paredes llenas de grafitis, y baja otro igual en sentido contrario. Hacemos fotos hasta que nos aprendemos el horario.</p>
+{foto("lisboa-gloria-3", "El funicular amarillo de la Glória subiendo una calle empinada entre fachadas con grafitis", "El Elevador da Glória", vertical=True)}
+{pareja(("lisboa-gloria", "El funicular amarillo de la Glória visto de frente en la parada de abajo", "Esperando turno", None), ("lisboa-gloria-2", "El funicular de la Glória aparcado en la calle, con árboles detrás", "Amarillo Lisboa", None))}
+
+<h2>El Rossio</h2>
+<p>Después, el Rossio: una plaza enorme con el suelo de ondas en blanco y negro y dos fuentes de bronce que no paran de echar agua. Con el calor de agosto, quedarse un rato al lado es casi obligatorio.</p>
+{foto("lisboa-rossio-fuente-2", "Delante de una de las fuentes de bronce del Rossio, con los edificios de la plaza detrás", "Las fuentes del Rossio", ancha=True)}
+
+<h2>Hierro y ruinas</h2>
+<p>Unas calles más allá aparece el Elevador de Santa Justa, una torre de hierro de principios del siglo XX metida entre los edificios de la Baixa, como un ascensor que alguien olvidó en la calle. Y arriba, asomando por encima de los tejados, los arcos sin techo del Convento do Carmo, que se quedó así tras el terremoto de 1755.</p>
+{pareja(("lisboa-santa-justa", "El Elevador de Santa Justa, una torre de hierro entre edificios de la Baixa", "Santa Justa", None), ("lisboa-carmo", "Una calle de Lisboa subiendo hacia el barrio alto", "Cuesta arriba", None))}
+<p class="remate">Primera tarde y ya me duelen las piernas. Lisboa se camina en vertical. Mañana, más.</p>
+"""
+
+
+def cuerpo_lisboa2_2024():
+    return f"""
+<p>Segundo día y segunda camiseta. Hoy toca la Lisboa de postal: la que baja hasta el río y la que se va por la orilla hasta Belém.</p>
+
+<h2>Rua Augusta</h2>
+<p>La Rua Augusta es la calle peatonal de la Baixa, recta como una regla, y termina en un arco triunfal enorme. Al cruzarlo se abre de golpe la Praça do Comércio: tres lados de soportales amarillos, la estatua a caballo del rey José I en el centro y el cuarto lado abierto entero al Tajo. Todo esto se reconstruyó después del terremoto de 1755, y se nota: es una plaza pensada para impresionar al que llega por el río.</p>
+{pareja(("lisboa-augusta", "La Rua Augusta llena de gente, con el arco triunfal al fondo", "Rua Augusta", None), ("lisboa-arco-2", "El arco de la Rua Augusta visto desde abajo, entre dos edificios amarillos", "El arco", None))}
+{foto("lisboa-comercio-yo", "De pie en la Praça do Comércio, con la estatua ecuestre de José I detrás", "Praça do Comércio", vertical=True)}
+
+<h2>El Tajo</h2>
+<p>Al otro lado de la plaza, el río. Tan ancho que parece mar. Dos columnas de piedra salen del agua en el Cais das Colunas y, al fondo, el puente 25 de Abril, rojo, con el Cristo Rei vigilando desde la otra orilla.</p>
+{foto("lisboa-tejo-puente", "Junto al Tajo, con el puente 25 de Abril al fondo", "El Tajo y el puente", ancha=True)}
+
+<h2>Belém</h2>
+<p>Seguimos la orilla hasta Belém, de donde salían las carabelas. La Torre de Belém es más pequeña de lo que imaginaba, pero tiene algo de castillo de cuento: piedra blanca labrada, balcones y garitas, metida en el agua desde el siglo XVI.</p>
+{pareja(("lisboa-belem", "La Torre de Belém de piedra blanca bajo el cielo azul", "La Torre de Belém", None), ("lisboa-belem-yo", "Sentado en un muro delante de la Torre de Belém", "Un descanso", None))}
+{foto("lisboa-tejo-sentado", "Sentado al borde del muelle mirando el Tajo, con el puente al fondo", "Mirando el río", ancha=True)}
+
+<h2>La calle rosa y la noche</h2>
+<p>De vuelta en el centro, la Pink Street: una calle del Cais do Sodré pintada de rosa entera, suelo incluido, llena de bares y terrazas. Paramos a comer, luego un café con algo dulce, y para terminar el día, la Sé, la catedral, iluminada de noche como una fortaleza.</p>
+{pareja(("lisboa-pink-street", "La Pink Street, una calle con el suelo pintado de rosa y terrazas a los lados", "Pink Street", None), ("lisboa-se", "La catedral de Lisboa iluminada de noche", "La Sé de noche", None))}
+<p class="remate">Dos días y ya tengo claro que Lisboa se disfruta mejor sin mapa. Mañana cambiamos de paisaje: Sintra.</p>
+"""
+
+
+def cuerpo_sintra_2024():
+    return f"""
+<p>Hoy salimos de Lisboa. Sintra está a un paso, en una sierra cubierta de bosque donde los reyes y los millonarios del siglo XIX se construyeron sus caprichos. Y caprichos es la palabra.</p>
+
+{trayecto(["Lisboa", "Sintra", "Lisboa"], 1, estoy=True)}
+
+{foto("sintra-alberto-yo", "Con Alberto en un camino de Sintra, con un palacio de torres asomando entre los árboles", "Alberto y yo, listos")}
+
+<h2>La Quinta da Regaleira</h2>
+<p>Primera parada: la Quinta da Regaleira, una finca de principios del siglo XX llena de símbolos, jardines y pasadizos. El palacio parece una tarta gótica de piedra gris, pero lo mejor está en el jardín.</p>
+{foto("sintra-palacio-arboles", "El palacio de la Quinta da Regaleira, de torres góticas, asomando entre los árboles", "El palacio", ancha=True)}
+<p>El pozo iniciático. No es un pozo de agua: es una torre invertida, una escalera en espiral que baja nueve pisos hacia el fondo de la tierra, con columnas y barandillas de piedra. Desde abajo, mirando hacia arriba, el círculo de cielo se ve pequeñísimo.</p>
+{pareja(("sintra-pozo-espiral", "La escalera en espiral del pozo iniciático, vista desde arriba", "Hacia abajo", None), ("sintra-pozo-arriba", "El pozo iniciático visto desde el fondo, con el círculo de cielo arriba", "Hacia arriba", None))}
+<p>Del fondo del pozo salen túneles excavados en la roca, oscuros y húmedos, que acaban saliendo junto a una cascada y un lago. Es como un juego de pistas a escala real.</p>
+{pareja(("sintra-tunel-yo", "De pie en un túnel de roca iluminado, en la Quinta da Regaleira", "Los túneles", None), ("sintra-cascada-yo", "Sentado en una roca junto a la cascada de la Quinta da Regaleira", "La salida", None))}
+
+<h2>El Palacio da Pena</h2>
+<p>Después subimos a lo más alto: el Palacio da Pena. Amarillo, rojo, cúpulas, almenas, azulejos y un tritón de piedra sobre una puerta. Es como si alguien hubiera mezclado todos los estilos de la historia en un solo edificio, y aun así funciona.</p>
+{foto("sintra-pena-cupulas", "El Palacio da Pena, amarillo y rojo, con sus cúpulas bajo un cielo azul", "El Palacio da Pena", ancha=True)}
+{pareja(("sintra-reloj", "La torre roja del reloj del Palacio da Pena", "La torre del reloj", None), ("sintra-triton", "La puerta del tritón, con la figura de piedra labrada y azulejos", "El tritón", None))}
+<p>Entre los arcos de las terrazas, la sierra entera: bosque hasta el horizonte y, sobre otra cresta, las murallas del Castelo dos Mouros subiendo y bajando por las rocas.</p>
+{pareja(("sintra-arcos-sentado", "Sentado entre los arcos de una terraza del Palacio da Pena, con el valle detrás", "Entre arcos", None), ("sintra-mouros-yo", "Sentado en un muro de la Pena, con el Castelo dos Mouros en la cresta del fondo", "El castillo de los moros", None))}
+
+<h2>De vuelta, el Carmo</h2>
+<p>Volvemos a Lisboa con el sol bajando, y aún nos queda energía para subir al Carmo. Desde la terraza, entre las ruinas del convento, los tejados naranjas, el castillo encendido por la última luz y el Tajo al fondo.</p>
+{foto("lisboa-castillo-atardecer", "Los tejados de Lisboa al atardecer, con el castillo de São Jorge en lo alto", "Atardecer desde el Carmo", ancha=True)}
+{pareja(("lisboa-mirador-yo", "Sentado en un mirador de Lisboa al atardecer", "Último rato", None), ("lisboa-carmo-ruinas", "Las ruinas góticas del Convento do Carmo, sin techo", "Las ruinas del Carmo", None))}
+<p class="remate">Un pozo, un palacio de cuento y un atardecer. Mañana, el mar: Cascais.</p>
+"""
+
+
+def cuerpo_cascais_2024():
+    return f"""
+<p>Penúltimo día. Hoy toca costa: Cascais, el antiguo pueblo de pescadores donde veraneaban los reyes de Portugal, a la salida del Tajo hacia el Atlántico.</p>
+
+{trayecto(["Lisboa", "Cascais", "Lisboa"], 1, estoy=True)}
+
+<h2>La Boca do Inferno</h2>
+<p>Lo primero, la Boca do Inferno. Un acantilado de roca oscura que el mar ha ido mordiendo hasta abrir cuevas y un arco enorme. Hoy el agua está tranquila, turquesa, pero se ve por qué se llama así: los días de temporal, las olas entran en la cueva y salen disparadas.</p>
+{foto("cascais-cuevas", "Acantilados de roca con cuevas en la base y el mar turquesa, en la Boca do Inferno", "La Boca do Inferno", ancha=True)}
+{pareja(("cascais-boca-sentado", "Sentado en el muro de piedra del mirador, con los acantilados y una cueva detrás", "En el mirador", None), ("cascais-alberto", "Con Alberto sobre las rocas, con los acantilados detrás", "Alberto y yo", None))}
+<p>Desde el mirador, la costa sigue hacia el oeste en acantilados rojizos, con un faro blanco en la punta.</p>
+{foto("cascais-costa-faro", "La costa rocosa de Cascais con acantilados rojizos y un faro blanco a lo lejos", "Hacia el faro", ancha=True)}
+
+<h2>El faro de rayas azules</h2>
+<p>De vuelta hacia el pueblo, el faro de Santa Marta: una torre cuadrada de azulejos blancos y rayas azules, con la linterna roja arriba, sobre una calita donde la gente se baña entre las rocas.</p>
+{pareja(("cascais-faro-arbol", "El faro de Santa Marta, a rayas azules, visto entre las ramas de un árbol sobre una cala", "Santa Marta", None), ("cascais-faro", "El faro de Santa Marta visto desde abajo, con su linterna roja", "Rayas azules", None))}
+<p>Y no me resisto: al agua. Fría, transparente y en calma, perfecta para el calor de agosto.</p>
+{foto("cascais-bano", "Bañándome en el agua verde y transparente de una cala de Cascais, junto a las rocas", "Al agua", vertical=True)}
+
+<h2>El pueblo</h2>
+<p>Terminamos en la playa del centro, llena de toallas y sombrillas, y en la plaza del ayuntamiento, con el suelo de ondas blancas y negras y la estatua de un rey en el medio.</p>
+{pareja(("cascais-playa-yo", "Sentado en el muro del paseo sobre la playa de Cascais, con el puerto detrás", "La playa", None), ("cascais-plaza", "La plaza de Cascais con el suelo de ondas blancas y negras y una estatua en el centro", "La plaza", None))}
+<p class="remate">Vuelta a Lisboa. Pero el día todavía no ha terminado.</p>
+"""
+
+
+def cuerpo_castelo_2024():
+    return f"""
+<p>Llegamos de Cascais con la tarde avanzada, y para la última tarde en Lisboa no queríamos otra cosa que ver la ciudad desde lo más alto: el Castelo de São Jorge.</p>
+
+<h2>Subiendo por la Sé</h2>
+<p>El camino pasa por delante de la Sé, la catedral que dos noches antes habíamos visto iluminada. De día es aún más fortaleza que iglesia: dos torres almenadas, un rosetón y los cables del tranvía cruzando por delante.</p>
+{foto("castelo-se-dia", "La catedral de Lisboa, con sus dos torres almenadas, y los cables del tranvía cruzando el cielo", "La Sé, de día", vertical=True)}
+<p>Arriba, la entrada al castillo: un puente de piedra sobre el foso y las murallas almenadas brillando con la luz de la tarde.</p>
+{foto("castelo-entrada", "El puente de piedra y las murallas almenadas de la entrada del Castelo de São Jorge", "La entrada", vertical=True)}
+
+<h2>Lisboa a los pies</h2>
+<p>Y desde las murallas, lo que habíamos venido a buscar. Toda Lisboa: los tejados naranjas de la Baixa, la Praça do Comércio abierta al río, el Tajo lleno de veleros y, al fondo, el puente 25 de Abril y el Cristo Rei.</p>
+{foto("castelo-panoramica", "Lisboa vista desde el castillo: tejados, la Praça do Comércio, el Tajo, el puente y el Cristo Rei", "Lisboa desde el castillo", ancha=True)}
+{pareja(("castelo-yo-3", "Sentado en el muro del castillo, sonriendo, con Lisboa y el río detrás", "En el muro", None), ("castelo-espaldas", "De espaldas mirando la Baixa y el Tajo desde el castillo", "Mirando el río", None))}
+<p>Las murallas se recorren por escaleras de piedra sin barandilla, y por una ventana gótica se ve un trozo de ciudad como si fuera un cuadro.</p>
+{pareja(("castelo-ventana", "Una ventana gótica en la muralla del castillo que enmarca los tejados de Lisboa", "Una ventana", None), ("castelo-bandera", "La bandera de Portugal ondeando sobre las almenas del castillo", "La bandera", None))}
+
+<h2>El sol cae</h2>
+<p>Y entonces el sol empieza a bajar. Nos sentamos en las escaleras de la muralla, con decenas de personas haciendo lo mismo, y vemos cómo todo se vuelve naranja: los tejados, el río, el puente, que se queda en silueta.</p>
+{foto("castelo-sube", "Subiendo las escaleras de la muralla con mochila, el sol bajando sobre los tejados de Lisboa", "La hora dorada", vertical=True)}
+{pareja(("castelo-alberto", "Con Alberto en la muralla del castillo, el sol del atardecer detrás", "Alberto y yo", None), ("castelo-fotografo", "De espaldas haciendo una foto al sol poniéndose sobre Lisboa", "La foto", None))}
+{foto("castelo-puente", "El puente 25 de Abril y las grúas del puerto en silueta, con el cielo naranja del atardecer", "El puente, al final", ancha=True)}
+<p>De noche, para despedirnos, un bar de esos con escaleras estrechas y luz amarilla, y una copa de vino para brindar por el viaje.</p>
+{foto("castelo-bar", "Bajando unas escaleras estrechas en un bar con luz cálida y una copa de vino en la mano", "La última copa", vertical=True)}
+<p class="remate">Cinco días, una ciudad de cuestas y tres atardeceres. Lisboa no se ve: se sube.</p>
+"""
+
+
+def cuerpo_valladolid_2024():
+    return f"""
+<p>Hace tiempo que tenía pendiente visitar a mi hermano en Valladolid, donde vive ahora. Y el puente de diciembre era la excusa perfecta: tres días, tres ciudades castellanas. Empezamos por la suya.</p>
+
+{trayecto(["Valladolid", "Salamanca", "León"], 0, estoy=True)}
+
+<h2>Una fachada para mirar despacio</h2>
+<p>La primera parada es la iglesia de San Pablo, con una de esas fachadas que obligan a parar: piedra labrada de arriba abajo, santos, escudos, arcos y encajes, todo en gótico de finales del siglo XV. Con el sol de invierno de cara, la piedra se pone dorada.</p>
+{foto("2024-12-valladolid-san-pablo", "La fachada de piedra labrada de la iglesia de San Pablo, con el cielo azul", "San Pablo", vertical=True)}
+{pareja(("2024-12-valladolid-san-pablo-yo", "Delante de la portada labrada de San Pablo, con abrigo marrón", "Frente a la portada", None), ("2024-12-valladolid-patio", "Caminando por un patio de columnas retorcidas y arcos de piedra", "Columnas retorcidas", None))}
+<p>Al lado está el antiguo Colegio de San Gregorio, hoy museo de escultura, con un patio de columnas retorcidas que parece que se van a desenroscar.</p>
+
+<h2>La Plaza Mayor encendida</h2>
+<p>De noche, la Plaza Mayor se transforma. Un árbol de luces gigante, el ayuntamiento cubierto de lazos rojos y luces blancas, casetas de Navidad y la gente paseando con el frío en la cara. Diciembre de verdad.</p>
+{foto("2024-12-valladolid-plaza-noche", "De noche en la Plaza Mayor, con el árbol de luces y el ayuntamiento iluminado", "La Plaza Mayor en Navidad", vertical=True)}
+<p>Y para terminar, unas risas con amigos en un bar.</p>
+{foto("2024-12-valladolid-amigos", "Selfie sonriendo con cuatro amigos en un bar", "La noche")}
+<p class="remate">Primer día del puente. Mañana, Salamanca.</p>
+"""
+
+
+def cuerpo_salamanca_2024():
+    return f"""
+<p>Segundo día del puente. Mi hermano y yo cogemos el coche hacia el sur: Salamanca, la ciudad de la piedra que brilla.</p>
+
+<h2>La Plaza Mayor</h2>
+<p>Empezamos por la Plaza Mayor, que para muchos es la más bonita de España. Cuatro lados cerrados de arcos y balcones, piedra de color miel y, delante del ayuntamiento, un árbol de Navidad gigante con bolas doradas.</p>
+{pareja(("2024-12-salamanca-plaza-arbol", "La Plaza Mayor de Salamanca con un árbol de Navidad gigante delante del ayuntamiento", "El árbol", None), ("2024-12-salamanca-plaza-yo", "De pie en la Plaza Mayor con abrigo marrón, con el ayuntamiento detrás", "En la plaza", None))}
+
+<h2>Conchas y torres</h2>
+<p>Bajando hacia las catedrales, dos edificios frente a frente: la Casa de las Conchas, con la fachada cubierta de conchas de piedra, y la Clerecía, con sus torres barrocas enormes. Dentro, un claustro de piedra dorada con un pozo en el centro, y un aula con el techo de yeso blanco labrado hasta el último rincón.</p>
+{foto("2024-12-salamanca-clerecia", "La fachada de la Clerecía con sus torres barrocas y, a la derecha, la Casa de las Conchas", "La Clerecía y la Casa de las Conchas", vertical=True)}
+{pareja(("2024-12-salamanca-patio-yo-2", "Junto al pozo de piedra del claustro de la Clerecía, con la fachada dorada detrás", "El claustro", None), ("2024-12-salamanca-aula-magna", "El techo de yeso blanco labrado de un aula, con pinturas y escudos", "Mirar hacia arriba", None))}
+<p>Y lo mejor: subir a las torres. Arriba sopla el viento, pero la vista lo vale: los tejados rojos, las catedrales con su cúpula, los campanarios y, al fondo, el campo hasta el horizonte.</p>
+{foto("2024-12-salamanca-catedral", "Las catedrales de Salamanca vistas desde lo alto de una torre", "Las catedrales desde arriba", vertical=True)}
+{pareja(("2024-12-salamanca-hermano", "Con mi hermano en lo alto de una torre, con la catedral detrás", "Mi hermano y yo", None), ("2024-12-salamanca-san-esteban", "Vista desde la torre sobre los tejados de Salamanca, con el convento de San Esteban", "Tejados rojos", None))}
+
+<h2>La Catedral Nueva</h2>
+<p>Para terminar, dentro de la Catedral Nueva: bóvedas altísimas, nervios de piedra que se cruzan como estrellas y un órgano dorado colgado en la pared.</p>
+{foto("2024-12-salamanca-catedral-dentro", "La nave de la Catedral Nueva de Salamanca, con bóvedas altas y un órgano dorado", "La Catedral Nueva", vertical=True)}
+<p class="remate">Salamanca de día, con sol de invierno, es otra cosa. Mañana, la última: León.</p>
+"""
+
+
+def cuerpo_leon_2024():
+    return f"""
+<p>Último día del puente. Hoy, hacia el norte: León. Y en León hay una cosa que ver por encima de todas.</p>
+
+<h2>La Pulchra Leonina</h2>
+<p>La catedral. Gótica, de estilo francés, con dos torres y un rosetón enorme, y una fama muy concreta: tiene tanta vidriera que parece hecha más de luz que de piedra. Con la luz de la tarde, la fachada se pone naranja.</p>
+{foto("2024-12-leon-catedral", "La fachada de la catedral de León, con su rosetón y la torre iluminada por el sol de la tarde", "La catedral de León", vertical=True)}
+<p>Dentro se entiende todo. Las paredes casi desaparecen: son vidrieras de colores de arriba abajo, azules, rojas, verdes, con santos y escenas que el sol proyecta en las columnas. Y al fondo, el retablo mayor, dorado, con tablas pintadas.</p>
+{foto("2024-12-leon-vidrieras", "El interior de la catedral de León, con las vidrieras de colores sobre el retablo mayor", "Una catedral de luz", vertical=True)}
+{foto("2024-12-leon-retablo", "El retablo mayor de la catedral de León, dorado y con escenas pintadas", "El retablo")}
+
+<h2>El claustro</h2>
+<p>Salimos al claustro, tranquilo y silencioso, con arcos góticos y la catedral asomando por encima con su rosetón y sus pináculos.</p>
+{pareja(("2024-12-leon-hermano", "Con mi hermano en el claustro, con el rosetón de la catedral detrás", "Mi hermano y yo", None), ("2024-12-leon-claustro", "El claustro de la catedral de León con arcos góticos y la torre al fondo", "El claustro", None))}
+
+<h2>Gaudí en León</h2>
+<p>Y antes de irnos, una sorpresa que no esperaba: la Casa Botines, un edificio de Gaudí. Nada que ver con el Gaudí de Barcelona: aquí es un palacio de piedra gris con torres puntiagudas en las esquinas, como un castillo del norte.</p>
+{foto("2024-12-leon-botines", "La Casa Botines de Gaudí en León, de piedra gris con torres puntiagudas en las esquinas", "La Casa Botines", ancha=True)}
+<p class="remate">Tres días, tres ciudades y un hermano al que no veía desde hacía tiempo. Los mejores puentes son estos.</p>
+"""
+
+
+CUERPOS_VIAJES.update({
+    "lisboa-tranvias-amarillos-y-cuestas": cuerpo_lisboa1_2024,
+    "lisboa-de-la-baixa-a-belem": cuerpo_lisboa2_2024,
+    "sintra-pozos-tuneles-y-palacios": cuerpo_sintra_2024,
+    "cascais-la-boca-del-infierno": cuerpo_cascais_2024,
+    "lisboa-atardecer-en-el-castillo": cuerpo_castelo_2024,
+    "valladolid-luces-de-navidad": cuerpo_valladolid_2024,
+    "salamanca-piedra-dorada": cuerpo_salamanca_2024,
+    "leon-la-catedral-de-luz": cuerpo_leon_2024,
+})
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
