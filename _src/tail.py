@@ -2478,6 +2478,32 @@ VIAJES = [
         "pie_hero": ("Palazzo Pitti", "Florencia"),
         "card": ("2025-11-02-florencia-grotta", "La Gruta Grande de Boboli"),
     },
+    {
+        "slug": "pisa-la-plaza-de-los-milagros",
+        "viaje": "Florencia, 2025",
+        "fecha": "2025-11-03", "fecha_txt": "3 de noviembre de 2025",
+        "titulo": "Pisa: la plaza de los Milagros",
+        "lead": "Último día en la Toscana y cielo azul en Pisa. El baptisterio, la catedral y la torre sobre un césped verdísimo; dentro de la catedral, mosaicos de oro y san Ranieri en su urna; y una escapada a la Piazza dei Cavalieri.",
+        "desc": "Noviembre de 2025: excursión a Pisa. La plaza de los Milagros, el baptisterio, el interior de la catedral, la urna de san Ranieri y la Piazza dei Cavalieri.",
+        "resumen": "El baptisterio, la catedral por dentro y la Piazza dei Cavalieri.",
+        "desde": "Escrito en Pisa",
+        "hero": ("2025-11-03-pisa-plaza", "La plaza de los Milagros de Pisa con el baptisterio, la catedral y la torre", "50% 55%"),
+        "pie_hero": ("Pisa", "Italia"),
+        "card": ("2025-11-03-pisa-duomo-fachada", "La fachada de la catedral de Pisa"),
+    },
+    {
+        "slug": "pisa-subir-a-la-torre",
+        "viaje": "Florencia, 2025",
+        "fecha": "2025-11-03", "fecha_txt": "3 de noviembre de 2025",
+        "titulo": "Pisa: subir a la torre que se inclina",
+        "lead": "Las fotos de rigor empujando la torre y, después, la subida: un nivel Zeiss que mide cuánto gira, un tubo de piedra hueco, escalones gastados que te desequilibran y, arriba, las campanas de bronce con Pisa a los pies.",
+        "desc": "Noviembre de 2025: subida a la torre inclinada de Pisa. La base, el interior hueco, la escalera y las campanas del campanario.",
+        "resumen": "La torre inclinada por fuera, por dentro y desde las campanas.",
+        "desde": "Escrito en Pisa",
+        "hero": ("2025-11-03-pisa-torre", "La torre inclinada de Pisa bajo un cielo azul", "50% 40%"),
+        "pie_hero": ("Torre de Pisa", "Italia"),
+        "card": ("2025-11-03-pisa-campana-1890", "Aitor junto a una campana en lo alto de la torre de Pisa"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -8529,6 +8555,58 @@ def cuerpo_florencia_5_2025():
 
 
 CUERPOS_VIAJES["florencia-pitti-y-boboli"] = cuerpo_florencia_5_2025
+
+
+def cuerpo_pisa_1_2025():
+    return f"""
+<p>Último día en la Toscana y toca la excursión obligada: Pisa. Después de dos días de nubes en Florencia, aquí me recibe un cielo azul sin una sola nube, de esos que hacen que el mármol blanco casi deslumbre.</p>
+
+<h2>La plaza de los Milagros</h2>
+<p>Se entra a la Piazza dei Miracoli por una puerta de la muralla y, de golpe, aparece todo a la vez sobre un césped verdísimo: el baptisterio redondo, la catedral y, al fondo, la torre. Tres edificios de mármol blanco con rayas grises, puestos sobre la hierba como piezas de un museo al aire libre. Por eso la llaman la plaza de los Milagros.</p>
+{foto("2025-11-03-pisa-plaza", "El baptisterio de Pisa, la catedral y la torre inclinada sobre el césped de la plaza de los Milagros bajo un cielo azul", "Baptisterio, catedral y torre", ancha=True)}
+{foto("2025-11-03-pisa-panoramica", "Panorámica de la plaza de los Milagros con el baptisterio, el Camposanto, el lateral de la catedral con andamios y la torre inclinada", "Todo de un vistazo", ancha=True)}
+<p>El baptisterio es enorme, casi más que la catedral, con su cúpula de tejas rojas y una corona de pináculos góticos que parecen encaje de piedra. Me agacho en el borde del césped para hacerle la foto, aunque lo difícil es que entre entero.</p>
+{foto("2025-11-03-pisa-baptisterio-aitor", "Aitor agachado en el césped de la plaza de los Milagros mirando el baptisterio de Pisa", "Frente al baptisterio", ancha=True)}
+
+<h2>La catedral por dentro</h2>
+<p>La fachada de la catedral es un pastel de arcos superpuestos, cuatro pisos de galerías de columnas una encima de otra. Dentro, las paredes siguen el juego de rayas blancas y negras, columnas de granito, un techo de casetones dorados y, en el ábside, un mosaico gigante de Cristo en majestad sobre fondo de oro. Del techo cuelga una lámpara de bronce que, según la leyenda, inspiró a Galileo a estudiar el péndulo viéndola oscilar.</p>
+{pareja(("2025-11-03-pisa-duomo-fachada", "La fachada de la catedral de Pisa con sus galerías de arcos de mármol blanco bajo un cielo azul", "La fachada", None), ("2025-11-03-pisa-duomo-nave", "La nave de la catedral de Pisa con columnas, arcos de rayas, techo dorado y el mosaico de Cristo en el ábside", "El ábside dorado", None))}
+<p>En un lateral, una capilla reservada para rezar, con el altar de mármol y una urna de plata, y junto al presbiterio, una Virgen bizantina rodeada de plata y decenas de velas eléctricas encendidas. Y en otra capilla, una urna de cristal con el cuerpo de san Ranieri, patrón de Pisa, rodeado de mármoles de colores y ángeles dorados.</p>
+{pareja(("2025-11-03-pisa-duomo-capilla", "Capilla del Santísimo en la catedral de Pisa con arcos de rayas, mármoles y una urna de plata en el altar", "La capilla del Santísimo", None), ("2025-11-03-pisa-duomo-velas", "Velas eléctricas frente a un altar de la Virgen y el ábside con mosaico dorado en la catedral de Pisa", "Velas y oro", None))}
+{foto("2025-11-03-pisa-ranieri", "Urna de cristal y mármol con los restos de san Ranieri sobre un altar entre estatuas y ángeles dorados", "San Ranieri", vertical=True)}
+
+<h2>La plaza de los Caballeros</h2>
+<p>Antes de la torre, me escapo unos minutos al centro, a la Piazza dei Cavalieri. Es mucho más tranquila: el Palazzo dell'Orologio con su reloj y su campanita, la fachada llena de esgrafiados del Palazzo della Carovana y, en medio, la estatua de Cosme I de Médici, el que fundó la orden de caballeros que da nombre a la plaza. Hoy esos palacios son de la Scuola Normale, una de las universidades más exigentes de Italia. Pisa también es ciudad de estudiantes.</p>
+{foto("2025-11-03-pisa-cavalieri", "La Piazza dei Cavalieri de Pisa con el Palazzo dell'Orologio, la estatua de Cosme I y el palacio con esgrafiados", "Piazza dei Cavalieri", ancha=True)}
+<p class="remate">Vuelvo a la plaza de los Milagros. Tengo hora para subir a la torre.</p>
+"""
+
+
+def cuerpo_pisa_2_2025():
+    return f"""
+<p>La he visto en mil fotos y aun así, al tenerla delante, sorprende. La torre de Pisa está inclinada de verdad, y mucho. De pie a su lado, da la sensación de que se te va a venir encima.</p>
+{foto("2025-11-03-pisa-torre", "La torre inclinada de Pisa, de mármol blanco con sus pisos de arcos, bajo un cielo azul", "La torre", vertical=True)}
+
+<h2>Las fotos de rigor</h2>
+<p>Alrededor, cientos de personas haciendo la misma pose: empujando la torre, sujetándola, apoyándose en ella. Yo me resisto a la clásica, pero no del todo: acabo posando, sentándome en el suelo y probando ángulos hasta que la torre sale bien torcida detrás.</p>
+{pareja(("2025-11-03-pisa-torre-pose", "Aitor posando divertido delante de la torre inclinada de Pisa", "La pose", None), ("2025-11-03-pisa-torre-gafas", "Aitor con gafas de sol y jersey granate sobre los hombros delante de la torre de Pisa", "Con gafas", None))}
+{foto("2025-11-03-pisa-torre-sentado", "Aitor sentado en el suelo con la torre de Pisa inclinada detrás y la catedral con andamios a la derecha", "Sentado bajo la torre", vertical=True)}
+
+<h2>Dentro de la torre</h2>
+<p>Antes de subir, en la base hay un pequeño espacio sobre la historia del monumento. Un panel enorme con la fecha, AD 1173, el año en que empezó la construcción. Y en medio, dentro de una urna de metacrilato, un nivel óptico Zeiss: uno de los instrumentos con los que se ha ido midiendo cuánto gira la base de la torre. La torre empezó a inclinarse cuando aún la estaban construyendo, porque el suelo es blando, y durante siglos siguió cediendo hasta que a finales del siglo XX la cerraron para estabilizarla.</p>
+{foto("2025-11-03-pisa-zeiss", "Un nivel óptico Zeiss dentro de una urna de metacrilato en la base de la torre de Pisa, con un panel que dice AD 1173", "El nivel Zeiss", vertical=True)}
+<p>Por dentro, la torre es un cilindro hueco. Mirando hacia arriba se ve el tubo de piedra entero, con la luz entrando por arriba, y se nota la inclinación: el círculo de cielo no está justo encima. La escalera de caracol va por dentro del muro, con los escalones gastados en el centro por siglos de pisadas. Al subir, el cuerpo se va hacia un lado y luego hacia el otro. Es una sensación rara, como ir un poco mareado sin haber bebido.</p>
+{pareja(("2025-11-03-pisa-torre-interior", "El interior hueco de la torre de Pisa visto desde abajo, un cilindro de piedra con luz entrando por arriba", "El tubo de piedra", None), ("2025-11-03-pisa-torre-rejas", "La plaza vista entre las columnas y la reja de una galería de la torre de Pisa", "Entre columnas", None))}
+
+<h2>Las campanas</h2>
+<p>Arriba del todo, en el campanario, están las campanas de bronce verdoso. Una lleva inscripciones en latín, y en el yugo de madera de otra está grabado el año 1890. Desde aquí se ve todo Pisa: los tejados rojos, el río, la llanura hasta el mar. Y abajo, en la plaza, la gente sigue empujando la torre para la foto, ahora del tamaño de hormigas.</p>
+{pareja(("2025-11-03-pisa-campana", "Aitor sonriendo y tocando una gran campana de bronce con inscripciones en lo alto de la torre de Pisa", "La campana grande", None), ("2025-11-03-pisa-campana-1890", "Aitor junto a una campana de bronce bajo un arco de piedra, con el año 1890 grabado en el yugo de madera", "1890", None))}
+<p class="remate">Tres días en la Toscana: Florencia de pie y Pisa torcida. Bajo los escalones con una sonrisa tonta. Hay sitios que son exactamente como te los imaginabas, y aun así te ganan.</p>
+"""
+
+
+CUERPOS_VIAJES["pisa-la-plaza-de-los-milagros"] = cuerpo_pisa_1_2025
+CUERPOS_VIAJES["pisa-subir-a-la-torre"] = cuerpo_pisa_2_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
