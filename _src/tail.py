@@ -2621,6 +2621,19 @@ VIAJES = [
         "pie_hero": ("Verona", "Italia"),
         "card": ("2025-12-07-verona-arena", "La Arena de Verona de noche"),
     },
+    {
+        "slug": "verona-con-amigos",
+        "viaje": "Verona, 2025",
+        "fecha": "2025-12-08", "fecha_txt": "8 de diciembre de 2025",
+        "titulo": "Verona: un día con amigos",
+        "lead": "Rebeca, Adrián y Alejandra vienen desde Milán a pasar el día. Free tour por la Piazza delle Erbe y la de los Signori, Dante y las dos lobas, el Adigio con la colina de San Pietro, Castelvecchio y una Verona llena de luces de Navidad.",
+        "desc": "Diciembre de 2025: un día en Verona con amigos de Milán. Free tour por la Piazza delle Erbe, la Piazza dei Signori, el Adigio, Castelvecchio y la Arena al anochecer.",
+        "resumen": "Free tour con amigos: Erbe, Dante, el Adigio, Castelvecchio y luces de Navidad.",
+        "desde": "Escrito en Verona",
+        "hero": ("2025-12-08-verona-san-pietro", "La colina de San Pietro sobre el Adigio en Verona", "50% 50%"),
+        "pie_hero": ("Verona", "Italia"),
+        "card": ("2025-12-08-verona-grupo-rio", "Aitor con amigos junto al Adigio"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -9015,11 +9028,44 @@ def cuerpo_verona_1_2025():
 {foto("2025-12-07-verona-arena-calle", "Los arcos de piedra del anillo exterior de la Arena iluminados de noche, junto a casas naranjas con contraventanas verdes", "El anillo exterior", ancha=True)}
 <p>Y desde el borde de la Arena, la piazza Bra a mis pies: el mercado de Navidad lleno de casetas iluminadas, una marea de gente, un árbol envuelto en luces y los palacios de colores de la plaza encendidos en rosa, amarillo y lila.</p>
 {foto("2025-12-07-verona-piazza-bra", "La piazza Bra de Verona de noche vista desde la Arena, con el mercado de Navidad, mucha gente y palacios de colores iluminados", "La piazza Bra, de Navidad", ancha=True)}
-<p class="remate">Esta mañana estaba en una góndola en Venecia; esta noche, en lo alto de un anfiteatro romano. Y por un euro cada museo. Mañana, la Verona de Romeo y Julieta.</p>
+<p class="remate">Esta mañana estaba en una góndola en Venecia; esta noche, en lo alto de un anfiteatro romano. Y por un euro cada museo. Mañana vienen desde Milán Rebeca, Adrián y Alejandra a pasar el día.</p>
 """
 
 
 CUERPOS_VIAJES["verona-un-domingo-a-un-euro"] = cuerpo_verona_1_2025
+
+
+def cuerpo_verona_2_2025():
+    return f"""
+<p>Hoy no estoy solo. Rebeca, Adrián y Alejandra, los amigos españoles que he hecho en Milán, cogen el tren por la mañana para pasar el día conmigo en Verona. Tres meses atrás no conocía a nadie en Italia; hoy tengo con quién compartir una ciudad nueva. Para empezar, otro free tour, que ya es casi tradición.</p>
+
+<h2>Piazza delle Erbe y Piazza dei Signori</h2>
+<p>El tour arranca en la Piazza delle Erbe, el antiguo foro romano y hoy plaza de mercado, llena de puestos con sombrillas blancas y de gente. Alrededor, casas con fachadas pintadas al fresco medio borradas por el tiempo, enredaderas rojas de otoño cayendo de los balcones y, por encima de todo, la Torre dei Lamberti, de ladrillo y piedra a franjas, con su reloj enorme.</p>
+{foto("2025-12-08-verona-erbe", "La Piazza delle Erbe de Verona llena de gente y puestos con sombrillas, con fachadas pintadas y la Torre dei Lamberti con su reloj", "Piazza delle Erbe", ancha=True)}
+<p>Pasando bajo un arco se llega a la Piazza dei Signori, mucho más tranquila. En el centro, Dante, de mármol, serio, con la mano en la barbilla. Cuando lo echaron de Florencia, Verona fue su primer refugio, y la inscripción del pedestal lo recuerda. Detrás, la Loggia del Consiglio, con su fachada amarilla, sus arcos y estatuas en lo alto. En una esquina de la plaza, una terraza con sombrillas, contraventanas verdes y un señor con peluca vigilando desde lo alto de una cornisa.</p>
+{pareja(("2025-12-08-verona-dante", "La estatua de Dante con la mano en la barbilla en la Piazza dei Signori, delante de la Loggia del Consiglio amarilla", "Dante", None), ("2025-12-08-verona-terraza", "Una terraza con sombrillas blancas bajo una fachada con contraventanas verdes, un medallón y una estatua en lo alto", "Una terraza en la plaza", None))}
+<p>Un poco más allá, en el cruce de via Mazzini con via Quattro Spade, una esquina pintada de triángulos tiene dos lobas capitolinas de bronce, una a cada lado, amamantando a Rómulo y Remo. Detalles que solo ves cuando alguien te dice que mires arriba.</p>
+{foto("2025-12-08-verona-lobas", "Una esquina pintada con triángulos con dos lobas capitolinas de bronce y las placas de via Quattro Spade y via Mazzini", "Las dos lobas", vertical=True)}
+
+<h2>El Adigio</h2>
+<p>Bajamos al río. El Adigio hace una curva y, al otro lado, la colina de San Pietro sube escalonada: casas color crema, las ruinas del teatro romano donde estuve ayer al anochecer y, arriba del todo, entre cipreses, el castillo. Con el sol de diciembre, todo brilla. Foto de los cuatro apoyados en el muro, y la mía de rigor.</p>
+{foto("2025-12-08-verona-san-pietro", "La colina de San Pietro de Verona al otro lado del Adigio, con casas, las ruinas del teatro romano y el castillo entre cipreses", "La colina de San Pietro", ancha=True)}
+{pareja(("2025-12-08-verona-grupo-rio", "Aitor con tres amigos apoyados en el muro junto al Adigio, con la colina de San Pietro detrás", "Los cuatro", None), ("2025-12-08-verona-aitor-rio", "Aitor sonriendo apoyado en el muro junto al río con la colina de San Pietro y su castillo detrás", "Con la colina detrás", None))}
+
+<h2>Castelvecchio</h2>
+<p>Después de comer, cruzamos hacia Castelvecchio, el castillo de los Scaligeri, los señores medievales de Verona. Es todo de ladrillo rojo: torres almenadas, muros con almenas en forma de cola de golondrina y el puente sobre el Adigio que sale del propio castillo. Desde el puente, el río verde y ancho, con su playa de piedras, otro puente blanco a lo lejos y los campanarios de la ciudad recortados contra las colinas.</p>
+{pareja(("2025-12-08-verona-castelvecchio", "Aitor caminando con mochila junto a la torre de ladrillo almenada de Castelvecchio", "Castelvecchio", None), ("2025-12-08-verona-adigio", "El río Adigio verde desde el puente de Castelvecchio, con una playa de piedras, un puente blanco y campanarios al fondo", "El Adigio desde el puente", None))}
+
+<h2>Navidad en Verona</h2>
+<p>Por la tarde la ciudad se llena de gente y de luces. Nos hacemos fotos delante de un palacio salmón con guirnaldas y bolas de Navidad en las ventanas, y luego junto a un árbol enorme de luces, al lado de un pandoro gigante de neón rosa. Verona es la ciudad del pandoro, y aquí no se les olvida.</p>
+{pareja(("2025-12-08-verona-grupo-plaza", "Aitor con tres amigos delante de un palacio salmón con adornos de Navidad y sombrillas", "Delante del palacio", None), ("2025-12-08-verona-grupo-arbol", "Aitor con tres amigos delante de un gran árbol de Navidad iluminado y un pandoro de neón rosa", "Con el árbol y el pandoro", None))}
+<p>Y para despedir el día, la Arena por fuera, ya con el cielo azul oscuro: los arcos iluminados en dorado y la plaza llena hasta arriba de gente. Arriba, en el borde, se ven las siluetas de los que, como yo anoche, han subido a lo más alto.</p>
+{foto("2025-12-08-verona-arena-fuera", "La Arena de Verona por fuera al anochecer, con los arcos iluminados y la plaza llena de gente", "La Arena, por fuera", ancha=True)}
+<p class="remate">Un día estupendo, de esos que no salen en ninguna guía: una ciudad bonita y gente con la que reírse. Mañana vuelvo a Milán. Se acaba la Italia de los fines de semana.</p>
+"""
+
+
+CUERPOS_VIAJES["verona-con-amigos"] = cuerpo_verona_2_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
