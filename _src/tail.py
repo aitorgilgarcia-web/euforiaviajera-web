@@ -2144,14 +2144,53 @@ VIAJES = [
         "slug": "auschwitz-birkenau-con-mi-padre",
         "viaje": "Cracovia, 2025",
         "fecha": "2025-04-10", "fecha_txt": "10 de abril de 2025",
-        "titulo": "Auschwitz-Birkenau: el día que mi padre esperaba",
-        "lead": "El día que daba sentido al viaje. En coche hasta Oświęcim: la puerta de Arbeit macht frei, los bloques de ladrillo, las maletas con nombre, el muro de la muerte, las alambradas y, al final, las vías de Birkenau. Un día para caminar en silencio.",
-        "desc": "Abril de 2025: visita a Auschwitz-Birkenau con mi padre. La puerta, los bloques y sus vitrinas, el muro de la muerte, las alambradas, el crematorio I y las vías de Birkenau.",
-        "resumen": "Auschwitz y Birkenau con mi padre: el día más duro del viaje y el que le daba sentido.",
+        "titulo": "Auschwitz: el día que mi padre esperaba",
+        "lead": "El día que daba sentido al viaje. En coche hasta Oświęcim: la puerta de Arbeit macht frei, los bloques de ladrillo, las maletas con nombre, el muro de la muerte, las alambradas y el crematorio. Un día para caminar en silencio.",
+        "desc": "Abril de 2025: visita a Auschwitz con mi padre. La puerta, los bloques y sus vitrinas, el muro de la muerte, las alambradas y el crematorio I.",
+        "resumen": "Auschwitz con mi padre: el día más duro del viaje y el que le daba sentido.",
         "desde": "Escrito en Cracovia, por la noche",
         "hero": ("2025-04-10-auschwitz-pasillo", "Un pasillo de adoquines entre bloques de Auschwitz, con la doble alambrada y una torre de vigilancia al fondo", "50% 50%"),
         "pie_hero": ("Auschwitz", "Polonia"),
-        "card": ("2025-04-10-auschwitz-birkenau-padre", "Mi padre en las vías de Birkenau, con la puerta al fondo"),
+        "card": ("2025-04-10-auschwitz-arbeit", "La puerta de Auschwitz con el letrero Arbeit macht frei"),
+    },
+    {
+        "slug": "birkenau-las-vias-del-final",
+        "viaje": "Cracovia, 2025",
+        "fecha": "2025-04-10", "fecha_txt": "10 de abril de 2025",
+        "titulo": "Birkenau: las vías del final",
+        "lead": "La tarde del día más duro. Las vías que entran bajo la torre de Birkenau, un vagón de madera, barracones, una placa en judeoespañol y, para terminar, la vuelta a la plaza de Cracovia buscando luz y gente.",
+        "desc": "Abril de 2025: Birkenau con mi padre. La puerta y las vías, el vagón de las deportaciones, los barracones, el monumento con su placa en judeoespañol y la tarde en la plaza del mercado de Cracovia.",
+        "resumen": "Las vías de Birkenau con mi padre y, al final del día, la plaza de Cracovia.",
+        "desde": "Escrito en Cracovia, por la noche",
+        "hero": ("2025-04-10-birkenau-vias", "Las vías del tren de Birkenau entrando hacia la puerta de ladrillo con su torre", "50% 55%"),
+        "pie_hero": ("Birkenau", "Polonia"),
+        "card": ("2025-04-10-birkenau-juntos", "Mi padre y yo en las vías de Birkenau, con la torre de la puerta detrás"),
+    },
+    {
+        "slug": "plaszow-la-colina-del-campo",
+        "viaje": "Cracovia, 2025",
+        "fecha": "2025-04-11", "fecha_txt": "11 de abril de 2025",
+        "titulo": "Płaszów: la colina del campo",
+        "lead": "Último día en Cracovia. Antes de la fábrica de Schindler, la colina donde estuvo el campo de Amon Göth: una casa gris, una lápida nueva, bloques de hormigón entre la hierba y una cruz con corona de espinas.",
+        "desc": "Abril de 2025: visita con mi padre a Płaszów, el antiguo campo de Amon Göth en Cracovia. La Casa Gris, la lápida de Sara Schenirer, las ruinas y la cruz en recuerdo de los polacos asesinados.",
+        "resumen": "La colina de Płaszów, donde estuvo el campo de Amon Göth, con mi padre.",
+        "desde": "Escrito en Cracovia",
+        "hero": ("2025-04-11-plaszow-ruinas", "Grandes bloques de hormigón rotos y cubiertos de musgo sobre la hierba", "50% 55%"),
+        "pie_hero": ("Płaszów", "Cracovia"),
+        "card": ("2025-04-11-plaszow-padre-ruinas", "Mi padre con gafas de sol entre los bloques de hormigón de Płaszów"),
+    },
+    {
+        "slug": "cracovia-la-fabrica-de-schindler",
+        "viaje": "Cracovia, 2025",
+        "fecha": "2025-04-11", "fecha_txt": "11 de abril de 2025",
+        "titulo": "Cracovia: la fábrica de Schindler",
+        "lead": "La última visita del viaje. La fábrica de Oskar Schindler, hoy un museo sobre la Cracovia ocupada: bandos nazis, un tranvía prohibido a los judíos, la escalera de las calles y el despacho desde el que Schindler salvó a más de mil personas.",
+        "desc": "Abril de 2025: el museo de la fábrica de Schindler en Cracovia con mi padre. La ciudad ocupada, la universidad, el tranvía 77, la oficina y el despacho de Schindler, y la vuelta a casa.",
+        "resumen": "La fábrica de Schindler con mi padre y el final del viaje a Cracovia.",
+        "desde": "Escrito en el avión de vuelta",
+        "hero": ("2025-04-11-schindler-despacho", "El escritorio de roble de Schindler delante de un gran mapa de Europa", "50% 55%"),
+        "pie_hero": ("Cracovia", "Polonia"),
+        "card": ("2025-04-11-schindler-padre-oficina", "Mi padre junto a un escritorio con una máquina de escribir antigua en la fábrica de Schindler"),
     },
 ]
 CUERPOS_VIAJES = {}
@@ -7315,15 +7354,128 @@ def cuerpo_auschwitz_2025():
 {pareja(("2025-04-10-auschwitz-chimenea", "La chimenea de ladrillo del crematorio I entre las ramas de un árbol, sobre un montículo de hierba", "La chimenea", None), ("2025-04-10-auschwitz-camara", "La cámara de gas del crematorio I, con el techo bajo y las paredes manchadas, y visitantes en silencio", "La cámara de gas", None))}
 {pareja(("2025-04-10-auschwitz-hornos", "Dos hornos crematorios de hierro con las puertas abiertas en una pared de ladrillo", "Los hornos", None), ("2025-04-10-auschwitz-carro", "Una vagoneta de hierro sobre raíles en la sala de los hornos", "La vagoneta", None))}
 
-<h2>Birkenau</h2>
-<p>Después, en coche, a Birkenau, a unos tres kilómetros. Si Auschwitz impresiona por lo concreto, Birkenau impresiona por el tamaño: una llanura enorme llena de chimeneas y postes de alambrada hasta donde alcanza la vista. Y en el centro, la puerta: un edificio de ladrillo con una torre, por donde entraban los trenes directamente al campo. De la mayoría de los más de un millón de personas que murieron en Auschwitz, casi todas judías, el último viaje terminó aquí.</p>
-<p>Mi padre se pone en medio de las vías, con la puerta detrás. Le hago la foto y me quedo un rato mirándolo.</p>
-{foto("2025-04-10-auschwitz-birkenau-padre", "Mi padre de pie en medio de las vías del tren de Birkenau, con el edificio de la puerta y su torre al fondo", "Las vías de Birkenau", ancha=True)}
-<p class="remate">Volvemos al coche casi sin hablar. Mi padre llevaba media vida leyendo sobre este lugar. Hoy lo hemos recorrido juntos. Creo que ninguno de los dos lo va a olvidar.</p>
+<p class="remate">Salimos del crematorio al sol, sin decir nada. Y todavía nos queda lo más grande: Birkenau.</p>
 """
 
 
 CUERPOS_VIAJES["auschwitz-birkenau-con-mi-padre"] = cuerpo_auschwitz_2025
+
+
+def cuerpo_birkenau_2025():
+    return f"""
+<p>De Auschwitz a Birkenau hay unos tres kilómetros. Los hacemos en el coche, casi sin hablar.</p>
+
+{trayecto(["Cracovia", "Auschwitz", "Birkenau", "Cracovia"], 2, estoy=True)}
+
+<h2>La puerta</h2>
+<p>Si Auschwitz impresiona por lo concreto, Birkenau impresiona por el tamaño. Una llanura enorme, cercada por postes de hormigón y alambre de espino hasta donde alcanza la vista. Y en el centro, la puerta: un edificio largo de ladrillo con una torre en medio, y debajo de la torre, un arco por el que los trenes entraban directamente en el campo.</p>
+{foto("2025-04-10-birkenau-puerta-lejos", "El edificio de ladrillo de la puerta de Birkenau con su torre central, visto de lejos junto a las vías y un camino con visitantes", "La puerta de Birkenau", vertical=True)}
+{foto("2025-04-10-birkenau-vias", "Las vías del tren de Birkenau entrando hacia la puerta de ladrillo con su torre, con grupos de visitantes caminando al lado", "Las vías", ancha=True)}
+<p>Las vías siguen hacia dentro, hasta la rampa donde se hacía la selección. A un lado, los que iban a trabajar. Al otro, la mayoría, directamente a las cámaras de gas. De más de un millón de personas que murieron en Auschwitz, casi todas judías, la gran mayoría murió aquí.</p>
+
+<h2>Un vagón</h2>
+<p>Sobre las vías hay un vagón de mercancías de madera, pintado de rojo, con una garita en un extremo para el guardafrenos. Es uno de los que se usaban en las deportaciones. Dentro metían a decenas de personas durante días, sin agua y casi sin aire. Mi padre se acerca, se agarra a la escalerilla y se queda mirándolo.</p>
+{pareja(("2025-04-10-birkenau-vagon", "Un vagón de mercancías de madera rojo sobre las vías, con las alambradas de Birkenau al fondo", "El vagón", None), ("2025-04-10-birkenau-vagon-garita", "El vagón de madera visto de lado, con la garita del guardafrenos en un extremo", "La garita", None))}
+{foto("2025-04-10-birkenau-vagon-padre", "Mi padre junto al vagón de madera, agarrado a la escalerilla, con las alambradas detrás", "Mi padre, junto al vagón", ancha=True)}
+
+<h2>Barracones</h2>
+<p>A los lados, filas de barracones de ladrillo y torres de vigilancia de madera. De muchos otros barracones solo quedan las chimeneas, plantadas en la hierba como lápidas.</p>
+{foto("2025-04-10-birkenau-torre-barracones", "Una torre de vigilancia de madera junto a la alambrada, con barracones de ladrillo detrás", "Torres y barracones", ancha=True)}
+<p>Entramos en uno. Literas de madera de tres pisos, tablones sin colchón, y en cada piso dormían varias personas. En otro, las letrinas: un banco de hormigón larguísimo lleno de agujeros, uno al lado del otro.</p>
+{pareja(("2025-04-10-birkenau-literas", "Literas de madera de tres pisos dentro de un barracón de Birkenau", "Las literas", None), ("2025-04-10-birkenau-letrinas", "Un banco largo de hormigón con agujeros redondos dentro de un barracón de madera", "Las letrinas", None))}
+
+<h2>El monumento</h2>
+<p>Al fondo del campo, junto a las ruinas de los crematorios que los alemanes volaron antes de huir, está el monumento a las víctimas: bloques de piedra oscura amontonados y, delante, una fila de placas con el mismo texto en muchos idiomas.</p>
+{foto("2025-04-10-birkenau-monumento", "El monumento de Birkenau, con bloques de piedra oscura y una fila de placas en distintos idiomas sobre el empedrado", "El monumento", ancha=True)}
+<p>Una de las placas nos para en seco. Está en judeoespañol, la lengua de los judíos sefardíes, descendientes de los que fueron expulsados de España en 1492. La leemos en voz alta y se entiende casi todo. Habla de millón y medio de hombres, mujeres y niños, casi todos judíos, y pide que este lugar sea para siempre «un grito de dezespero».</p>
+{foto("2025-04-10-birkenau-placa-ladino", "Una placa de bronce con el texto del monumento de Birkenau escrito en judeoespañol", "En judeoespañol", ancha=True)}
+
+<h2>En las vías</h2>
+<p>Antes de irnos, nos ponemos en medio de las vías, con la puerta detrás. Primero yo, luego él, luego los dos juntos. No son fotos de turista. Son fotos para acordarnos.</p>
+{pareja(("2025-04-10-birkenau-yo-vias", "De pie con abrigo negro en medio de las vías de Birkenau, con la puerta al fondo", "Yo", None), ("2025-04-10-auschwitz-birkenau-padre", "Mi padre de pie en medio de las vías, con la puerta de Birkenau al fondo", "Mi padre", None))}
+{pareja(("2025-04-10-birkenau-yo-espaldas", "De espaldas caminando por las vías hacia la puerta de Birkenau", "Hacia la puerta", None), ("2025-04-10-birkenau-padre-capucha", "Mi padre con la capucha puesta y gafas de sol, de pie en las vías delante de la torre", "Con la capucha puesta", None))}
+{foto("2025-04-10-birkenau-juntos", "Mi padre y yo juntos en medio de las vías, con la torre de la puerta de Birkenau detrás", "Los dos", ancha=True)}
+
+<h2>De vuelta a la plaza</h2>
+<p>De camino paramos a comer algo: escalope empanado, patatas asadas con crema de cebollino y lombarda. Lo justo para recuperar fuerzas.</p>
+{foto("2025-04-10-birkenau-comida", "Un plato con escalope empanado, patatas asadas con crema y un cuenco de lombarda", "Para recuperar fuerzas", vertical=True)}
+<p>Por la tarde, de vuelta en Cracovia, necesitamos otra cosa: luz, gente, ruido. Volvemos a la plaza del mercado y aprovechamos para hacer unas compras. Mi padre se pone delante de Santa María, con su torre todavía entre andamios, y luego en medio de la plaza, con la lonja de los paños a un lado.</p>
+{pareja(("2025-04-10-cracovia-padre-mariacki", "Mi padre delante de la basílica de Santa María, con una torre entre andamios", "Delante de Santa María", None), ("2025-04-10-cracovia-padre-plaza", "Mi padre en medio de la plaza del mercado, con la lonja de los paños a la derecha", "En la plaza", None))}
+<p>Dentro de la lonja, los puestos de recuerdos a los dos lados y, colgando del techo entre las lámparas de globo, coronas de flores amarillas: se acerca la Pascua.</p>
+{foto("2025-04-10-cracovia-lonja", "El pasillo interior de la lonja de los paños con puestos a los lados y coronas de flores colgando del techo", "La lonja, en primavera", vertical=True)}
+{pareja(("2025-04-10-cracovia-yo-mickiewicz", "De pie en la plaza del mercado con abrigo, con la estatua de Mickiewicz detrás", "Con Mickiewicz", None), ("2025-04-10-cracovia-yo-plaza", "Sonriendo en la plaza del mercado al atardecer, con edificios de colores detrás", "Al atardecer", None))}
+<p>Ya de noche, en el pórtico de una iglesia, un calvario de madera iluminado: tres cruces sobre un cielo pintado. Nos quedamos un rato delante, sin decir nada. Ha sido un día muy largo.</p>
+{foto("2025-04-10-cracovia-calvario", "Un calvario de madera con tres cruces sobre un fondo de cielo pintado, iluminado de noche", "El calvario", vertical=True)}
+<p class="remate">Hoy hemos visto lo peor de lo que es capaz el ser humano. Y aun así, al final del día, mi padre y yo seguimos aquí, juntos, en una plaza llena de vida. Mañana, el último día.</p>
+"""
+
+
+def cuerpo_plaszow_2025():
+    return f"""
+<p>Último día. Por la tarde tenemos que devolver el coche en el aeropuerto y volver a casa, pero antes nos quedan dos visitas que mi padre tenía apuntadas desde hace tiempo. Las dos tienen que ver con la misma historia: la de <em>La lista de Schindler</em>.</p>
+
+<h2>Un campo que ya no está</h2>
+<p>La primera es Płaszów, al sur de la ciudad. Aquí estuvo el campo que dirigía Amon Göth, el comandante al que en la película interpreta Ralph Fiennes. Lo levantaron en 1942 encima de dos cementerios judíos, y por aquí pasaron decenas de miles de personas. Hoy casi no queda nada: una colina verde, árboles y gente paseando al perro. Hace falta saber dónde estás para entender lo que pisas.</p>
+<p>Uno de los pocos edificios que siguen en pie es la llamada Casa Gris, de dos plantas y esquinas de piedra, que usaban las SS. Hoy está vacía, con la fachada desconchada y un baño portátil junto a la pared.</p>
+{foto("2025-04-11-plaszow-casa-gris", "Una casa de dos plantas con la fachada desconchada, esquinas de piedra y tejado metálico oxidado, rodeada de hierba", "La Casa Gris", ancha=True)}
+
+<h2>Lápidas</h2>
+<p>Bajo la hierba estaban los cementerios. Los alemanes arrancaron las lápidas y las usaron para pavimentar los caminos del campo. Hoy hay una en pie, negra y nueva: la de Sara Schenirer, la mujer que fundó las escuelas Beit Yaakov para niñas judías. Murió en 1935, antes de la guerra, y su tumba se perdió con todas las demás. Encima, otra vez, piedrecitas.</p>
+{foto("2025-04-11-plaszow-schenirer", "La lápida negra de Sara Schenirer sobre un empedrado, con piedrecitas encima y al pie, y la hierba del campo detrás", "Sara Schenirer", vertical=True)}
+<p>Un poco más allá, bloques enormes de hormigón tirados en la hierba, cubiertos de musgo, como si un edificio se hubiera desplomado de golpe. Nos ponemos al lado, primero él y luego yo.</p>
+{foto("2025-04-11-plaszow-ruinas", "Grandes bloques de hormigón rotos y cubiertos de musgo sobre la hierba, con árboles en flor alrededor", "Las ruinas", ancha=True)}
+{pareja(("2025-04-11-plaszow-padre-ruinas", "Mi padre con gafas de sol apoyado en un bloque de hormigón, entre las ruinas", "Mi padre", None), ("2025-04-11-plaszow-yo-ruinas", "De pie con abrigo entre los bloques de hormigón, con un trozo de muro en vertical detrás", "Yo", None))}
+
+<h2>La cruz y la colina</h2>
+<p>En otra parte del campo, una cruz de madera alta con una corona de espinas de hierro. La placa, en polaco, dice que se levantó en recuerdo de cientos de polacos asesinados en esta colina por el ocupante alemán.</p>
+{foto("2025-04-11-plaszow-cruz", "Una cruz de madera alta con una corona de espinas de hierro y una placa en polaco al pie, entre dos arbustos", "La cruz", vertical=True)}
+<p>Desde arriba, la explanada: hierba y unos caminos blancos que dibujan rectángulos en el suelo. Bajamos despacio por una escalera de hormigón larguísima.</p>
+{pareja(("2025-04-11-plaszow-explanada", "Una explanada verde con caminos blancos que forman rectángulos, bajo un cielo gris", "La explanada", None), ("2025-04-11-plaszow-escalera", "Una escalera larga de hormigón que baja por la colina entre arbustos", "Bajando", None))}
+<p class="remate">Płaszów no tiene vitrinas ni salas de museo. Es solo una colina con hierba. Y quizá por eso impresiona tanto. Ahora, la fábrica.</p>
+"""
+
+
+def cuerpo_schindler_2025():
+    return f"""
+<p>De Płaszów a la fábrica de Schindler hay unos minutos en coche. Está en la calle Lipowa, al otro lado del río desde <a href="/experiencias/cracovia-kazimierz-y-el-gueto/">Kazimierz</a>. Aquí tenía Oskar Schindler su fábrica de cacharros esmaltados, y hoy el edificio es un museo sobre Cracovia durante la ocupación nazi.</p>
+
+<h2>La ciudad ocupada</h2>
+<p>El museo no cuenta solo la historia de Schindler, sino la de toda la ciudad. Se empieza por un pasillo estrecho de adoquines con las paredes empapeladas de bandos y decretos en alemán y en polaco y, al fondo, una bandera nazi enorme. Mi padre se para y lee los carteles uno a uno.</p>
+{foto("2025-04-11-schindler-padre-carteles", "Mi padre de espaldas en un pasillo con las paredes cubiertas de bandos y una bandera nazi al fondo", "Bandos y decretos", vertical=True)}
+<p>Una vitrina habla de la universidad, la misma cuyo <a href="/experiencias/cracovia-la-ciudad-de-los-reyes/">patio</a> vimos el primer día. Allí está la frase de Hans Frank: a los polacos solo había que dejarles estudiar lo justo para que entendieran que, como nación, no tenían futuro. El 6 de noviembre de 1939 los alemanes convocaron a los profesores a una conferencia y los detuvieron allí mismo. Más de ciento ochenta acabaron en el campo de Sachsenhausen.</p>
+{foto("2025-04-11-schindler-universidad", "Una vitrina de la Universidad Jagellónica con documentos de 1939 y una cita de Hans Frank", "La universidad", vertical=True)}
+{pareja(("2025-04-11-schindler-atril", "Un atril de madera con una gorra de oficial de las SS encima", "El atril", None), ("2025-04-11-schindler-pupitres", "Pupitres escolares de madera vieja con dos carteras de cuero encima", "Pupitres vacíos", None))}
+
+<h2>Prohibido a los judíos</h2>
+<p>Después, la calle. Un tranvía azul y blanco, el número 77, con un conductor de cera y el destino «Salvator». En la puerta, una placa esmaltada en alemán y en polaco prohíbe a los judíos subir. Más allá, la estación, «Krakau Hbf.», con su escalera bajando a los andenes.</p>
+{pareja(("2025-04-11-schindler-tranvia", "La parte delantera de un tranvía azul y blanco con el número 77 y un conductor de cera dentro", "El tranvía 77", None), ("2025-04-11-schindler-cartel-tranvia", "Una placa esmaltada que prohíbe a los judíos usar el tranvía, en alemán y en polaco", "Prohibido a los judíos", None))}
+{foto("2025-04-11-schindler-estacion", "Un cartel de Krakau Hbf colgado sobre una escalera que baja, con una barandilla de hierro", "Krakau Hbf.", vertical=True)}
+
+<h2>La escalera de las calles</h2>
+<p>Una escalera sube entre placas esmaltadas con nombres de calles de Cracovia, y al fondo se proyectan imágenes antiguas de la ciudad. Nos hacemos una foto cada uno.</p>
+{pareja(("2025-04-11-schindler-yo-escalera", "De pie en una escalera con placas de nombres de calles en la pared y una película antigua proyectada al fondo", "Yo", None), ("2025-04-11-schindler-padre-escalera", "Mi padre bajando la misma escalera, agarrado a la barandilla", "Mi padre", None))}
+<p>En otra sala, montones de objetos: relojes de pie, candelabros, menorás, cubiertos de plata, alfombras y marcos dorados. Todo lo que se quedaron de los judíos de Cracovia.</p>
+{foto("2025-04-11-schindler-objetos", "Una vitrina llena de relojes de pie, candelabros, menorás, cubiertos de plata, alfombras y marcos dorados", "Lo que se quedaron", vertical=True)}
+
+<h2>El despacho de Schindler</h2>
+<p>Y por fin, lo que mi padre estaba esperando. Una oficina con una máquina de escribir, un teléfono negro y un perchero con sombreros y una gabardina. Un panel explica que la fábrica acabó siendo un subcampo de Płaszów: los trabajadores judíos de Schindler dormían aquí dentro, lejos de Göth. Nos ponemos al lado, primero él y luego yo.</p>
+{pareja(("2025-04-11-schindler-padre-oficina", "Mi padre junto a un escritorio con una máquina de escribir antigua y un perchero con sombreros", "Mi padre, en la oficina", None), ("2025-04-11-schindler-yo-oficina", "De pie con chaleco junto al mismo escritorio con la máquina de escribir", "Yo, en el mismo sitio", None))}
+<p>Al lado, el despacho del propio Schindler: un escritorio grande de roble, un teléfono antiguo, una lámpara y, detrás, un mapa de Europa que ocupa toda la pared. En 1944 Schindler se llevó a sus trabajadores a otra fábrica, en Checoslovaquia, y gracias a eso sobrevivieron más de mil personas.</p>
+{foto("2025-04-11-schindler-despacho", "El escritorio de roble de Schindler con un teléfono antiguo y una lámpara, delante de un gran mapa de Europa", "El despacho", vertical=True)}
+<p>Casi al final, una puerta de madera con alambre de espino, como la de un campo, delante de una foto gigante de gente caminando.</p>
+{foto("2025-04-11-schindler-puerta-alambre", "Una puerta de madera con alambre de espino sobre un suelo de grava, con una foto antigua de personas al fondo", "La puerta", vertical=True)}
+
+<h2>Vuelta a casa</h2>
+<p>Salimos y vamos directos al aeropuerto a devolver el coche. En el avión, mi padre mira por la ventanilla y casi no habla. Yo tampoco.</p>
+<p class="remate">Mi padre llevaba años con este viaje en la cabeza. Cuatro días, tres campos, una fábrica y muchas horas de silencio compartido. No es el viaje más alegre que he hecho. Pero es uno de los que más voy a recordar.</p>
+"""
+
+
+CUERPOS_VIAJES.update({
+    "birkenau-las-vias-del-final": cuerpo_birkenau_2025,
+    "plaszow-la-colina-del-campo": cuerpo_plaszow_2025,
+    "cracovia-la-fabrica-de-schindler": cuerpo_schindler_2025,
+})
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
