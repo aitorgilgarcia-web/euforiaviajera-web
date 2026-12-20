@@ -1932,6 +1932,19 @@ VIAJES = [
         "pie_hero": ("Anna", "Valencia"),
         "card": ("2024-03-24-anna-grupo", "Tres amigos sonriendo con bastones de caña delante de una cascada y una poza"),
     },
+    {
+        "slug": "marruecos-tamraght-olas-y-un-hostel-junto-al-mar",
+        "viaje": "Marruecos, 2024",
+        "fecha": "2024-04-05", "fecha_txt": "Abril de 2024",
+        "titulo": "Marruecos: Tamraght, olas y un hostel junto al mar",
+        "lead": "Cinco años sin salir de España. Y por fin, un avión. Una semana en Marruecos que empieza en Tamraght, un pueblo de surfistas en la costa atlántica: un hostel con desayuno, una playa inmensa y atardeceres que tiñen todo de naranja.",
+        "desc": "Abril de 2024: primer viaje fuera de España en años. Llegada a Marruecos y primeros días en Tamraght, en la costa atlántica, en un hostel con desayuno cerca de la playa y con la idea de hacer surf. Playas enormes, olas y atardeceres.",
+        "resumen": "Primer viaje fuera de España en años: un hostel en Tamraght, olas atlánticas y atardeceres naranjas.",
+        "desde": "Escrito en Tamraght",
+        "hero": ("2024-04-05-tamraght-atardecer", "El sol bajando sobre el Atlántico en un cielo naranja, con su reflejo en la arena mojada y una persona caminando por la playa", "50% 50%"),
+        "pie_hero": ("Tamraght", "Marruecos"),
+        "card": ("2024-04-05-tamraght-dunas", "Una playa enorme de arena dorada con una valla de madera sobre la duna, un tamarisco y una roca en la orilla"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -6526,6 +6539,38 @@ def cuerpo_anna_2024():
 
 
 CUERPOS_VIAJES["anna-cascadas-entre-el-verde"] = cuerpo_anna_2024
+
+
+def cuerpo_tamraght_2024():
+    return f"""
+<p>La última vez que me subí a un avión para salir de España fue en Bangkok, en junio de 2019, con la maleta a punto de perderse en Moscú. Desde entonces: una pandemia, un despido, proyectos que no salieron, un trabajo nuevo, otro cambio, una empresa propia y un doctorado. Casi cinco años sin cruzar una frontera.</p>
+<p>Hasta hoy. Una semana en Marruecos, del 4 al 11 de abril. Y la primera parada la tengo clara: el mar.</p>
+
+{trayecto(["Valencia", "Tamraght"], 1, estoy=True)}
+
+<h2>Un hostel con vistas al Atlántico</h2>
+<p>Me he cogido un hostel en Tamraght, un pueblo pequeño de la costa atlántica, al norte de Agadir, que vive del surf. Barato, cerca de la playa y con un desayuno incluido que, solo por eso, ya merece la pena. Es como volver a tener veinticinco años y la mochila al hombro, pero con algo más de calma.</p>
+<p>Desde lo alto del pueblo se ve todo: edificios de color arena con balcones azules, un trozo de matorral seco, la carretera que corre paralela a la costa y, al fondo, el océano, gris azulado bajo un cielo lleno de nubes.</p>
+{foto("2024-04-05-tamraght-panoramica", "Panorámica desde lo alto de Tamraght: edificios de color arena, una carretera, casas blancas entre palmeras y el océano Atlántico al fondo bajo un cielo nublado", "Tamraght desde arriba", ancha=True)}
+<p>Hacia el interior, las colinas secas, salpicadas de arganes, con hileras de casas blancas nuevas colgadas de la ladera. Esta costa está creciendo deprisa.</p>
+{foto("2024-04-05-tamraght-colinas", "Colinas secas salpicadas de árboles bajos, con hileras de casas blancas y edificios de color arena en la ladera, y un campo verde delante", "Las colinas", ancha=True)}
+
+<h2>Una playa sin final</h2>
+<p>He venido con una idea: hacer surf. Desde aquel primer intento en <a href="/experiencias/mi-primera-ola-en-piha/">Piha</a> y aquella tarde en <a href="/experiencias/surf-en-bondi-beach/">Bondi</a>, las olas me tenían pendiente una revancha. Y esta costa es de las mejores para intentarlo.</p>
+<p>La playa es enorme. Arena dorada que se pierde a lo lejos, una duna protegida con vallas de madera, un tamarisco solitario doblado por el viento y una roca oscura en mitad de la orilla. Las olas rompen en filas largas, una detrás de otra, y el agua se llena de gente con tablas.</p>
+{foto("2024-04-05-tamraght-dunas", "Una playa enorme de arena dorada con una valla de madera sobre la duna, un tamarisco y una roca en la orilla", "La duna", ancha=True)}
+{pareja(("2024-04-05-tamraght-socorrista", "Una torre de socorrista de madera sobre la arena, con el mar brillando al sol detrás", "La torre del socorrista", None), ("2024-04-05-tamraght-orilla", "La orilla con la arena mojada brillante, gente bañándose y surfistas entre las olas, y un promontorio de roca al fondo", "Surfistas en el agua", None))}
+<p>Por la tarde, el sol se cuela entre una bruma fina y deja el mar como si fuera de plata. Dos personas se meten en el agua y se quedan ahí, pequeñísimas, frente a un océano que no se acaba.</p>
+{foto("2024-04-05-tamraght-sol", "El sol tras una bruma blanca sobre el mar, con reflejos plateados en el agua y dos bañistas a lo lejos", "Mar de plata", ancha=True)}
+
+<h2>El primer atardecer</h2>
+<p>Y para cerrar el primer día completo, el atardecer. El cielo se vuelve naranja, el sol baja redondo y perfecto hacia el horizonte y su reflejo se estira sobre la arena mojada. Alguien pasea por la orilla. Un niño corre hacia las olas. Yo me quedo mirando, con esa sensación que no tenía desde hacía años: la de estar lejos de casa y sentirme exactamente donde quiero estar.</p>
+{foto("2024-04-05-tamraght-atardecer", "El sol bajando sobre el Atlántico en un cielo naranja, con su reflejo en la arena mojada y una persona caminando por la playa", "El primer atardecer", vertical=True)}
+<p class="remate">Cinco años después, otra vez en la carretera. Y esto no ha hecho más que empezar.</p>
+"""
+
+
+CUERPOS_VIAJES["marruecos-tamraght-olas-y-un-hostel-junto-al-mar"] = cuerpo_tamraght_2024
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
