@@ -2517,6 +2517,19 @@ VIAJES = [
         "pie_hero": ("Roma", "Italia"),
         "card": ("2025-11-20-roma-trevi", "La Fontana di Trevi de noche"),
     },
+    {
+        "slug": "roma-la-cripta-de-los-capuchinos",
+        "viaje": "Roma, 2025",
+        "fecha": "2025-11-21", "fecha_txt": "21 de noviembre de 2025",
+        "titulo": "Roma: la cripta de los Capuchinos y el Coliseo de noche",
+        "lead": "Por la mañana, solo, bajo a la cripta de los Capuchinos: capillas decoradas con los huesos de miles de frailes. Por la noche, el Coliseo encendido y una cena con Jordana y su familia, que han venido a pasar el fin de semana.",
+        "desc": "Noviembre de 2025: la cripta de los Capuchinos en la via Veneto de Roma, el Coliseo iluminado de noche y una cena con amigos.",
+        "resumen": "La cripta de huesos de los Capuchinos, el Coliseo de noche y una cena con Jordana y su familia.",
+        "desde": "Escrito en Roma",
+        "hero": ("2025-11-21-roma-coliseo-noche", "El Coliseo de noche con los arcos iluminados", "50% 45%"),
+        "pie_hero": ("Roma", "Italia"),
+        "card": ("2025-11-21-roma-cripta-calaveras", "Muro de calaveras en la cripta de los Capuchinos"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -8669,6 +8682,31 @@ def cuerpo_roma_1_2025():
 
 
 CUERPOS_VIAJES["roma-del-coliseo-a-la-fontana-di-trevi"] = cuerpo_roma_1_2025
+
+
+def cuerpo_roma_2_2025():
+    return f"""
+<p>Segundo día en Roma, y por la mañana me escapo por mi cuenta a un sitio que tenía apuntado desde hace tiempo y que no es para todo el mundo: la cripta de los Capuchinos, debajo de la iglesia de Santa Maria della Concezione, en la via Veneto.</p>
+
+<h2>Decorar con huesos</h2>
+<p>Desde fuera parece una iglesia más. Pero se baja a un pasillo con varias capillas pequeñas, una detrás de otra, y todas están decoradas con lo mismo: huesos humanos. Los de los propios frailes capuchinos, miles de ellos, colocados durante siglos como si fueran estuco o yeserías barrocas.</p>
+<p>En los techos, vértebras ensartadas forman guirnaldas, rosetones y arabescos; huesos largos dibujan arcos; y en el centro de una bóveda, un esqueleto entero sostiene una guadaña y una balanza. Las paredes son muros de calaveras apiladas, y en los nichos hay frailes enteros, momificados, vestidos todavía con su hábito marrón y un cordón a la cintura, con una cruz entre las manos. Delante, en el suelo de tierra, pequeñas cruces de madera.</p>
+{foto("2025-11-21-roma-cripta-techo", "Una capilla de la cripta de los Capuchinos con el techo decorado con vértebras y huesos, un esqueleto en la bóveda, paredes de calaveras y frailes con hábito", "Un techo de vértebras", vertical=True)}
+{pareja(("2025-11-21-roma-cripta-frailes", "Tres frailes capuchinos momificados con hábito y cruz entre huesos de pelvis apilados, con cruces de madera en el suelo", "Los frailes", None), ("2025-11-21-roma-cripta-calaveras", "Un muro de calaveras apiladas formando arcos, con tres frailes con hábito en los nichos y cruces delante", "Muro de calaveras", None))}
+<p>Lo que podría ser macabro acaba siendo extrañamente sereno. Los capuchinos no lo hicieron para asustar, sino para recordar. Lo dice un cartel en una de las capillas, en varios idiomas: «Lo que vosotros sois, nosotros éramos; lo que nosotros somos, vosotros seréis». Salgo a la luz de la calle con esa frase dándome vueltas.</p>
+
+<h2>El Coliseo de noche</h2>
+<p>Por la tarde-noche llega la otra cara del día. Jordana y su familia han venido a pasar el fin de semana a Roma, y quedamos con ellos. Antes de cenar, paseo hasta el Coliseo, que de noche se enciende por dentro: los arcos de los pisos de arriba brillan en naranja, como faroles, y el empedrado mojado refleja la luz. Ayer lo vi entre coches y turistas; esta noche parece otro edificio.</p>
+{pareja(("2025-11-21-roma-coliseo-noche", "El Coliseo de noche con los arcos iluminados en naranja y el empedrado mojado delante", "Los arcos encendidos", None), ("2025-11-21-roma-coliseo-noche-2", "El Coliseo iluminado de noche visto entre árboles", "Entre los árboles", None))}
+
+<h2>Cena en buena compañía</h2>
+<p>Y la cena, en un restaurante lleno de limones colgando del techo, azulejos azules y ristras de guindillas. Siete alrededor de una mesa larga, risas, selfie torcido para que quepamos todos y la sensación de estar en casa aunque estemos a dos mil kilómetros.</p>
+{foto("2025-11-21-roma-cena-jordana", "Selfie de siete personas sonriendo alrededor de una mesa en un restaurante decorado con limones, plantas y azulejos azules", "Siete a la mesa", ancha=True)}
+<p class="remate">Por la mañana, calaveras que te recuerdan que todo se acaba. Por la noche, una mesa llena de gente querida. No se me ocurre mejor manera de entender el mensaje de los frailes.</p>
+"""
+
+
+CUERPOS_VIAJES["roma-la-cripta-de-los-capuchinos"] = cuerpo_roma_2_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
