@@ -2309,6 +2309,32 @@ VIAJES = [
         "pie_hero": ("Génova", "Italia"),
         "card": ("2025-08-31-genova-palazzo-rosso", "La fachada roja del Palazzo Rosso en la via Garibaldi de Génova"),
     },
+    {
+        "slug": "milan-llegada-a-la-bocconi",
+        "viaje": "Milán, 2025",
+        "fecha": "2025-09-06", "fecha_txt": "6 de septiembre de 2025",
+        "titulo": "Milán: llegada a la Bocconi",
+        "lead": "Al final de la Costa Azul, Milán. Casi cuatro meses de estancia doctoral en la Universidad Bocconi. Primera semana: el campus de los edificios redondos, la Porta Ticinese y, de noche, la Galleria y el Duomo con la luna llena.",
+        "desc": "Septiembre de 2025: llegada a Milán para la estancia internacional del doctorado en la Universidad Bocconi. El campus, la Porta Ticinese, la Galleria Vittorio Emanuele II y el Duomo de noche.",
+        "resumen": "Primera semana en Milán: el campus de la Bocconi, la Porta Ticinese y el Duomo de noche.",
+        "desde": "Escrito en Milán",
+        "hero": ("2025-09-06-milan-duomo", "El Duomo de Milán iluminado de noche con la estatua de Vittorio Emanuele II", "50% 55%"),
+        "pie_hero": ("Milán", "Italia"),
+        "card": ("2025-09-06-milan-bocconi", "Las letras de SDA Bocconi entre flores rojas en el campus"),
+    },
+    {
+        "slug": "milan-seminarios-y-una-cena-en-la-bocconi",
+        "viaje": "Milán, 2025",
+        "fecha": "2025-10-02", "fecha_txt": "2 de octubre de 2025",
+        "titulo": "Milán: seminarios y una cena en la Bocconi",
+        "lead": "Un mes de estancia en la Bocconi. Seminarios de investigación a la hora de comer, uno sobre recomendaciones predictivas que parecía hecho para mi tesis, y una cena con los profesores que me invitaron y el resto del departamento.",
+        "desc": "Septiembre y octubre de 2025: seminarios del departamento de marketing de la Bocconi y cena con los profesores del departamento durante la estancia doctoral en Milán.",
+        "resumen": "Seminarios del departamento de marketing y una cena con los profesores de la Bocconi.",
+        "desde": "Escrito en Milán",
+        "hero": ("2025-09-17-bocconi-seminario", "Un profesor presentando un seminario en un aula de la Bocconi", "50% 50%"),
+        "pie_hero": ("Bocconi", "Milán"),
+        "card": ("2025-10-02-bocconi-cena", "Cena con los profesores del departamento en un restaurante de Milán"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -7956,6 +7982,54 @@ def cuerpo_genova2_2025():
 
 
 CUERPOS_VIAJES["genova-la-casa-de-colon-y-el-puerto"] = cuerpo_genova2_2025
+
+
+def cuerpo_milan_2025():
+    return f"""
+<p>Llegué a Milán el 1 de septiembre con el coche cargado hasta arriba y siete días de costa en las piernas. Ya llevo casi una semana aquí y empiezo a ubicarme. Por delante, casi cuatro meses: hasta Navidad, mi estancia internacional del doctorado en la Universidad Bocconi.</p>
+
+{trayecto(["Navarra", "Barcelona", "Montpellier", "Marsella", "Saint-Tropez", "Niza", "Mónaco", "Génova", "Milán"], 8, estoy=True)}
+
+<h2>La Bocconi</h2>
+<p>Lo primero, claro, la universidad. El campus nuevo es otra cosa: edificios redondos envueltos en una malla blanca, como cilindros de cristal y metal, unidos por pasarelas cubiertas entre jardines. Lo diseñó el estudio japonés SANAA, y por dentro y por fuera todo es luz. En medio del césped, entre flores rojas, las letras de SDA Bocconi, su escuela de dirección.</p>
+{foto("2025-09-06-milan-bocconi", "Las letras de SDA Bocconi sobre un parterre de flores rojas, con los edificios redondos de malla blanca del campus detrás", "SDA Bocconi", vertical=True)}
+<p>Después de años leyendo artículos firmados desde aquí, entrar en la Bocconi como investigador visitante tiene algo de sueño cumplido. La tesis va de marketing predictivo con inteligencia artificial en el lujo sostenible, y pocas escuelas en el mundo saben tanto de moda y de lujo como esta.</p>
+
+<h2>Una puerta para la paz</h2>
+<p>El barrio de la universidad queda al sur, cerca de los canales. Paseando hacia el centro me encuentro con la Porta Ticinese, una de las antiguas puertas de la ciudad: un templo griego de piedra con columnas jónicas, plantado en medio de una plaza llena de tranvías y cables. En el frontón, una inscripción en latín: <em>Paci populorum sospitae</em>, a la paz de los pueblos.</p>
+{foto("2025-09-06-milan-porta-ticinese", "La Porta Ticinese, un pórtico neoclásico de piedra con columnas jónicas y una inscripción en latín, rodeado de cables de tranvía", "La Porta Ticinese", vertical=True)}
+
+<h2>Milán de noche</h2>
+<p>Y de noche, al centro. La Galleria Vittorio Emanuele II, con su arco gigante iluminado, los casetones dorados de la bóveda y, dentro, los cafés de siempre bajo la cúpula de cristal.</p>
+{foto("2025-09-06-milan-galleria", "La entrada de la Galleria Vittorio Emanuele II iluminada de noche, con un gran arco con casetones dorados y gente paseando", "La Galleria, de noche", vertical=True)}
+<p>Al salir, la plaza del Duomo. La catedral brilla blanca, con su bosque de agujas y la Madonnina dorada en lo alto, y delante, Vittorio Emanuele II a caballo. Detrás de la estatua asoma la luna llena. Me siento un rato en las escaleras, como medio Milán.</p>
+{foto("2025-09-06-milan-duomo", "La fachada del Duomo de Milán iluminada de noche, con sus agujas, junto a la estatua ecuestre de Vittorio Emanuele II y la luna llena", "El Duomo y la luna", ancha=True)}
+<p class="remate">Siete años después de la Working Holiday, vuelvo a vivir fuera. Esta vez con un portátil lleno de datos y una tesis que terminar.</p>
+"""
+
+
+def cuerpo_bocconi_2025():
+    return f"""
+<p>Un mes en Milán. La rutina ya tiene forma: biblioteca, datos, artículos y, de vez en cuando, uno de los mejores planes que tiene la Bocconi para alguien que investiga: los seminarios.</p>
+
+<h2>Seminarios</h2>
+<p>Funcionan así: un investigador de otra universidad viene a presentar un trabajo que todavía no está publicado, y el departamento de marketing en pleno lo escucha, lo pregunta y lo discute. Muchos son a mediodía, con la ensalada en la mano.</p>
+<p>El 17 de septiembre, Mengze Shi, de la Universidad de Ciencia y Tecnología de Hong Kong, presentó un trabajo sobre precisión predictiva, búsqueda del consumidor y recomendaciones personalizadas. No podía haber caído más cerca de mi tesis. Salí con la libreta llena.</p>
+{foto("2025-09-17-bocconi-seminario", "Un profesor presentando en un aula moderna de la Bocconi, con una pantalla que muestra el título Predictive Accuracy, Consumer Search, and Personalized Recommendation", "Seminario del 17 de septiembre", ancha=True)}
+<p>El 2 de octubre tocó otro, este sobre el valor de marca: cómo las distintas consultoras que miden cuánto vale una marca, como Interbrand o Brand Finance, dan cifras muy distintas para Toyota, Nike o Pepsi, y cómo esas cifras no se acercan con los años. Para alguien que da clase de marketing, oro puro.</p>
+{foto("2025-10-02-bocconi-seminario", "Un profesor presentando en un aula de la Bocconi junto a una pantalla con gráficos del valor de marca de Toyota, Nike y Pepsi", "Seminario del 2 de octubre", ancha=True)}
+
+<h2>La cena</h2>
+<p>Y esa misma noche, una cena con los profesores que me invitaron a la Bocconi y otros compañeros del departamento. Un restaurante con paredes de ladrillo blanco, una mesa larga de madera, vino italiano y conversaciones que saltaban del inglés al italiano y del italiano al español. Investigadores de Italia, de China, de la India y de media Europa alrededor de la misma mesa. Al final, la foto de todos, y yo en medio, sonriendo como el que no se cree del todo dónde está.</p>
+{foto("2025-10-02-bocconi-cena", "Una mesa larga de restaurante con trece personas sonriendo a la cámara, copas de vino y paredes de ladrillo blanco", "Cena con el departamento", ancha=True)}
+<p class="remate">Vine a Milán a trabajar en la tesis. Lo que no sabía es que también iba a encontrar una mesa a la que sentarme.</p>
+"""
+
+
+CUERPOS_VIAJES.update({
+    "milan-llegada-a-la-bocconi": cuerpo_milan_2025,
+    "milan-seminarios-y-una-cena-en-la-bocconi": cuerpo_bocconi_2025,
+})
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
