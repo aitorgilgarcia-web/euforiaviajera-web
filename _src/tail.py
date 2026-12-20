@@ -9656,8 +9656,8 @@ def pagina_articulo(a, prev=None, coleccion=None):
                   if sig_et else '<a class="btn btn-linea" href="/experiencias/">Ver todas las etapas</a>')
         sig_html = f"""
       <aside class="siguiente fin-etapa aparece" aria-label="Fin de la etapa">
-        <span class="mano">Fin de {et['nombre'][0].lower() + et['nombre'][1:]}</span>
-        <h2>Aquí termina esta etapa</h2>
+        <span class="mano">{('De momento, aquí acaba ' if et.get('abierta') else 'Fin de ') + (et['nombre'][0].lower() + et['nombre'][1:] if et['nombre'].startswith(('Los', 'La ', 'El ', 'Las ')) else 'la ' + et['nombre'][0].lower() + et['nombre'][1:])}</span>
+        <h2>{'Esta etapa sigue abierta' if et.get('abierta') else 'Aquí termina esta etapa'}</h2>
         <p>{len(lista)} artículos, {et['cuando_largo']}. {et['cierre']}</p>
         <div class="acciones-fila">
           <a class="btn btn-claro" href="{et['url']}">Volver al índice de la etapa</a>
@@ -9760,7 +9760,7 @@ ETAPAS_VIAJES = [
      "h2": "Profesor, y con la maleta cerca",
      "lead": "En 2026 mi base está en Madrid, donde soy profesor y coordinador del Grado en Empresa y Tecnología de la Universidad Camilo José Cela.",
      "texto": "Y los viajes de esta etapa empiezan con uno muy especial: dos semanas en Miami con los alumnos del grado, visitando ICEX, Microsoft y SAP la primera semana y estudiando en la FIU la segunda. Todo contado como un diario, en el momento en que pasaba.",
-     "cierre": "Esta etapa sigue abierta: pronto, más viajes.",
+     "cierre": "Pronto, más viajes.", "abierta": True,
      "video": ("XNBVQMssK0c", "Study Abroad en Miami: resumen del viaje", "Miami, en vídeo"),
      "cifras": [("días en Miami", "12"), ("países", "1")],
      "hero": ("2026-02-21-miami-socorrista", "Aitor descalzo en la arena delante de una caseta de socorrista azul y amarilla de Miami Beach", "50% 55%"),
@@ -9839,7 +9839,7 @@ for e in ETAPAS_VIAJES:
           {youtube(e["video"][0], e["video"][1], e["video"][2]) if e.get("video") else ""}
           <div class="acciones-fila">
             <a class="btn btn-lago" href="/experiencias/{arts[0]['slug']}/">Empezar por el principio</a>
-            <a class="btn btn-borde" href="/experiencias/{arts[-1]['slug']}/">Leer el final</a>
+            <a class="btn btn-borde" href="/experiencias/{arts[-1]['slug']}/">{"Leer el más reciente" if e.get("abierta") else "Leer el final"}</a>
           </div>
         </section>
       </div>
@@ -9857,7 +9857,7 @@ for e in ETAPAS_VIAJES:
       </div>""")
     hf, halt, hpos = e["hero"]
     write(e["url"].strip("/") + "/index.html", page(e["url"], f"{e['nombre']} ({e['cuando']}) | Euforia Viajera",
-          f"{e['nombre']}: {e['lead']} {len(arts)} artículos, {viajes_n} viajes.",
+          f"{e['nombre']}: {e['lead']} {len(arts)} artículos, {viajes_n} {"viaje" if viajes_n == 1 else "viajes"}.",
           hero_diario(hf, halt, e["nombre"], e["bloque_txt"], kicker=e["kicker"], pie=e["pie"], pos=hpos), body))
 
 
@@ -10047,8 +10047,10 @@ SOBRE_RUTA = [
     ("2019", "Valencia y las startups", "Streamloots, Lanzadera, Arcadina, un máster y muchas escapadas."),
     ("2022", "Empieza el doctorado", "Marketing predictivo e inteligencia artificial en la UCJC. Y las clases."),
     ("2025", "Milán", "Estancia en la Bocconi y un tren a otra ciudad italiana cada vez que podía."),
+    ("2026", "Miami con mis alumnos", "Coordinador del Grado en Empresa y Tecnología y dos semanas de Study Abroad en Florida."),
 ]
 SOBRE_LOGROS = [
+    ("miami-empieza-el-study-abroad", "2026-02-20-miami-microsoft-atril-2", "Estados Unidos", "Me llevé la clase a Miami", "Dos semanas con mis alumnos, de Microsoft a la FIU."),
     ("camarero-en-tangalooma", "2018-10-01-tangalooma-coco", "Australia", "Camarero en una isla", "Casi seis meses sirviendo mesas en Tangalooma."),
     ("43-metros-sobre-el-kawarau", "2018-04-02-bungy-caida", "Nueva Zelanda", "Me tiré de un puente", "43 metros sobre el río Kawarau, atado por los tobillos."),
     ("mi-primera-ola-en-piha", "2018-05-06-piha-sonrisa", "Nueva Zelanda", "Mi primera ola", "En la arena negra de Piha. Bueno, más o menos."),
@@ -10115,7 +10117,7 @@ sobre_body = f"""  <section class="wrap ideas aparece" aria-label="En pocas pala
       <div class="cabecera-seccion">
         <div><span class="mano etiqueta-mano">No he seguido un único camino</span><h2>Mi vida, en paradas</h2></div>
       </div>
-      <ol class="ruta ruta-6 aparece">
+      <ol class="ruta ruta-6 ruta-7 aparece">
 {sobre_ruta}
       </ol>
     </div>
@@ -10198,7 +10200,7 @@ home_hero = f"""  <section class="hero">
     <div class="wrap hero-inner">
       <div>
         <h1>Euforia<br>Viajera</h1>
-        <p>El diario de mis viajes desde 2017: una Working Holiday al otro lado del mundo, seis años de escapadas desde Valencia y cuatro meses en Italia. Contados en el momento en que pasaban.</p>
+        <p>El diario de mis viajes desde 2017: una Working Holiday al otro lado del mundo, seis años de escapadas desde Valencia, cuatro meses en Italia y, ahora, una nueva etapa desde Madrid que empezó en Miami. Contados en el momento en que pasaban.</p>
         <div class="acciones">
           <a class="btn btn-claro" href="#que-es">Empezar a explorar</a>
           <a class="btn btn-linea" href="/destinos/">Ver los {len(PAISES)} países</a>
@@ -10236,7 +10238,7 @@ home_body = f"""  <section class="wrap contador aparece" aria-label="Euforia Via
         <span class="mano etiqueta-mano">Hola, soy Aitor</span>
         <h2>Esto es Euforia Viajera</h2>
         <p>Ingeniero, profesor, doctor y, sobre todo aquí, viajero. Euforia Viajera es mi archivo personal: los viajes que no quiero olvidar, contados como un diario en el momento en que pasaban, con sus fotos, sus madrugones y sus colas.</p>
-        <p>Empezó con una Working Holiday en Nueva Zelanda y Australia, pero no se quedó ahí: después vinieron seis años de escapadas desde Valencia y una estancia de investigación en Milán que me llevó por media Italia.</p>
+        <p>Empezó con una Working Holiday en Nueva Zelanda y Australia, pero no se quedó ahí: después vinieron seis años de escapadas desde Valencia y una estancia de investigación en Milán que me llevó por media Italia. Y en 2026 empezó una etapa nueva, con base en Madrid, que arrancó con dos semanas en Miami con mis alumnos.</p>
         <ul class="pilares">
           <li><div class="icono">{ICONOS["mochila"]}</div><div><h3>Un diario</h3><p>Escrito en primera persona, día a día.</p></div></li>
           <li><div class="icono">{ICONOS["camara"]}</div><div><h3>Con fotos</h3><p>Cada historia, con las suyas.</p></div></li>
