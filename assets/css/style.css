@@ -534,3 +534,12 @@ a.sello:hover{background:var(--laguna-texto);color:var(--blanco)}
 .lista-etapas a{display:block;padding:12px 18px;border-radius:999px;background:var(--niebla);font-family:var(--sans);font-weight:600;font-size:.9375rem;text-decoration:none}
 .lista-etapas a:hover{background:var(--lago);color:var(--blanco)}
 @media (max-width:520px){.tabla-whv{min-width:0;font-size:.8125rem}.tabla-whv th,.tabla-whv td{padding:10px 8px}.pasos li{padding:18px 16px 18px 64px}.pasos li::before{left:14px;width:34px;height:34px}}
+/* Sobre mí */
+.hero-sobre{min-height:min(88svh,820px)}
+.hero-sobre .kicker{font-family:var(--mano);font-weight:600;font-size:1.9rem;line-height:1;margin:0 0 10px;color:var(--blanco)}
+.hero-sobre h1{font-size:clamp(3.75rem,11vw,9.5rem)}
+.ruta-6{grid-template-columns:repeat(6,1fr)}
+.whv-invertido{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}
+.carrusel .tarjeta p{font-family:var(--serif);font-size:1rem;line-height:1.4}
+@media (max-width:980px){.ruta-6{grid-template-columns:repeat(3,1fr);row-gap:28px}.ruta-6::before{display:none}.whv-invertido{grid-template-columns:1fr}.whv-invertido .collage{order:-1}}
+@media (max-width:640px){.ruta-6{grid-template-columns:1fr}.ruta-6::before{display:block}}

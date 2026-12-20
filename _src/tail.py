@@ -9792,97 +9792,152 @@ write("destinos/index.html", page("/destinos/", "Destinos | Euforia Viajera",
 print("destinos ok")
 
 
-# ================= Sobre mí (versión viajera) =================
+# ================= Sobre mí (versión viajera, como la home) =================
 SOBRE_RUTA = [
-    ("2007", "Ingeniero en formación", "Estudio Ingeniería Eléctrica y Electrónica (University of Wales). Lo de los cables se me daba bien; lo de estarme quieto, no tanto."),
-    ("2010", "Seis años en Telefónica", "Mi primera gran empresa: estructura, negocio y gestión de equipos. Aprendí muchísimo, y también que me faltaba algo."),
-    ("2017", "Al otro lado del mundo", "Un curso de desarrollo web en Zaragoza y, en noviembre, un avión a Nueva Zelanda con dos visados Working Holiday. Diecinueve meses que lo cambiaron todo."),
-    ("2019", "Valencia y las startups", "Vuelvo con trabajo en Streamloots y me quedo seis años en Valencia: startups, Lanzadera, Arcadina, un máster en marketing digital y muchas escapadas de fin de semana."),
-    ("2022", "Empieza el doctorado", "Investigación en marketing predictivo e inteligencia artificial en la Universidad Camilo José Cela. Y las clases, que me encantan."),
-    ("2025", "Milán", "Estancia de investigación en la Universidad Bocconi, de septiembre a diciembre. Y, cada fin de semana que podía, un tren a otra ciudad italiana."),
+    ("2007", "Ingeniero en formación", "Ingeniería Eléctrica y Electrónica (University of Wales)."),
+    ("2010", "Seis años en Telefónica", "Estructura, negocio y gestión de equipos. Y la sensación de que me faltaba algo."),
+    ("2017", "Al otro lado del mundo", "Un curso de desarrollo web en Zaragoza y un avión a Nueva Zelanda con dos visados."),
+    ("2019", "Valencia y las startups", "Streamloots, Lanzadera, Arcadina, un máster y muchas escapadas."),
+    ("2022", "Empieza el doctorado", "Marketing predictivo e inteligencia artificial en la UCJC. Y las clases."),
+    ("2025", "Milán", "Estancia en la Bocconi y un tren a otra ciudad italiana cada vez que podía."),
 ]
-sobre_ruta = "\n".join(f'          <li><span class="ruta-anio">{a}</span><span class="ruta-titulo">{t}</span><p>{x}</p></li>' for a, t, x in SOBRE_RUTA)
+SOBRE_LOGROS = [
+    ("camarero-en-tangalooma", "2018-10-01-tangalooma-coco", "Australia", "Camarero en una isla", "Casi seis meses sirviendo mesas en Tangalooma."),
+    ("43-metros-sobre-el-kawarau", "2018-04-02-bungy-caida", "Nueva Zelanda", "Me tiré de un puente", "43 metros sobre el río Kawarau, atado por los tobillos."),
+    ("mi-primera-ola-en-piha", "2018-05-06-piha-sonrisa", "Nueva Zelanda", "Mi primera ola", "En la arena negra de Piha. Bueno, más o menos."),
+    ("hector-y-la-furgoneta", "2019-03-11-portdouglas-yo", "Australia", "La costa este en furgoneta", "De Cairns a Melbourne con Héctor."),
+    ("great-ocean-road-solo-hacia-darwin", "2019-04-06-oceanroad-arco-yo", "Australia", "Solo hasta Darwin", "Atravesando el desierto australiano."),
+    ("pisa-subir-a-la-torre", "2025-11-03-pisa-torre-empujar", "Italia", "Empujé la torre de Pisa", "Aunque había jurado que no lo haría."),
+    ("roma-del-coliseo-a-la-fontana-di-trevi", "2025-11-20-roma-bocca", "Italia", "Pasé la prueba de la verdad", "Metí la mano en la Bocca della Verità y la saqué entera."),
+    ("florencia-domingo-en-los-uffizi", "2025-11-02-florencia-duomo-sentado", "Italia", "Cinco museos en un día", "Un primer domingo de mes en Florencia, sin pagar una entrada."),
+    ("napoles-el-caos-y-la-ciudad-de-abajo", "2025-12-13-napoles-pizza-fritta", "Italia", "Pizza frita en la cola", "Sorbillo, Nápoles: la mejor comida de pie."),
+]
+
+
+def tarjeta_foto(slug, foto, chip, titulo, texto):
+    return (f'        <a class="tarjeta" href="/experiencias/{slug}/">{dimg(foto, titulo, sizes="(max-width:640px) 80vw, 25vw")}'
+            f'<span class="chip">{chip}</span><div class="tarjeta-texto"><h3>{titulo}</h3><p>{texto}</p></div></a>')
+
+
 n_paises = len(PAISES)
 n_art = sum(len(x) for x in por_pais.values())
-sobre_body = hoja(f"""      <div class="cuerpo">
-      <div class="texto">
-        <section class="aparece">
-          <span class="mano etiqueta-mano">Hola, soy Aitor</span>
-          <h2>Ingeniero, profesor, doctor… y viajero sin remedio</h2>
-          <p class="lead">En mi otra web soy el doctor que investiga marketing predictivo e inteligencia artificial. Aquí soy el que se fue a la otra punta del mundo con una maleta envuelta en plástico y volvió con más historias que ropa limpia.</p>
-          <p>Euforia Viajera es mi archivo personal: los viajes que no quiero olvidar, contados como un diario, en el momento en que pasaban. Sin filtros de agencia ni listas de «los 10 mejores sitios». Con mis aciertos, mis madrugones, mis colas y alguna que otra foto de turista que juré que no haría.</p>
-          <ul class="cifras">
-            <li><strong>{n_paises}</strong><span>países</span></li>
-            <li><strong>{n_art}</strong><span>artículos</span></li>
-            <li><strong>3</strong><span>etapas</span></li>
-          </ul>
-        </section>
-
-        <section class="aparece">
-          {foto("2017-11-05-barajas-maleta", "En la T4 de Barajas con la maleta envuelta en plástico, el día que me fui a Nueva Zelanda", "5 de noviembre de 2017: la maleta envuelta en plástico", vertical=True)}
-        </section>
-
-        <section class="aparece">
-          <span class="mano etiqueta-mano">No he seguido un único camino</span>
-          <h2>Mi vida, en paradas</h2>
-          <ol class="cronologia">
-{sobre_ruta}
-          </ol>
-        </section>
-
-        <section class="aparece">
-          <span class="mano etiqueta-mano">Cosas que he hecho viajando</span>
-          <h2>Mi currículum alternativo</h2>
-          <ul>
-            <li>He trabajado en cocinas en Auckland y casi seis meses de camarero en una isla de arena en Australia.</li>
-            <li>He recorrido la costa este de Australia en furgoneta y he llegado solo hasta Darwin, atravesando el desierto.</li>
-            <li>Cogí mi primera ola en Piha. Bueno, más o menos.</li>
-            <li>He empujado la torre de Pisa, aunque había jurado que no lo haría.</li>
-            <li>Metí la mano en la Bocca della Verità y la saqué entera, así que, de momento, soy sincero.</li>
-            <li>He hecho más free tours de los que puedo contar: es mi forma favorita de entender una ciudad.</li>
-            <li>He madrugado un primer domingo de mes para ver Florencia gratis… y he visto cinco museos en un día.</li>
-          </ul>
-          {pareja(("2018-05-06-piha-con-la-tabla", "Con la tabla de surf en la playa de arena negra de Piha", "Piha, Nueva Zelanda", None), ("2025-11-03-pisa-torre-empujar", "Empujando la torre de Pisa en la típica foto de perspectiva", "La foto que juré no hacer", None))}
-        </section>
-
-        <section class="aparece">
-          <span class="mano etiqueta-mano">Lo que me mueve</span>
-          <h2>Mar, deporte y gente</h2>
-          <p>Fuera del trabajo, lo que más me gusta es aprender cosas nuevas y viajar. El mar, el surf y la naturaleza son mi manera de desconectar, y el deporte, mi manera de no perder la cabeza.</p>
-          <p>En los viajes aplico lo mismo que en mi trabajo: entender antes de decidir. Leo, pregunto, me apunto al free tour y, después, me pierdo por mi cuenta. Y casi siempre, lo mejor del viaje acaba siendo la gente: los amigos que aparecen por el camino, los que vienen a verte y los que te enseñan su ciudad.</p>
-          {pareja(("2025-10-26-como-perfil", "Sonriendo con el lago de Como detrás después de una subida", "Lago di Como", None), ("2025-11-20-roma-bocca", "Metiendo la mano en la Bocca della Verità de Roma", "La prueba de la verdad", None))}
-        </section>
-
-        <section class="aparece">
-          <span class="mano etiqueta-mano">Mi otra versión</span>
-          <h2>Cuando no estoy viajando</h2>
-          <p>Soy doctor en Ciencias Jurídicas y Económicas, profesor en la Universidad Camilo José Cela, donde coordino el Grado en Empresa y Tecnología, y fundador de AGIL Growth, una consultora de estrategia de marketing e inteligencia artificial aplicada. Investigo cómo la IA puede ayudar a entender mejor a las personas y a tomar mejores decisiones.</p>
-          <p>Si te interesa esa parte, la cuento en mi web profesional.</p>
-          <div class="acciones-fila">
-            <a class="btn btn-lago" href="https://aitorgilgarcia.com/" rel="noopener" target="_blank">Ir a aitorgilgarcia.com</a>
-            <a class="btn btn-borde" href="https://agilgrowth.com/" rel="noopener" target="_blank">Conocer AGIL Growth</a>
-          </div>
-        </section>
+sobre_ruta = "\n".join(f'          <li><span class="ruta-anio">{a}</span><span class="ruta-titulo">{t}</span><span class="ruta-texto">{x}</span></li>' for a, t, x in SOBRE_RUTA)
+sobre_hero = f"""  <section class="hero hero-sobre">
+    <div class="hero-foto">{dimg("2025-10-26-como-barandilla", "Aitor apoyado en una barandilla con el lago de Como detrás", sizes="100vw", eager=True, pos="50% 40%")}</div>
+    <div class="wrap hero-inner">
+      <div>
+        <p class="kicker">Sobre mí</p>
+        <h1>Hola, soy Aitor</h1>
+        <p>Ingeniero, profesor, doctor y, sobre todo aquí, viajero. Esta es mi versión con mochila.</p>
+        <div class="acciones">
+          <a class="btn btn-claro" href="#mi-historia">Conocerme</a>
+          <a class="btn btn-linea" href="/destinos/">Ver dónde he estado</a>
+        </div>
       </div>
-      <aside class="lateral">
-        <h2>El blog en una frase</h2>
-        <p>Un archivo personal de viajes, experiencias y aprendizajes desde 2017.</p>
-        <ul>
-          <li><a href="/working-holiday-visa/">La Working Holiday</a></li>
-          <li><a href="/los-anos-en-valencia/">Los años en Valencia</a></li>
-          <li><a href="/estancia-en-milan/">La estancia en Milán</a></li>
-          <li><a href="/destinos/">Todos los países</a></li>
-          <li><a href="/contacto/">Escríbeme</a></li>
-        </ul>
-      </aside>
-      </div>""")
+      <p class="pie-foto"><span class="mano">Lago di Como</span><small>Italia</small></p>
+    </div>
+  </section>"""
+
+sobre_body = f"""  <section class="wrap ideas aparece" aria-label="En pocas palabras">
+    <article class="idea"><div class="icono">{ICONOS["mochila"]}</div><div><h3>Viajero desde 2017</h3><p>Nueva Zelanda, Australia, el sudeste asiático y todo lo que vino después.</p></div></article>
+    <article class="idea"><div class="icono">{ICONOS["brujula"]}</div><div><h3>{n_paises} países y contando</h3><p>De Auckland a Herculano, cada uno con sus historias.</p></div></article>
+    <article class="idea"><div class="icono">{ICONOS["camara"]}</div><div><h3>{n_art} historias</h3><p>Contadas como un diario, en el momento en que pasaban.</p></div></article>
+  </section>
+
+  <section class="seccion" id="mi-historia">
+    <div class="wrap whv">
+      <figure class="collage aparece">
+        {dimg("2017-11-05-barajas-maleta", "En la T4 de Barajas con la maleta envuelta en plástico, el día que me fui a Nueva Zelanda", sizes="(max-width:980px) 90vw, 40vw", cls="principal")}
+        <figure class="polaroid">{dimg("2018-05-06-piha-con-la-tabla", "Con la tabla de surf en Piha", sizes="240px")}<figcaption>Piha, 2018</figcaption></figure>
+      </figure>
+      <div class="whv-texto aparece">
+        <span class="sello">Barajas · 5 de noviembre de 2017</span>
+        <h2>Ingeniero, profesor, doctor… y viajero sin remedio</h2>
+        <p>En mi otra web soy el doctor que investiga marketing predictivo e inteligencia artificial. Aquí soy el que se fue a la otra punta del mundo con una maleta envuelta en plástico y volvió con más historias que ropa limpia.</p>
+        <p>Euforia Viajera es mi archivo personal: los viajes que no quiero olvidar, contados como un diario. Sin listas de «los 10 mejores sitios». Con mis madrugones, mis colas y alguna foto de turista que juré que no haría.</p>
+        <div class="acciones-fila">
+          <a class="btn btn-lago" href="/working-holiday-visa/">Mi Working Holiday</a>
+          <a class="btn btn-borde" href="/experiencias/">Todas las etapas</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion-niebla">
+    <div class="wrap">
+      <div class="cabecera-seccion">
+        <div><span class="mano etiqueta-mano">No he seguido un único camino</span><h2>Mi vida, en paradas</h2></div>
+      </div>
+      <ol class="ruta ruta-6 aparece">
+{sobre_ruta}
+      </ol>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="wrap">
+      <div class="cabecera-seccion">
+        <div><span class="mano etiqueta-mano">Cosas que he hecho viajando</span><h2>Mi currículum alternativo</h2></div>
+        <a class="enlace" href="/destinos/">Ver todos los destinos</a>
+      </div>
+      <div class="carrusel aparece">
+""" + "\n".join(tarjeta_foto(*l) for l in SOBRE_LOGROS) + f"""
+      </div>
+    </div>
+  </section>
+
+  <section class="proyecto">
+    <div class="proyecto-fondo">{dimg("2025-10-26-como-panoramica", "", sizes="100vw", pos="60% 50%")}</div>
+    <div class="wrap proyecto-grid">
+      <div class="panel aparece">
+        <span class="mano etiqueta-mano">Lo que me mueve</span>
+        <h2>Mar, deporte y gente</h2>
+        <p>Fuera del trabajo, lo que más me gusta es aprender cosas nuevas y viajar. El mar, el surf y la naturaleza son mi manera de desconectar, y el deporte, mi manera de no perder la cabeza.</p>
+        <p>En los viajes hago lo mismo que en mi trabajo: entender antes de decidir. Leo, pregunto, me apunto al free tour y después me pierdo por mi cuenta. Y casi siempre, lo mejor del viaje acaba siendo la gente: los amigos que aparecen por el camino, los que vienen a verte y los que te enseñan su ciudad.</p>
+      </div>
+      <div class="cita-tarjeta aparece">
+        {dimg("2025-12-09-verona-panoramica", "", sizes="(max-width:980px) 100vw, 40vw")}
+        <blockquote><p>“Entender antes de decidir. También cuando viajo.”</p></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="wrap whv whv-invertido">
+      <div class="whv-texto aparece">
+        <span class="sello">Mi otra versión</span>
+        <h2>Cuando no estoy viajando</h2>
+        <p>Soy doctor en Ciencias Jurídicas y Económicas, profesor en la Universidad Camilo José Cela, donde coordino el Grado en Empresa y Tecnología, y fundador de AGIL Growth, una consultora de estrategia de marketing e inteligencia artificial aplicada.</p>
+        <p>Investigo cómo la IA puede ayudar a entender mejor a las personas y a tomar mejores decisiones. Esa parte la cuento en mi web profesional.</p>
+        <div class="acciones-fila">
+          <a class="btn btn-lago" href="https://aitorgilgarcia.com/" rel="noopener" target="_blank">aitorgilgarcia.com</a>
+          <a class="btn btn-borde" href="https://agilgrowth.com/" rel="noopener" target="_blank">AGIL Growth</a>
+        </div>
+      </div>
+      <figure class="collage aparece">
+        {dimg("2025-09-06-milan-bocconi", "El campus de la Universidad Bocconi en Milán", sizes="(max-width:980px) 90vw, 40vw", cls="principal")}
+        <figure class="polaroid">{dimg("2025-10-02-bocconi-seminario", "Un seminario en la Bocconi", sizes="240px")}<figcaption>Bocconi, 2025</figcaption></figure>
+      </figure>
+    </div>
+  </section>
+
+  <section class="seccion contactar">
+    <div class="wrap">
+      <div class="contactar-banda aparece">
+        {dimg("2025-12-07-venecia-gondolas", "", sizes="100vw")}
+        <div>
+          <h2>¿Hablamos de viajes?</h2>
+          <p>Si estás pensando en una Working Holiday, tienes una duda sobre algún destino o simplemente quieres saludar, escríbeme.</p>
+        </div>
+        <a class="btn btn-claro" href="/contacto/">Escríbeme</a>
+      </div>
+    </div>
+  </section>"""
 write("sobre-mi/index.html", page("/sobre-mi/", "Sobre mí | Euforia Viajera",
       "Soy Aitor Gil García: ingeniero, profesor, doctor y viajero. Euforia Viajera es mi archivo personal de viajes desde 2017.",
-      hero_diario("2025-11-01-florencia-rosas", "Aitor apoyado en una barandilla con Florencia detrás", "Sobre mí",
-                  "Ingeniero, profesor, doctor y, sobre todo aquí, viajero.",
-                  kicker="Hola, soy Aitor", pie=("Florencia", "Italia"), pos="50% 35%"),
-      sobre_body))
+      sobre_hero, sobre_body))
 print("sobre ok")
+
 
 
 for a in ARTICULOS:
