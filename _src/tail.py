@@ -6730,7 +6730,7 @@ def cuerpo_tamraght_despedida_2024():
 {foto("2024-04-08-surf-tabla", "Con neopreno negro y el pulgar hacia arriba junto a una tabla de surf verde clavada en la arena, con las olas y unas rocas detrás", "El día de surf", vertical=True)}
 
 <h2>Mirar las olas desde arriba</h2>
-<p>Hoy, en cambio, me toca mirar. Subo al acantilado que hay sobre la playa, me siento en la tierra con las rodillas dobladas y me quedo un buen rato viendo el agua. Hay decenas de surfistas tumbados sobre sus tablas esperando la ola buena, al fondo un promontorio de roca cierra la playa y en la arena alguien pasea con un caballo.</p>
+<p>Hoy, en cambio, me toca mirar. Subo al acantilado que hay sobre la playa, me siento en la tierra con las rodillas dobladas y me quedo un buen rato viendo el agua. Hay decenas de surfistas tumbados sobre sus tablas esperando la ola buena y al fondo un promontorio de roca cierra la playa.</p>
 {foto("2024-04-10-tamraght-surfistas", "Decenas de surfistas en el agua esperando las olas, con un promontorio de roca al fondo, vistos desde lo alto de una duna", "Esperando la ola", ancha=True)}
 {pareja(("2024-04-10-tamraght-sentado", "Sentado en lo alto del acantilado, de perfil, mirando el mar con surfistas en el agua", "Sentado sobre el acantilado", None), ("2024-04-10-tamraght-perfil", "De perfil con gafas de sol, apoyado en un muro del paseo junto a la playa, con el mar y los surfistas detrás", "Con el mar de frente", None))}
 <p>Es curioso. En Nueva Zelanda, con veintitantos, quería estar siempre en el agua. Ahora disfruto casi más viéndolos desde aquí arriba.</p>
