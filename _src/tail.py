@@ -2218,6 +2218,19 @@ VIAJES = [
         "pie_hero": ("Montpellier", "Francia"),
         "card": ("2025-08-26-montpellier-comedie", "La terraza del Café Riche en la plaza de la Comedia de Montpellier"),
     },
+    {
+        "slug": "marsella-la-bonne-mere-y-el-puerto-viejo",
+        "viaje": "Costa Azul, 2025",
+        "fecha": "2025-08-27", "fecha_txt": "27 de agosto de 2025",
+        "titulo": "Marsella: la Bonne Mère y el Puerto Viejo",
+        "lead": "Tercera etapa camino de Milán. El Puerto Viejo, una basílica dorada que vigila la ciudad desde la colina, el Château d'If bajo una nube de tormenta, un palacio levantado para celebrar la llegada del agua y calles llenas de grafitis.",
+        "desc": "Agosto de 2025: tercera etapa de la ruta en coche hacia Milán. Marsella: el Vieux-Port, el Palacio del Pharo, Notre-Dame de la Garde, el Château d'If, el Palacio Longchamp y los grafitis.",
+        "resumen": "El Puerto Viejo, Notre-Dame de la Garde, el Château d'If y el Palacio Longchamp.",
+        "desde": "Escrito en Marsella",
+        "hero": ("2025-08-27-marsella-vista-puerto", "El Puerto Viejo de Marsella y el fuerte de San Juan vistos desde Notre-Dame de la Garde", "50% 60%"),
+        "pie_hero": ("Marsella", "Francia"),
+        "card": ("2025-08-27-marsella-puerto-garde", "El puerto de Marsella con Notre-Dame de la Garde en lo alto de la colina"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -7575,6 +7588,56 @@ def cuerpo_montpellier_2025():
 
 
 CUERPOS_VIAJES["montpellier-el-rey-sol-y-los-lotos"] = cuerpo_montpellier_2025
+
+
+def cuerpo_marsella_2025():
+    return f"""
+<p>Tercera etapa. De Montpellier a Marsella hay un par de horas de autopista, entre viñedos y, al final, montañas peladas de roca blanca. Y de repente, el mar otra vez.</p>
+
+{trayecto(["Navarra", "Barcelona", "Montpellier", "Marsella", "Saint-Tropez", "Niza", "Mónaco", "Génova", "Milán"], 3, estoy=True)}
+
+<h2>El Puerto Viejo</h2>
+<p>Marsella empieza y acaba en el Vieux-Port, el puerto donde los griegos fundaron la ciudad hace más de dos mil seiscientos años. Hoy es un rectángulo de agua lleno de veleros y lanchas, con los barcos que salen hacia las islas y las calas amarrados en el muelle y gente sentada en el borde con los pies colgando.</p>
+{foto("2025-08-27-marsella-vieux-port", "El Puerto Viejo de Marsella con veleros amarrados, barcos de pasajeros y edificios de piedra bajo un cielo gris", "El Vieux-Port", ancha=True)}
+<p>Y desde cualquier punto del puerto, arriba en la colina, se ve ella: Notre-Dame de la Garde, la basílica que vigila la ciudad. Hoy tiene el campanario envuelto en andamios, pero aun así no hay forma de perderla de vista.</p>
+{pareja(("2025-08-27-marsella-puerto-garde", "Barcos amarrados en el puerto con la basílica de Notre-Dame de la Garde en lo alto de la colina", "La Garde, vigilando", None), ("2025-08-27-marsella-letras", "Las letras gigantes de MARSEILLE en una plaza, con edificios y árboles detrás", "Por si había dudas", None))}
+<p>Junto a la entrada del puerto, sobre una loma con jardines, el Palacio del Pharo, que Napoleón III mandó construir para la emperatriz Eugenia mirando al mar.</p>
+{foto("2025-08-27-marsella-pharo", "El Palacio del Pharo, de piedra clara con arcos y un reloj, entre jardines con palmeras y flores", "El Palacio del Pharo", ancha=True)}
+<p>Como en el puerto todo huele a mar, para comer pido pescado: unos filetes a la plancha con la piel tostada, sobre una crema de verduras, con brócoli y calabacín asados. Y una cerveza fría.</p>
+{foto("2025-08-27-marsella-pescado", "Filetes de pescado a la plancha con la piel dorada, sobre una crema verde, con brócoli y calabacín asados, en un plato con flores rojas", "La comida", vertical=True)}
+
+<h2>Subir a la Bonne Mère</h2>
+<p>Por la tarde, a lo alto. Las calles que suben hacia la basílica son rectas y empinadísimas, con coches aparcados en batería y, a la espalda, la ciudad entera bajando hacia el centro con las montañas al fondo.</p>
+{foto("2025-08-27-marsella-cuesta", "Una calle muy empinada con coches aparcados a los lados y la ciudad y las montañas al fondo", "Cuesta arriba", vertical=True)}
+<p>Arriba, la basílica: piedra a rayas blancas y verdes, una cúpula, un campanario altísimo y, en lo más alto, una Virgen dorada que los marselleses llaman la Bonne Mère. Hoy las dos torres están entre andamios.</p>
+{foto("2025-08-27-marsella-basilica", "Notre-Dame de la Garde, de piedra a rayas, con el campanario y la cúpula cubiertos de andamios, sobre una muralla", "Notre-Dame de la Garde", vertical=True)}
+<p>Dentro, todo brilla. Mármol a rayas blancas y rojas, mosaicos dorados con pájaros, pavos reales y flores y, en el centro del ábside, un barco navegando hacia un faro. Es una iglesia de marineros: las paredes están llenas de exvotos, maquetas de barcos y cuadros de naufragios que la gente dejó para dar las gracias por volver a casa.</p>
+{foto("2025-08-27-marsella-altar", "El ábside de Notre-Dame de la Garde con mosaicos dorados de pájaros y un barco, una Virgen de plata sobre el altar y paredes de mármol a rayas", "Ave gratia plena", vertical=True)}
+
+<h2>Marsella a los pies</h2>
+<p>Y fuera, la recompensa. Desde la explanada se ve toda la ciudad: el Puerto Viejo lleno de mástiles, el fuerte de San Juan en la bocana, la catedral de la Major junto al puerto nuevo, los rascacielos del fondo y un campo de fútbol encajado en la ladera, justo debajo.</p>
+{foto("2025-08-27-marsella-panoramica-ciudad", "Panorámica de Marsella desde Notre-Dame de la Garde, con el Puerto Viejo, el fuerte, la catedral y el mar", "Toda Marsella", ancha=True)}
+{foto("2025-08-27-marsella-vista-puerto", "El Puerto Viejo y el fuerte de San Juan vistos desde lo alto, con la bahía y las montañas al fondo", "El puerto desde arriba", ancha=True)}
+<p>Al otro lado, el mar abierto. Unas islas de roca pelada y, entre ellas, una más pequeña con un castillo: el Château d'If, la prisión donde Alejandro Dumas encerró al conde de Montecristo. Encima, una nube negra descargando a lo lejos y un rayo de sol plateando el agua. De esas vistas que no se olvidan.</p>
+{foto("2025-08-27-marsella-panoramica-islas", "Panorámica desde la basílica con la ciudad, el mar plateado, las islas y una nube de tormenta a la derecha", "Tormenta sobre las islas", ancha=True)}
+{foto("2025-08-27-marsella-if", "Las islas del Frioul y el Château d'If en medio del mar, bajo un cielo de tormenta", "El Château d'If", vertical=True)}
+
+<h2>Palacios y fuentes</h2>
+<p>Bajo hacia el otro lado de la ciudad. Por el camino, una fuente monumental con una mujer de piedra coronada, delante de un palacio con la cúpula de pizarra de la Caja de Ahorros, y la iglesia de los Reformados, con sus dos agujas neogóticas, en lo alto de la Canebière. Dentro, una nave altísima con vidrieras de colores.</p>
+{pareja(("2025-08-27-marsella-fuente", "Una fuente monumental con una figura femenina coronada, delante del edificio de la Caja de Ahorros de Bouches-du-Rhône", "La fuente", None), ("2025-08-27-marsella-reformes", "La fachada neogótica de la iglesia de los Reformados, con dos agujas y un rosetón", "Los Reformados", None))}
+{foto("2025-08-27-marsella-reformes-dentro", "La nave gótica de la iglesia de los Reformados, con bóvedas de crucería y vidrieras de colores", "Mirar hacia arriba", vertical=True)}
+<p>Y la sorpresa del día: el Palacio Longchamp. Un palacio entero construido en el siglo XIX para celebrar la llegada del agua a Marsella a través de un canal. Dos alas con museos unidas por una columnata en semicírculo y, en el centro, una cascada que cae en escalones hasta un gran estanque. Arriba, una escultura con tres mujeres sobre unos toros que parecen salir del agua.</p>
+{foto("2025-08-27-marsella-longchamp-panoramica", "Panorámica del Palacio Longchamp con sus dos alas, la columnata, la cascada y el estanque con surtidores", "El Palacio Longchamp", ancha=True)}
+{pareja(("2025-08-27-marsella-longchamp", "El centro del Palacio Longchamp con la cascada en escalones y el estanque delante", "La cascada", None), ("2025-08-27-marsella-toros", "Toros de piedra saliendo del agua al pie de la escultura central, con la columnata y el museo de historia natural detrás", "Los toros", None))}
+
+<h2>La Marsella de verdad</h2>
+<p>Para terminar, la cara menos de postal. Una esquina con la fachada cubierta de grafitis de arriba abajo, personajes de colores, letras y animales, con una terraza debajo. Y escaleras de piedra gastada que suben entre casas con contraventanas azules y ropa tendida. Marsella no intenta ser bonita. Y por eso engancha.</p>
+{pareja(("2025-08-27-marsella-grafitis", "Una fachada cubierta de grafitis de colores con una terraza debajo y gente pasando", "Paredes que hablan", None), ("2025-08-27-marsella-escaleras", "Unas escaleras de piedra que suben entre casas con contraventanas azules", "Escaleras", None))}
+<p class="remate">Una ciudad con mala fama que me ha caído de maravilla. Mañana dejo atrás las ciudades grandes: Saint-Tropez.</p>
+"""
+
+
+CUERPOS_VIAJES["marsella-la-bonne-mere-y-el-puerto-viejo"] = cuerpo_marsella_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
