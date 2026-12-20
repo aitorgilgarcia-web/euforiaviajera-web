@@ -511,3 +511,26 @@ a.sello:hover{background:var(--laguna-texto);color:var(--blanco)}
 .pais{scroll-margin-top:110px;min-width:0}
 @media (max-width:980px){.rejilla-destinos{grid-template-columns:1fr 1fr;grid-auto-rows:230px;grid-auto-flow:dense}}
 @media (max-width:520px){.rejilla-destinos{grid-auto-rows:190px;gap:14px}.rejilla-destinos .tarjeta-texto{padding:16px}.rejilla-destinos .destino-nombre{font-size:1.35rem}}
+/* Working Holiday: guía */
+.guia{scroll-margin-top:110px}
+.texto{min-width:0}
+.texto h3{font-size:clamp(1.4rem,2.2vw,1.75rem);margin:36px 0 14px}
+.tabla-scroll{overflow-x:auto;margin:0 0 14px;border-radius:var(--r-sm);box-shadow:var(--sombra-suave)}
+.tabla-whv{width:100%;min-width:560px;border-collapse:collapse;font-family:var(--sans);font-size:.9375rem;background:var(--blanco)}
+.tabla-whv th,.tabla-whv td{padding:12px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--niebla)}
+.tabla-whv thead th{background:var(--lago);color:var(--blanco);font-weight:700}
+.tabla-whv tbody th{font-weight:700;color:var(--laguna-texto);width:30%}
+.tabla-whv tbody tr:last-child th,.tabla-whv tbody tr:last-child td{border-bottom:0}
+.texto .nota{font-family:var(--sans);font-size:.875rem;color:var(--piedra)}
+.pasos{list-style:none;counter-reset:paso;margin:24px 0;padding:0;display:grid;gap:14px}
+.pasos li{counter-increment:paso;position:relative;padding:20px 22px 20px 76px;background:var(--niebla);border-radius:var(--r-sm)}
+.pasos li::before{content:counter(paso);position:absolute;left:20px;top:18px;width:38px;height:38px;border-radius:50%;background:var(--laguna);color:var(--blanco);font-family:var(--sans);font-weight:700;display:grid;place-items:center}
+.pasos h3{font-size:1.2rem;margin:0 0 6px}
+.pasos p{margin:0}
+#diario,#que-es,#mi-experiencia,#fuentes{scroll-margin-top:110px}
+.lista-etapas{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.texto .lista-etapas li{padding:0;background:none}
+.texto .lista-etapas li::before{display:none}
+.lista-etapas a{display:block;padding:12px 18px;border-radius:999px;background:var(--niebla);font-family:var(--sans);font-weight:600;font-size:.9375rem;text-decoration:none}
+.lista-etapas a:hover{background:var(--lago);color:var(--blanco)}
+@media (max-width:520px){.tabla-whv{min-width:0;font-size:.8125rem}.tabla-whv th,.tabla-whv td{padding:10px 8px}.pasos li{padding:18px 16px 18px 64px}.pasos li::before{left:14px;width:34px;height:34px}}
