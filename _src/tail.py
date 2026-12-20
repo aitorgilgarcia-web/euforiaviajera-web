@@ -9756,37 +9756,31 @@ def seccion_pais(p):
 
 total_art = sum(len(x) for x in por_pais.values())
 continentes = len({p[2] for p in PAISES})
-dest_body = hoja(f"""      <div class="cuerpo">
-      <div class="texto">
-        <section class="aparece">
-          <span class="mano etiqueta-mano">Desde 2017</span>
-          <h2>Todos los países, en el orden en que llegué</h2>
-          <p class="lead">De Nueva Zelanda en 2017 a Nápoles y Herculano en 2025. Cada país tiene aquí todos sus artículos, de la Working Holiday, de los años en Valencia o de la estancia en Milán.</p>
-          <ul class="cifras">
-            <li><strong>{len(PAISES)}</strong><span>países</span></li>
-            <li><strong>{continentes}</strong><span>continentes</span></li>
-            <li><strong>{total_art}</strong><span>artículos</span></li>
-          </ul>
-        </section>
-      </div>
-      <aside class="lateral">
-        <h2>Ir a un país</h2>
-        <ul>
-""" + "\n".join(f'          <li><a href="#pais-{p[0]}">{p[1]}</a></li>' for p in PAISES) + """
-        </ul>
-      </aside>
+dest_body = f"""  <section class="wrap contador aparece" aria-label="Destinos en cifras">
+    <div><strong>{len(PAISES)}</strong><span>países</span></div>
+    <div><strong>{continentes}</strong><span>continentes</span></div>
+    <div><strong>{total_art}</strong><span>historias</span></div>
+    <div><strong>2017</strong><span>el primer viaje</span></div>
+  </section>
+
+  <section class="seccion">
+    <div class="wrap">
+      <div class="cabecera-seccion cabecera-centrada">
+        <div><span class="mano etiqueta-mano">Desde 2017</span><h2>Todos los países, en el orden en que llegué</h2><p class="lead">De Nueva Zelanda en 2017 a Nápoles y Herculano en 2025. Elige un país y encontrarás todos sus artículos, de la Working Holiday, de los años en Valencia o de la estancia en Milán.</p></div>
       </div>
       <div class="rejilla-destinos aparece">
 """ + "\n".join(tarjeta_pais(p) for p in PAISES) + """
       </div>
       <div class="etapas">
 """ + "\n".join(seccion_pais(p) for p in PAISES) + """
-      </div>""")
+      </div>
+    </div>
+  </section>"""
 write("destinos/index.html", page("/destinos/", "Destinos | Euforia Viajera",
       f"Los {len(PAISES)} países del blog desde 2017: " + ", ".join(p[1] for p in PAISES) + f". {total_art} artículos ordenados por país.",
       hero_diario("2018-03-29-bluff-letrero-yo", "Aitor junto al poste de distancias de Stirling Point, en Bluff", "Destinos",
                   f"{len(PAISES)} países en {continentes} continentes. Todos los artículos del blog, ordenados por el país donde pasaron.",
-                  kicker="Mapa emocional", pie=("Stirling Point, Bluff", "Nueva Zelanda"), pos="60% 30%"),
+                  kicker="Mapa emocional", pie=("Stirling Point, Bluff", "Nueva Zelanda"), pos="60% 8%"),
       dest_body))
 print("destinos ok")
 
