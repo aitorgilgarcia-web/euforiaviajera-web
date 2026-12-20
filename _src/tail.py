@@ -2857,9 +2857,7 @@ home_body = f"""  <section class="wrap ideas aparece" aria-label="Qué encontrar
     </div>
   </section>"""
 
-write("index.html", page("/", "Euforia Viajera | Blog de viajes desde 2017",
-      "Blog personal de viajes, experiencias y aprendizajes desde 2017, con una sección especial sobre Working Holiday Visa en Nueva Zelanda y Australia.",
-      home_hero, home_body))
+# La home se escribe al final (usa destinos, etapas y fotos del diario).
 
 # ---------------- Working Holiday Visa (etapa cerrada) ----------------
 def entrada_cap(a):
@@ -3031,12 +3029,13 @@ whv_body = hoja(f"""      <div class="cuerpo">
     </div>
   </section>"""
 
-write("working-holiday-visa/index.html", page("/working-holiday-visa/", "Working Holiday Visa en Nueva Zelanda y Australia: guía y diario | Euforia Viajera",
+DIFERIDAS = []  # páginas cuya cabecera usa fotos del diario (dimg se define más abajo)
+DIFERIDAS.append(lambda: write("working-holiday-visa/index.html", page("/working-holiday-visa/", "Working Holiday Visa en Nueva Zelanda y Australia: guía y diario | Euforia Viajera",
       f"Qué es la Working Holiday Visa y cómo conseguirla siendo español en Nueva Zelanda y en Australia (subclase 462), paso a paso. Y el diario completo de la mía, de 2017 a 2019, en {WHV_N} capítulos.",
-      hero_pagina("sydney-opera", "Ópera de Sídney junto al mar", "Working Holiday Visa",
+      hero_diario("2018-04-03-roys-cumbre-yo", "Aitor en la cumbre de Roys Peak con el lago Wanaka detrás", "Working Holiday Visa",
                   f"Qué es, cómo conseguirla en Nueva Zelanda y en Australia, y el diario completo de la mía en {WHV_N} capítulos.",
-                  kicker="Guía y diario · 2017–2019", pie=("Sídney", "Australia"), pos="60% 45%"),
-      whv_body))
+                  kicker="Guía y diario · 2017–2019", pie=("Roys Peak, Wanaka", "Nueva Zelanda"), pos="62% 85%"),
+      whv_body)))
 
 # La página /destinos/ se genera al final (necesita dimg, VIAJES y las etapas).
 
@@ -3096,12 +3095,12 @@ contacto_body = hoja("""      <div class="cuerpo">
         </ul>
       </aside>
       </div>""")
-write("contacto/index.html", page("/contacto/", "Contacto | Euforia Viajera",
+DIFERIDAS.append(lambda: write("contacto/index.html", page("/contacto/", "Contacto | Euforia Viajera",
       "Contacto del blog personal de viajes Euforia Viajera.",
-      hero_pagina("singapur-marina", "Marina Bay, Singapur", "Contacto",
+      hero_diario("2019-05-28-halong-mirador-yo", "Aitor en un mirador sobre la bahía de Ha Long", "Contacto",
                   "Para historias viajeras, dudas sobre la Working Holiday Visa o simplemente saludar.",
-                  pie=("Marina Bay", "Singapur")),
-      contacto_body))
+                  kicker="Escríbeme", pie=("Bahía de Ha Long", "Vietnam"), pos="65% 60%"),
+      contacto_body)))
 print("ok")
 
 
@@ -9494,7 +9493,7 @@ ETAPAS_VIAJES = [
      "cifras": [("años", "6"), ("países", "4")],
      "hero": ("2021-12-05-xativa-castillo", "El castillo de Xàtiva sobre una colina rocosa", "50% 45%"),
      "pie": ("Xàtiva", "Valencia"), "kicker": "Etapa cerrada · 2019–2025",
-     "bloque": ("2022-12-06-peniscola-tejados", "Los tejados rojos y las casas blancas de Peníscola"),
+     "bloque": ("2021-12-05-xativa-castillo", "El castillo de Xàtiva sobre una colina rocosa"),
      "bloque_txt": "Escapadas por la Comunitat Valenciana y alrededores y, después, Marruecos, Portugal, Castilla y León y Cracovia.",
      "desde": "2019-06-01", "hasta": "2025-07-31",
      "sub": [("Escapadas cerca de casa", "Enero de 2020 a marzo de 2024", "2019-06-01", "2024-03-31",
@@ -9640,9 +9639,9 @@ exp_body = hoja("""      <div class="cabecera-seccion">
 """ + "\n\n".join(bloques))
 write("experiencias/index.html", page("/experiencias/", "Experiencias | Euforia Viajera",
       "Viajes contados sin prisa, en tres etapas: la Working Holiday (2017–2019), los años en Valencia (2019–2025) y la estancia en Milán (2025).",
-      hero_pagina("vietnam-lago", "Paisaje de Vietnam con lago y montañas", "Experiencias",
+      hero_diario("2019-05-29-ninhbinh-trangan-mirador", "Aitor con sombrero cónico en un mirador sobre el río de Trang An", "Experiencias",
                   "Viajes contados sin prisa, ordenados por etapas: la Working Holiday, los años en Valencia y la estancia en Milán.",
-                  kicker="Historias viajeras", pie=("Vietnam", ""), pos="50% 60%"),
+                  kicker="Historias viajeras", pie=("Ninh Binh", "Vietnam"), pos="62% 35%"),
       exp_body))
 print("etapas ok")
 
@@ -9785,9 +9784,9 @@ dest_body = hoja(f"""      <div class="cuerpo">
       </div>""")
 write("destinos/index.html", page("/destinos/", "Destinos | Euforia Viajera",
       f"Los {len(PAISES)} países del blog desde 2017: " + ", ".join(p[1] for p in PAISES) + f". {total_art} artículos ordenados por país.",
-      hero_pagina("bali-templo-agua", "Templo sobre el agua en Bali", "Destinos",
+      hero_diario("2018-03-29-bluff-letrero-yo", "Aitor junto al poste de distancias de Stirling Point, en Bluff", "Destinos",
                   f"{len(PAISES)} países en {continentes} continentes. Todos los artículos del blog, ordenados por el país donde pasaron.",
-                  kicker="Mapa emocional", pie=("Bali", "Indonesia")),
+                  kicker="Mapa emocional", pie=("Stirling Point, Bluff", "Nueva Zelanda"), pos="60% 30%"),
       dest_body))
 print("destinos ok")
 
@@ -9823,7 +9822,7 @@ n_paises = len(PAISES)
 n_art = sum(len(x) for x in por_pais.values())
 sobre_ruta = "\n".join(f'          <li><span class="ruta-anio">{a}</span><span class="ruta-titulo">{t}</span><span class="ruta-texto">{x}</span></li>' for a, t, x in SOBRE_RUTA)
 sobre_hero = f"""  <section class="hero hero-sobre">
-    <div class="hero-foto">{dimg("2025-10-26-como-barandilla", "Aitor apoyado en una barandilla con el lago de Como detrás", sizes="100vw", eager=True, pos="50% 40%")}</div>
+    <div class="hero-foto">{dimg("sintra-mouros-yo", "Aitor sonriendo sentado en un muro del Palacio da Pena, con el Castelo dos Mouros al fondo", sizes="100vw", eager=True, pos="72% 20%")}</div>
     <div class="wrap hero-inner">
       <div>
         <p class="kicker">Sobre mí</p>
@@ -9834,7 +9833,7 @@ sobre_hero = f"""  <section class="hero hero-sobre">
           <a class="btn btn-linea" href="/destinos/">Ver dónde he estado</a>
         </div>
       </div>
-      <p class="pie-foto"><span class="mano">Lago di Como</span><small>Italia</small></p>
+      <p class="pie-foto"><span class="mano">Palacio da Pena, Sintra</span><small>Portugal</small></p>
     </div>
   </section>"""
 
@@ -9939,6 +9938,162 @@ write("sobre-mi/index.html", page("/sobre-mi/", "Sobre mí | Euforia Viajera",
 print("sobre ok")
 
 
+
+# ================= Inicio (home) =================
+def tarjeta_etapa_home(href, foto_html, chip, titulo, texto, meta):
+    return (f'        <a class="tarjeta" href="{href}">{foto_html}<span class="chip">{chip}</span>'
+            f'<div class="tarjeta-texto"><h3>{titulo}</h3><p>{texto}</p><span class="meta-claro">{meta}</span></div></a>')
+
+
+home_hero = f"""  <section class="hero">
+    <div class="hero-foto">{img("wanaka-roys-peak", "Vista panorámica desde Roys Peak, Wanaka", eager=True, pos="55% 40%")}</div>
+    <div class="wrap hero-inner">
+      <div>
+        <h1>Euforia<br>Viajera</h1>
+        <p>El diario de mis viajes desde 2017: una Working Holiday al otro lado del mundo, seis años de escapadas desde Valencia y cuatro meses en Italia. Contados en el momento en que pasaban.</p>
+        <div class="acciones">
+          <a class="btn btn-claro" href="#que-es">Empezar a explorar</a>
+          <a class="btn btn-linea" href="/destinos/">Ver los {len(PAISES)} países</a>
+        </div>
+      </div>
+      <p class="pie-foto"><span class="mano">Roys Peak, Wanaka</span><small>44°42′ S, 169°03′ E</small></p>
+    </div>
+  </section>"""
+
+etapas_cards = [tarjeta_etapa_home("/working-holiday-visa/",
+                                   img("wanaka-roys-peak", "Roys Peak, Wanaka", sizes="(max-width:980px) 100vw, 33vw", pos="55% 40%"),
+                                   "Etapa 1 · 2017–2019", "La Working Holiday",
+                                   "Nueva Zelanda, Australia y el sudeste asiático. Diecinueve meses viviendo y trabajando al otro lado del mundo.",
+                                   f"{WHV_N} capítulos")]
+for n_, e in enumerate(ETAPAS_VIAJES, start=2):
+    bf, balt = e["bloque"]
+    etapas_cards.append(tarjeta_etapa_home(e["url"], dimg(bf, balt, sizes="(max-width:980px) 100vw, 33vw"),
+                                           f"Etapa {n_} · {e['cuando']}", e["nombre"], e["bloque_txt"],
+                                           f"{len(articulos_etapa(e))} artículos"))
+
+home_body = f"""  <section class="wrap contador aparece" aria-label="Euforia Viajera en cifras">
+    <div><strong>2017</strong><span>el primer viaje del diario</span></div>
+    <div><strong>{len(PAISES)}</strong><span>países en 4 continentes</span></div>
+    <div><strong>{total_art}</strong><span>historias contadas</span></div>
+    <div><strong>3</strong><span>etapas de vida</span></div>
+  </section>
+
+  <section class="seccion" id="que-es">
+    <div class="wrap whv">
+      <figure class="collage aparece">
+        {dimg("2018-07-15-sidney-opera-de-pie", "Aitor delante de la Ópera de Sídney", sizes="(max-width:980px) 90vw, 40vw", pos="36% 50%", cls="principal")}
+        <figure class="polaroid">{dimg("2025-11-20-roma-bocca", "Metiendo la mano en la Bocca della Verità", sizes="240px")}<figcaption>Roma, 2025</figcaption></figure>
+      </figure>
+      <div class="whv-texto aparece">
+        <span class="mano etiqueta-mano">Hola, soy Aitor</span>
+        <h2>Esto es Euforia Viajera</h2>
+        <p>Ingeniero, profesor, doctor y, sobre todo aquí, viajero. Euforia Viajera es mi archivo personal: los viajes que no quiero olvidar, contados como un diario en el momento en que pasaban, con sus fotos, sus madrugones y sus colas.</p>
+        <p>Empezó con una Working Holiday en Nueva Zelanda y Australia, pero no se quedó ahí: después vinieron seis años de escapadas desde Valencia y una estancia de investigación en Milán que me llevó por media Italia.</p>
+        <ul class="pilares">
+          <li><div class="icono">{ICONOS["mochila"]}</div><div><h3>Un diario</h3><p>Escrito en primera persona, día a día.</p></div></li>
+          <li><div class="icono">{ICONOS["camara"]}</div><div><h3>Con fotos</h3><p>Cada historia, con las suyas.</p></div></li>
+          <li><div class="icono">{ICONOS["brujula"]}</div><div><h3>Y algo de guía</h3><p>Lo práctico, como cómo conseguir la Working Holiday.</p></div></li>
+        </ul>
+        <div class="acciones-fila">
+          <a class="btn btn-lago" href="/sobre-mi/">Conóceme</a>
+          <a class="btn btn-borde" href="/experiencias/">Ver las etapas</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion-oscura">
+    <div class="wrap">
+      <div class="cabecera-seccion">
+        <div><span class="mano etiqueta-mano">Destinos</span><h2>{len(PAISES)} países, en el orden en que llegué</h2><p class="lead">De Auckland en 2017 a Herculano en 2025. Elige uno y lee todo lo que pasó allí.</p></div>
+        <a class="enlace" href="/destinos/">Ver todos los destinos</a>
+      </div>
+      <div class="rejilla-destinos aparece">
+""" + "\n".join(tarjeta_pais(p).replace('href="#pais-', 'href="/destinos/#pais-') for p in PAISES) + f"""
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="wrap">
+      <div class="cabecera-seccion">
+        <div><span class="mano etiqueta-mano">Experiencias</span><h2>Tres etapas, tres formas de viajar</h2><p class="lead">Cada etapa de mi vida tiene sus propios viajes. Empieza por la que quieras.</p></div>
+        <a class="enlace" href="/experiencias/">Ver todas las etapas</a>
+      </div>
+      <div class="etapas-home aparece">
+""" + "\n".join(etapas_cards) + f"""
+      </div>
+    </div>
+  </section>
+{viajes_home}
+  <section class="seccion seccion-niebla">
+    <div class="wrap whv">
+      <figure class="collage aparece">
+        {img("helicoptero", "Vuelo en helicóptero sobre aguas turquesas", sizes="(max-width:980px) 90vw, 40vw", pos="50% 35%", cls="principal")}
+        <figure class="polaroid">{img("kepler-track", "Kepler Track, Nueva Zelanda", sizes="240px", pos="30% 50%")}<figcaption>Nueva Zelanda</figcaption></figure>
+      </figure>
+      <div class="whv-texto aparece">
+        <span class="sello">Working Holiday Visa · 2017–2019</span>
+        <h2>La etapa que lo empezó todo</h2>
+        <p>Diecinueve meses viviendo, trabajando y viajando por Nueva Zelanda, Australia y el sudeste asiático, contados en {WHV_N} capítulos. Y, para quien esté pensando en hacerla, una guía paso a paso para conseguir la Working Holiday en cada país.</p>
+        {ruta_html("ruta")}
+        <div class="acciones-fila">
+          <a class="btn btn-lago" href="/working-holiday-visa/#que-es">Leer la guía</a>
+          <a class="btn btn-borde" href="/experiencias/{ARTICULOS[0]['slug']}/">Empezar el diario</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion-niebla seccion-pegada">
+    <div class="wrap">
+      <div class="cabecera-seccion">
+        <div><span class="mano etiqueta-mano">Working Holiday · 2017–2019</span><h2>Momentos del diario</h2></div>
+        <a class="enlace" href="/working-holiday-visa/#diario">Ver los {WHV_N} capítulos</a>
+      </div>
+      <div class="carrusel aparece">
+{carrusel}
+      </div>
+    </div>
+  </section>
+
+  <section class="proyecto">
+    <div class="proyecto-fondo">{dimg("2025-10-26-como-panoramica", "", sizes="100vw", pos="60% 50%")}</div>
+    <div class="wrap proyecto-grid">
+      <div class="panel aparece">
+        <span class="mano etiqueta-mano">Por qué este nombre</span>
+        <h2>Esa euforia de antes de salir</h2>
+        <p>Viajar produce una mezcla de ilusión, nervios, libertad y descubrimiento que cuesta explicar. Esa euforia de antes de coger el avión, de llegar a un sitio nuevo o de darte cuenta de que estás viviendo algo que recordarás durante años.</p>
+        <p>Este blog existe para que esos momentos no se pierdan. No es una agencia ni una guía perfecta: es un archivo personal, visual y honesto. Un mundo por recordar.</p>
+        <a class="btn btn-lago" href="/sobre-mi/">Leer más sobre mí</a>
+      </div>
+      <div class="cita-tarjeta aparece">
+        {img("vietnam-lago", "", sizes="(max-width:980px) 100vw, 40vw")}
+        <blockquote><p>“Viajar no es escapar de la vida, es hacer que la vida no se te escape.”</p></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion contactar">
+    <div class="wrap">
+      <div class="contactar-banda aparece">
+        {dimg("2025-12-07-venecia-gondolas", "", sizes="100vw")}
+        <div>
+          <h2>¿Tienes una historia viajera?</h2>
+          <p>Si estás pensando en una Working Holiday, tienes una duda sobre algún destino o simplemente quieres saludar, escríbeme.</p>
+        </div>
+        <a class="btn btn-claro" href="/contacto/">Escríbeme</a>
+      </div>
+    </div>
+  </section>"""
+write("index.html", page("/", "Euforia Viajera | Blog de viajes desde 2017",
+      f"El diario de viajes de Aitor Gil García desde 2017: la Working Holiday en Nueva Zelanda y Australia, los años en Valencia y la estancia en Milán. {len(PAISES)} países y {total_art} historias.",
+      home_hero, home_body))
+print("home ok")
+
+
+for f_ in DIFERIDAS:
+    f_()
 
 for a in ARTICULOS:
     pagina_articulo(a)
