@@ -2909,119 +2909,158 @@ tabla_html = ("          <div class=\"tabla-scroll\"><table class=\"tabla-whv\">
                   f"              <tr><th scope=\"row\">{a}</th><td>{b}</td><td>{c}</td></tr>" for a, b, c in TABLA_WHV)
               + "\n            </tbody>\n          </table></div>")
 
-whv_body = hoja(f"""      <div class="cuerpo">
-      <div class="texto">
-        <section class="aparece">
-          <span class="sello">Etapa cerrada · noviembre de 2017 a junio de 2019</span>
-          <h2>Diecinueve meses al otro lado del mundo</h2>
-          <p class="lead">En noviembre de 2017 me fui de Madrid con una maleta envuelta en plástico, dos visados Working Holiday y una carpeta llena de papeles. Volví en junio de 2019 con un trabajo esperándome en Valencia.</p>
-          <p>Esta página tiene dos partes. Primero, una guía práctica de qué es la Working Holiday y cómo se consigue en Nueva Zelanda y en Australia, por si estás pensando en hacerla. Después, el diario completo de la mía, contado día a día en el momento en que pasaba.</p>
-          <ul class="cifras">
-            <li><strong>{WHV_N}</strong><span>capítulos</span></li>
-            <li><strong>19</strong><span>meses</span></li>
-            <li><strong>6</strong><span>países</span></li>
-          </ul>
-          <div class="acciones-fila">
-            <a class="btn btn-lago" href="#que-es">Leer la guía</a>
-            <a class="btn btn-borde" href="#diario">Ir al diario</a>
-          </div>
-        </section>
+def whv_body_fn():
+    ideas = [(ICONOS["mochila"], "Hay una edad límite", "Para los españoles, tanto en Nueva Zelanda como en Australia, hay que tener entre 18 y 30 años al pedirla."),
+             (ICONOS["brujula"], "Solo se tiene una vez", "Una por país. En Australia, la primera; luego se puede ampliar a un segundo y un tercer año."),
+             (ICONOS["camara"], "Hay cupo", "Cada país reserva plazas al año para españoles. En Nueva Zelanda abren en una fecha fija y pueden agotarse.")]
+    ideas_html = "\n".join(f'          <li><div class="icono">{i}</div><div><h3>{t}</h3><p>{x}</p></div></li>' for i, t, x in ideas)
+    nz_pasos = [("Mira cuándo abre el cupo", "Nueva Zelanda reserva 2.000 plazas al año para españoles y las abre en una fecha concreta que anuncia Immigration New Zealand (en 2026 fue el 9 de abril). Cuando se acaban, hay que esperar al año siguiente."),
+                ("Comprueba que cumples", "Tener entre 18 y 30 años, nacionalidad española, no haber tenido antes una Working Holiday de Nueva Zelanda (aunque no la usaras), buena salud y no tener antecedentes."),
+                ("Prepara los papeles", "Pasaporte español válido al menos tres meses después de que termine el visado, al menos 4.200 NZD para tus gastos, un seguro médico completo para toda la estancia y un billete de salida o dinero para comprarlo."),
+                ("Solicítala online", "Crea tu cuenta en la web de Immigration New Zealand, rellena el formulario (en inglés) y paga la tasa. Si vas a pasar en total más de 12 meses en el país, te pedirán además una radiografía de tórax y un examen médico."),
+                ("Recibe el visado y viaja", "Llega como visado electrónico. Tienes 12 meses para entrar en Nueva Zelanda, y los 12 meses de estancia empiezan a contar el día que entras. No se puede aplazar ni cancelar.")]
+    au_pasos = [("Comprueba que cumples", "Tener entre 18 y 30 años, nacionalidad española (no vale la residencia), un título universitario o dos cursos de carrera aprobados, un nivel de inglés funcional y no haber entrado antes en Australia con un visado 417 o 462."),
+                ("Prepara los papeles", "Pasaporte, justificante de estudios, prueba de inglés (un examen aceptado u otra prueba que acepte el Gobierno australiano), extractos bancarios con unos 5.000 AUD y un billete de salida o dinero para comprarlo."),
+                ("Solicítala desde fuera de Australia", "Crea tu cuenta en ImmiAccount, la web del Departamento de Interior australiano, presenta la solicitud y paga la tasa. La primera 462 no se puede pedir estando dentro del país. Para España no hay sorteo: hay 3.400 plazas al año."),
+                ("Pasa los controles", "Si te lo piden, tendrás que hacer pruebas médicas o aportar antecedentes penales."),
+                ("Recibe el visado y viaja", "Tienes que entrar dentro del plazo que indica la carta de concesión. Los 12 meses cuentan desde que entras, y puedes salir y volver.")]
+    pasos = lambda l: "\n".join(f'            <li><h3>{t}</h3><p>{x}</p></li>' for t, x in l)
+    datos = lambda l: "\n".join(f'            <li><strong>{a}</strong><span>{b}</span></li>' for a, b in l)
+    llegar = [(ICONOS["brujula"], "Banco local", "Abre una cuenta en un banco del país nada más llegar."),
+              (ICONOS["mochila"], "Número fiscal", "El IRD en Nueva Zelanda y el TFN en Australia. Sin él no puedes cobrar."),
+              (ICONOS["camara"], "Una SIM del país", "Casi todas las ofertas de trabajo y de alojamiento se mueven por teléfono.")]
+    llegar_html = "\n".join(f'          <li><div class="icono">{i}</div><div><h3>{t}</h3><p>{x}</p></div></li>' for i, t, x in llegar)
+    return f"""  <section class="wrap contador aparece" aria-label="La Working Holiday en cifras">
+    <div><strong>{WHV_N}</strong><span>capítulos del diario</span></div>
+    <div><strong>19</strong><span>meses fuera</span></div>
+    <div><strong>6</strong><span>países</span></div>
+    <div><strong>2</strong><span>visados</span></div>
+  </section>
 
-        <section class="aparece guia" id="que-es">
-          <span class="mano etiqueta-mano">La guía</span>
-          <h2>Qué es una Working Holiday</h2>
-          <p class="lead">Es un visado temporal para jóvenes que permite pasar un año en otro país viajando y trabajando para pagarte el viaje.</p>
-          <p>Solo existe entre países que han firmado un acuerdo, y España lo tiene tanto con Nueva Zelanda como con Australia. No es un visado para emigrar ni para conseguir un trabajo fijo: lo principal es el viaje, y el trabajo es lo que lo hace posible. Por eso los trabajos típicos son temporales: hostelería, cocinas, granjas, recogida de fruta, turismo.</p>
-          <p>Tres ideas que conviene tener claras desde el principio:</p>
-          <ul>
-            <li><strong>Hay una edad límite.</strong> Para los españoles, tanto en Nueva Zelanda como en Australia, hay que tener entre 18 y 30 años al pedirla.</li>
-            <li><strong>Solo se puede tener una vez</strong> en cada país (en Australia, la primera; luego hay ampliaciones).</li>
-            <li><strong>Hay cupo.</strong> Cada país reserva un número de plazas al año para los españoles. En Nueva Zelanda se abren en una fecha fija y pueden agotarse; conviene estar atento.</li>
-          </ul>
-          <h3>Nueva Zelanda y Australia, de un vistazo</h3>
+  <section class="seccion">
+    <div class="wrap whv">
+      <figure class="collage aparece">
+        {dimg("2019-03-23-emerald-canguro-yo", "Aitor agachado junto a un canguro en Australia", sizes="(max-width:980px) 90vw, 40vw", pos="72% 50%", cls="principal")}
+        <figure class="polaroid">{dimg("2018-04-02-bungy-caida", "Saltando en bungy sobre el río Kawarau", sizes="240px")}<figcaption>Kawarau, 2018</figcaption></figure>
+      </figure>
+      <div class="whv-texto aparece">
+        <span class="sello">Etapa cerrada · noviembre de 2017 a junio de 2019</span>
+        <h2>Diecinueve meses al otro lado del mundo</h2>
+        <p>En noviembre de 2017 me fui de Madrid con una maleta envuelta en plástico, dos visados Working Holiday y una carpeta llena de papeles. Volví en junio de 2019 con un trabajo esperándome en Valencia.</p>
+        <p>Aquí tienes dos cosas: una guía práctica de cómo conseguir la Working Holiday en Nueva Zelanda y en Australia, por si estás pensando en hacerla, y el diario completo de la mía, contado día a día.</p>
+        <div class="acciones-fila">
+          <a class="btn btn-lago" href="#que-es">Leer la guía</a>
+          <a class="btn btn-borde" href="#diario">Ir al diario</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion-niebla" id="que-es">
+    <div class="wrap">
+      <div class="cabecera-seccion cabecera-centrada">
+        <div><span class="mano etiqueta-mano">La guía</span><h2>Qué es una Working Holiday</h2><p class="lead">Un visado temporal para jóvenes que permite pasar un año en otro país viajando y trabajando para pagarte el viaje. España tiene acuerdo con Nueva Zelanda y con Australia. No es para emigrar: lo principal es el viaje, y el trabajo es lo que lo hace posible (hostelería, cocinas, granjas, fruta, turismo).</p></div>
+      </div>
+      <ul class="pilares pilares-anchos aparece">
+{ideas_html}
+      </ul>
+      <h3 class="titulo-tabla">Nueva Zelanda y Australia, de un vistazo</h3>
+      <div class="aparece">
 {tabla_html}
-          <p class="nota">Datos para ciudadanos españoles, revisados en diciembre de 2026. Las cifras y las tasas cambian: antes de solicitar, compruébalo siempre en las webs oficiales que enlazo más abajo.</p>
-        </section>
-
-        <section class="aparece guia" id="nueva-zelanda">
-          <span class="mano etiqueta-mano">Paso a paso</span>
-          <h2>Cómo conseguirla en Nueva Zelanda</h2>
-          <p class="lead">Es la más sencilla de las dos: no piden inglés ni estudios, y todo se hace online.</p>
-          <ol class="pasos">
-            <li><h3>Mira cuándo abre el cupo</h3><p>Nueva Zelanda reserva 2.000 plazas al año para españoles y las abre en una fecha concreta que anuncia Immigration New Zealand (en 2026 fue el 9 de abril). Cuando se acaban, hay que esperar al año siguiente.</p></li>
-            <li><h3>Comprueba que cumples</h3><p>Tener entre 18 y 30 años, nacionalidad española, no haber tenido antes una Working Holiday de Nueva Zelanda (aunque no la usaras), buena salud y no tener antecedentes.</p></li>
-            <li><h3>Prepara los papeles</h3><p>Pasaporte español válido al menos tres meses después de que termine el visado, al menos 4.200 NZD para tus gastos, un seguro médico completo para toda la estancia y un billete de salida o dinero para comprarlo.</p></li>
-            <li><h3>Solicítala online</h3><p>Crea tu cuenta en la web de Immigration New Zealand, rellena el formulario (en inglés) y paga la tasa. Si vas a pasar en total más de 12 meses en el país, te pedirán además una radiografía de tórax y un examen médico.</p></li>
-            <li><h3>Recibe el visado y viaja</h3><p>Llega como visado electrónico. Tienes 12 meses para entrar en Nueva Zelanda, y los 12 meses de estancia empiezan a contar el día que entras. No se puede aplazar ni cancelar.</p></li>
-          </ol>
-          <p>Con ella puedes trabajar para cualquier empleador durante los 12 meses, estudiar o hacer cursos hasta seis meses en total, y entrar y salir del país las veces que quieras.</p>
-        </section>
-
-        <section class="aparece guia" id="australia">
-          <span class="mano etiqueta-mano">Paso a paso</span>
-          <h2>Cómo conseguirla en Australia</h2>
-          <p class="lead">Para los españoles no es la «Working Holiday» (subclase 417), sino la «Work and Holiday» (subclase 462). Pide más requisitos, pero da para hasta tres años.</p>
-          <ol class="pasos">
-            <li><h3>Comprueba que cumples</h3><p>Tener entre 18 y 30 años, nacionalidad española (no vale la residencia), un título universitario o dos cursos de carrera aprobados, un nivel de inglés funcional y no haber entrado antes en Australia con un visado 417 o 462.</p></li>
-            <li><h3>Prepara los papeles</h3><p>Pasaporte, justificante de estudios, prueba de inglés (un examen aceptado u otra prueba que acepte el Gobierno australiano), extractos bancarios con unos 5.000 AUD y un billete de salida o dinero para comprarlo.</p></li>
-            <li><h3>Solicítala desde fuera de Australia</h3><p>Crea tu cuenta en ImmiAccount, la web del Departamento de Interior australiano, presenta la solicitud y paga la tasa. La primera 462 no se puede pedir estando dentro del país. Hay 3.400 plazas al año para españoles; para España no hay sorteo (solo se aplica a algunos países, como China, Vietnam o la India).</p></li>
-            <li><h3>Pasa los controles</h3><p>Si te lo piden, tendrás que hacer pruebas médicas o aportar antecedentes penales.</p></li>
-            <li><h3>Recibe el visado y viaja</h3><p>Tienes que entrar dentro del plazo que indica la carta de concesión. Los 12 meses cuentan desde que entras, y puedes salir y volver.</p></li>
-          </ol>
-          <h3>El segundo y el tercer año</h3>
-          <p>Si durante el primer año trabajas al menos tres meses (88 días) en lo que llaman «trabajo específico» en zonas regionales (agricultura, por ejemplo), puedes pedir un segundo año. Y repitiéndolo durante el segundo, un tercero. Mientras tanto, la regla general es no trabajar más de seis meses con el mismo empleador.</p>
-        </section>
-
-        <section class="aparece guia" id="mi-experiencia">
-          <span class="mano etiqueta-mano">Mi caso</span>
-          <h2>Cómo lo hice yo</h2>
-          <p>Salí de Madrid el 5 de noviembre de 2017 con los dos visados ya concedidos. Primero, Nueva Zelanda: de noviembre de 2017 a julio de 2018, con trabajos en cocinas en Auckland y la isla Sur en coche. Después, Australia: de julio de 2018 a mayo de 2019, con casi seis meses de camarero en una isla, la costa este en furgoneta y el desierto hasta Darwin. Y para terminar, un mes por el sudeste asiático antes de volver a casa.</p>
-          <p>Los requisitos han cambiado desde entonces, así que toma la guía de arriba como punto de partida y el diario de abajo como lo que es: una forma de ver cómo es el día a día.</p>
-          <h3>Al llegar</h3>
-          <ul>
-            <li>Abre una cuenta en un banco local.</li>
-            <li>Pide tu número fiscal para poder trabajar: el IRD en Nueva Zelanda y el TFN en Australia.</li>
-            <li>Consigue una tarjeta SIM del país: casi todas las ofertas de trabajo y de alojamiento se mueven por teléfono.</li>
-          </ul>
-        </section>
-
-        <section class="aparece guia" id="fuentes">
-          <h2>Dónde informarte</h2>
-          <p>Antes de solicitar, consulta siempre las webs oficiales: cambian las fechas, los cupos y las tasas cada año.</p>
-          <div class="acciones-fila">
-            <a class="btn btn-lago" href="https://www.immigration.govt.nz/visas/spain-working-holiday-visa/" rel="noopener" target="_blank">Nueva Zelanda: Immigration NZ</a>
-            <a class="btn btn-borde" href="https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462" rel="noopener" target="_blank">Australia: visado 462</a>
-          </div>
-        </section>
-
-        <section class="aparece" id="diario">
-          <span class="mano etiqueta-mano">El diario</span>
-          <h2>El viaje, año a año</h2>
-          {ruta_html("cronologia")}
-          <h3>Las etapas del diario</h3>
-          <ul class="lista-etapas">
-{etapas_pills}
-          </ul>
-          <div class="acciones-fila">
-            <a class="btn btn-lago" href="/experiencias/{ARTICULOS[0]['slug']}/">Empezar por el capítulo 1</a>
-            <a class="btn btn-borde" href="/experiencias/{ARTICULOS[-1]['slug']}/">Leer el final</a>
-          </div>
-        </section>
       </div>
-      <aside class="lateral">
-        <h2>En esta página</h2>
-        <ul>
-          <li><a href="#que-es">Qué es la Working Holiday</a></li>
-          <li><a href="#nueva-zelanda">Nueva Zelanda, paso a paso</a></li>
-          <li><a href="#australia">Australia, paso a paso</a></li>
-          <li><a href="#mi-experiencia">Cómo lo hice yo</a></li>
-          <li><a href="#diario">El diario</a></li>
+      <p class="nota-centrada">Datos para ciudadanos españoles, revisados en diciembre de 2026. Las cifras y las tasas cambian: compruébalo siempre en las webs oficiales antes de solicitar.</p>
+    </div>
+  </section>
+
+  <section class="seccion" id="nueva-zelanda">
+    <div class="wrap guia-pais">
+      <a class="tarjeta guia-foto aparece" href="/destinos/#pais-nueva-zelanda">{img("wanaka-roys-peak", "Roys Peak, Wanaka", sizes="(max-width:980px) 100vw, 40vw", pos="55% 40%")}<span class="chip">Paso a paso</span><div class="tarjeta-texto"><h3 class="destino-nombre">Nueva Zelanda</h3><p>Spain Working Holiday Visa</p></div></a>
+      <div class="aparece">
+        <h2>Cómo conseguirla en Nueva Zelanda</h2>
+        <p class="lead">La más sencilla de las dos: no piden inglés ni estudios, y todo se hace online.</p>
+        <ul class="datos-pais">
+{datos([("12", "meses"), ("2.000", "plazas al año"), ("4.200 NZD", "de fondos")])}
         </ul>
-      </aside>
+        <ol class="pasos">
+{pasos(nz_pasos)}
+        </ol>
+        <p>Con ella puedes trabajar para cualquier empleador durante los 12 meses, estudiar o hacer cursos hasta seis meses en total, y entrar y salir del país las veces que quieras.</p>
       </div>
-      <div class="etapas">
+    </div>
+  </section>
+
+  <section class="seccion seccion-niebla" id="australia">
+    <div class="wrap guia-pais guia-pais-invertida">
+      <a class="tarjeta guia-foto aparece" href="/destinos/#pais-australia">{img("sydney-opera", "Ópera de Sídney", sizes="(max-width:980px) 100vw, 40vw", pos="60% 45%")}<span class="chip">Paso a paso</span><div class="tarjeta-texto"><h3 class="destino-nombre">Australia</h3><p>Work and Holiday (subclase 462)</p></div></a>
+      <div class="aparece">
+        <h2>Cómo conseguirla en Australia</h2>
+        <p class="lead">A los españoles no les corresponde la «Working Holiday» (subclase 417), sino la «Work and Holiday» (subclase 462). Pide más requisitos, pero da para hasta tres años.</p>
+        <ul class="datos-pais">
+{datos([("Hasta 3", "años"), ("3.400", "plazas al año"), ("≈5.000 AUD", "de fondos")])}
+        </ul>
+        <ol class="pasos">
+{pasos(au_pasos)}
+        </ol>
+        <h3>El segundo y el tercer año</h3>
+        <p>Si durante el primer año trabajas al menos tres meses (88 días) en «trabajo específico» en zonas regionales (agricultura, por ejemplo), puedes pedir un segundo año. Repitiéndolo durante el segundo, un tercero. Mientras tanto, la regla general es no trabajar más de seis meses con el mismo empleador.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="mi-experiencia">
+    <div class="wrap">
+      <div class="cabecera-seccion cabecera-centrada">
+        <div><span class="mano etiqueta-mano">Mi caso</span><h2>Cómo lo hice yo</h2><p class="lead">Salí de Madrid el 5 de noviembre de 2017 con los dos visados ya concedidos. Primero Nueva Zelanda, de noviembre de 2017 a julio de 2018: cocinas en Auckland y la isla Sur en coche. Después Australia, de julio de 2018 a mayo de 2019: casi seis meses de camarero en una isla, la costa este en furgoneta y el desierto hasta Darwin. Y un mes por el sudeste asiático antes de volver.</p></div>
+      </div>
+      <h3 class="titulo-tabla">Lo primero al llegar</h3>
+      <ul class="pilares pilares-anchos aparece">
+{llegar_html}
+      </ul>
+    </div>
+  </section>
+
+  <section class="seccion contactar" id="fuentes">
+    <div class="wrap">
+      <div class="contactar-banda aparece">
+        {img("helicoptero", "", sizes="100vw", pos="50% 35%")}
+        <div>
+          <h2>Antes de solicitar</h2>
+          <p>Las fechas, los cupos y las tasas cambian cada año. Consulta siempre las webs oficiales.</p>
+        </div>
+        <div class="acciones-fila">
+          <a class="btn btn-claro" href="https://www.immigration.govt.nz/visas/spain-working-holiday-visa/" rel="noopener" target="_blank">Nueva Zelanda</a>
+          <a class="btn btn-linea" href="https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462" rel="noopener" target="_blank">Australia</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion-oscura" id="diario">
+    <div class="wrap whv">
+      <div class="whv-texto aparece">
+        <span class="mano etiqueta-mano">El diario</span>
+        <h2>{WHV_N} capítulos, año a año</h2>
+        <p class="lead">Todo contado como un diario, en el momento en que pasaba: cocinas en Auckland, la isla Sur en coche, una isla de arena, la costa este en furgoneta, el desierto y el sudeste asiático.</p>
+        {ruta_html("ruta")}
+        <div class="acciones-fila">
+          <a class="btn btn-claro" href="/experiencias/{ARTICULOS[0]['slug']}/">Empezar por el capítulo 1</a>
+          <a class="btn btn-linea" href="/experiencias/{ARTICULOS[-1]['slug']}/">Leer el final</a>
+        </div>
+      </div>
+      <ul class="lista-etapas lista-etapas-oscura aparece">
+{etapas_pills}
+        <li><a href="/los-anos-en-valencia/">Siguiente etapa: Valencia →</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="wrap">
+      <div class="etapas etapas-sin-margen">
 """ + "\n".join(bloque_etapa(*e) for e in WHV_ETAPAS) + """
-      </div>""") + """
+      </div>
+    </div>
+  </section>
 
   <section class="cita">
     <div class="wrap">
@@ -3029,13 +3068,14 @@ whv_body = hoja(f"""      <div class="cuerpo">
     </div>
   </section>"""
 
+
 DIFERIDAS = []  # páginas cuya cabecera usa fotos del diario (dimg se define más abajo)
 DIFERIDAS.append(lambda: write("working-holiday-visa/index.html", page("/working-holiday-visa/", "Working Holiday Visa en Nueva Zelanda y Australia: guía y diario | Euforia Viajera",
       f"Qué es la Working Holiday Visa y cómo conseguirla siendo español en Nueva Zelanda y en Australia (subclase 462), paso a paso. Y el diario completo de la mía, de 2017 a 2019, en {WHV_N} capítulos.",
       hero_diario("2018-04-03-roys-cumbre-yo", "Aitor en la cumbre de Roys Peak con el lago Wanaka detrás", "Working Holiday Visa",
                   f"Qué es, cómo conseguirla en Nueva Zelanda y en Australia, y el diario completo de la mía en {WHV_N} capítulos.",
                   kicker="Guía y diario · 2017–2019", pie=("Roys Peak, Wanaka", "Nueva Zelanda"), pos="62% 85%"),
-      whv_body)))
+      whv_body_fn())))
 
 # La página /destinos/ se genera al final (necesita dimg, VIAJES y las etapas).
 

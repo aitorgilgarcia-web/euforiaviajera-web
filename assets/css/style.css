@@ -591,3 +591,31 @@ a.sello:hover{background:var(--laguna-texto);color:var(--blanco)}
 .contacto-form .nota{font-family:var(--sans);font-size:.8125rem;color:var(--piedra);margin:0}
 .atajos .tarjeta{height:440px}
 @media (max-width:980px){.contacto-grid{grid-template-columns:1fr}.atajos .tarjeta{height:340px}}
+/* Working Holiday: página completa */
+.pilares-anchos{margin:clamp(28px,4vw,44px) 0}
+.pilares-anchos li{background:var(--blanco);padding:24px;box-shadow:var(--sombra-suave)}
+.pilares-anchos .icono{background:var(--niebla)}
+.seccion:not(.seccion-niebla) .pilares-anchos li{background:var(--niebla);box-shadow:none}
+.seccion:not(.seccion-niebla) .pilares-anchos .icono{background:var(--blanco)}
+.titulo-tabla{text-align:center;font-size:clamp(1.6rem,2.6vw,2.2rem);margin:clamp(32px,4vw,48px) 0 20px}
+.nota-centrada{text-align:center;font-family:var(--sans);font-size:.875rem;color:var(--piedra);max-width:44rem;margin:16px auto 0}
+.guia-pais{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,6vw,88px);align-items:start}
+.guia-pais-invertida{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.guia-pais-invertida .guia-foto{order:2}
+.guia-foto{position:sticky;top:110px;height:min(640px,78svh)}
+.guia-foto .destino-nombre{font-size:clamp(2.4rem,4.5vw,3.6rem)}
+.guia-pais h2{margin-bottom:16px}
+.guia-pais h3{font-size:clamp(1.4rem,2.2vw,1.75rem);margin:32px 0 12px}
+.datos-pais{list-style:none;margin:24px 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+.datos-pais li{background:var(--lago);color:var(--blanco);border-radius:var(--r-md);padding:14px 20px;display:grid}
+.datos-pais strong{font-family:var(--display);font-weight:400;font-size:1.7rem;line-height:1.1}
+.datos-pais span{font-family:var(--sans);font-size:.8125rem;opacity:.85}
+.seccion-niebla .pasos li{background:var(--blanco)}
+.seccion-oscura .ruta-texto,.seccion-oscura .whv-texto > p{color:rgba(255,255,255,.8)}
+.seccion-oscura .ruta-titulo{color:var(--blanco)}
+.lista-etapas-oscura{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.lista-etapas-oscura a{background:rgba(255,255,255,.1);color:var(--blanco);padding:16px 22px}
+.lista-etapas-oscura a:hover{background:var(--blanco);color:var(--lago)}
+.etapas-sin-margen{margin-top:0}
+.contactar-banda .acciones-fila{flex-shrink:0}
+@media (max-width:980px){.guia-pais,.guia-pais-invertida{grid-template-columns:1fr}.guia-pais-invertida .guia-foto{order:0}.guia-foto{position:relative;top:0;height:340px}.contactar-banda{flex-direction:column;align-items:flex-start}}
