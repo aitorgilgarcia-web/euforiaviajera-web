@@ -2205,6 +2205,19 @@ VIAJES = [
         "pie_hero": ("Barcelona", "España"),
         "card": ("2025-08-25-barcelona-batllo", "La fachada de la Casa Batlló iluminada de noche"),
     },
+    {
+        "slug": "montpellier-el-rey-sol-y-los-lotos",
+        "viaje": "Costa Azul, 2025",
+        "fecha": "2025-08-26", "fecha_txt": "26 de agosto de 2025",
+        "titulo": "Montpellier: el Rey Sol y los lotos",
+        "lead": "Primera parada en Francia. Un arco de triunfo para Luis XIV, una catedral con aire de fortaleza, un estanque de lotos en el jardín botánico más antiguo del país y la plaza de la Comedia llena de terrazas.",
+        "desc": "Agosto de 2025: segunda etapa de la ruta en coche hacia Milán. Montpellier: el arco del Peyrou, Luis XIV, la catedral de San Pedro, el Jardín de las Plantas, la torre de la Babote y la plaza de la Comedia.",
+        "resumen": "Primera parada en Francia: el arco de Luis XIV, la catedral, los lotos y la plaza de la Comedia.",
+        "desde": "Escrito en Montpellier",
+        "hero": ("2025-08-26-montpellier-arco", "El arco de triunfo de Montpellier, de piedra dorada, con la bandera francesa encima", "50% 45%"),
+        "pie_hero": ("Montpellier", "Francia"),
+        "card": ("2025-08-26-montpellier-comedie", "La terraza del Café Riche en la plaza de la Comedia de Montpellier"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -7493,9 +7506,9 @@ CUERPOS_VIAJES.update({
 
 def cuerpo_barcelona_2025():
     return f"""
-<p>Dentro de una semana empieza uno de los capítulos más importantes del doctorado: una estancia internacional en la Universidad Bocconi, en Milán, hasta Navidad. Casi cuatro meses fuera. Y en lugar de llegar directamente, he decidido hacerlo despacio, bordeando el Mediterráneo: siete días, siete paradas y la Costa Azul por medio.</p>
+<p>Dentro de una semana empieza uno de los capítulos más importantes del doctorado: una estancia internacional en la Universidad Bocconi, en Milán, hasta Navidad. Casi cuatro meses fuera. Y en lugar de llegar directamente, he decidido hacerlo despacio y con mi coche, desde Navarra, bordeando el Mediterráneo: siete días, siete paradas y la Costa Azul por medio.</p>
 
-{trayecto(["Barcelona", "Montpellier", "Marsella", "Saint-Tropez", "Niza", "Mónaco", "Génova", "Milán"], 0, estoy=True)}
+{trayecto(["Navarra", "Barcelona", "Montpellier", "Marsella", "Saint-Tropez", "Niza", "Mónaco", "Génova", "Milán"], 1, estoy=True)}
 
 <p>Primera parada, Barcelona.</p>
 
@@ -7513,11 +7526,55 @@ def cuerpo_barcelona_2025():
 {foto("2025-08-25-barcelona-pasion", "La fachada de la Pasión de la Sagrada Família iluminada de noche, con sus esculturas angulosas y cuatro torres detrás", "La fachada de la Pasión", vertical=True)}
 <p>Doy la vuelta y aparece la otra, la del Nacimiento, la que Gaudí llegó a ver terminada. Es justo lo contrario: piedra que parece derretida, llena de figuras, plantas y animales, como una cueva al revés. Una de sus torres está envuelta en una red, y en lo alto brilla una estrella azul.</p>
 {foto("2025-08-25-barcelona-nacimiento", "La fachada del Nacimiento de la Sagrada Família de noche, con la piedra llena de esculturas y una torre cubierta con una red", "La fachada del Nacimiento", vertical=True)}
-<p class="remate">Primera noche del viaje y ya me cuesta irme. Pero el plan es el plan: mañana cruzo la frontera. Montpellier.</p>
+<p class="remate">Primera noche del viaje y ya me cuesta irme. Pero el plan es el plan: mañana, coche y frontera. Montpellier.</p>
 """
 
 
 CUERPOS_VIAJES["barcelona-gaudi-de-noche"] = cuerpo_barcelona_2025
+
+
+def cuerpo_montpellier_2025():
+    return f"""
+<p>Segundo día de carretera. Salgo de Barcelona por la mañana, cruzo la frontera por La Junquera y, unas horas después, aparco en Montpellier. Es la primera parada en Francia y la primera ciudad del viaje que no conocía de nada.</p>
+
+{trayecto(["Navarra", "Barcelona", "Montpellier", "Marsella", "Saint-Tropez", "Niza", "Mónaco", "Génova", "Milán"], 2, estoy=True)}
+
+<h2>Un arco para el Rey Sol</h2>
+<p>Empiezo por lo alto de la ciudad. Allí se levanta un arco de triunfo de piedra dorada, con medallones, trofeos, el escudo de las flores de lis y, arriba, una inscripción en latín dedicada a Luis XIV. Debajo pasa la calle con el tranvía, y desde el puente se ve el arco entero, con la bandera francesa ondeando encima.</p>
+{pareja(("2025-08-26-montpellier-arco", "El arco de triunfo de Montpellier, de piedra dorada con medallones y una inscripción en latín, con la bandera francesa encima", "El arco del Peyrou", None), ("2025-08-26-montpellier-arco-puente", "El arco de triunfo visto desde un puente de piedra, con una calle y una vía de tranvía pasando por debajo", "Desde el puente", None))}
+<p>Al otro lado del arco empieza el paseo del Peyrou, una explanada de tierra clara con hileras de árboles recortados en forma de caja. En el centro, el propio Luis XIV, a caballo, vestido de emperador romano y con el brazo levantado. El Rey Sol tenía claro cómo quería que lo recordaran.</p>
+{foto("2025-08-26-montpellier-luis-xiv", "La estatua ecuestre de Luis XIV vestido de romano, con el brazo en alto, sobre un pedestal en una explanada con árboles", "Luis XIV, a caballo", vertical=True)}
+
+<h2>Una catedral con aire de fortaleza</h2>
+<p>Bajando hacia el casco antiguo aparece la catedral de San Pedro, que parece más un castillo que una iglesia: piedra clara, una torre cuadrada con pináculos y un rosetón enorme. Al lado, con una inscripción en latín, el anfiteatro anatómico de la Facultad de Medicina, una de las más antiguas del mundo que siguen en funcionamiento.</p>
+{foto("2025-08-26-montpellier-catedral", "La catedral de San Pedro de Montpellier con su torre cuadrada y su rosetón, junto a un patio con cipreses y el edificio del anfiteatro anatómico", "La catedral de San Pedro", vertical=True)}
+<p>Dentro, todo es altura: bóvedas góticas, columnas que suben como haces de juncos y vidrieras de colores en el ábside. Me siento un rato en un banco. Sin calor y sin ruido.</p>
+{foto("2025-08-26-montpellier-catedral-dentro", "La nave de la catedral de Montpellier con bóvedas góticas, columnas altas y vidrieras de colores sobre el altar", "Dentro", vertical=True)}
+
+<h2>Un jardín con cuatro siglos</h2>
+<p>Muy cerca está el Jardín de las Plantas, el jardín botánico más antiguo de Francia, de finales del siglo XVI. Lo mejor que encuentro allí es un estanque cubierto de lotos: hojas verdes enormes, del tamaño de un paraguas, y por encima, las cápsulas de las flores ya secas, como pequeñas regaderas.</p>
+{foto("2025-08-26-montpellier-lotos", "Un estanque lleno de hojas de loto enormes y cápsulas de flores secas, con un ciprés grande detrás", "Los lotos", vertical=True)}
+
+<h2>Callejear</h2>
+<p>El resto de la tarde lo dedico a perderme. Calles empedradas que suben y bajan, fachadas de piedra con contraventanas grises y balcones de hierro, y de repente una torre medieval rarísima, la Babote, con un observatorio del siglo XVIII construido encima de lo que era la muralla.</p>
+{pareja(("2025-08-26-montpellier-calle", "Una calle empedrada en cuesta entre casas de piedra con contraventanas y balcones de hierro", "Calles del centro", None), ("2025-08-26-montpellier-babote", "La torre de la Babote, de piedra, con un cuerpo más alto unido por un arco, sobre la antigua muralla", "La torre de la Babote", None))}
+<p>Hay terrazas por todas partes, con sombrillas rojas y pizarras que anuncian la cerveza rubia en happy hour.</p>
+{foto("2025-08-26-montpellier-laissac", "Una calle peatonal con terrazas, sombrillas rojas y la pizarra de la Brasserie Laissac", "Terrazas", vertical=True)}
+
+<h2>La plaza de la Comedia</h2>
+<p>Todo acaba en la plaza de la Comedia, el gran salón de la ciudad. Edificios de piedra con balcones de hierro forjado, una cúpula de pizarra y, abajo, las terrazas del Café Riche, abierto desde el siglo XIX, llenas de gente.</p>
+{foto("2025-08-26-montpellier-comedie", "Un edificio señorial de piedra con balcones de hierro y la terraza del Café Riche llena de gente en la plaza de la Comedia", "La plaza de la Comedia", vertical=True)}
+<p>Y justo al lado, como contrapunto, un edificio de hormigón escalonado de los setenta, lleno de terrazas con plantas, que parece un barco varado al lado del centro comercial. Montpellier es así: el Rey Sol a un lado y el brutalismo al otro.</p>
+{foto("2025-08-26-montpellier-torre", "Un edificio de hormigón escalonado con terrazas llenas de plantas, encima de una librería con fachada de cristal", "El otro Montpellier", vertical=True)}
+
+<h2>Cena</h2>
+<p>Para cerrar el día, un plato de pasta con almejas, tomate, aceitunas negras y una burrata encima. A tres días de Italia, ya voy entrenando.</p>
+{foto("2025-08-26-montpellier-pasta", "Un plato de pasta con almejas, tomate, aceitunas negras y burrata", "La cena", vertical=True)}
+<p class="remate">Una ciudad que no tenía en el mapa y que me ha sorprendido. Mañana, más mar: Marsella.</p>
+"""
+
+
+CUERPOS_VIAJES["montpellier-el-rey-sol-y-los-lotos"] = cuerpo_montpellier_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
