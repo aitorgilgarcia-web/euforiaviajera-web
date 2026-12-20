@@ -2569,6 +2569,19 @@ VIAJES = [
         "pie_hero": ("Milán", "Italia"),
         "card": ("2025-12-02-milan-borsa", "La escultura L.O.V.E. frente a la Bolsa de Milán"),
     },
+    {
+        "slug": "venecia-el-palacio-ducal",
+        "viaje": "Venecia, 2025",
+        "fecha": "2025-12-05", "fecha_txt": "5 de diciembre de 2025",
+        "titulo": "Venecia: llegar por el agua y entrar en el Palacio Ducal",
+        "lead": "Tres días en Venecia antes de despedirme de Italia. Al salir de la estación, el Gran Canal; por los callejones, un campanario torcido; y en el Palacio Ducal, un patio de encaje de piedra, la Escalera de Oro, salas forradas de Tintoretto y Veronés y la laguna a contraluz.",
+        "desc": "Diciembre de 2025: llegada a Venecia y visita al Palacio Ducal. El Gran Canal, el patio, la Escalera de Oro, las salas con Tintoretto y Veronés, la armería y la vista de San Giorgio Maggiore.",
+        "resumen": "El Gran Canal, el patio del Palacio Ducal, la Escalera de Oro y la laguna a contraluz.",
+        "desde": "Escrito en Venecia",
+        "hero": ("2025-12-05-venecia-patio", "El patio del Palacio Ducal de Venecia con las cúpulas de San Marcos", "50% 50%"),
+        "pie_hero": ("Venecia", "Italia"),
+        "card": ("2025-12-05-venecia-canal-grande", "El Gran Canal con San Simeone Piccolo"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -8830,6 +8843,39 @@ def cuerpo_milan_freetour_2025():
 
 
 CUERPOS_VIAJES["milan-free-tour-con-rebeca"] = cuerpo_milan_freetour_2025
+
+
+def cuerpo_venecia_1_2025():
+    return f"""
+<p>Me quedan pocas semanas en Italia y hay una ciudad que no me podía dejar: Venecia. Tres días, dos noches. Salgo de Milán en tren y, al cruzar el puente sobre la laguna, ya se nota que esto va a ser distinto a todo lo demás.</p>
+
+<h2>Bajar del tren y que la calle sea agua</h2>
+<p>Lo primero que ves al salir de la estación es el Gran Canal. No hay coches, no hay autobuses: hay agua verde turquesa, lanchas de madera barnizada que pasan zumbando y, enfrente, la cúpula verde de San Simeone Piccolo con sus columnas. Es una entrada de película, y ni siquiera he empezado a caminar.</p>
+{foto("2025-12-05-venecia-canal-grande", "El Gran Canal de Venecia con agua turquesa, una lancha de madera y la iglesia de San Simeone Piccolo con su cúpula verde", "La primera imagen", vertical=True)}
+<p>Me pierdo por los callejones hacia San Marcos, cruzando puentecitos cada pocos minutos. Desde uno de ellos, un canal estrecho con casas naranjas y rosas, postes de amarre pintados de colores, una lancha de los carabinieri aparcada y una góndola avanzando despacio. Al fondo, un campanario blanco que está claramente torcido: el de la iglesia de los griegos. Después de Pisa, ya me fijo en todo lo que se inclina.</p>
+{foto("2025-12-05-venecia-rio-greci", "Un canal estrecho de Venecia con casas de colores, postes de amarre, una lancha de los carabinieri, una góndola y un campanario inclinado al fondo", "Otro campanario torcido", vertical=True)}
+
+<h2>El Palacio Ducal</h2>
+<p>Empiezo por el sitio desde donde se gobernó Venecia durante siglos: el Palacio Ducal, la casa del dux. El patio es una mezcla rarísima: una pared de ladrillo rosado con ventanas góticas y almenas que parecen de encaje, galerías de arcos blancos en dos pisos, un pozo de bronce labrado en medio y, asomando por detrás, las cúpulas de la basílica de San Marcos. Con el sol de la mañana, el mármol brilla.</p>
+{foto("2025-12-05-venecia-patio", "El patio del Palacio Ducal de Venecia con galerías de arcos, la fachada de ladrillo, un pozo de bronce y las cúpulas de San Marcos al fondo", "El patio del Palacio Ducal", ancha=True)}
+{pareja(("2025-12-05-venecia-patio-pozo", "Un pozo de bronce labrado en el patio del Palacio Ducal, con arcos blancos y la cúpula de San Marcos detrás", "El pozo", None), ("2025-12-05-venecia-patio-2", "Las cúpulas de San Marcos y la fachada de mármol con reloj del patio del Palacio Ducal", "Las cúpulas asomando", None))}
+<p>Para subir a las salas nobles se usa la Escalera de Oro, y el nombre se queda corto: la bóveda entera es estuco blanco y dorado, con medallones pintados, y al final de los escalones se abre una puerta a una sala todavía más dorada. Estaba pensada para impresionar a los embajadores que venían a ver al dux. Conmigo funciona.</p>
+{foto("2025-12-05-venecia-scala-oro", "La Escalera de Oro del Palacio Ducal, con la bóveda de estuco dorado y dos personas a contraluz arriba", "La Escalera de Oro", vertical=True)}
+
+<h2>Oro, oro y más oro</h2>
+<p>Dentro, las salas donde se reunían los consejos de la República son cajas de oro. En una, las paredes están cubiertas de lienzos enormes de Tintoretto, con el dux arrodillado ante la Virgen y los santos, y entre dos de ellos un reloj de veinticuatro horas con números romanos. En otra, el techo es una retícula de marcos dorados tallados con pinturas de Veronés, y en medio, una cartela en latín: «Nunquam derelicta», nunca abandonada. Así se veía Venecia a sí misma.</p>
+{pareja(("2025-12-05-venecia-reloj", "Una sala del Palacio Ducal con grandes lienzos de Tintoretto y un reloj de veinticuatro horas con números romanos entre ellos", "El reloj de veinticuatro horas", None), ("2025-12-05-venecia-techo", "Techo del Palacio Ducal con marcos dorados tallados, pinturas y una cartela que dice Nunquam derelicta", "Nunquam derelicta", None))}
+<p>Más arriba, la armería: caballeros con armadura completa montados en caballos, un bosque de alabardas y espadas detrás. La República no solo vivía de comerciar; también sabía defenderse.</p>
+{foto("2025-12-05-venecia-armeria", "La armería del Palacio Ducal con armaduras de caballeros a caballo y filas de alabardas detrás de una vitrina", "La armería", vertical=True)}
+
+<h2>La laguna desde la ventana</h2>
+<p>Y entonces una ventana se abre a la laguna. El sol bajo de diciembre lo pone todo a contraluz: la isla de San Giorgio Maggiore con su campanario y su cúpula recortados en negro, el agua brillando como si fuera de plata y dos góndolas pasando por delante. Me quedo apoyado un rato largo, sin prisa.</p>
+{foto("2025-12-05-venecia-san-giorgio", "La laguna de Venecia a contraluz con la isla de San Giorgio Maggiore recortada, el sol brillando en el agua y góndolas", "San Giorgio a contraluz", ancha=True)}
+<p class="remate">Primer día y ya entiendo por qué Venecia no se parece a ninguna otra ciudad: aquí el poder se construyó sobre el agua y se pintó de oro. Y me quedan dos días más para perderme.</p>
+"""
+
+
+CUERPOS_VIAJES["venecia-el-palacio-ducal"] = cuerpo_venecia_1_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
