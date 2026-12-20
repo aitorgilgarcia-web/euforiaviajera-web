@@ -1984,6 +1984,19 @@ VIAJES = [
         "pie_hero": ("Tamraght", "Marruecos"),
         "card": ("2024-04-10-tamraght-te", "Sonriendo sentado con las piernas cruzadas en un sofá marroquí, con el portátil, una tetera de plata y un vaso de té en la mesa"),
     },
+    {
+        "slug": "sagunto-un-castillo-de-un-kilometro",
+        "viaje": "Sagunto, 2024",
+        "fecha": "2024-04-20", "fecha_txt": "Abril de 2024",
+        "titulo": "Sagunto: un castillo de un kilómetro",
+        "lead": "Diez días después de volver de Marruecos, un sábado con Alberto a media hora de Valencia. Un castillo que recorre toda la cresta de un monte, un teatro romano con tejado de madera y, desde arriba, el pueblo, los naranjos y el mar.",
+        "desc": "Abril de 2024: escapada de un día a Sagunto con Alberto. El castillo que recorre la cresta del monte, el teatro romano restaurado y las vistas sobre el pueblo, la huerta y el Mediterráneo.",
+        "resumen": "Un castillo que ocupa todo un monte, un teatro romano y el mar al fondo, con Alberto.",
+        "desde": "Escrito en Valencia, de vuelta",
+        "hero": ("2024-04-20-sagunto-castillo", "Las murallas almenadas del castillo de Sagunto recorriendo la cresta de un monte de roca y matorral, bajo un cielo azul", "50% 45%"),
+        "pie_hero": ("Sagunto", "Valencia"),
+        "card": ("2024-04-20-sagunto-teatro-yo", "Sonriendo con gorra apoyado en una barandilla del teatro romano de Sagunto, con la escena de ladrillo y el tejado de madera detrás"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -6721,6 +6734,39 @@ def cuerpo_tamraght_despedida_2024():
 
 
 CUERPOS_VIAJES["marruecos-tamraght-surf-y-despedida"] = cuerpo_tamraght_despedida_2024
+
+
+def cuerpo_sagunto_2024():
+    return f"""
+<p>Hace diez días volvía de <a href="/experiencias/marruecos-tamraght-olas-y-un-hostel-junto-al-mar/">Marruecos</a> con ganas de seguir moviéndome. Así que este sábado, plan sencillo con Alberto, el de <a href="/experiencias/xativa-un-castillo-para-levantar-cabeza/">Xàtiva</a> y <a href="/experiencias/albarracin-cuando-las-cosas-empiezan-a-salir/">Albarracín</a>: media hora hacia el norte, hasta Sagunto.</p>
+
+{trayecto(["Valencia", "Sagunto"], 1, estoy=True)}
+
+<h2>Un castillo que no se acaba</h2>
+<p>Desde abajo ya se ve que esto no es un castillo cualquiera. Las murallas almenadas recorren toda la cresta del monte, casi un kilómetro de piedra dorada subiendo y bajando sobre la roca, con cuevas abiertas en la ladera y torres que asoman por encima.</p>
+{foto("2024-04-20-sagunto-castillo", "Las murallas almenadas del castillo de Sagunto recorriendo la cresta de un monte de roca y matorral, bajo un cielo azul", "Murallas sobre la cresta", ancha=True)}
+<p>Aquí arriba ha pasado de todo. Íberos, romanos, musulmanes, cristianos y hasta las tropas de Napoleón. Y antes que todos ellos, Aníbal, que en el año 219 antes de Cristo sitió la ciudad durante meses y prendió la mecha de la segunda guerra púnica. Cada pueblo dejó su capa de piedra encima de la anterior.</p>
+{pareja(("2024-04-20-sagunto-yo-muro", "De pie con gorra y polo azul marino sobre un muro de piedra, con el castillo en lo alto del monte detrás", "Con el castillo detrás", None), ("2024-04-20-sagunto-yo-sentado", "Sentado en un muro de piedra sonriendo, con las murallas y una cueva en la roca al fondo", "Un descanso entre ruinas", None))}
+
+<h2>Por la cresta</h2>
+<p>Subimos y caminamos por dentro del recinto, por explanadas de tierra y roca entre murallas, escaleras de piedra y torres a medio caer. Hace sol de primavera, sopla un poco de aire y a un lado, siempre, el mar.</p>
+{foto("2024-04-20-sagunto-muralla", "Un camino de tierra entre murallas de piedra que sube hacia una torre en lo alto del castillo, con el mar al fondo", "Camino de la torre", vertical=True)}
+{foto("2024-04-20-sagunto-panoramica", "Vista desde lo alto del castillo de Sagunto: murallas, patios, el pueblo a un lado, la huerta y el mar al fondo", "Todo el castillo, y el mar", ancha=True)}
+
+<h2>El pueblo a los pies</h2>
+<p>Desde el mirador, Sagunto entero: tejados de teja, la iglesia grande en medio del casco antiguo, una cúpula de azulejos azules y, más allá, un mar verde de naranjos que llega hasta la costa. Me apoyo en la barandilla y me quedo un rato mirando.</p>
+{foto("2024-04-20-sagunto-pueblo", "Sagunto visto desde el castillo, con el casco antiguo de tejados de teja, una gran iglesia, la huerta de naranjos y el mar al fondo", "Sagunto desde arriba", ancha=True)}
+{foto("2024-04-20-sagunto-mirador", "De espaldas con gorra y mochila azul, apoyado en la barandilla del mirador sobre el pueblo y la huerta", "En el mirador", vertical=True)}
+
+<h2>Un teatro romano con tejado</h2>
+<p>Al bajar, la sorpresa del día: el teatro romano. Las gradas originales siguen ahí, de piedra gastada, pero alrededor se levanta una escena nueva de ladrillo claro, enorme, con balcones, columnas antiguas encajadas en la pared y un tejado de madera que cuelga por encima del escenario. La restauración se hizo en los años noventa y dio muchísimo que hablar: hay quien la ve como una obra maestra y quien como un sacrilegio. Yo, de pie en medio, entiendo a los dos.</p>
+{foto("2024-04-20-sagunto-teatro-yo", "Sonriendo con gorra apoyado en una barandilla del teatro romano, con la escena de ladrillo y el tejado de madera detrás", "La escena nueva", ancha=True)}
+{pareja(("2024-04-20-sagunto-teatro-gradas", "Caminando por las gradas curvas del teatro romano, con las gradas antiguas de piedra al fondo y la escena de ladrillo a un lado", "Entre gradas", None), ("2024-04-20-sagunto-teatro-columna", "De pie en la barandilla bajo el tejado de madera, junto a una columna romana encajada en la escena", "Bajo el tejado", None))}
+<p class="remate">Dos mil años de historia a media hora de casa. Después de Marruecos pensaba que me costaría volver a la rutina. Con planes así, cuesta un poco menos.</p>
+"""
+
+
+CUERPOS_VIAJES["sagunto-un-castillo-de-un-kilometro"] = cuerpo_sagunto_2024
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
