@@ -2647,6 +2647,19 @@ VIAJES = [
         "pie_hero": ("Verona", "Italia"),
         "card": ("2025-12-09-verona-puente-pietra", "El Ponte Pietra a contraluz"),
     },
+    {
+        "slug": "pompeya-la-ciudad-que-se-quedo-quieta",
+        "viaje": "Nápoles, 2025",
+        "fecha": "2025-12-12", "fecha_txt": "12 de diciembre de 2025",
+        "titulo": "Pompeya: la ciudad que se quedó quieta",
+        "lead": "Bajo en tren de Milán a Nápoles para conocer el sur y, al día siguiente, Pompeya. El foro con el Vesubio al fondo, casas con los frescos todavía vivos, una cacería pintada, un puesto de comida para llevar de hace dos mil años, los teatros y, en una vitrina, los que no pudieron huir.",
+        "desc": "Diciembre de 2025: llegada a Nápoles en tren y visita a Pompeya. El foro, la basílica, las casas y sus frescos, el thermopolium, los teatros, los moldes de las víctimas y la necrópolis.",
+        "resumen": "Pompeya: el foro, los frescos, los teatros y los moldes de las víctimas.",
+        "desde": "Escrito en Nápoles",
+        "hero": ("2025-12-12-pompeya-teatro", "El teatro grande de Pompeya desde lo alto de las gradas", "50% 55%"),
+        "pie_hero": ("Pompeya", "Italia"),
+        "card": ("2025-12-12-pompeya-caza", "El fresco de la cacería en Pompeya"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -9115,6 +9128,49 @@ def cuerpo_verona_3_2025():
 
 
 CUERPOS_VIAJES["verona-despedida-desde-lo-alto"] = cuerpo_verona_3_2025
+
+
+def cuerpo_pompeya_2025():
+    return f"""
+<p>Me quedan pocos días en Italia y quiero conocer algo del sur antes de irme. Así que ayer cogí el tren en Milán y bajé hasta Nápoles: cinco días, del 11 al 15 de diciembre. Las primeras horas aquí ya avisan de que esto es otra Italia: un tranvía viejo de asientos de plástico amarillo que traquetea entre fachadas desconchadas y toldos verdes, y un plato de espaguetis con un pulpo entero encima, en salsa de tomate, con una cerveza artesana napolitana que se llama Procida, como la isla.</p>
+{pareja(("2025-12-11-napoles-tranvia", "El interior de un tranvía antiguo de Nápoles con asientos de plástico amarillo y la calle con toldos verdes al otro lado de la ventana", "El tranvía", None), ("2025-12-11-napoles-pulpo", "Un plato de espaguetis con salsa de tomate y un pulpo entero encima, con una cerveza Procida y una copa", "Espaguetis con pulpo", None))}
+<p>Pero hoy toca lo que me ha traído hasta aquí. Cojo el tren de cercanías desde Nápoles y, en poco más de media hora, estoy en Pompeya.</p>
+
+<h2>Una ciudad entera</h2>
+<p>Lo primero que sorprende es el tamaño. Pompeya no es un yacimiento, es una ciudad: calles empedradas con sus aceras, cruces, fuentes, tiendas, casas, templos, teatros. En el año 79 el Vesubio entró en erupción y la sepultó bajo metros de ceniza y piedra pómez, y así se quedó, congelada, durante diecisiete siglos.</p>
+<p>En una esquina del foro, una fuente pública de piedra con una cara tallada en el caño, desgastada por el roce de miles de manos que se apoyaban para beber. Detrás, las columnas del foro y, al fondo, entre las nubes, el propio Vesubio, como si vigilara.</p>
+{foto("2025-12-12-pompeya-fuente", "Una fuente pública de piedra con una cara tallada en el caño, columnas del foro de Pompeya detrás y el Vesubio al fondo entre nubes", "La fuente y el Vesubio", vertical=True)}
+<p>Junto al foro, la basílica: el edificio donde se juzgaba y se cerraban negocios. Quedan en pie las columnas corintias de un lado, con un segundo piso encima, y los muñones de ladrillo de las columnas del centro. Me quedo un rato mirándola, intentando imaginarla con techo y con gente discutiendo dentro.</p>
+{pareja(("2025-12-12-pompeya-basilica", "Aitor de espaldas mirando las columnas corintias de la basílica de Pompeya", "Mirando la basílica", None), ("2025-12-12-pompeya-basilica-2", "Aitor de pie delante de la basílica de Pompeya con sus columnas y restos de ladrillo", "En la basílica", None))}
+
+<h2>Las casas</h2>
+<p>Lo que más me impresiona son las casas, porque ahí es donde se nota que vivía gente. En una, el atrio con su estanque en el centro para recoger el agua de lluvia, hoy lleno de hierba, y al fondo el jardín con columnas. En el umbral de otra, un mosaico de teselas blancas y negras: un animal echado, rodeado de una greca, con las montañas al fondo.</p>
+{pareja(("2025-12-12-pompeya-atrio", "El atrio de una casa de Pompeya con el estanque central cubierto de hierba y columnas al fondo", "El atrio", None), ("2025-12-12-pompeya-mosaico", "Un mosaico blanco y negro con un animal echado rodeado de una greca, en el umbral de una casa de Pompeya", "Un mosaico en el umbral", None))}
+<p>Y dentro, los colores. Dos mil años después, las paredes siguen pintadas: rojo pompeyano, amarillo ocre, azul, con columnas fingidas, figuras de dioses y pequeños cuadros enmarcados. Algunas habitaciones tienen el techo abovedado con restos de estuco; otras conservan el suelo de mosaico con puntitos blancos, como un cielo estrellado.</p>
+{foto("2025-12-12-pompeya-frescos", "Una sala de Pompeya bajo un techo protector con las paredes pintadas de frescos rojos, azules y amarillos con figuras", "Frescos bajo techo", vertical=True)}
+{pareja(("2025-12-12-pompeya-casa-roja", "El interior de una casa de Pompeya con paredes rojas, puertas a pequeñas habitaciones y suelo con puntos blancos", "Rojo pompeyano", None), ("2025-12-12-pompeya-habitacion", "Una pequeña habitación de Pompeya con frescos rojos y azules, una figura pintada y suelo de mosaico", "Una habitación", None))}
+{foto("2025-12-12-pompeya-boveda", "Una habitación abovedada de Pompeya con frescos amarillos y azules y el techo de estuco medio perdido", "La bóveda", vertical=True)}
+<p>Y entonces, una pared que me deja clavado: un fresco enorme de una cacería, con leones, un leopardo, un jabalí, ciervos que saltan y, abajo, una leona persiguiendo a un toro. Alrededor, un marco rojo con figuras doradas y, en la parte baja, un jardín pintado con plantas y fuentes. Los colores están tan vivos que parece que lo hayan pintado hace unos años.</p>
+{foto("2025-12-12-pompeya-caza", "Un gran fresco de Pompeya con una escena de caza de leones, leopardo, jabalí, ciervos y un toro, enmarcado en rojo y amarillo", "La cacería", ancha=True)}
+<p>También hay sitios mucho más cotidianos. Un mostrador de obra cubierto de trozos de mármol de colores, con tres agujeros donde encajaban las tinajas: un thermopolium, un puesto de comida para llevar. Hace dos mil años aquí se compraba la comida al paso. No hemos cambiado tanto.</p>
+{foto("2025-12-12-pompeya-thermopolium", "Un mostrador de piedra cubierto de trozos de mármol de colores con tres agujeros redondos para tinajas", "Comida para llevar", vertical=True)}
+
+<h2>Los teatros</h2>
+<p>En la parte sur están los teatros. Primero, una larga fila de columnas dóricas que rodean un patio, y detrás, el teatro grande. Desde lo alto de las gradas, cubiertas de musgo verde, se ve entera la media luna de piedra, la orquesta con sus filas de mármol blanco y el escenario de madera, mojado por la lluvia de la mañana. Abajo, un grupo de estudiantes escucha a su guía. Al lado, el teatro pequeño, el Odeón, mucho más íntimo, con un atlante de piedra arrodillado sosteniendo el borde de las gradas.</p>
+{foto("2025-12-12-pompeya-columnas", "Una fila de columnas dóricas de piedra junto a un camino, con el muro del teatro grande de Pompeya detrás", "Las columnas", vertical=True)}
+{pareja(("2025-12-12-pompeya-teatro", "El teatro grande de Pompeya visto desde lo alto de las gradas cubiertas de musgo, con la orquesta de mármol y el escenario", "El teatro grande", None), ("2025-12-12-pompeya-teatro-aitor", "Aitor de pie en lo alto de las gradas del teatro grande de Pompeya mirando a la cámara", "Desde las gradas", None))}
+{foto("2025-12-12-pompeya-odeon", "El teatro pequeño de Pompeya con suelo de mármol rosado, gradas de piedra y un atlante arrodillado tallado en el muro", "El teatro pequeño", vertical=True)}
+
+<h2>Los que no pudieron huir</h2>
+<p>Y luego está lo que no se puede describir del todo. En una vitrina, junto a un muro de un antiguo huerto, los moldes de yeso de un grupo de personas que intentaban escapar y no lo consiguieron. Los arqueólogos rellenaron con yeso los huecos que dejaron sus cuerpos en la ceniza endurecida, y así quedaron, para siempre, en su última postura: tumbados, encogidos, alguno protegiéndose la cara, alguno abrazado a otro. Hay adultos y hay niños. No hace falta que nadie te explique nada. Me quedo en silencio un buen rato.</p>
+{foto("2025-12-12-pompeya-moldes", "Moldes de yeso de víctimas de la erupción de Pompeya tumbados en el suelo dentro de una vitrina de cristal", "Los que no pudieron huir", vertical=True)}
+<p>Para salir, recorro una de las necrópolis, a las afueras de las murallas, donde los pompeyanos enterraban a sus muertos junto al camino: tumbas de piedra volcánica con nichos, bustos y lápidas, columnas de ladrillo y cipreses detrás. Los de los moldes no tuvieron ni eso.</p>
+{foto("2025-12-12-pompeya-necropolis", "Aitor de espaldas frente a tumbas romanas de piedra volcánica con nichos, bustos, columnas de ladrillo y cipreses detrás", "La necrópolis", ancha=True)}
+<p class="remate">Salgo de Pompeya sin palabras. Había visto cientos de ruinas en Italia estos meses, pero ninguna como esta: aquí no ves cómo era el Imperio, ves cómo era un martes cualquiera de hace dos mil años. Y cómo se acabó.</p>
+"""
+
+
+CUERPOS_VIAJES["pompeya-la-ciudad-que-se-quedo-quieta"] = cuerpo_pompeya_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
