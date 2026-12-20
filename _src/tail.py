@@ -2712,6 +2712,15 @@ VIAJES = [
         "pie_hero": ("Barcelona", "España"),
         "card": ("2025-12-17-barcelona-guillem", "Aitor con Guillem en la plaza de Cataluña"),
     },
+    {"slug": "miami-empieza-el-study-abroad", "fecha": "2026-02-17", "fecha_txt": "17 de febrero de 2026", "titulo": "Miami: empieza el Study Abroad", "lead": "Dos semanas en Miami con los alumnos del Grado en Empresa y Tecnología: Iván como director, yo como coordinador. La primera semana, empresas; la segunda, la FIU. Y para arrancar, una masterclass.", "desc": "Febrero de 2026: empieza el Study Abroad del Grado en Empresa y Tecnología de la UCJC en Miami, con una primera masterclass.", "resumen": "Arranca el Study Abroad del GET en Miami.", "hero": ["2026-02-17-miami-masterclass-grupo", "Aitor e Iván con alumnos y el ponente de la masterclass, que sostiene un diploma y un neceser de la UCJC", "50% 35%"], "pie_hero": ["Miami", "Estados Unidos"], "card": ["2026-02-17-miami-masterclass-grupo", "Foto de grupo tras la primera masterclass en Miami"], "viaje": "Miami, 2026", "desde": "Escrito en Miami"},
+    {"slug": "miami-autobus-amarillo-y-wynwood", "fecha": "2026-02-19", "fecha_txt": "19 de febrero de 2026", "titulo": "Miami: un autobús amarillo y los murales de Wynwood", "lead": "Una foto junto a un autobús escolar de los de las películas y una tarde por Wynwood: fachadas de colores, murales gigantes y Messi dando la bienvenida a Miami.", "desc": "Febrero de 2026: un autobús escolar amarillo de Miami-Dade y una tarde por los murales de Wynwood.", "resumen": "El autobús escolar amarillo y los murales de Wynwood.", "hero": ["2026-02-19-miami-wynwood-messi", "Mural gigante de Messi con la camiseta del Inter Miami y el texto Welcome to Miami, Wynwood", "50% 60%"], "pie_hero": ["Wynwood", "Miami"], "card": ["2026-02-19-miami-bus-ivan", "Aitor e Iván junto a un autobús escolar amarillo de Miami-Dade"], "viaje": "Miami, 2026", "desde": "Escrito en Miami"},
+    {"slug": "miami-icex-pizzas-y-cornhole", "fecha": "2026-02-19", "fecha_txt": "19 de febrero de 2026", "titulo": "Miami: ICEX, pizzas y cornhole", "lead": "Una sesión de ICEX para los alumnos sobre la internacionalización de las empresas españolas, pizzas napolitanas para todos y la noche jugando al cornhole con Iván.", "desc": "Febrero de 2026: sesión de ICEX con los alumnos del GET en Miami, pizzas y una partida de cornhole.", "resumen": "La sesión de ICEX, las pizzas y el cornhole.", "hero": ["2026-02-19-miami-icex-sala", "Aitor, Iván y otros asistentes delante de una pantalla con una diapositiva de ICEX", "50% 55%"], "pie_hero": ["ICEX", "Miami"], "card": ["2026-02-19-miami-icex-diplomas", "Aitor con las dos ponentes de ICEX y sus diplomas de la UCJC"], "viaje": "Miami, 2026", "desde": "Escrito en Miami"},
+    {"slug": "miami-un-dia-en-microsoft", "fecha": "2026-02-20", "fecha_txt": "20 de febrero de 2026", "titulo": "Miami: un día en Microsoft", "lead": "Visita de los alumnos a Microsoft: acreditación al cuello, una sala con dos pantallas, foto de familia con nuestro anfitrión y, para cerrar, unas vistas sobre el agua.", "desc": "Febrero de 2026: visita de los alumnos del GET a la oficina de Microsoft en el sur de Florida.", "resumen": "La visita a Microsoft con los alumnos.", "hero": ["2026-02-20-miami-microsoft-grupo", "Foto de grupo de los alumnos con Aitor, Iván y el anfitrión de Microsoft en una sala con dos pantallas", "50% 50%"], "pie_hero": ["Microsoft", "Florida"], "card": ["2026-02-20-miami-microsoft-atril-2", "Aitor en un atril con el logo de Microsoft y la bandera de Estados Unidos"], "viaje": "Miami, 2026", "desde": "Escrito en Miami"},
+    {"slug": "miami-beach-ocean-drive-y-playa", "fecha": "2026-02-21", "fecha_txt": "21 de febrero de 2026", "titulo": "Miami Beach: Ocean Drive, brunch y playa", "lead": "Primer día libre: un coche clásico turquesa en Ocean Drive, brunch entre palmeras, la caseta de socorrista de la calle 5 y una tarde de playa y voleibol con los alumnos.", "desc": "Febrero de 2026: sábado libre en Miami Beach. Ocean Drive, brunch, las casetas de socorrista y playa con los alumnos.", "resumen": "Ocean Drive, brunch y playa en Miami Beach.", "hero": ["2026-02-21-miami-socorrista-2", "Aitor sonriendo en la arena delante de una caseta de socorrista azul y amarilla de Miami Beach", "50% 55%"], "pie_hero": ["Miami Beach", "Florida"], "card": ["2026-02-21-miami-socorrista-2", "Aitor delante de la caseta de socorrista de la calle 5 en Miami Beach"], "viaje": "Miami, 2026", "desde": "Escrito en Miami"},
+    {"slug": "miami-en-barco-por-la-bahia", "fecha": "2026-02-22", "fecha_txt": "22 de febrero de 2026", "titulo": "Miami en barco: la bahía y el skyline", "lead": "Domingo en el agua: un banco de colores en el muelle, una lancha con los alumnos entre yates y el skyline de Miami recortado detrás hasta el atardecer.", "desc": "Febrero de 2026: un domingo en barco por los canales y la bahía de Miami con los alumnos.", "resumen": "En barco por la bahía de Miami.", "hero": ["2026-02-22-miami-barco-skyline", "Aitor y un grupo de alumnos en una lancha con los rascacielos de Miami detrás", "50% 45%"], "pie_hero": ["Bahía de Biscayne", "Miami"], "card": ["2026-02-22-miami-marina", "Aitor sentado en un banco de madera de colores junto a un muelle con veleros y palmeras"], "viaje": "Miami, 2026", "desde": "Escrito en Miami"},
+    {"slug": "fiu-primer-dia-en-el-campus", "fecha": "2026-02-23", "fecha_txt": "23 de febrero de 2026", "titulo": "FIU: primer día en el campus", "lead": "Empieza la segunda semana del Study Abroad, en la Florida International University: un «Welcome to FIU» gigante, un lago con fuente y el estadio vacío.", "desc": "Febrero de 2026: primer día en la Florida International University (FIU) con los alumnos del GET.", "resumen": "Primer día en la Florida International University.", "hero": ["2026-02-23-fiu-lago", "Aitor con los brazos cruzados junto a un lago con fuente y un gran edificio blanco del campus de la FIU", "50% 55%"], "pie_hero": ["FIU", "Miami"], "card": ["2026-02-23-fiu-bienvenida", "Fachada de cristal con el rótulo Welcome to FIU"], "viaje": "Miami, 2026", "desde": "Escrito en Miami"},
+    {"slug": "fiu-aulas-atril-y-panteras", "fecha": "2026-02-26", "fecha_txt": "26 de febrero de 2026", "titulo": "FIU: aulas, atril y panteras", "lead": "La semana en la FIU: fotos delante de las letras de acero de la universidad, mi momento en el atril y la pantera de los FIU Panthers.", "desc": "Febrero de 2026: la semana de clases en la Florida International University con los alumnos del GET.", "resumen": "La semana en la FIU y la pantera.", "hero": ["2026-02-26-fiu-atril", "Aitor en un atril de la FIU delante del rótulo Florida International University y tres banderas", "45% 45%"], "pie_hero": ["FIU", "Miami"], "card": ["2026-02-26-fiu-pantera", "Aitor junto a la pantera iluminada de los FIU Panthers"], "viaje": "Miami, 2026", "desde": "Escrito en Miami"},
+    {"slug": "miami-ultimo-dia-design-district-y-bahia", "fecha": "2026-02-27", "fecha_txt": "27 de febrero de 2026", "titulo": "Miami: último día, del Design District a la bahía", "lead": "El último día completo: un aparcamiento convertido en obra de arte en el Design District, otro rato en el agua y una mesa bajo las luces con el grupo.", "desc": "Febrero de 2026: último día del Study Abroad en Miami. El Museum Garage del Design District, la bahía y una cena con el grupo.", "resumen": "El Design District, la bahía y la despedida.", "hero": ["2026-02-27-miami-museum-garage", "Fachada del Museum Garage con dibujos en blanco y negro, bloques que forman PARKING y coches dorados y plateados", "50% 40%"], "pie_hero": ["Design District", "Miami"], "card": ["2026-02-27-miami-bahia", "Aitor con camisa y gafas de sol en la proa de un barco en la bahía de Miami"], "viaje": "Miami, 2026", "desde": "Escrito en Miami"}
 ]
 CUERPOS_VIAJES = {}
 
@@ -9408,6 +9417,178 @@ def cuerpo_vuelta_2025():
 CUERPOS_VIAJES["herculano-la-ciudad-que-no-tuvo-tiempo"] = cuerpo_herculano_2025
 CUERPOS_VIAJES["vuelta-a-casa-noche-en-barcelona"] = cuerpo_vuelta_2025
 
+
+def cuerpo_miami_1_2026():
+    return f"""
+<p>Hoy empieza el Study Abroad del Grado en Empresa y Tecnología de la UCJC. Dos semanas en Miami con nuestros alumnos. Iván viene como director del grado y yo como coordinador, así que esta vez viajo con otro sombrero: el de quien tiene que estar pendiente de todos.</p>
+<p>El plan tiene dos mitades. La primera semana, empresas: ICEX, Microsoft y SAP, con tiempo libre para conocer la ciudad. La segunda, a la universidad: clases en la FIU, la Florida International University.</p>
+
+<h2>La primera masterclass</h2>
+<p>Arrancamos en una sala de hotel con una masterclass. Al terminar, el ponente recibe un diploma de la UCJC y un neceser gris con el logo de la universidad, y nos hacemos la primera foto de familia con algunos alumnos e Iván.</p>
+{foto("2026-02-17-miami-masterclass-grupo", "Aitor e Iván con cuatro alumnas y el ponente, que sostiene un diploma y un neceser gris de la UCJC, en una sala de hotel", "La primera foto de familia", ancha=True)}
+<p>Coordinar es esto: el portátil siempre abierto en el pasillo, con orquídeas y una pintura enorme detrás, e Iván acercándose a repasar lo siguiente.</p>
+{foto("2026-02-17-miami-masterclass-pasillo", "Aitor sentado con el portátil en una mesa de un pasillo de hotel mientras Iván le comenta algo de pie", "Repasando lo siguiente", ancha=True)}
+<p class="remate">Doce días por delante. Y lo siguiente que me espera en Miami es algo que solo había visto en las películas: un autobús escolar amarillo.</p>
+"""
+
+
+def cuerpo_miami_2_2026():
+    return f"""
+<p>Hay imágenes que uno tiene metidas en la cabeza por las películas, y el autobús escolar amarillo es una de ellas. Hoy tenemos uno delante, de verdad: chapa amarilla llena de remaches, la señal de STOP desplegable en el costado y «Miami-Dade District Schools» en letras negras. Iván y yo no nos resistimos.</p>
+{pareja(("2026-02-19-miami-bus-ivan", "Aitor e Iván con gafas de sol junto a la señal de STOP de un autobús escolar amarillo", "Con Iván", None), ("2026-02-19-miami-bus-solo", "Aitor con las manos en los bolsillos junto a un autobús escolar amarillo de Miami-Dade District Schools", "Miami-Dade", None))}
+{foto("2026-02-19-miami-bus", "Aitor e Iván delante de un autobús escolar amarillo con el rótulo Miami-Dade District Schools", "De película", ancha=True)}
+
+<h2>Wynwood</h2>
+<p>Por la tarde, Wynwood, el barrio de los murales. Aquí los edificios parecen lienzos: bloques con franjas verdes, torres rojas y blancas, bajos pintados de arriba abajo. En el cruce de la NW 29th Street con la NW 1st Avenue el sol cae a plomo y la gente cruza con perros y carritos.</p>
+{foto("2026-02-19-miami-wynwood-calle", "Un cruce de Wynwood con un edificio de franjas verdes y murales y una torre roja y blanca, a pleno sol", "NW 29th Street", ancha=True)}
+<p>Delante de un muro de colores, con geometrías moradas, amarillas, verdes y azules, la foto de grupo con Iván y dos compañeras del viaje.</p>
+{foto("2026-02-19-miami-wynwood-mural", "Aitor, Iván y dos compañeras delante de un mural de formas geométricas de colores en Wynwood", "Cuatro y un mural", vertical=True)}
+<p>Y el mural que más se ve: Messi, enorme, con la camiseta del Inter Miami y un «Welcome to Miami» escrito a mano sobre fondo rosa. En una ciudad donde todo es grande, él lo es todavía más.</p>
+{foto("2026-02-19-miami-wynwood-messi", "Un mural gigante de Messi con la camiseta del Inter Miami y el texto Welcome to Miami Wynwood sobre la fachada de un edificio", "Welcome to Miami", vertical=True)}
+<p class="remate">Y a última hora, ICEX. Pero eso merece su propio artículo.</p>
+"""
+
+
+def cuerpo_miami_3_2026():
+    return f"""
+<p>Antes de la sesión, un rato de portátil en el espacio de eventos de Mindspace donde nos reunimos. Detrás de los cristales, la sala ya preparada, con filas de sillas y la pantalla encendida. El neceser de la UCJC, a mano: hoy hay diplomas que entregar.</p>
+{pareja(("2026-02-19-miami-portatil", "Aitor sonriendo con el portátil en una mesa negra, con un neceser gris de la UCJC al lado", "Últimos retoques", None), ("2026-02-19-miami-portatil-2", "Aitor con el portátil delante de una sala acristalada con filas de sillas y una pantalla", "La sala, lista", None))}
+
+<h2>ICEX</h2>
+<p>ICEX, España Exportación e Inversiones, presenta a los alumnos cómo trabaja para ayudar a las empresas españolas a salir fuera. Me quedo con una diapositiva, la de «Cooperamos»: con cámaras de comercio, organismos autonómicos y organizaciones empresariales, para sumar fuerzas en la internacionalización. Para alumnos de Empresa y Tecnología, verlo explicado desde Miami vale más que cualquier temario.</p>
+{foto("2026-02-19-miami-icex-sala", "Aitor e Iván conversando delante de una pantalla con la diapositiva Cooperamos de ICEX, con otros asistentes al fondo", "Cooperamos", vertical=True)}
+<p>Al acabar, toca entregar a las ponentes el diploma de la UCJC y el neceser gris con el logo. Y la foto con las dos.</p>
+{pareja(("2026-02-19-miami-icex-entrega", "Aitor entrega un neceser de la UCJC a una ponente junto a una pantalla con el logo de ICEX Miami", "La entrega", None), ("2026-02-19-miami-icex-diplomas", "Aitor con dos ponentes que sostienen diplomas de la UCJC delante de una pantalla de ICEX Miami", "Con las ponentes", None))}
+
+<h2>Pizzas para todos</h2>
+<p>Después, la parte que nunca falla: la comida. Cajas de Pummarola abiertas en fila sobre la barra, pizzas napolitanas de margarita, de jamón, de salami, y los alumnos haciendo cola con el plato. Yo, de camarero improvisado, repartiendo porciones.</p>
+{foto("2026-02-19-miami-pizzas", "Una barra con cajas abiertas de pizzas napolitanas y alumnos sirviéndose, mientras Aitor reparte porciones", "Qui si mangia bene", ancha=True)}
+
+<h2>Cornhole</h2>
+<p>La noche acaba en una terraza con mesas de madera, plantas y luces colgadas, con un partido de baloncesto en la pantalla. Y un juego muy americano: el cornhole. Dos tablas inclinadas con un agujero y unos sacos de tela que hay que colar dentro. Parece fácil. No lo es. Iván se ríe mientras lanzo.</p>
+{foto("2026-02-19-miami-cornhole", "Aitor lanza un saco en una partida de cornhole en una terraza de noche mientras Iván se ríe detrás", "El cornhole", ancha=True)}
+<p class="remate">Mañana, Microsoft. Hay que dormir algo.</p>
+"""
+
+
+def cuerpo_miami_4_2026():
+    return f"""
+<p>Camisa rosa, acreditación de visitante con mi nombre colgada del cuello y un atril con el logo de Microsoft, con la bandera de Estados Unidos al lado. No todos los días se hace uno una foto así.</p>
+{pareja(("2026-02-20-miami-microsoft-atril-2", "Aitor en un atril con el logo de Microsoft y la bandera de Estados Unidos al lado", "El atril", None), ("2026-02-20-miami-microsoft-atril", "Aitor sonriendo y mirando a un lado desde el atril de Microsoft", "Mirando a la sala", None))}
+<p>Hoy los alumnos visitan Microsoft. La sala es grande: mesas blancas, dos pantallas a los lados y una pizarra. Entre una cosa y otra, me siento un momento en uno de los puestos de trabajo de la oficina, rodeado de monitores con brazos articulados y con los árboles al otro lado de la ventana.</p>
+{foto("2026-02-20-miami-microsoft-mesa", "Aitor sentado en un puesto de trabajo de la oficina, entre monitores sobre brazos articulados", "Un puesto de trabajo", vertical=True)}
+
+<h2>Foto de familia</h2>
+<p>Al terminar, la foto que resume la semana: todos los alumnos con sus acreditaciones, de pie, de rodillas y sentados en el suelo, con nuestro anfitrión de Microsoft en el centro.</p>
+{foto("2026-02-20-miami-microsoft-grupo", "Foto de grupo de más de treinta alumnos con acreditaciones, Aitor, Iván y el anfitrión de Microsoft en una sala con dos pantallas", "Todos", ancha=True)}
+<p>Y dos más para el recuerdo: con Iván y el anfitrión junto al atril, y con las dos compañeras que nos acompañan en el viaje.</p>
+{pareja(("2026-02-20-miami-microsoft-anfitrion", "Aitor, Iván y el anfitrión de Microsoft junto al atril con el logo", "Con el anfitrión", None), ("2026-02-20-miami-microsoft-equipo", "Aitor, Iván, el anfitrión y dos compañeras junto al atril de Microsoft", "El equipo", None))}
+
+<h2>Las vistas</h2>
+<p>Antes de irnos, un sillón verde junto a un ventanal. Al otro lado, agua, palmeras y edificios bajos bajo un cielo completamente azul. Dos minutos sentado aquí y entiendo por qué tanta gente quiere trabajar en Florida.</p>
+{foto("2026-02-20-miami-microsoft-vistas", "Aitor sentado en un sillón verde junto a un ventanal con vistas al agua, palmeras y edificios", "Con vistas", vertical=True)}
+<p>Esta semana también visitamos SAP. De esa visita no tengo fotos, pero completa el trío de empresas de la primera semana: ICEX, Microsoft y SAP.</p>
+<p class="remate">Y ahora, fin de semana. Miami Beach nos espera.</p>
+"""
+
+
+def cuerpo_miami_5_2026():
+    return f"""
+<p>Sábado y, por fin, sin agenda. Ocean Drive es exactamente lo que esperas: edificios blancos de líneas curvas, balcones redondeados, sombrillas amarillas con «Breakfast, lunch, dinner» y, aparcado delante de The Fritz, un coche clásico color turquesa con los neumáticos de banda blanca.</p>
+{foto("2026-02-21-miami-fritz", "Un coche clásico turquesa aparcado delante del hotel The Fritz en Ocean Drive, con sombrillas amarillas en la terraza", "Ocean Drive", vertical=True)}
+<p>Brunch con mis dos compañeras de viaje en una terraza entre palmeras, con margaritas pintadas en el escaparate y un «all day brunch» en el cristal. Gafas de sol, platos vacíos y muchas risas.</p>
+{foto("2026-02-21-miami-brunch", "Selfie de Aitor con dos compañeras en una terraza de brunch entre palmeras, con margaritas pintadas en el escaparate", "All day brunch", ancha=True)}
+
+<h2>La caseta de la calle 5</h2>
+<p>Y la foto obligatoria: las casetas de socorrista de Miami Beach. La nuestra, azul y amarilla, es la de la calle 5, con gaviotas posadas en el tejado y dos banderas ondeando. El cartel de al lado lo explica: la verde significa peligro bajo y la morada, que hay fauna marina que pica.</p>
+{pareja(("2026-02-21-miami-socorrista", "Aitor descalzo en la arena delante de la caseta de socorrista azul y amarilla de la calle 5, con banderas verde y morada", "Banderas verde y morada", None), ("2026-02-21-miami-socorrista-2", "Aitor sonriendo delante de la caseta de socorrista con gaviotas en el tejado", "Miami Beach", None))}
+
+<h2>Voleibol al atardecer</h2>
+<p>Por la tarde, playa con los alumnos. Balón de voleibol, arena hasta en las orejas y fotos de grupo con el mar detrás.</p>
+{foto("2026-02-21-miami-playa-grupo", "Aitor con un grupo de alumnos en la orilla de Miami Beach, con un balón de voleibol a sus pies", "La foto de grupo", ancha=True)}
+{foto("2026-02-21-miami-playa-grupo-2", "Aitor de rodillas en la arena delante de un grupo de alumnos sonrientes, uno de ellos con un balón de voleibol", "Y otra más", ancha=True)}
+<p>Y yo, al agua. En febrero, aquí, se puede.</p>
+{foto("2026-02-21-miami-playa-yo", "Aitor con gafas de sol de pie en el agua de la orilla, con el cielo azul y bañistas al fondo", "Febrero en Miami", vertical=True)}
+<p class="remate">Mañana, barco. Dicen que Miami se ve mejor desde el agua.</p>
+"""
+
+
+def cuerpo_miami_6_2026():
+    return f"""
+<p>Domingo. Empezamos en un muelle con palmeras despeinadas por el viento, veleros amarrados y un banco de madera viejo, con el asiento pintado de azul y amarillo y el respaldo tallado. Buen sitio para esperar.</p>
+{pareja(("2026-02-22-miami-marina", "Aitor sentado en un banco de madera de colores junto a un muelle con un velero y palmeras", "El banco del muelle", None), ("2026-02-22-miami-marina-2", "Aitor con camiseta de rayas sentado en el banco de madera, con yates amarrados detrás", "Esperando el barco", None))}
+
+<h2>A bordo</h2>
+<p>Subimos a una lancha con asientos de color crema y salimos por un canal lleno de yates enormes y edificios altos. Me quito la camiseta y me siento en la proa, con el sol de cara.</p>
+{foto("2026-02-22-miami-barco-yo", "Aitor sin camiseta y con gafas de sol sentado en la proa de una lancha, con yates y edificios detrás", "En la proa", vertical=True)}
+<p>Foto de grupo con el skyline de fondo: rascacielos, grúas, más yates.</p>
+{foto("2026-02-22-miami-barco-grupo", "Aitor, Iván y un grupo de alumnos en una lancha con el skyline de Miami y una marina detrás", "La tripulación", vertical=True)}
+
+<h2>El atardecer</h2>
+<p>Ya en la bahía, con nubes grandes y la luz bajando, el downtown aparece entero de golpe: torres de cristal, el rótulo del InterContinental y un yate llamado <em>Only One</em> pasando a nuestro lado.</p>
+{foto("2026-02-22-miami-barco-skyline", "Aitor y un grupo de alumnos en la lancha con los rascacielos del downtown de Miami detrás al atardecer", "El downtown desde el agua", vertical=True)}
+<p class="remate">Se acaba la primera semana. Mañana cambiamos de escenario: la FIU.</p>
+"""
+
+
+def cuerpo_fiu_1_2026():
+    return f"""
+<p>Lunes, americana y mochila. Hoy empieza la parte académica del Study Abroad en la FIU, la Florida International University. Nos recibe un edificio de cristal con un «Welcome to FIU» enorme en la fachada: el Student Academic Success Center.</p>
+{foto("2026-02-23-fiu-bienvenida", "Fachada de cristal con el rótulo Welcome to FIU y un cartel del Student Academic Success Center", "Welcome to FIU", ancha=True)}
+
+<h2>El lago</h2>
+<p>El campus es inmenso. Junto a un lago con una fuente y cipreses que salen del agua, un edificio blanco de formas angulosas, con una parte que parece flotar. Me paro un momento a mirarlo.</p>
+{foto("2026-02-23-fiu-lago-espalda", "Aitor de espaldas con una mochila de cuero mirando un lago con fuente y un gran edificio blanco del campus", "Mirando el campus", vertical=True)}
+{pareja(("2026-02-23-fiu-lago", "Aitor con los brazos cruzados junto al lago y la fuente del campus de la FIU", "Junto al lago", None), ("2026-02-23-fiu-lago-2", "Aitor sonriendo con las manos en los bolsillos delante del lago y el edificio blanco", "Primer día", None))}
+
+<h2>El estadio</h2>
+<p>Y una de las paradas del día: el estadio de fútbol americano de la universidad, con nosotros sobre el césped. Gradas vacías, focos altísimos y el marcador al fondo. Con el sol que hace, la americana acaba atada a la cintura.</p>
+{pareja(("2026-02-23-fiu-estadio", "Aitor con americana y gafas de sol sobre el césped del estadio de la FIU, con las gradas vacías detrás", "Sobre el césped", None), ("2026-02-23-fiu-estadio-2", "Aitor sonriendo en el centro del césped del estadio con un foco altísimo detrás", "El foco", None))}
+{foto("2026-02-23-fiu-estadio-3", "Aitor con la americana atada a la cintura y la mano en la cadera en el césped del estadio de la FIU", "La americana, a la cintura", vertical=True)}
+<p class="remate">Primer día y ya me siento un poco Panther. Quedan cuatro.</p>
+"""
+
+
+def cuerpo_fiu_2_2026():
+    return f"""
+<p>Los días en la FIU se pasan volando. Ayer por la tarde, foto con uno de los ponentes de la semana delante de las letras de acero de la universidad, con la bandera de Estados Unidos al lado.</p>
+{foto("2026-02-25-fiu-ponente", "Aitor con un ponente delante del rótulo de acero de la FIU sobre una pared de madera, junto a la bandera de Estados Unidos", "Con uno de los ponentes", vertical=True)}
+<p>Hoy, la misma sala y otra foto: Iván, nuestras dos compañeras y yo con una de las personas que nos reciben en la FIU.</p>
+{foto("2026-02-26-fiu-equipo", "Aitor, Iván, dos compañeras y una anfitriona de la FIU delante de las letras de la universidad", "Con la FIU", vertical=True)}
+<p>Y no me resisto: atril con el logo de la FIU, la bandera de Estados Unidos, la de Florida y la de la universidad, y detrás «Florida International University» en letras de acero. Como si fuera a dar un discurso.</p>
+{foto("2026-02-26-fiu-atril", "Aitor en un atril de la FIU delante del rótulo Florida International University, junto a las banderas de Estados Unidos, Florida y la FIU", "El atril", ancha=True)}
+
+<h2>La pantera</h2>
+<p>Por los pasillos, la mascota: la pantera de los FIU Panthers, amarilla y azul, iluminada sobre una pared de madera y con los colmillos fuera. Primero solo, y luego con Iván y una alumna.</p>
+{pareja(("2026-02-26-fiu-pantera", "Aitor con las manos en los bolsillos junto a una gran cabeza de pantera amarilla y azul iluminada", "La pantera", None), ("2026-02-26-fiu-pantera-grupo", "Aitor, una alumna e Iván delante de la pantera iluminada de los FIU Panthers", "Con Iván y una alumna", None))}
+<p class="remate">Mañana es el último día completo en Miami. Y quiero aprovecharlo.</p>
+"""
+
+
+def cuerpo_miami_7_2026():
+    return f"""
+<p>Viernes. Último día completo en Miami. Empezamos en el Design District con un edificio imposible de no mirar: un aparcamiento, el Museum Garage, con la fachada llena de dibujos en blanco y negro, unos bloques de juguete que deletrean PARKING y coches dorados y plateados colgados de la pared, como si se fueran a caer a la calle.</p>
+{foto("2026-02-27-miami-museum-garage", "La fachada del Museum Garage con dibujos en blanco y negro, bloques con la palabra PARKING y coches dorados y plateados colgados", "El Museum Garage", vertical=True)}
+<p>Después, otra vez al agua. Camisa de rayas, gafas de sol, la brisa de la bahía y, a lo lejos, un puente largo sobre el mar turquesa.</p>
+{foto("2026-02-27-miami-bahia", "Aitor con camisa de rayas y gafas de sol en la proa de un barco, con la bahía turquesa y un puente al fondo", "La bahía", vertical=True)}
+
+<h2>Una mesa bajo las luces</h2>
+<p>Y la foto que mejor resume estas dos semanas, de una de las últimas noches: una mesa redonda en un patio con árboles, sombrillas y guirnaldas de luces, con Iván y un grupo de alumnos, copas en la mano y todos sonriendo.</p>
+{foto("2026-02-27-miami-cena", "Aitor, Iván y un grupo de alumnos alrededor de una mesa redonda en un patio con árboles, sombrillas y luces colgadas, de noche", "La mesa", vertical=True)}
+<p class="remate">Mañana, sábado, se acaba el Study Abroad. Doce días, tres empresas, una universidad y un grupo de alumnos que se lleva Miami en la maleta. Yo también.</p>
+"""
+
+
+CUERPOS_VIAJES["miami-empieza-el-study-abroad"] = cuerpo_miami_1_2026
+CUERPOS_VIAJES["miami-autobus-amarillo-y-wynwood"] = cuerpo_miami_2_2026
+CUERPOS_VIAJES["miami-icex-pizzas-y-cornhole"] = cuerpo_miami_3_2026
+CUERPOS_VIAJES["miami-un-dia-en-microsoft"] = cuerpo_miami_4_2026
+CUERPOS_VIAJES["miami-beach-ocean-drive-y-playa"] = cuerpo_miami_5_2026
+CUERPOS_VIAJES["miami-en-barco-por-la-bahia"] = cuerpo_miami_6_2026
+CUERPOS_VIAJES["fiu-primer-dia-en-el-campus"] = cuerpo_fiu_1_2026
+CUERPOS_VIAJES["fiu-aulas-atril-y-panteras"] = cuerpo_fiu_2_2026
+CUERPOS_VIAJES["miami-ultimo-dia-design-district-y-bahia"] = cuerpo_miami_7_2026
+
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
 
@@ -9459,7 +9640,7 @@ def pagina_articulo(a, prev=None, coleccion=None):
     else:
         k = ETAPAS_VIAJES.index(et)
         sig_et = ETAPAS_VIAJES[k + 1] if k + 1 < len(ETAPAS_VIAJES) else None
-        boton2 = (f'<a class="btn btn-linea" href="{sig_et["url"]}">Siguiente etapa: {sig_et["nombre"].lower() if sig_et["nombre"].startswith("Los") else sig_et["nombre"]}</a>'
+        boton2 = (f'<a class="btn btn-linea" href="{sig_et["url"]}">Siguiente etapa: {sig_et["nombre"][0].lower() + sig_et["nombre"][1:] if sig_et["nombre"].startswith(("Los", "La ")) else sig_et["nombre"]}</a>'
                   if sig_et else '<a class="btn btn-linea" href="/experiencias/">Ver todas las etapas</a>')
         sig_html = f"""
       <aside class="siguiente fin-etapa aparece" aria-label="Fin de la etapa">
@@ -9546,7 +9727,7 @@ ETAPAS_VIAJES = [
      "h2": "Casi cuatro meses en Italia",
      "lead": "El 1 de septiembre de 2025 empezaba mi estancia internacional del doctorado en la Universidad Bocconi, en Milán, hasta Navidad.",
      "texto": "Llegué en coche desde Navarra recorriendo la Costa Azul y, desde Milán, fui en tren a Florencia, Roma, Venecia, Verona y Nápoles. Entre medias, seminarios, aperitivos en español y amigos nuevos.",
-     "cierre": "Gracias por haberla leído hasta el final.",
+     "cierre": "Después llegó 2026, con base en Madrid, y eso se cuenta en su propia etapa.",
      "cifras": [("meses", "4"), ("países", "4")],
      "hero": ("2025-10-18-duomo-fachada", "El costado del Duomo de Milán con la luz dorada de la tarde", "50% 40%"),
      "pie": ("Duomo", "Milán"), "kicker": "Etapa cerrada · agosto a diciembre de 2025",
@@ -9561,6 +9742,23 @@ ETAPAS_VIAJES = [
               "Un puente en la Toscana y la visita de Héctor y Manuela a Roma."),
              ("Las últimas semanas", "Diciembre de 2025", "2025-12-01", "2025-12-31",
               "Un free tour por Milán, los aperitivos, Venecia, Verona, Nápoles y la vuelta a casa.")]},
+    {"id": "madrid", "url": "/la-etapa-en-madrid/", "nombre": "La etapa en Madrid", "cuando": "2026",
+     "cuando_largo": "en 2026",
+     "sello": "Etapa en curso · desde 2026",
+     "h2": "Profesor, y con la maleta cerca",
+     "lead": "En 2026 mi base está en Madrid, donde soy profesor y coordinador del Grado en Empresa y Tecnología de la Universidad Camilo José Cela.",
+     "texto": "Y los viajes de esta etapa empiezan con uno muy especial: dos semanas en Miami con los alumnos del grado, visitando ICEX, Microsoft y SAP la primera semana y estudiando en la FIU la segunda. Todo contado como un diario, en el momento en que pasaba.",
+     "cierre": "Esta etapa sigue abierta: pronto, más viajes.",
+     "cifras": [("días en Miami", "12"), ("países", "1")],
+     "hero": ("2026-02-21-miami-socorrista", "Aitor descalzo en la arena delante de una caseta de socorrista azul y amarilla de Miami Beach", "50% 55%"),
+     "pie": ("Miami Beach", "Estados Unidos"), "kicker": "Etapa en curso · 2026",
+     "bloque": ("2026-02-21-miami-socorrista-2", "Aitor delante de una caseta de socorrista azul y amarilla en Miami Beach"),
+     "bloque_txt": "Dos semanas en Miami con los alumnos del Grado en Empresa y Tecnología: ICEX, Microsoft, Miami Beach y la FIU.",
+     "desde": "2026-01-01", "hasta": "2026-12-31",
+     "sub": [("Miami: la semana de las empresas", "17 a 22 de febrero de 2026", "2026-02-01", "2026-02-22",
+              "La masterclass de bienvenida, ICEX, Microsoft, Wynwood, Miami Beach y la bahía en barco."),
+             ("Miami: la semana en la FIU", "23 a 28 de febrero de 2026", "2026-02-23", "2026-02-28",
+              "Clases y visitas en la Florida International University, y el último día en el Design District.")]},
 ]
 
 
@@ -9674,13 +9872,13 @@ for n_, e in enumerate(ETAPAS_VIAJES, start=2):
                                     f"Etapa {n_} · {e['cuando']}", e["nombre"],
                                     f"{e['bloque_txt']} {len(arts)} artículos.", "Ver la etapa"))
 exp_body = hoja("""      <div class="cabecera-seccion">
-        <div><span class="mano etiqueta-mano">Desde 2017</span><h2>Tres etapas</h2><p class="lead">Cada etapa de mi vida tiene sus propios viajes. Aquí están ordenadas, de la primera a la última; dentro de cada una, los artículos van en el orden en que pasaron.</p></div>
+        <div><span class="mano etiqueta-mano">Desde 2017</span><h2>Cuatro etapas</h2><p class="lead">Cada etapa de mi vida tiene sus propios viajes. Aquí están ordenadas, de la primera a la última; dentro de cada una, los artículos van en el orden en que pasaron.</p></div>
       </div>
 """ + "\n\n".join(bloques))
 write("experiencias/index.html", page("/experiencias/", "Experiencias | Euforia Viajera",
-      "Viajes contados sin prisa, en tres etapas: la Working Holiday (2017–2019), los años en Valencia (2019–2025) y la estancia en Milán (2025).",
+      "Viajes contados sin prisa, en cuatro etapas: la Working Holiday (2017–2019), los años en Valencia (2019–2025), la estancia en Milán (2025) y la etapa en Madrid (2026).",
       hero_diario("2019-05-29-ninhbinh-trangan-mirador", "Aitor con sombrero cónico en un mirador sobre el río de Trang An", "Experiencias",
-                  "Viajes contados sin prisa, ordenados por etapas: la Working Holiday, los años en Valencia y la estancia en Milán.",
+                  "Viajes contados sin prisa, ordenados por etapas: la Working Holiday, los años en Valencia, la estancia en Milán y la etapa en Madrid.",
                   kicker="Historias viajeras", pie=("Ninh Binh", "Vietnam"), pos="62% 35%"),
       exp_body))
 print("etapas ok")
@@ -9698,7 +9896,7 @@ def pais_whv(a):
     return "tailandia"
 
 
-PAIS_VIAJE = {"Marruecos, 2024": "marruecos", "Portugal, 2024": "portugal", "Cracovia, 2025": "polonia"}
+PAIS_VIAJE = {"Miami, 2026": "estados-unidos", "Marruecos, 2024": "marruecos", "Portugal, 2024": "portugal", "Cracovia, 2025": "polonia"}
 PAIS_SLUG = {"barcelona-gaudi-de-noche": "espana", "montpellier-el-rey-sol-y-los-lotos": "francia",
              "marsella-la-bonne-mere-y-el-puerto-viejo": "francia", "saint-tropez-yates-y-contraventanas": "francia",
              "niza-la-bahia-de-los-angeles": "francia", "monaco-el-casino-y-el-puerto": "monaco",
@@ -9744,6 +9942,8 @@ PAISES = [
      "Génova, cuatro meses en Milán y escapadas en tren a Florencia, Pisa, Roma, Venecia, Verona, Nápoles, Pompeya y Herculano."),
     ("vaticano", "Ciudad del Vaticano", "Europa", "2025-11-22-roma-san-pedro", "La basílica de San Pedro iluminada de noche", True,
      "Los Museos Vaticanos, la Galería de los Mapas y San Pedro de noche."),
+    ("estados-unidos", "Estados Unidos", "América", "2026-02-21-miami-socorrista-2", "Aitor delante de una caseta de socorrista de Miami Beach", True,
+     "Dos semanas en Miami con los alumnos del GET: ICEX, Microsoft, Wynwood, Miami Beach, la bahía en barco y la FIU."),
 ]
 
 por_pais = {p[0]: [] for p in PAISES}
@@ -9806,7 +10006,7 @@ dest_body = f"""  <section class="wrap contador aparece" aria-label="Destinos en
   <section class="seccion">
     <div class="wrap">
       <div class="cabecera-seccion cabecera-centrada">
-        <div><span class="mano etiqueta-mano">Desde 2017</span><h2>Todos los países, en el orden en que llegué</h2><p class="lead">De Nueva Zelanda en 2017 a Nápoles y Herculano en 2025. Elige un país y encontrarás todos sus artículos, de la Working Holiday, de los años en Valencia o de la estancia en Milán.</p></div>
+        <div><span class="mano etiqueta-mano">Desde 2017</span><h2>Todos los países, en el orden en que llegué</h2><p class="lead">De Nueva Zelanda en 2017 a Miami en 2026. Elige un país y encontrarás todos sus artículos, de la Working Holiday, de los años en Valencia, de la estancia en Milán o de la etapa en Madrid.</p></div>
       </div>
       <div class="rejilla-destinos aparece">
 """ + "\n".join(tarjeta_pais(p) for p in PAISES) + """
@@ -9873,7 +10073,7 @@ sobre_hero = f"""  <section class="hero hero-sobre">
 
 sobre_body = f"""  <section class="wrap ideas aparece" aria-label="En pocas palabras">
     <article class="idea"><div class="icono">{ICONOS["mochila"]}</div><div><h3>Viajero desde 2017</h3><p>Nueva Zelanda, Australia, el sudeste asiático y todo lo que vino después.</p></div></article>
-    <article class="idea"><div class="icono">{ICONOS["brujula"]}</div><div><h3>{n_paises} países y contando</h3><p>De Auckland a Herculano, cada uno con sus historias.</p></div></article>
+    <article class="idea"><div class="icono">{ICONOS["brujula"]}</div><div><h3>{n_paises} países y contando</h3><p>De Auckland a Miami, cada uno con sus historias.</p></div></article>
     <article class="idea"><div class="icono">{ICONOS["camara"]}</div><div><h3>{n_art} historias</h3><p>Contadas como un diario, en el momento en que pasaban.</p></div></article>
   </section>
 
@@ -10007,9 +10207,9 @@ for n_, e in enumerate(ETAPAS_VIAJES, start=2):
 
 home_body = f"""  <section class="wrap contador aparece" aria-label="Euforia Viajera en cifras">
     <div><strong>2017</strong><span>el primer viaje del diario</span></div>
-    <div><strong>{len(PAISES)}</strong><span>países en 4 continentes</span></div>
+    <div><strong>{len(PAISES)}</strong><span>países en {continentes} continentes</span></div>
     <div><strong>{total_art}</strong><span>historias contadas</span></div>
-    <div><strong>3</strong><span>etapas de vida</span></div>
+    <div><strong>{len(ETAPAS_VIAJES) + 1}</strong><span>etapas de vida</span></div>
   </section>
 
   <section class="seccion" id="que-es">
@@ -10039,7 +10239,7 @@ home_body = f"""  <section class="wrap contador aparece" aria-label="Euforia Via
   <section class="seccion seccion-oscura">
     <div class="wrap">
       <div class="cabecera-seccion">
-        <div><span class="mano etiqueta-mano">Destinos</span><h2>{len(PAISES)} países, en el orden en que llegué</h2><p class="lead">De Auckland en 2017 a Herculano en 2025. Elige uno y lee todo lo que pasó allí.</p></div>
+        <div><span class="mano etiqueta-mano">Destinos</span><h2>{len(PAISES)} países, en el orden en que llegué</h2><p class="lead">De Auckland en 2017 a Miami en 2026. Elige uno y lee todo lo que pasó allí.</p></div>
         <a class="enlace" href="/destinos/">Ver todos los destinos</a>
       </div>
       <div class="rejilla-destinos aparece">
@@ -10051,10 +10251,10 @@ home_body = f"""  <section class="wrap contador aparece" aria-label="Euforia Via
   <section class="seccion">
     <div class="wrap">
       <div class="cabecera-seccion">
-        <div><span class="mano etiqueta-mano">Experiencias</span><h2>Tres etapas, tres formas de viajar</h2><p class="lead">Cada etapa de mi vida tiene sus propios viajes. Empieza por la que quieras.</p></div>
+        <div><span class="mano etiqueta-mano">Experiencias</span><h2>Cuatro etapas, cuatro formas de viajar</h2><p class="lead">Cada etapa de mi vida tiene sus propios viajes. Empieza por la que quieras.</p></div>
         <a class="enlace" href="/experiencias/">Ver todas las etapas</a>
       </div>
-      <div class="etapas-home aparece">
+      <div class="etapas-home etapas-home-4 aparece">
 """ + "\n".join(etapas_cards) + f"""
       </div>
     </div>
@@ -10121,7 +10321,7 @@ home_body = f"""  <section class="wrap contador aparece" aria-label="Euforia Via
     </div>
   </section>"""
 write("index.html", page("/", "Euforia Viajera | Blog de viajes desde 2017",
-      f"El diario de viajes de Aitor Gil García desde 2017: la Working Holiday en Nueva Zelanda y Australia, los años en Valencia y la estancia en Milán. {len(PAISES)} países y {total_art} historias.",
+      f"El diario de viajes de Aitor Gil García desde 2017: la Working Holiday en Nueva Zelanda y Australia, los años en Valencia, la estancia en Milán y la etapa en Madrid. {len(PAISES)} países y {total_art} historias.",
       home_hero, home_body))
 print("home ok")
 

@@ -505,7 +505,7 @@ a.sello:hover{background:var(--laguna-texto);color:var(--blanco)}
 
 /* Destinos: rejilla de países */
 .rejilla-destinos{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:280px;gap:22px;margin:clamp(40px,5vw,64px) 0 clamp(72px,9vw,120px)}
-.rejilla-destinos .tarjeta:nth-child(1),.rejilla-destinos .tarjeta:nth-child(13){grid-column:span 2}
+.rejilla-destinos .tarjeta:nth-child(1){grid-column:span 2}
 .rejilla-destinos .destino-nombre{font-size:clamp(1.6rem,2.4vw,2.2rem)}
 .etapas{grid-template-columns:minmax(0,1fr)}
 .pais{scroll-margin-top:110px;min-width:0}
@@ -619,3 +619,11 @@ a.sello:hover{background:var(--laguna-texto);color:var(--blanco)}
 .etapas-sin-margen{margin-top:0}
 .contactar-banda .acciones-fila{flex-shrink:0}
 @media (max-width:980px){.guia-pais,.guia-pais-invertida{grid-template-columns:1fr}.guia-pais-invertida .guia-foto{order:0}.guia-foto{position:relative;top:0;height:340px}.contactar-banda{flex-direction:column;align-items:flex-start}}
+/* Home: cuatro etapas */
+.etapas-home-4{grid-template-columns:repeat(4,1fr);gap:20px}
+.etapas-home-4 .tarjeta{height:500px}
+.etapas-home-4 .tarjeta:nth-child(4){transform:translateY(60px)}
+.etapas-home-4 .tarjeta:nth-child(4):hover{transform:translateY(54px)}
+.etapas-home-4 .tarjeta-texto h3{font-size:clamp(1.4rem,2vw,1.8rem)}
+@media (max-width:1180px){.etapas-home-4{grid-template-columns:1fr 1fr}.etapas-home-4 .tarjeta{height:440px}.etapas-home-4 .tarjeta:nth-child(2),.etapas-home-4 .tarjeta:nth-child(4){transform:translateY(40px)}}
+@media (max-width:640px){.etapas-home-4{grid-template-columns:1fr}.etapas-home-4 .tarjeta{height:400px}.etapas-home-4 .tarjeta:nth-child(n){transform:none}}
