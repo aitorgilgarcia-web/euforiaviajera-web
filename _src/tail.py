@@ -2572,7 +2572,7 @@ VIAJES = [
     {
         "slug": "venecia-el-palacio-ducal",
         "viaje": "Venecia, 2025",
-        "fecha": "2025-12-05", "fecha_txt": "5 de diciembre de 2025",
+        "fecha": "2025-12-06", "fecha_txt": "6 de diciembre de 2025",
         "titulo": "Venecia: llegar por el agua y entrar en el Palacio Ducal",
         "lead": "Tres días en Venecia antes de despedirme de Italia. Al salir de la estación, el Gran Canal; por los callejones, un campanario torcido; y en el Palacio Ducal, un patio de encaje de piedra, la Escalera de Oro, salas forradas de Tintoretto y Veronés y la laguna a contraluz.",
         "desc": "Diciembre de 2025: llegada a Venecia y visita al Palacio Ducal. El Gran Canal, el patio, la Escalera de Oro, las salas con Tintoretto y Veronés, la armería y la vista de San Giorgio Maggiore.",
@@ -2581,6 +2581,19 @@ VIAJES = [
         "hero": ("2025-12-05-venecia-patio", "El patio del Palacio Ducal de Venecia con las cúpulas de San Marcos", "50% 50%"),
         "pie_hero": ("Venecia", "Italia"),
         "card": ("2025-12-05-venecia-canal-grande", "El Gran Canal con San Simeone Piccolo"),
+    },
+    {
+        "slug": "venecia-de-san-marcos-a-la-accademia",
+        "viaje": "Venecia, 2025",
+        "fecha": "2025-12-06", "fecha_txt": "6 de diciembre de 2025",
+        "titulo": "Venecia: de San Marcos a la Accademia",
+        "lead": "La tarde del primer día entero: San Marcos reflejada en un charco, el árbol de Navidad junto al Palacio Ducal, la basílica llena de oro y velas, el Gran Canal desde Rialto, campanarios que se inclinan y la postal de la Salute desde el puente de la Accademia.",
+        "desc": "Diciembre de 2025: la plaza y la basílica de San Marcos, el puente de Rialto, el Campo Santo Stefano y el Gran Canal desde el puente de la Accademia.",
+        "resumen": "San Marcos, Rialto, Santo Stefano y la Salute desde la Accademia.",
+        "desde": "Escrito en Venecia",
+        "hero": ("2025-12-06-venecia-accademia", "El Gran Canal desde el puente de la Accademia con la Salute al fondo", "50% 50%"),
+        "pie_hero": ("Venecia", "Italia"),
+        "card": ("2025-12-06-venecia-san-marcos-reflejo", "San Marcos reflejada en un charco"),
     },
 ]
 CUERPOS_VIAJES = {}
@@ -8847,7 +8860,7 @@ CUERPOS_VIAJES["milan-free-tour-con-rebeca"] = cuerpo_milan_freetour_2025
 
 def cuerpo_venecia_1_2025():
     return f"""
-<p>Me quedan pocas semanas en Italia y hay una ciudad que no me podía dejar: Venecia. Tres días, dos noches. Salgo de Milán en tren y, al cruzar el puente sobre la laguna, ya se nota que esto va a ser distinto a todo lo demás.</p>
+<p>Me quedan pocas semanas en Italia y hay una ciudad que no me podía dejar: Venecia. Tres días, dos noches. Llegué ayer en tren desde Milán y, al cruzar el puente sobre la laguna, ya se notaba que esto iba a ser distinto a todo lo demás. Hoy toca el primer día entero.</p>
 
 <h2>Bajar del tren y que la calle sea agua</h2>
 <p>Lo primero que ves al salir de la estación es el Gran Canal. No hay coches, no hay autobuses: hay agua verde turquesa, lanchas de madera barnizada que pasan zumbando y, enfrente, la cúpula verde de San Simeone Piccolo con sus columnas. Es una entrada de película, y ni siquiera he empezado a caminar.</p>
@@ -8865,17 +8878,63 @@ def cuerpo_venecia_1_2025():
 <h2>Oro, oro y más oro</h2>
 <p>Dentro, las salas donde se reunían los consejos de la República son cajas de oro. En una, las paredes están cubiertas de lienzos enormes de Tintoretto, con el dux arrodillado ante la Virgen y los santos, y entre dos de ellos un reloj de veinticuatro horas con números romanos. En otra, el techo es una retícula de marcos dorados tallados con pinturas de Veronés, y en medio, una cartela en latín: «Nunquam derelicta», nunca abandonada. Así se veía Venecia a sí misma.</p>
 {pareja(("2025-12-05-venecia-reloj", "Una sala del Palacio Ducal con grandes lienzos de Tintoretto y un reloj de veinticuatro horas con números romanos entre ellos", "El reloj de veinticuatro horas", None), ("2025-12-05-venecia-techo", "Techo del Palacio Ducal con marcos dorados tallados, pinturas y una cartela que dice Nunquam derelicta", "Nunquam derelicta", None))}
+<p>Y luego, la sala más grande de todas: la del Maggior Consiglio, donde se reunían cientos de nobles venecianos para votar. El techo es un tablero de marcos dorados con lienzos de batallas y alegorías, y toda la pared del fondo la ocupa «El Paraíso» de Tintoretto: una multitud de santos y ángeles girando alrededor de Cristo y la Virgen. Dicen que es una de las pinturas al óleo más grandes del mundo. No me cuesta creerlo.</p>
+{foto("2025-12-06-venecia-sala-consiglio", "La sala del Maggior Consiglio del Palacio Ducal, con el techo de marcos dorados y el enorme Paraíso de Tintoretto en la pared del fondo", "El Paraíso de Tintoretto", vertical=True)}
+<p>En una sala cercana sobrevive lo que hubo antes: los restos de un fresco del siglo XIV, también un Paraíso, de Guariento, que quedó destrozado en un incendio. Hoy se ve a trozos, como un puzle al que le faltan la mitad de las piezas, y aun así se adivinan los ángeles y los santos.</p>
+{foto("2025-12-06-venecia-fresco", "Los restos de un gran fresco medieval muy dañado, con santos y ángeles dorados a trozos sobre una pared", "Lo que dejó el fuego", ancha=True)}
 <p>Más arriba, la armería: caballeros con armadura completa montados en caballos, un bosque de alabardas y espadas detrás. La República no solo vivía de comerciar; también sabía defenderse.</p>
-{foto("2025-12-05-venecia-armeria", "La armería del Palacio Ducal con armaduras de caballeros a caballo y filas de alabardas detrás de una vitrina", "La armería", vertical=True)}
+{pareja(("2025-12-05-venecia-armeria", "La armería del Palacio Ducal con armaduras de caballeros a caballo y filas de alabardas detrás de una vitrina", "La armería", None), ("2025-12-06-venecia-armeria-vitrina", "Una vitrina con espadas de empuñadura dorada, un peto de armadura y yelmos, uno forrado de terciopelo rojo con hojas de metal", "Espadas y yelmos", None))}
 
 <h2>La laguna desde la ventana</h2>
 <p>Y entonces una ventana se abre a la laguna. El sol bajo de diciembre lo pone todo a contraluz: la isla de San Giorgio Maggiore con su campanario y su cúpula recortados en negro, el agua brillando como si fuera de plata y dos góndolas pasando por delante. Me quedo apoyado un rato largo, sin prisa.</p>
 {foto("2025-12-05-venecia-san-giorgio", "La laguna de Venecia a contraluz con la isla de San Giorgio Maggiore recortada, el sol brillando en el agua y góndolas", "San Giorgio a contraluz", ancha=True)}
-<p class="remate">Primer día y ya entiendo por qué Venecia no se parece a ninguna otra ciudad: aquí el poder se construyó sobre el agua y se pintó de oro. Y me quedan dos días más para perderme.</p>
+<p>Desde otra ventana, la Riva degli Schiavoni: el paseo junto a la laguna lleno de gente, góndolas amarradas, las paradas del vaporetto y una grúa roja enorme recordando que Venecia también está siempre en obras.</p>
+{foto("2025-12-06-venecia-riva", "La Riva degli Schiavoni vista desde el Palacio Ducal, con góndolas, paradas de vaporetto, gente paseando y una grúa roja", "La Riva desde arriba", vertical=True)}
+<p class="remate">Salgo del palacio entendiendo por qué Venecia no se parece a ninguna otra ciudad: aquí el poder se construyó sobre el agua y se pintó de oro. Y todavía queda toda la tarde por delante.</p>
 """
 
 
 CUERPOS_VIAJES["venecia-el-palacio-ducal"] = cuerpo_venecia_1_2025
+
+
+def cuerpo_venecia_2_2025():
+    return f"""
+<p>Salgo del Palacio Ducal con frío en las manos y me meto en un local a calentarme. Al fondo, junto a un árbol de Navidad con bolas blancas de encaje, una puerta se abre directamente al agua: un canal turquesa, una pared de ladrillo desconchado y dos postes de amarre. En Venecia hasta la ventana de una cafetería parece un cuadro.</p>
+{foto("2025-12-06-venecia-cafe-canal", "Una puerta abierta a un canal turquesa con una pared de ladrillo enfrente, junto a un árbol de Navidad con luces y bolas blancas", "Navidad junto al agua", vertical=True)}
+
+<h2>La plaza de San Marcos</h2>
+<p>La plaza de San Marcos está llena de charcos, restos de la marea, y la basílica se refleja entera en uno de ellos, cúpulas y pináculos del revés. Es de esas fotos que no hay que buscar: solo hay que agacharse.</p>
+{foto("2025-12-06-venecia-san-marcos-reflejo", "La basílica de San Marcos y el Palacio Ducal reflejados en un gran charco en la plaza, con turistas", "San Marcos del revés", ancha=True)}
+<p>Doy una vuelta entera a la plaza: las Procuratie con sus arcos interminables a un lado, la torre del Reloj al fondo, el campanile de ladrillo rojo apuntando al cielo y, junto al Palacio Ducal, el árbol de Navidad de la ciudad, con bolas doradas y estrellas blancas. Selfie de rigor con el campanile detrás.</p>
+{foto("2025-12-06-venecia-procuratie", "La plaza de San Marcos con las Procuratie, la basílica y el campanile bajo un cielo azul con nubes", "La plaza entera", ancha=True)}
+{pareja(("2025-12-06-venecia-campanile-selfie", "Selfie de Aitor con gafas de sol y abrigo marrón frente al campanile y la basílica de San Marcos", "Con el campanile", None), ("2025-12-06-venecia-arbol", "El árbol de Navidad con bolas doradas y estrellas blancas junto al Palacio Ducal, con la torre del Reloj al fondo", "El árbol de la plaza", None))}
+
+<h2>Dentro de la basílica</h2>
+<p>Dentro de San Marcos todo brilla: bóvedas y arcos cubiertos de mosaicos de oro, Cristo y san Marcos mirándose desde lo alto de una puerta, columnas de mármol veteado y un suelo de mosaico que sube y baja como si fuera de olas. Delante de un altar, tres candelabros de hierro en forma de árbol, llenos de velitas rojas encendidas. Es oscuro, dorado y cálido a la vez.</p>
+{foto("2025-12-06-venecia-basilica-velas", "Candelabros de hierro con velas rojas encendidas dentro de la basílica de San Marcos, con mosaicos dorados y suelo de mosaico", "Velas y oro", vertical=True)}
+
+<h2>Rialto</h2>
+<p>De ahí, al puente de Rialto, el más famoso del Gran Canal. Desde arriba, el sol de la tarde convierte el agua en plata, los vaporetti van y vienen, una góndola sale del embarcadero y, a la derecha, las terrazas de los restaurantes con sus toldos rojos están a reventar.</p>
+{pareja(("2025-12-06-venecia-rialto", "El Gran Canal visto desde el puente de Rialto a contraluz, con una góndola, vaporetti y terrazas con toldos rojos", "Desde Rialto", None), ("2025-12-06-venecia-rialto-selfie", "Aitor de perfil con gafas de sol en el puente de Rialto, con el Gran Canal y un vaporetto detrás", "Asomado al Gran Canal", None))}
+
+<h2>Campanarios que se inclinan</h2>
+<p>Me pierdo hacia el sur, por calles cada vez más tranquilas, y llego a un campo amplio rodeado de casas rojas y ocres. Por detrás asoma un campanario de ladrillo que está claramente inclinado: el de Santo Stefano. Ayer el de los griegos, hoy este. Venecia está construida sobre pilotes de madera clavados en el barro, y a algunos campanarios se les nota.</p>
+{foto("2025-12-06-venecia-santangelo-torre", "Un campo veneciano con casas rojas y grises y un campanario de ladrillo inclinado detrás bajo un cielo azul", "Otro que se inclina", vertical=True)}
+<p>Un poco más allá, el Campo Santo Stefano, con una estatua de mármol en el centro: Niccolò Tommaseo, escritor y patriota, rodeado de palomas y de gente que pasa. Los venecianos, con su humor, le tienen un mote por la pila de libros que tiene a la espalda.</p>
+{foto("2025-12-06-venecia-santo-stefano", "El Campo Santo Stefano con la estatua de Niccolò Tommaseo en el centro, palacios alrededor y el sol poniéndose", "Campo Santo Stefano", ancha=True)}
+
+<h2>La postal desde la Accademia</h2>
+<p>Y para cerrar la tarde, el puente de la Accademia, de madera. Desde aquí está la que para mí es la mejor vista de Venecia: el Gran Canal abriéndose hacia la laguna, palacios a los dos lados con sus postes de rayas rojas y blancas, y al fondo, como un remate perfecto, las cúpulas de Santa Maria della Salute.</p>
+{pareja(("2025-12-06-venecia-accademia-selfie", "Selfie de Aitor con gafas de sol en el puente de la Accademia con el Gran Canal y la Salute al fondo", "Con la Salute", None), ("2025-12-06-venecia-accademia", "El Gran Canal desde el puente de la Accademia con palacios a los lados, postes de rayas y la Salute al fondo", "La postal", None))}
+<p>Me quedo hasta que la luz se vuelve rosa y el agua, gris azulada. Las lanchas siguen pasando como si nada.</p>
+{foto("2025-12-06-venecia-accademia-2", "El Gran Canal al atardecer con luz rosada, palacios de colores, postes de madera y la cúpula de la Salute", "Cuando cae la luz", vertical=True)}
+<p>Al volver, ya de noche, un último campanario recortado contra un cielo azul eléctrico, entre una farola y un balcón lleno de plantas.</p>
+{foto("2025-12-06-venecia-campanile-noche", "Un campanario de ladrillo visto desde una calle estrecha de noche, con una farola encendida y un balcón con plantas", "Azul de noche", vertical=True)}
+<p class="remate">Un día entero en Venecia y no me he subido a una sola góndola. No me ha hecho falta: la ciudad entera se recorre como si flotara.</p>
+"""
+
+
+CUERPOS_VIAJES["venecia-de-san-marcos-a-la-accademia"] = cuerpo_venecia_2_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
