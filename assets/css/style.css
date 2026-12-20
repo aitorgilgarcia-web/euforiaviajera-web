@@ -635,3 +635,7 @@ a.sello:hover{background:var(--laguna-texto);color:var(--blanco)}
 @media (max-width:1180px){.ruta-7{grid-template-columns:repeat(4,1fr);row-gap:28px}.ruta-7::before{display:none}}
 @media (max-width:980px){.ruta-7{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){.ruta-7{grid-template-columns:1fr}.ruta-7::before{display:block}}
+/* Home: título con el estilo del logo */
+.hero h1.titulo-logo{font-family:var(--display);font-style:italic;font-weight:500;letter-spacing:-.01em;line-height:.95;position:relative}
+.titulo-logo-estrella{display:inline-block;width:.62em;margin-right:.12em;vertical-align:.02em}
+.titulo-logo-estrella svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 2px 14px rgba(0,0,0,.25))}

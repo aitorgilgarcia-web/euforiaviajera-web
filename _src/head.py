@@ -50,7 +50,7 @@ def page(path, title, desc, hero, body):
   <link rel="preload" href="/assets/fonts/noto-serif-display-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/noto-serif-display.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/style.css?v=20261220m">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261220n">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
