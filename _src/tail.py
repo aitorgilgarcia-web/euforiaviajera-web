@@ -2595,6 +2595,19 @@ VIAJES = [
         "pie_hero": ("Venecia", "Italia"),
         "card": ("2025-12-06-venecia-san-marcos-reflejo", "San Marcos reflejada en un charco"),
     },
+    {
+        "slug": "venecia-ultimo-dia-y-una-gondola",
+        "viaje": "Venecia, 2025",
+        "fecha": "2025-12-07", "fecha_txt": "7 de diciembre de 2025",
+        "titulo": "Venecia: último día, marea y una góndola",
+        "lead": "El último día amanece con la plaza de San Marcos llena de charcos y el agua de la laguna subiendo hasta las góndolas. Sesión de fotos frente a la basílica y el campanile, un saludo a Tommaseo y, por fin, un rato en góndola por el Gran Canal.",
+        "desc": "Diciembre de 2025: último día en Venecia. La plaza de San Marcos con la marea, las góndolas en la orilla, el Campo Santo Stefano y un paseo en góndola por el Gran Canal.",
+        "resumen": "San Marcos con charcos, las góndolas con la marea y por fin un paseo en góndola.",
+        "desde": "Escrito en Venecia",
+        "hero": ("2025-12-07-venecia-gondolas", "Góndolas amarradas con la marea y San Giorgio Maggiore al fondo", "50% 55%"),
+        "pie_hero": ("Venecia", "Italia"),
+        "card": ("2025-12-07-venecia-gondola", "Aitor en góndola por el Gran Canal"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -8928,13 +8941,42 @@ def cuerpo_venecia_2_2025():
 {pareja(("2025-12-06-venecia-accademia-selfie", "Selfie de Aitor con gafas de sol en el puente de la Accademia con el Gran Canal y la Salute al fondo", "Con la Salute", None), ("2025-12-06-venecia-accademia", "El Gran Canal desde el puente de la Accademia con palacios a los lados, postes de rayas y la Salute al fondo", "La postal", None))}
 <p>Me quedo hasta que la luz se vuelve rosa y el agua, gris azulada. Las lanchas siguen pasando como si nada.</p>
 {foto("2025-12-06-venecia-accademia-2", "El Gran Canal al atardecer con luz rosada, palacios de colores, postes de madera y la cúpula de la Salute", "Cuando cae la luz", vertical=True)}
-<p>Al volver, ya de noche, un último campanario recortado contra un cielo azul eléctrico, entre una farola y un balcón lleno de plantas.</p>
+<p>Ya de noche, vuelvo hacia San Marcos callejeando. Encima de un portón de madera, un mascarón de piedra con la boca abierta me mira con cara de susto, como si hubiera visto algo que yo no. Un poco más allá, la fachada de San Moisè, iluminada: un barroco tan recargado de estatuas, guirnaldas y obeliscos que casi no queda piedra lisa. Y al final, la plaza de San Marcos de noche, con las Procuratie encendidas como dos filas de farolillos y el campanile, enorme, recortado contra el cielo negro.</p>
+{pareja(("2025-12-06-venecia-mascaron", "Un mascarón de piedra con la boca abierta sobre un portón de madera, iluminado de noche", "Cara de susto", None), ("2025-12-06-venecia-san-moise", "La fachada barroca de la iglesia de San Moisè iluminada de noche, llena de estatuas y relieves", "San Moisè", None))}
+{foto("2025-12-06-venecia-plaza-noche", "La plaza de San Marcos de noche con las Procuratie iluminadas, la basílica y el campanile", "San Marcos de noche", ancha=True)}
+<p>De camino al alojamiento, un último campanario recortado contra un cielo azul eléctrico, entre una farola y un balcón lleno de plantas.</p>
 {foto("2025-12-06-venecia-campanile-noche", "Un campanario de ladrillo visto desde una calle estrecha de noche, con una farola encendida y un balcón con plantas", "Azul de noche", vertical=True)}
-<p class="remate">Un día entero en Venecia y no me he subido a una sola góndola. No me ha hecho falta: la ciudad entera se recorre como si flotara.</p>
+<p class="remate">Un día entero en Venecia y todavía no me he subido a una góndola. Mañana es el último día. Toca arreglarlo.</p>
 """
 
 
 CUERPOS_VIAJES["venecia-de-san-marcos-a-la-accademia"] = cuerpo_venecia_2_2025
+
+
+def cuerpo_venecia_3_2025():
+    return f"""
+<p>Último día en Venecia. Me levanto temprano para tener la plaza de San Marcos con poca gente, y la encuentro con charcos enormes: la marea ha subido por la noche y el agua aún no se ha retirado del todo. La basílica se refleja en el suelo, el campanile parece todavía más alto con el cielo tan azul y, con la luz baja de la mañana, todo brilla.</p>
+{foto("2025-12-07-venecia-plaza-4", "Aitor de pie en la plaza de San Marcos con abrigo marrón y gafas de sol, con la basílica y el campanile detrás", "San Marcos por la mañana", vertical=True)}
+<p>Ya que es el último día, me doy el capricho de la sesión de fotos completa: de frente, de lado, de espaldas mirando el campanile, con la mochila frente a la basílica y sus mosaicos dorados.</p>
+{pareja(("2025-12-07-venecia-plaza-2", "Aitor de pie en la plaza de San Marcos con la basílica al fondo y el campanile a la derecha", "Frente a la basílica", None), ("2025-12-07-venecia-campanile", "Aitor de espaldas mirando el campanile y la basílica de San Marcos bajo un cielo azul", "Mirando hacia arriba", None))}
+{foto("2025-12-07-venecia-plaza", "Aitor con las manos en los bolsillos en la plaza de San Marcos, con charcos, la basílica, el Palacio Ducal y el campanile", "Con los charcos de la marea", ancha=True)}
+{pareja(("2025-12-07-venecia-basilica", "Aitor de espaldas con mochila mirando la fachada de la basílica de San Marcos con sus mosaicos dorados, junto a un gran charco", "Los mosaicos de la fachada", None), ("2025-12-07-venecia-arbol", "Aitor apoyado junto al árbol de Navidad de la plaza, con la basílica de San Marcos detrás", "Con el árbol", None))}
+
+<h2>Las góndolas con los pies mojados</h2>
+<p>Bajo a la orilla, junto a la Piazzetta, y aquí se nota de verdad la marea: el agua de la laguna invade el muelle y las losas de piedra quedan cubiertas por una lámina que brilla con el sol. Las góndolas se mecen amarradas a sus postes, con las fundas azules puestas, y al fondo, a contraluz, San Giorgio Maggiore. Me quedo de pie justo donde el agua todavía no llega. Casi.</p>
+{foto("2025-12-07-venecia-gondolas", "Góndolas amarradas en la orilla de San Marcos con el muelle inundado por la marea y San Giorgio Maggiore al fondo a contraluz", "Góndolas y marea", ancha=True)}
+{pareja(("2025-12-07-venecia-gondolas-aitor", "Aitor de pie en el muelle mojado con las góndolas y la laguna detrás, a contraluz", "En el borde", None), ("2025-12-07-venecia-gondolas-mochila", "Aitor con mochila mirando la laguna junto a las góndolas, con el sol reflejado en el agua del muelle", "Mirando la laguna", None))}
+
+<h2>Por fin, una góndola</h2>
+<p>Paso otra vez por el Campo Santo Stefano para saludar a Tommaseo. En el pedestal se lee la dedicatoria: los venecianos se la pusieron el 22 de marzo de 1882.</p>
+{foto("2025-12-07-venecia-tommaseo", "Aitor de pie delante de la estatua de Niccolò Tommaseo en el Campo Santo Stefano, con palacios alrededor", "Otra vez con Tommaseo", vertical=True)}
+<p>Y, como prometí ayer, me subo a una góndola. El gondolero rema de pie detrás de mí, con un solo remo apoyado en esa horquilla de madera tallada que tienen todas, y la barca avanza por el Gran Canal casi sin ruido, entre palacios naranjas y blancos. Desde abajo, a ras de agua, Venecia se ve distinta: los palacios parecen más altos y las lanchas, más grandes. Es un rato corto, pero es justo lo que faltaba.</p>
+{foto("2025-12-07-venecia-gondola", "Selfie de Aitor sentado en una góndola en el Gran Canal, con el gondolero remando de pie detrás y palacios al fondo", "En góndola", vertical=True)}
+<p class="remate">Tres días en Venecia y me voy con la sensación de haberla visto con todas sus luces: el oro del Palacio Ducal, la plata de la laguna, el azul de la noche y el agua subiendo hasta las góndolas. Vuelvo a Milán. Me quedan dos semanas en Italia.</p>
+"""
+
+
+CUERPOS_VIAJES["venecia-ultimo-dia-y-una-gondola"] = cuerpo_venecia_3_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
