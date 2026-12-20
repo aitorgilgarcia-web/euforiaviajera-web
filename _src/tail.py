@@ -2348,6 +2348,19 @@ VIAJES = [
         "pie_hero": ("Milán", "Italia"),
         "card": ("2025-milan-aperitivo-octubre-3", "Un grupo en el aperitivo de los miércoles con tapas y una banderita de España"),
     },
+    {
+        "slug": "milan-adios-a-giorgio-armani",
+        "viaje": "Milán, 2025",
+        "fecha": "2025-09-07", "fecha_txt": "7 de septiembre de 2025",
+        "titulo": "Milán: adiós a Giorgio Armani",
+        "lead": "Tres días después de llegar a Milán murió Giorgio Armani. El domingo fui a despedirlo a la capilla ardiente del Armani/Teatro y, al lado, al Armani/Silos, donde seguía abierta la exposición que él mismo había comisariado: veinte años de alta costura Privé.",
+        "desc": "Septiembre de 2025: la capilla ardiente de Giorgio Armani en el Armani/Teatro de Milán y la exposición Giorgio Armani Privé 2005–2025 en el Armani/Silos.",
+        "resumen": "La despedida de Giorgio Armani y la exposición de sus veinte años de alta costura.",
+        "desde": "Escrito en Milán",
+        "hero": ("2025-09-07-armani-luna", "Dos vestidos marfil junto a una luna creciente iluminada en la exposición Armani Privé", "50% 45%"),
+        "pie_hero": ("Armani/Silos", "Milán"),
+        "card": ("2025-09-07-armani-cartel", "El rótulo de la exposición Giorgio Armani Privé 2005–2025"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -8068,6 +8081,45 @@ def cuerpo_aperitivo_2025():
 
 
 CUERPOS_VIAJES["milan-los-miercoles-de-aperitivo"] = cuerpo_aperitivo_2025
+
+
+def cuerpo_armani_2025():
+    return f"""
+<p>Hay casualidades que pesan. El jueves 4 de septiembre, tres días después de que yo llegara a Milán, murió Giorgio Armani, a los 91 años. Y Milán, la ciudad que él vistió durante medio siglo, se quedó en silencio.</p>
+<p>Su familia y su empresa abrieron una capilla ardiente el sábado y el domingo en el Armani/Teatro, en la via Bergognone: un edificio de hormigón que levantó el arquitecto japonés Tadao Ando dentro de una antigua fábrica de chocolate. Hoy, domingo, último día, voy yo también. Para alguien que da clases de marketing de moda y escribe una tesis sobre el lujo, no ir no era una opción.</p>
+
+<h2>Despedir al «re Giorgio»</h2>
+<p>La cola empieza en la calle y avanza despacio y en silencio. Hay de todo: gente de la moda vestida de negro, estudiantes, señoras mayores con flores, turistas que se han enterado esa mañana. Dentro, todo es sobrio, como él: luz baja, hormigón desnudo y ni una estridencia. Se pasa, se mira, se agradece y se sigue. Pocas veces he sentido tanto respeto en un lugar lleno de desconocidos.</p>
+
+<h2>Veinte años de alta costura</h2>
+<p>Justo al lado, en el Armani/Silos, el museo que el propio Armani creó en un antiguo almacén de grano, seguía abierta la exposición «Giorgio Armani Privé 2005–2025. Vent'anni di Alta Moda». La había comisariado él mismo para celebrar los veinte años de su línea de alta costura. Verla esos días, con su nombre en la puerta y él recién despedido a unos metros, tenía algo de testamento.</p>
+{foto("2025-09-07-armani-cartel", "El rótulo de la exposición Giorgio Armani Privé 2005–2025 Vent'anni di Alta Moda sobre unas puertas de cristal translúcido", "Privé, 2005–2025", vertical=True)}
+
+<h2>Luna y estrellas</h2>
+<p>Las salas están casi a oscuras y cada vestido tiene su propio foco, como si fuera un actor sobre el escenario. En una, una luna creciente de alabastro ilumina un vestido marfil con hombros esculpidos y otro de lentejuelas cortado al bies. Más allá, un vestido negro de tul con lunares plateados, mangas abullonadas y un tocado diminuto parece salido de una película de los años cincuenta.</p>
+{pareja(("2025-09-07-armani-luna", "Dos vestidos marfil, uno de hombros esculpidos y otro de lentejuelas asimétrico, junto a una luna creciente iluminada", "La luna", None), ("2025-09-07-armani-lunares", "Un vestido negro de tul con lunares plateados, mangas abullonadas y un pequeño tocado", "Lunares de plata", None))}
+{pareja(("2025-09-07-armani-luna-cerca", "Un vestido marfil de hombros esculpidos con una cola de lentejuelas y un collar dorado, junto a una luna creciente", "Hombros esculpidos", None), ("2025-09-07-armani-cruzado", "Un vestido largo marfil cruzado y bordado, con cuatro broches cuadrados de cristal", "El esmoquin hecho vestido", None))}
+
+<h2>Vestidos con historia</h2>
+<p>Algunas piezas llevan una placa con nombre propio. Un vestido de terciopelo negro con hileras de perlas que llevó Cate Blanchett en el Festival de Venecia de 2019. Otro, negro y blanco, con una curva que se abre en la cadera y un broche en forma de insecto, que lució Nicole Kidman en los Critics' Choice Awards ese mismo año. Verlos sin la actriz dentro, quietos, permite fijarse en lo que nunca se ve en la alfombra roja: las costuras, el peso, el trabajo de cientos de horas.</p>
+{pareja(("2025-09-07-armani-blanchett", "Un vestido largo de terciopelo negro con hileras horizontales de perlas y cristales", "Venecia, 2019", None), ("2025-09-07-armani-kidman", "Un vestido negro y blanco palabra de honor con una apertura curva en la cadera y un broche de cristal en forma de insecto", "Critics' Choice, 2019", None))}
+
+<h2>Bordado, bordado y bordado</h2>
+<p>Si algo se repite en toda la exposición es el bordado. Perlas cosidas una a una formando una malla, capas de tul con miles de cristales, flecos que caen hasta el suelo como lluvia de plata, rosa o azul. Y entre tanto vestido, la otra obsesión de Armani: el pantalón. Un traje negro de lentejuelas con volantes en los puños, y un top plateado con un pantalón ancho de terciopelo, que es pura esencia de la casa.</p>
+{pareja(("2025-09-07-armani-perlas", "Un vestido largo hecho de una malla de perlas y cristales, con un turbante bordado", "Una malla de perlas", None), ("2025-09-07-armani-capa", "Un vestido plateado de cristales con una capa transparente de tul bordado", "La capa", None))}
+{foto("2025-09-07-armani-plata", "Tres vestidos blancos y plateados bordados, uno con un dragón en relieve, en una sala oscura", "En fila", vertical=True)}
+{pareja(("2025-09-07-armani-traje-negro", "Un traje de chaqueta y pantalón negro cubierto de lentejuelas, con volantes en los puños", "El pantalón, siempre", None), ("2025-09-07-armani-top-plata", "Un top plateado bordado de manga corta con un pantalón ancho de terciopelo negro y una boina", "Plata y terciopelo", None))}
+<p>En otra sala, la luz se vuelve verde lima y aparece un vestido de tul negro y amarillo con un corpiño de cristales tallados, enorme, casi una escultura. Y después, un dragón bordado en dorado y verde que trepa por un vestido de lentejuelas, guiño a esa fascinación por Asia que Armani tuvo toda la vida.</p>
+{pareja(("2025-09-07-armani-verde", "Un vestido de tul negro y amarillo con un corpiño de cristales tallados, junto a otros vestidos amarillos en una sala verde", "Verde lima", None), ("2025-09-07-armani-dragon", "Un vestido de lentejuelas oscuras con un dragón bordado en dorado y verde que sube por el cuerpo", "El dragón", None))}
+{pareja(("2025-09-07-armani-flecos-rosa", "Un vestido de flecos de cuentas rosas y verdes que caen sobre una falda de cintas", "Primavera-verano 2020", None), ("2025-09-07-armani-flecos-azul", "Un vestido de flecos rojos y azules con un sombrero de lentejuelas y pendientes de borla", "Rojo y azul", None))}
+{pareja(("2025-09-07-armani-flecos-plata", "Un vestido de tirantes cubierto de flecos plateados que terminan en lentejuelas negras", "Lluvia de plata", None), ("2025-09-07-armani-flor", "Un vestido bordado iridiscente con escote en V, ribete negro y una gran flor negra en la cintura", "La flor negra", None))}
+<p>Y casi al final, en un rincón, un vestido rojo de hombros caídos y drapeado esculpido, con un tocado negro inclinado. Rojo Armani, el único golpe de color fuerte de una exposición hecha de negro, marfil y plata.</p>
+{foto("2025-09-07-armani-rojo", "Un vestido rojo brillante de hombros caídos con drapeado esculpido y un tocado negro inclinado, iluminado en una sala oscura", "Rojo", vertical=True)}
+<p class="remate">Llegué a Milán para estudiar el lujo y, en mi primera semana, me tocó despedir a uno de los hombres que lo definieron. No se me ocurre una bienvenida más rara ni más significativa.</p>
+"""
+
+
+CUERPOS_VIAJES["milan-adios-a-giorgio-armani"] = cuerpo_armani_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
