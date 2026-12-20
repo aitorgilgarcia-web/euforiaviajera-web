@@ -1959,19 +1959,6 @@ VIAJES = [
         "card": ("2024-04-06-agadir-yo-muro", "Sentado sonriendo en el muro de piedra del mirador de la kasbah, con la bahía de Agadir detrás"),
     },
     {
-        "slug": "marruecos-un-dia-de-surf",
-        "viaje": "Marruecos, 2024",
-        "fecha": "2024-04-08", "fecha_txt": "Abril de 2024",
-        "titulo": "Marruecos: un día de surf",
-        "lead": "Neopreno, una tabla verde más alta que yo y el Atlántico rompiendo en la orilla. El día que había venido a buscar a Marruecos.",
-        "desc": "Abril de 2024: día de surf en la costa de Tamraght, con neopreno y tabla, frente a las olas del Atlántico. Tercer capítulo del viaje a Marruecos.",
-        "resumen": "Neopreno, una tabla más alta que yo y las olas del Atlántico: el día de surf.",
-        "desde": "Escrito en Tamraght",
-        "hero": ("2024-04-08-surf-tabla", "Con neopreno negro y el pulgar hacia arriba junto a una tabla de surf verde clavada en la arena, con las olas detrás", "50% 35%"),
-        "pie_hero": ("Tamraght", "Marruecos"),
-        "card": ("2024-04-08-surf-tabla", "Con neopreno negro y el pulgar hacia arriba junto a una tabla de surf verde clavada en la arena"),
-    },
-    {
         "slug": "marruecos-marrakech-la-ciudad-roja",
         "viaje": "Marruecos, 2024",
         "fecha": "2024-04-09", "fecha_txt": "Abril de 2024",
@@ -1983,6 +1970,19 @@ VIAJES = [
         "hero": ("2024-04-09-marrakech-koutoubia", "El minarete de la Koutoubia, alto y de piedra rojiza, bajo un cielo azul intenso, con palmeras y una plaza delante", "50% 35%"),
         "pie_hero": ("Marrakech", "Marruecos"),
         "card": ("2024-04-09-marrakech-cabras-arbol", "Un argán a contraluz con una docena de cabras subidas a sus ramas"),
+    },
+    {
+        "slug": "marruecos-tamraght-surf-y-despedida",
+        "viaje": "Marruecos, 2024",
+        "fecha": "2024-04-10", "fecha_txt": "Abril de 2024",
+        "titulo": "Marruecos: surf, té y despedida en Tamraght",
+        "lead": "Una tabla verde más alta que yo, un acantilado desde el que mirar a los surfistas, un paseo entre adelfas y una tetera de plata en el salón del hostel. Último día en Tamraght antes de volver a casa.",
+        "desc": "Abril de 2024: el día de surf en Tamraght y el último día del viaje a Marruecos. Las olas desde el acantilado, un paseo hacia el pueblo y té a la menta en el salón del hostel. Último capítulo del viaje a Marruecos.",
+        "resumen": "El día de surf, los surfistas desde el acantilado y un té a la menta para despedirme de Marruecos.",
+        "desde": "Escrito en Tamraght, la última noche",
+        "hero": ("2024-04-10-tamraght-sentado", "Sentado en lo alto del acantilado, de perfil, mirando el mar con surfistas en el agua", "50% 55%"),
+        "pie_hero": ("Tamraght", "Marruecos"),
+        "card": ("2024-04-10-tamraght-te", "Sonriendo sentado con las piernas cruzadas en un sofá marroquí, con el portátil, una tetera de plata y un vaso de té en la mesa"),
     },
 ]
 CUERPOS_VIAJES = {}
@@ -6645,21 +6645,9 @@ def cuerpo_agadir_2024():
 """
 
 
-def cuerpo_surf_2024():
-    return f"""
-<p>He venido a Marruecos con una idea fija, y hoy le toca. Día de surf.</p>
-
-<h2>La revancha</h2>
-<p>Mi historia con el surf viene de lejos. Mi <a href="/experiencias/mi-primera-ola-en-piha/">primera ola en Piha</a>, en Nueva Zelanda. Otra tarde peleándome con el agua en <a href="/experiencias/surf-en-bondi-beach/">Bondi</a>. Y desde entonces, cinco años sin pisar una tabla. Esta costa, con olas largas y constantes, es de las mejores del mundo para volver a intentarlo.</p>
-<p>Así que neopreno negro, una tabla verde de espuma bastante más alta que yo, y a la playa. Las olas rompen blancas en la orilla, hay gente en el agua por todas partes y, a la derecha, unas rocas oscuras cierran la cala.</p>
-{foto("2024-04-08-surf-tabla", "Con neopreno negro y el pulgar hacia arriba junto a una tabla de surf verde clavada en la arena, con las olas y unas rocas detrás", "Listo para el agua", vertical=True)}
-<p>No voy a contar cuántas veces me caí ni cuánta agua salada tragué. Esa foto, con el pulgar hacia arriba, lo dice todo.</p>
-<p class="remate">Cinco años después, otra vez en el agua. A veces lo importante no es ponerse de pie a la primera. Es volver a meterse.</p>
-"""
 
 
 CUERPOS_VIAJES["marruecos-agadir-desde-la-kasbah"] = cuerpo_agadir_2024
-CUERPOS_VIAJES["marruecos-un-dia-de-surf"] = cuerpo_surf_2024
 
 
 def cuerpo_marrakech_2024():
@@ -6702,6 +6690,37 @@ def cuerpo_marrakech_2024():
 
 
 CUERPOS_VIAJES["marruecos-marrakech-la-ciudad-roja"] = cuerpo_marrakech_2024
+
+
+def cuerpo_tamraght_despedida_2024():
+    return f"""
+<p>Último día completo en Marruecos. Mañana toca volver a casa, así que hoy no hay excursión ni autobús. Solo Tamraght, el mar y ganas de quedarme un poco más.</p>
+
+{trayecto(["Tamraght", "Agadir", "Marrakech", "Tamraght", "Valencia"], 3, estoy=True)}
+
+<h2>La revancha con las olas</h2>
+<p>Antes de contar el último día, una cuenta pendiente. El lunes, la víspera de Marrakech, por fin hice lo que había venido a hacer: surf. Mi historia con las tablas viene de lejos: mi <a href="/experiencias/mi-primera-ola-en-piha/">primera ola en Piha</a>, en Nueva Zelanda, y otra tarde peleándome con el agua en <a href="/experiencias/surf-en-bondi-beach/">Bondi</a>. Desde entonces, cinco años sin pisar una.</p>
+<p>Neopreno negro, una tabla verde de espuma bastante más alta que yo y las olas rompiendo blancas en la orilla. No voy a contar cuántas veces me caí ni cuánta agua salada tragué. La foto con el pulgar hacia arriba lo dice todo.</p>
+{foto("2024-04-08-surf-tabla", "Con neopreno negro y el pulgar hacia arriba junto a una tabla de surf verde clavada en la arena, con las olas y unas rocas detrás", "El día de surf", vertical=True)}
+
+<h2>Mirar las olas desde arriba</h2>
+<p>Hoy, en cambio, me toca mirar. Subo al acantilado que hay sobre la playa, me siento en la tierra con las rodillas dobladas y me quedo un buen rato viendo el agua. Hay decenas de surfistas tumbados sobre sus tablas esperando la ola buena, al fondo un promontorio de roca cierra la playa y en la arena alguien pasea con un caballo.</p>
+{foto("2024-04-10-tamraght-surfistas", "Decenas de surfistas en el agua esperando las olas, con un promontorio de roca al fondo, vistos desde lo alto de una duna", "Esperando la ola", ancha=True)}
+{pareja(("2024-04-10-tamraght-sentado", "Sentado en lo alto del acantilado, de perfil, mirando el mar con surfistas en el agua", "Sentado sobre el acantilado", None), ("2024-04-10-tamraght-perfil", "De perfil con gafas de sol, apoyado en un muro del paseo junto a la playa, con el mar y los surfistas detrás", "Con el mar de frente", None))}
+<p>Es curioso. En Nueva Zelanda, con veintitantos, quería estar siempre en el agua. Ahora disfruto casi más viéndolos desde aquí arriba.</p>
+
+<h2>Un paseo hacia el pueblo</h2>
+<p>Después, un paseo por el camino que va de la playa al pueblo, entre adelfas en flor, tamariscos y plantas que aguantan la sal. Al fondo, Tamraght: casas de colores amontonadas en la ladera, con las colinas secas detrás. Camino despacio, con las manos en los bolsillos y la mochila a la espalda, sin ninguna prisa por llegar.</p>
+{pareja(("2024-04-10-tamraght-paseo", "Caminando de frente por un sendero entre adelfas y plantas, con las casas de colores de Tamraght al fondo", "De vuelta al pueblo", None), ("2024-04-10-tamraght-paseo-espaldas", "De espaldas con una mochila azul caminando por el sendero hacia el pueblo", "Sin prisa", None))}
+
+<h2>Té a la menta</h2>
+<p>Y para terminar el día, el salón del hostel. Un sofá bajo que rodea la habitación, cojines rojos con flecos y lentejuelas, telas de rayas amarillas y azules, una mesa de madera octogonal y, encima, una tetera de plata con un vaso de té a la menta. Abro el portátil un rato, porque AGIL Growth no se para, y luego lo cierro, me tumbo y me quedo así, sin hacer nada.</p>
+{pareja(("2024-04-10-tamraght-te", "Sonriendo sentado con las piernas cruzadas en un sofá marroquí, con el portátil, una tetera de plata y un vaso de té en la mesa", "Trabajo con té", None), ("2024-04-10-tamraght-te-relajado", "Recostado en el sofá marroquí entre cojines rojos, con el portátil cerrado y la tetera en la mesa", "Ya no trabajo más", None))}
+<p class="remate">Una semana. Cinco años esperándola y se ha pasado en un suspiro. Pero me vuelvo con algo que había perdido por el camino: las ganas de volver a salir ahí fuera.</p>
+"""
+
+
+CUERPOS_VIAJES["marruecos-tamraght-surf-y-despedida"] = cuerpo_tamraght_despedida_2024
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
