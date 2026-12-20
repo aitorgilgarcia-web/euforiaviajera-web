@@ -627,3 +627,6 @@ a.sello:hover{background:var(--laguna-texto);color:var(--blanco)}
 .etapas-home-4 .tarjeta-texto h3{font-size:clamp(1.4rem,2vw,1.8rem)}
 @media (max-width:1180px){.etapas-home-4{grid-template-columns:1fr 1fr}.etapas-home-4 .tarjeta{height:440px}.etapas-home-4 .tarjeta:nth-child(2),.etapas-home-4 .tarjeta:nth-child(4){transform:translateY(40px)}}
 @media (max-width:640px){.etapas-home-4{grid-template-columns:1fr}.etapas-home-4 .tarjeta{height:400px}.etapas-home-4 .tarjeta:nth-child(n){transform:none}}
+/* Vídeos de YouTube */
+.video-youtube .video-marco{position:relative;aspect-ratio:16/9;border-radius:var(--r-md);overflow:hidden;box-shadow:var(--sombra-suave);background:#000}
+.video-youtube iframe{position:absolute;inset:0;width:100%;height:100%;border:0}

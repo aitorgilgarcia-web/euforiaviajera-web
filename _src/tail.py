@@ -9565,6 +9565,14 @@ def cuerpo_fiu_2_2026():
 """
 
 
+def youtube(vid, titulo, pie):
+    return (f'<figure class="video-diario video-youtube aparece"><div class="video-marco">'
+            f'<iframe src="https://www.youtube-nocookie.com/embed/{vid}?rel=0" title="{titulo}" loading="lazy" '
+            f'allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" '
+            f'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
+            f'<figcaption>{pie}</figcaption></figure>')
+
+
 def cuerpo_miami_7_2026():
     return f"""
 <p>Viernes. Último día completo en Miami. Empezamos en el Design District con un edificio imposible de no mirar: un aparcamiento, el Museum Garage, con la fachada llena de dibujos en blanco y negro, unos bloques de juguete que deletrean PARKING y coches dorados y plateados colgados de la pared, como si se fueran a caer a la calle.</p>
@@ -9575,6 +9583,10 @@ def cuerpo_miami_7_2026():
 <h2>Una mesa bajo las luces</h2>
 <p>Y la foto que mejor resume estas dos semanas, de una de las últimas noches: una mesa redonda en un patio con árboles, sombrillas y guirnaldas de luces, con Iván y un grupo de alumnos, copas en la mano y todos sonriendo.</p>
 {foto("2026-02-27-miami-cena", "Aitor, Iván y un grupo de alumnos alrededor de una mesa redonda en un patio con árboles, sombrillas y luces colgadas, de noche", "La mesa", vertical=True)}
+
+<h2>Las dos semanas, en vídeo</h2>
+<p>Y como hay cosas que las fotos no cuentan, monté un vídeo que resume el viaje entero.</p>
+{youtube("XNBVQMssK0c", "Study Abroad en Miami: resumen del viaje", "El viaje, en vídeo")}
 <p class="remate">Mañana, sábado, se acaba el Study Abroad. Doce días, tres empresas, una universidad y un grupo de alumnos que se lleva Miami en la maleta. Yo también.</p>
 """
 
@@ -9749,6 +9761,7 @@ ETAPAS_VIAJES = [
      "lead": "En 2026 mi base está en Madrid, donde soy profesor y coordinador del Grado en Empresa y Tecnología de la Universidad Camilo José Cela.",
      "texto": "Y los viajes de esta etapa empiezan con uno muy especial: dos semanas en Miami con los alumnos del grado, visitando ICEX, Microsoft y SAP la primera semana y estudiando en la FIU la segunda. Todo contado como un diario, en el momento en que pasaba.",
      "cierre": "Esta etapa sigue abierta: pronto, más viajes.",
+     "video": ("XNBVQMssK0c", "Study Abroad en Miami: resumen del viaje", "Miami, en vídeo"),
      "cifras": [("días en Miami", "12"), ("países", "1")],
      "hero": ("2026-02-21-miami-socorrista", "Aitor descalzo en la arena delante de una caseta de socorrista azul y amarilla de Miami Beach", "50% 55%"),
      "pie": ("Miami Beach", "Estados Unidos"), "kicker": "Etapa en curso · 2026",
@@ -9823,6 +9836,7 @@ for e in ETAPAS_VIAJES:
           <ul class="cifras">
 {cifras}
           </ul>
+          {youtube(e["video"][0], e["video"][1], e["video"][2]) if e.get("video") else ""}
           <div class="acciones-fila">
             <a class="btn btn-lago" href="/experiencias/{arts[0]['slug']}/">Empezar por el principio</a>
             <a class="btn btn-borde" href="/experiencias/{arts[-1]['slug']}/">Leer el final</a>
