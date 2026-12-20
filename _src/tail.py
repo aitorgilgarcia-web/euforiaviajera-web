@@ -1742,21 +1742,21 @@ VIAJES = [
         "viaje": "Mallorca, 2020",
         "fecha": "2020-01-24", "fecha_txt": "24 de enero de 2020",
         "titulo": "Mallorca: un reencuentro de Nueva Zelanda",
-        "lead": "Siete meses en Valencia, un trabajo nuevo y la vida otra vez con horarios. Y de repente, un mensaje de Isa, mi amiga de Nueva Zelanda: ven a Mallorca. Así que voy. Un castillo redondo, Palma a mis pies, una cena entre toneles gigantes y alguien nuevo a quien conocer: Xisco.",
-        "desc": "Enero de 2020: escapada a Mallorca para ver a Isa, mi amiga de Nueva Zelanda, y conocer a su pareja, Xisco. El castillo de Bellver, Palma desde arriba y una cena entre toneles. Primer viaje después de la Working Holiday.",
+        "lead": "Siete meses en Valencia, un trabajo nuevo y la vida otra vez con horarios. Y de repente, un mensaje de Isa, mi amiga de Nueva Zelanda: ven a Mallorca. Así que voy. Un castillo redondo, Palma a mis pies y alguien nuevo a quien conocer: Xisco.",
+        "desc": "Enero de 2020: escapada a Mallorca para ver a Isa, mi amiga de Nueva Zelanda, y conocer a su pareja, Xisco. El castillo de Bellver y Palma desde arriba. Primer viaje después de la Working Holiday.",
         "resumen": "Isa, mi amiga de Nueva Zelanda, me espera en Mallorca. Y con ella, el castillo de Bellver y Palma desde arriba.",
         "desde": "Escrito en Palma",
         "hero": ("2020-01-24-mallorca-bellver", "El patio circular del castillo de Bellver visto desde arriba, con dos pisos de arcos y la torre del homenaje detrás", "50% 40%"),
         "pie_hero": ("Palma", "Mallorca"),
-        "card": ("2020-01-24-mallorca-celler", "Selfie sonriendo con Isa en una mesa de restaurante, delante de un tonel de madera gigante"),
+        "card": ("2020-01-24-mallorca-abrazo", "Abrazado a Isa, los dos riendo, en un salón"),
     },
     {
         "slug": "mallorca-la-bahia-de-palma-en-velero",
         "viaje": "Mallorca, 2020",
-        "fecha": "2020-01-25", "fecha_txt": "Enero de 2020",
+        "fecha": "2020-01-24", "fecha_txt": "24 de enero de 2020",
         "titulo": "Mallorca: la bahía de Palma en velero",
-        "lead": "Cubierta de teca, mástiles por todas partes y un mar gris y tranquilo de enero. Xisco nos saca a navegar en su barco por la bahía de Palma. Y desde el agua, la catedral parece flotar sobre la ciudad.",
-        "desc": "Enero de 2020: paseo en el velero de Xisco por la bahía de Palma, con la catedral vista desde el mar. El último viaje tranquilo antes de un año que lo cambió todo.",
+        "lead": "Cubierta de teca, mástiles por todas partes y un mar gris y tranquilo de enero. Xisco nos saca a navegar en su barco por la bahía de Palma. Desde el agua, la catedral parece flotar sobre la ciudad. Y para cerrar el día, una cena entre toneles.",
+        "desc": "Enero de 2020: paseo en el velero de Xisco por la bahía de Palma, con la catedral vista desde el mar, y cena entre toneles. El último viaje tranquilo antes de un año que lo cambió todo.",
         "resumen": "Un paseo en el velero de Xisco por la bahía de Palma, con la catedral vista desde el mar.",
         "desde": "Escrito en Palma, de vuelta al puerto",
         "hero": ("2020-01-25-mallorca-catedral", "La cubierta de un velero con la bahía en calma y, al fondo, la catedral de Palma sobre la ciudad", "50% 55%"),
@@ -1766,7 +1766,7 @@ VIAJES = [
     {
         "slug": "gandia-altea-y-calpe-un-dia-de-verano",
         "viaje": "Gandía, Altea y Calpe, 2020",
-        "fecha": "2020-07-23", "fecha_txt": "Julio de 2020",
+        "fecha": "2020-07-22", "fecha_txt": "22 de julio de 2020",
         "titulo": "Gandía, Altea y Calpe: un día de verano",
         "lead": "El primer verano después del confinamiento. Mascarilla en el bolsillo, coche desde Valencia y un día entero por la costa: piscina y arroz con Jon y María en Gandía, el paseo de Altea y la bahía desde lo alto hasta que se puso el sol.",
         "desc": "Julio de 2020: escapada de un día desde Valencia. Comida con Jon y María en Gandía, paseo marítimo de Altea con el Peñón de Ifach al fondo y Calpe con vistas sobre la bahía hasta última hora de la tarde. El primer verano de la pandemia.",
@@ -1779,10 +1779,10 @@ VIAJES = [
     {
         "slug": "garganta-de-los-montes-una-casa-rural-entre-amigos",
         "viaje": "Garganta de los Montes, 2021",
-        "fecha": "2021-04-24", "fecha_txt": "Abril de 2021",
+        "fecha": "2021-04-21", "fecha_txt": "21 de abril de 2021",
         "titulo": "Garganta de los Montes: una casa rural entre amigos",
-        "lead": "Un año de pandemia, proyectos que no salieron y ofertas de trabajo que no contestaban. Y de repente, un fin de semana en una casa rural en la sierra de Madrid con cuatro amigos del máster. Iglesias de piedra, terrazas al sol y la sensación, por fin, de respirar.",
-        "desc": "Abril de 2021: fin de semana en una casa rural en Garganta de los Montes, en la sierra norte de Madrid, con Irene, Cintia, Juan y Alberto, amigos del máster en marketing digital. Un respiro en una época difícil de pandemia, búsqueda de empleo y proyectos que no salieron.",
+        "lead": "Un año de pandemia, proyectos que no salieron y ofertas de trabajo que no contestaban. Y de repente, una escapada a una casa rural en la sierra de Madrid con cuatro amigos del máster. Iglesias de piedra, terrazas al sol y la sensación, por fin, de respirar.",
+        "desc": "Abril de 2021: escapada a una casa rural en Garganta de los Montes, en la sierra norte de Madrid, con Irene, Cintia, Juan y Alberto, amigos del máster en marketing digital. Un respiro en una época difícil de pandemia, búsqueda de empleo y proyectos que no salieron.",
         "resumen": "Una casa rural en la sierra con amigos del máster, en el año más difícil.",
         "desde": "Escrito en la casa rural, Garganta de los Montes",
         "hero": ("2021-04-24-garganta-grupo-iglesia", "Los cinco abrazados y sonriendo delante de la torre de piedra de la iglesia de Garganta de los Montes", "50% 55%"),
@@ -1805,7 +1805,7 @@ VIAJES = [
     {
         "slug": "javea-una-semana-en-familia",
         "viaje": "Jávea, 2022",
-        "fecha": "2022-09-24", "fecha_txt": "Última semana de septiembre de 2022",
+        "fecha": "2022-09-26", "fecha_txt": "26 de septiembre de 2022",
         "titulo": "Jávea: una semana en familia",
         "lead": "Dos apartamentos, tres generaciones y una semana entera junto al mar a finales de septiembre. Mis padres con mi abuela en uno, mi hermano y yo en el otro. Azoteas al atardecer, cenas frente al puerto y la sensación de tener tiempo, por fin, para estar juntos.",
         "desc": "Septiembre de 2022: una semana en Jávea con mi familia. Mis padres, mi abuela, mi hermano y yo, en dos apartamentos. Atardeceres desde la azotea, cenas frente al puerto y paseos por la playa.",
@@ -1870,7 +1870,7 @@ VIAJES = [
     {
         "slug": "cala-moraig-agua-turquesa-bajo-el-acantilado",
         "viaje": "Cala Moraig, 2023",
-        "fecha": "2023-08-01", "fecha_txt": "Agosto de 2023",
+        "fecha": "2023-08-25", "fecha_txt": "25 de agosto de 2023",
         "titulo": "Cala Moraig: agua turquesa bajo el acantilado",
         "lead": "Agosto, Alberto, Romana y una cala escondida al pie de un acantilado gigante. Bajada entre pinos, piedras blancas, agua turquesa y, para terminar, una cerveza fría junto a una piscina.",
         "desc": "Agosto de 2023: día de playa en Cala Moraig, en Benitatxell (Alicante), con Alberto y Romana. Una cala de cantos al pie de un acantilado, agua turquesa y una cerveza para cerrar el día.",
@@ -1883,7 +1883,7 @@ VIAJES = [
     {
         "slug": "benidorm-la-decision-frente-al-mar",
         "viaje": "Benidorm, 2023",
-        "fecha": "2023-09-25", "fecha_txt": "Finales de septiembre de 2023",
+        "fecha": "2023-09-24", "fecha_txt": "24 de septiembre de 2023",
         "titulo": "Benidorm: la decisión frente al mar",
         "lead": "Unos días con mis padres y mi abuela a finales de septiembre. Atardeceres desde el Balcón del Mediterráneo, rascacielos que se encienden sobre la playa y, entre paseo y paseo, la decisión que llevaba meses rondándome: empezar algo mío.",
         "desc": "Septiembre de 2023: unos días en Benidorm con mis padres y mi abuela. El Balcón del Mediterráneo al atardecer, las playas de Levante y Poniente y una escapada a la fábrica de chocolates Valor. Aquí decidí hacerme autónomo y arrancar AGIL Growth.",
@@ -2000,7 +2000,7 @@ VIAJES = [
     {
         "slug": "portaventura-un-fin-de-semana-de-atracciones",
         "viaje": "PortAventura, 2024",
-        "fecha": "2024-07-27", "fecha_txt": "Último fin de semana de julio de 2024",
+        "fecha": "2024-07-27", "fecha_txt": "27 de julio de 2024",
         "titulo": "PortAventura: un fin de semana de atracciones",
         "lead": "Último fin de semana de julio, calor de verdad y un plan para volver a tener quince años: PortAventura con Héctor y Manuela. Rápidos que te dejan empapado, la montaña rusa más alta de Europa al fondo y un Coliseo en mitad de la Costa Dorada.",
         "desc": "Julio de 2024: fin de semana en PortAventura (Salou) con Héctor y Manuela. Los rápidos del Far West, Ferrari Land con su montaña rusa gigante y la Italia en miniatura del parque.",
@@ -6135,7 +6135,7 @@ def cuerpo_mallorca_1():
 {trayecto(["Valencia", "Palma"], 1, estoy=True)}
 
 <h2>Como si no hubiera pasado el tiempo</h2>
-<p>Hay amigos con los que el tiempo no cuenta. Dos años después de Auckland, nos sentamos a la mesa y es como si nos hubiéramos visto la semana pasada. Allí conozco también a Xisco, su pareja. Mallorquín, tranquilo y con un plan para mañana que todavía no me quiere contar.</p>
+<p>Hay amigos con los que el tiempo no cuenta. Dos años después de Auckland, nos sentamos a la mesa y es como si nos hubiéramos visto la semana pasada. Allí conozco también a Xisco, su pareja. Mallorquín, tranquilo y con un plan para esta tarde que todavía no me quiere contar.</p>
 {pareja(("2020-01-24-mallorca-abrazo", "Abrazado a Isa, los dos riendo, en un salón", "Reencuentro", None), ("2020-01-24-mallorca-abrazo-2", "Isa abrazándome por el cuello, los dos con una sonrisa enorme", "Dos años después", None))}
 
 <h2>Un castillo redondo</h2>
@@ -6150,25 +6150,21 @@ def cuerpo_mallorca_1():
 {foto("2020-01-24-mallorca-bellver", "El patio circular del castillo de Bellver visto desde arriba, con la torre del homenaje y gente paseando por la terraza", "La terraza del castillo", vertical=True)}
 {pareja(("2020-01-24-mallorca-puerto", "La bahía de Palma vista desde Bellver, con el puerto, ferris, un crucero y pinos en primer plano", "El puerto", None), ("2020-01-24-mallorca-palma", "Palma vista desde arriba, con el puerto deportivo lleno de veleros y la catedral al fondo", "La catedral entre los tejados", None))}
 
-<h2>Entre toneles</h2>
-<p>Para cenar, Isa nos lleva a un sitio que no se parece a ningún otro: un local antiguo con toneles de madera gigantes en las paredes, más altos que una persona, numerados y con las tablas agrietadas por los años. Encima de la mesa, caracoles, un plato de carne con patatas y pimiento, alioli y unas cañas. Y nosotros, poniéndonos al día de dos años en una noche.</p>
-{foto("2020-01-24-mallorca-celler", "Selfie sonriendo con Isa en una mesa con caracoles, un plato de carne con patatas y cañas, delante de un tonel de madera gigante", "Cena entre toneles", ancha=True)}
-
 <h2>Dos vecinos curiosos</h2>
 <p>Y entre plan y plan, por un camino entre olivos y muros de piedra seca, dos burros se acercan a la valla a ver quién pasa. Uno mete el hocico entre el alambre, el otro me mira de reojo. Mallorca también es esto: campo, piedra y calma.</p>
 {foto("2020-01-24-mallorca-burros", "Dos burros marrones asomando el hocico por una valla de alambre sobre un muro de piedra, con olivos detrás", "Los vecinos", vertical=True)}
-<p class="remate">Volver a ver a alguien de la otra punta del mundo, en una isla a un salto de casa. Y mañana, Xisco nos saca al mar.</p>
+<p class="remate">Volver a ver a alguien de la otra punta del mundo, en una isla a un salto de casa. Y esta tarde, Xisco nos saca al mar.</p>
 """
 
 
 def cuerpo_mallorca_2():
     return f"""
-<p>El plan secreto de Xisco era este: tiene un velero. Y hoy, aunque el cielo amanece gris, salimos a navegar por la bahía de Palma.</p>
+<p>El plan secreto de Xisco era este: tiene un velero. Y esta tarde, aunque el cielo sigue gris, salimos a navegar por la bahía de Palma.</p>
 
 <h2>Entre mástiles</h2>
 <p>El puerto deportivo es un bosque de mástiles. Cientos, uno al lado del otro, reflejándose en un agua tan quieta que parece un espejo. Subimos a bordo: cubierta de madera de teca, cabos enrollados, cojines azul marino y un ruido suave de drizas golpeando contra los palos.</p>
 {foto("2020-01-25-mallorca-barco-jarcia", "De pie en la cubierta de un velero amarrado, visto entre cabos y la barandilla, con otros veleros detrás", "Subiendo a bordo")}
-<p>Me voy directo a la proa, que es donde quería estar. Con la parka cerrada, porque enero en el mar es enero, y una sonrisa que no me quito en toda la mañana.</p>
+<p>Me voy directo a la proa, que es donde quería estar. Con la parka cerrada, porque enero en el mar es enero, y una sonrisa que no me quito en toda la tarde.</p>
 {pareja(("2020-01-25-mallorca-barco-proa", "Sonriendo en la proa del velero amarrado, con parka y zapatillas rojas, entre mástiles", "En la proa", None), ("2020-01-25-mallorca-barco-mirando", "En la proa, con la mano en el estay, mirando hacia el puerto", "Listo para salir", None))}
 
 <h2>Mar adentro</h2>
@@ -6180,8 +6176,13 @@ def cuerpo_mallorca_2():
 <h2>La catedral desde el mar</h2>
 <p>Y lo mejor, para el final. Damos la vuelta y, desde el agua, aparece Palma entera, con la catedral por encima de todo. Desde aquí se entiende por qué la construyeron junto al mar: es lo primero que ves al llegar. Parece flotar sobre la ciudad.</p>
 {foto("2020-01-25-mallorca-catedral", "La cubierta de un velero con la bahía en calma y, al fondo, la catedral de Palma sobre la ciudad", "La Seu, desde el agua", ancha=True)}
-<p class="remate">Un fin de semana con amigos, un castillo y un barco. A veces el mejor viaje no está en la otra punta del mundo. Está a un salto de casa.</p>
-{posdata("Diciembre de 2026", "<p>Leyéndolo ahora, este fin de semana tiene otro sabor. Fue la última escapada tranquila de una vida que estaba a punto de dar un giro. En marzo llegó la pandemia y nos encerró a todos en casa. Ese mismo año me quedé sin trabajo en Streamloots y empecé un máster en marketing digital en la UCJC. 2020 fue un año duro. Pero eso, mejor contarlo poco a poco.</p>")}
+
+<h2>Entre toneles</h2>
+<p>De vuelta en tierra, para cenar, Isa nos lleva a un sitio que no se parece a ningún otro: un local antiguo con toneles de madera gigantes en las paredes, más altos que una persona, numerados y con las tablas agrietadas por los años. Encima de la mesa, caracoles, un plato de carne con patatas y pimiento, alioli y unas cañas. Y nosotros, poniéndonos al día de dos años en una noche.</p>
+{foto("2020-01-24-mallorca-celler", "Selfie sonriendo con Isa en una mesa con caracoles, un plato de carne con patatas y cañas, delante de un tonel de madera gigante", "Cena entre toneles", ancha=True)}
+
+<p class="remate">Un día con amigos, un castillo, un barco y una cena entre toneles. A veces el mejor viaje no está en la otra punta del mundo. Está a un salto de casa.</p>
+{posdata("Diciembre de 2026", "<p>Leyéndolo ahora, esta escapada tiene otro sabor. Fue la última escapada tranquila de una vida que estaba a punto de dar un giro. En marzo llegó la pandemia y nos encerró a todos en casa. Ese mismo año me quedé sin trabajo en Streamloots y empecé un máster en marketing digital en la UCJC. 2020 fue un año duro. Pero eso, mejor contarlo poco a poco.</p>")}
 """
 
 
@@ -6248,7 +6249,7 @@ def cuerpo_garganta_2021():
 {foto("2021-04-24-garganta-ermita", "Una ermita de piedra con espadaña y campana, cruz en lo alto, tejado de teja y un porche con columnas y bancos de granito", "La ermita", vertical=True)}
 <p>Y antes de irnos, la foto de grupo delante de la iglesia, con su torre de piedra y su reloj. Los cinco abrazados, sonriendo de verdad. Es de esas fotos que miras años después y te recuerdan quién estuvo cuando las cosas no iban bien.</p>
 {foto("2021-04-24-garganta-grupo-iglesia", "Los cinco abrazados y sonriendo delante de la torre de piedra con reloj de la iglesia, en la escalinata", "Los cinco", ancha=True)}
-<p class="remate">No fue el viaje más lejano ni el más espectacular. Pero en mitad del año más difícil, un fin de semana con amigos en una casa en la sierra fue exactamente lo que necesitaba para acordarme de que las cosas, tarde o temprano, vuelven a salir.</p>
+<p class="remate">No fue el viaje más lejano ni el más espectacular. Pero en mitad del año más difícil, unos días con amigos en una casa en la sierra fue exactamente lo que necesitaba para acordarme de que las cosas, tarde o temprano, vuelven a salir.</p>
 """
 
 
