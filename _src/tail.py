@@ -2413,6 +2413,19 @@ VIAJES = [
         "pie_hero": ("Lago di Como", "Italia"),
         "card": ("2025-10-26-como-varenna", "Varenna vista desde arriba"),
     },
+    {
+        "slug": "florencia-free-tour-de-manana",
+        "viaje": "Florencia, 2025",
+        "fecha": "2025-11-01", "fecha_txt": "1 de noviembre de 2025",
+        "titulo": "Florencia: primer día, de la Signoria al Piazzale",
+        "lead": "Tres días en Florencia. El primero empieza con un free tour: el arco de la Piazza della Repubblica, el Palazzo Vecchio, el Arno, los gigantes de madera de KAWS en el Palazzo Strozzi y el Duomo. Y por la tarde, la ciudad entera desde el Piazzale Michelangelo.",
+        "desc": "Noviembre de 2025: primer día en Florencia con un free tour por la Piazza della Repubblica, la Signoria, el Arno, el Palazzo Strozzi y el Duomo, y subida al Piazzale Michelangelo.",
+        "resumen": "Free tour por el centro, KAWS en el Palazzo Strozzi y la postal desde el Piazzale Michelangelo.",
+        "desde": "Escrito en Florencia",
+        "hero": ("2025-11-01-florencia-panoramica", "Florencia desde el Piazzale Michelangelo con la cúpula del Duomo", "50% 50%"),
+        "pie_hero": ("Florencia", "Italia"),
+        "card": ("2025-11-01-florencia-duomo", "La fachada de la catedral de Florencia"),
+    },
 ]
 CUERPOS_VIAJES = {}
 
@@ -8297,6 +8310,42 @@ def cuerpo_como_2025():
 
 
 CUERPOS_VIAJES["lago-di-como-un-domingo-de-trekking"] = cuerpo_como_2025
+
+
+def cuerpo_florencia_1_2025():
+    return f"""
+<p>Primer fin de semana largo desde que estoy en Milán, y me escapo tres días a Florencia. Es la ciudad del Renacimiento, de los Médici, de Miguel Ángel y Brunelleschi, y la tenía en la lista desde hace años. Para empezar con buen pie, me apunto a un free tour de mañana: nada como alguien que te cuente la ciudad para entender lo que estás viendo.</p>
+
+<h2>Un arco para borrar el pasado</h2>
+<p>El tour arranca en la Piazza della Repubblica, presidida por un arco triunfal enorme, color mostaza, con la fecha en números romanos: MDCCCXCV, 1895. La inscripción de arriba presume de que el antiguo centro de la ciudad fue rescatado de siglos de miseria y devuelto a una vida nueva. Lo que no dice es lo que hubo que derribar para conseguirlo: el viejo mercado y el antiguo gueto, arrasados cuando Florencia quiso parecer una capital moderna.</p>
+{foto("2025-11-01-florencia-republica", "El arco triunfal de la Piazza della Repubblica de Florencia, color mostaza, con estatuas e inscripción, y gente paseando", "Piazza della Repubblica", vertical=True)}
+<p>Muy cerca, metida en un patio, una torre redonda de piedra y ladrillo, con ventanas modernas abiertas en sus muros. Es de esos rincones que, sin el guía, habría pasado de largo: Florencia está llena de capas, una encima de otra.</p>
+{foto("2025-11-01-florencia-torre", "Una torre redonda medieval de piedra y ladrillo en un patio rodeado de edificios color crema", "Capas de historia", vertical=True)}
+
+<h2>La plaza del poder</h2>
+<p>Llegamos a la Piazza della Signoria, el corazón político de la ciudad. El Palazzo Vecchio parece una fortaleza, con sus almenas y su torre altísima, y a sus pies la fuente de Neptuno: un dios de mármol blanco rodeado de figuras de bronce que se recuestan en el borde. Al fondo asoman las estatuas de la Loggia y la copia del David. Todo en una misma plaza.</p>
+{foto("2025-11-01-florencia-signoria", "El Palazzo Vecchio con su torre y la fuente de Neptuno con figuras de bronce en la Piazza della Signoria", "Palazzo Vecchio y Neptuno", vertical=True)}
+
+<h2>El Arno y algo inesperado</h2>
+<p>Bajamos al río. El Arno baja marrón y crecido, con las casas de colores asomadas al agua sobre sus ménsulas de piedra y los puentes encadenados uno detrás de otro.</p>
+{foto("2025-11-01-florencia-arno", "El río Arno con casas de colores en la orilla y un puente de piedra al fondo", "El Arno", vertical=True)}
+<p>Y en el patio renacentista del Palazzo Strozzi, una sorpresa: dos figuras gigantes de madera, de unos seis metros, una de rodillas y otra inclinada sobre ella, mirándose a las manos. Es «The Message», de KAWS, inaugurada apenas unos días antes. Reinterpreta la Anunciación, la del ángel y la Virgen, en diálogo con la exposición de Fra Angelico que hay dentro. Solo que aquí lo que se sostiene entre las manos parece un móvil. Me encanta el contraste: un patio de 1500 y un mensaje de 2025.</p>
+{foto("2025-11-01-florencia-kaws", "Dos esculturas gigantes de madera de KAWS, una arrodillada y otra inclinada, en el patio del Palazzo Strozzi", "The Message, de KAWS", vertical=True)}
+
+<h2>El Duomo</h2>
+<p>Y entonces, al doblar una esquina, la catedral. La fachada de Santa Maria del Fiore es un mosaico de mármol blanco, verde y rosa, tan recargada que cuesta saber dónde mirar. A su lado, el campanario de Giotto, del mismo traje. Abajo, una marea de gente. Aunque el cielo se ha nublado, impresiona igual.</p>
+{foto("2025-11-01-florencia-duomo", "La fachada de mármol blanco, verde y rosa de la catedral de Florencia con el campanario de Giotto y mucha gente", "Santa Maria del Fiore", vertical=True)}
+
+<h2>Florencia desde arriba</h2>
+<p>Por la tarde cruzo el río y subo hacia el Piazzale Michelangelo. A mitad de camino, el Jardín de las Rosas, en terrazas sobre la ciudad, con la torre del Palazzo Vecchio y la cúpula asomando entre los tejados.</p>
+{foto("2025-11-01-florencia-rosas", "Aitor apoyado en una barandilla en el Jardín de las Rosas con Florencia y la torre del Palazzo Vecchio detrás", "En el Jardín de las Rosas", vertical=True)}
+<p>Y arriba, la postal: toda Florencia a los pies, el Arno, la torre del Palazzo Vecchio a la izquierda y, en el centro, la cúpula de Brunelleschi, enorme y rojiza, dominando un mar de tejados. Detrás, las colinas de la Toscana. Me quedo un buen rato mirando.</p>
+{foto("2025-11-01-florencia-panoramica", "Vista de Florencia desde el Piazzale Michelangelo con el Arno, el Palazzo Vecchio y la cúpula del Duomo", "La postal", ancha=True)}
+<p class="remate">Primer día y ya entiendo por qué la gente se enamora de esta ciudad. Esta noche, otro free tour: dicen que Florencia de noche cuenta otras historias.</p>
+"""
+
+
+CUERPOS_VIAJES["florencia-free-tour-de-manana"] = cuerpo_florencia_1_2025
 
 CUERPOS = {1: cuerpo_capitulo_1, 2: cuerpo_capitulo_2, 3: cuerpo_capitulo_3, 4: cuerpo_capitulo_4, 5: cuerpo_capitulo_5, 6: cuerpo_capitulo_6, 7: cuerpo_capitulo_7, 8: cuerpo_capitulo_8, 9: cuerpo_capitulo_9, 10: cuerpo_capitulo_10, 11: cuerpo_capitulo_11, 12: cuerpo_capitulo_12, 13: cuerpo_capitulo_13, 14: cuerpo_capitulo_14, 15: cuerpo_capitulo_15, 16: cuerpo_capitulo_16, 17: cuerpo_capitulo_17, 18: cuerpo_capitulo_18, 19: cuerpo_capitulo_19, 20: cuerpo_capitulo_20, 21: cuerpo_capitulo_21, 22: cuerpo_capitulo_22, 23: cuerpo_capitulo_23, 24: cuerpo_capitulo_24, 25: cuerpo_capitulo_25, 26: cuerpo_capitulo_26, 27: cuerpo_capitulo_27, 28: cuerpo_capitulo_28, 29: cuerpo_capitulo_29, 30: cuerpo_capitulo_30, 31: cuerpo_capitulo_31, 32: cuerpo_capitulo_32, 33: cuerpo_capitulo_33, 34: cuerpo_capitulo_34, 35: cuerpo_capitulo_35, 36: cuerpo_capitulo_36, 37: cuerpo_capitulo_37, 38: cuerpo_capitulo_38, 39: cuerpo_capitulo_39, 40: cuerpo_capitulo_40, 41: cuerpo_capitulo_41, 42: cuerpo_capitulo_42, 43: cuerpo_capitulo_43, 44: cuerpo_capitulo_44, 45: cuerpo_capitulo_45, 46: cuerpo_capitulo_46, 47: cuerpo_capitulo_47, 48: cuerpo_capitulo_48, 49: cuerpo_capitulo_49, 50: cuerpo_capitulo_50, 51: cuerpo_capitulo_51, 52: cuerpo_capitulo_52, 53: cuerpo_capitulo_53, 54: cuerpo_capitulo_54, 55: cuerpo_capitulo_55, 56: cuerpo_capitulo_56, 57: cuerpo_capitulo_57, 58: cuerpo_capitulo_58, 59: cuerpo_capitulo_59, 60: cuerpo_capitulo_60, 61: cuerpo_capitulo_61, 62: cuerpo_capitulo_62, 63: cuerpo_capitulo_63, 64: cuerpo_capitulo_64, 65: cuerpo_capitulo_65, 66: cuerpo_capitulo_66, 67: cuerpo_capitulo_67, 68: cuerpo_capitulo_68, 69: cuerpo_capitulo_69, 70: cuerpo_capitulo_70, 71: cuerpo_capitulo_71, 72: cuerpo_capitulo_72, 73: cuerpo_capitulo_73, 74: cuerpo_capitulo_74, 75: cuerpo_capitulo_75, 76: cuerpo_capitulo_76, 77: cuerpo_capitulo_77, 78: cuerpo_capitulo_78, 79: cuerpo_capitulo_79, 80: cuerpo_capitulo_80, 81: cuerpo_capitulo_81, 82: cuerpo_capitulo_82, 83: cuerpo_capitulo_83, 84: cuerpo_capitulo_84, 85: cuerpo_capitulo_85, 86: cuerpo_capitulo_86, 87: cuerpo_capitulo_87, 88: cuerpo_capitulo_88, 89: cuerpo_capitulo_89, 90: cuerpo_capitulo_90, 91: cuerpo_capitulo_91, 92: cuerpo_capitulo_92, 93: cuerpo_capitulo_93, 94: cuerpo_capitulo_94, 95: cuerpo_capitulo_95, 96: cuerpo_capitulo_96, 97: cuerpo_capitulo_97, 98: cuerpo_capitulo_98, 99: cuerpo_capitulo_99, 100: cuerpo_capitulo_100, 101: cuerpo_capitulo_101, 102: cuerpo_capitulo_102, 103: cuerpo_capitulo_103, 104: cuerpo_capitulo_104, 105: cuerpo_capitulo_105, 106: cuerpo_capitulo_106, 107: cuerpo_capitulo_107, 108: cuerpo_capitulo_108, 109: cuerpo_capitulo_109, 110: cuerpo_capitulo_110, 111: cuerpo_capitulo_111, 112: cuerpo_capitulo_112, 113: cuerpo_capitulo_113, 114: cuerpo_capitulo_114, 115: cuerpo_capitulo_115, 116: cuerpo_capitulo_116, 117: cuerpo_capitulo_117, 118: cuerpo_capitulo_118, 119: cuerpo_capitulo_119, 120: cuerpo_capitulo_120, 121: cuerpo_capitulo_121, 122: cuerpo_capitulo_122}
 
